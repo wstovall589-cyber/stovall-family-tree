@@ -1,11 +1,13 @@
 import { useMemo, useRef, useState } from 'react'
 import { useApp } from '../app-state'
+import { personHasArchive } from '../lib/archive'
 import {
   confidenceLabel,
   fanNodes,
   matchesBranch,
   paletteFor,
   pathToRoot,
+  ROOT_ID,
   shortName,
   type FanNode,
 } from '../lib/genealogy'
@@ -96,8 +98,17 @@ export function FanChart({ maxGeneration }: { maxGeneration: number }) {
                   setHover(null)
                   setTip(null)
                 }}
-                onClick={() => {
-                  if (moved.current) return
+                onPointerDown={(event) => {
+                  event.stopPropagation()
+                  const target = event.currentTarget as SVGPathElement
+                  target.dataset.pressX = String(event.clientX)
+                  target.dataset.pressY = String(event.clientY)
+                }}
+                onPointerUp={(event) => {
+                  const target = event.currentTarget as SVGPathElement
+                  const dx = event.clientX - Number(target.dataset.pressX ?? event.clientX)
+                  const dy = event.clientY - Number(target.dataset.pressY ?? event.clientY)
+                  if (Math.hypot(dx, dy) > 10) return
                   app.openPerson(node.relatedId)
                 }}
               >
@@ -106,6 +117,19 @@ export function FanChart({ maxGeneration }: { maxGeneration: number }) {
                   {person ? `. ${confidenceLabel(person.confidence)}` : '. Named in the record'}
                 </title>
               </path>
+              {person && personHasArchive(person.id) && (
+                <circle
+                  cx={polar((r0 + r1) / 2, (a0 + a1) / 2)[0]}
+                  cy={polar((r0 + r1) / 2, (a0 + a1) / 2)[1]}
+                  r="3.4"
+                  fill="#C4A15A"
+                  stroke="#fff"
+                  strokeWidth="0.8"
+                  pointerEvents="none"
+                >
+                  <title>Original document</title>
+                </circle>
+              )}
               {wedgeLabel(node.label, r0, r1, a0, a1) && (
                 <>
                   <path id={`arc-${cssId(node.key)}`} d={arc(CX, CY, (r0 + r1) / 2, a0, a1)} fill="none" />
@@ -119,17 +143,24 @@ export function FanChart({ maxGeneration }: { maxGeneration: number }) {
             </g>
           )
         })}
-        <circle cx={CX} cy={CY} r={34} fill="#F7F4EE" stroke="#E4DDD2" />
-        <circle cx={CX} cy={CY} r={28} fill="#EFE6DA" />
-        <text x={CX} y={CY + 1} textAnchor="middle" dominantBaseline="middle" fontFamily="Instrument Serif, Georgia, serif" fontSize="16" fill="#3A2A1C">
-          {hubMonogram()}
-        </text>
-        <text x={CX} y={CY + 52} textAnchor="middle" fontFamily="Instrument Serif, Georgia, serif" fontSize="18" fill="#1F1C18">
-          Fletcher Stovall III
-        </text>
-        <text x={CX} y={CY + 70} textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="11" fill="#6F6A62">
-          Kirkwood, Missouri
-        </text>
+        <g
+          data-open-id={ROOT_ID}
+          className="cursor-pointer"
+          onPointerDown={(event) => event.stopPropagation()}
+          onPointerUp={() => app.openPerson(ROOT_ID)}
+        >
+          <circle cx={CX} cy={CY} r={34} fill="#F7F4EE" stroke="#E4DDD2" />
+          <circle cx={CX} cy={CY} r={28} fill="#EFE6DA" />
+          <text x={CX} y={CY + 1} textAnchor="middle" dominantBaseline="middle" fontFamily="Instrument Serif, Georgia, serif" fontSize="16" fill="#3A2A1C" pointerEvents="none">
+            {hubMonogram()}
+          </text>
+          <text x={CX} y={CY + 52} textAnchor="middle" fontFamily="Instrument Serif, Georgia, serif" fontSize="18" fill="#1F1C18" pointerEvents="none">
+            Fletcher Stovall III
+          </text>
+          <text x={CX} y={CY + 70} textAnchor="middle" fontFamily="Inter, sans-serif" fontSize="11" fill="#6F6A62" pointerEvents="none">
+            Kirkwood, Missouri
+          </text>
+        </g>
       </svg>
       {tip && (
         <div className="pointer-events-none fixed z-50 max-w-xs rounded-xl border border-line bg-paper px-3 py-2 shadow-float" style={{ left: tip.x + 14, top: tip.y + 14 }}>

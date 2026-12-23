@@ -40,7 +40,13 @@ export const archivePhotos: ArchivePhoto[] = manifest.media.map((item) => ({
 }))
 
 export function photosForPerson(id: string): ArchivePhoto[] {
-  return archivePhotos.filter((photo) => photo.person_ids.includes(id))
+  return archivePhotos.filter((photo) => photo.person_ids.includes(id) || photo.person_id === id)
+}
+
+const archivePersonIds = new Set(archivePhotos.flatMap((photo) => [photo.person_id, ...photo.person_ids]))
+
+export function personHasArchive(id: string): boolean {
+  return archivePersonIds.has(id)
 }
 
 const articleFiles = import.meta.glob('../content/archive/articles/*.md', {
@@ -165,3 +171,11 @@ function photoArtifacts(): ArchiveCard[] {
 }
 
 export const archiveArtifacts: ArchiveCard[] = [...photoArtifacts(), ...storyArtifacts(), ...articleArtifacts()]
+
+export function storiesForPerson(id: string): ArchiveCard[] {
+  return archiveArtifacts.filter((item) => item.kind === 'Story' && item.personIds.includes(id))
+}
+
+export function articlesForPerson(id: string): ArchiveCard[] {
+  return archiveArtifacts.filter((item) => item.kind === 'Article' && item.personIds.includes(id))
+}

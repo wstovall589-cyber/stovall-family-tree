@@ -5,7 +5,8 @@ import { useApp } from '../../app-state'
 import { branchMeta, byId, lifespan, relationshipLabel, shortName } from '../../lib/genealogy'
 import { arcBetween, placeMatches, places, routeFor, routeLines } from '../../lib/places'
 import { timelineEntries } from '../../lib/timeline'
-import { ConfidenceBadge } from '../ui'
+import { personHasArchive } from '../../lib/archive'
+import { ArchiveMark, ConfidenceBadge } from '../ui'
 
 export function PlacesView() {
   const app = useApp()
@@ -100,7 +101,10 @@ export function PlacesView() {
                   <li key={id}>
                     <button className="flex w-full items-center justify-between gap-3 py-3 text-left" onClick={() => app.openPerson(id)}>
                       <span>
-                        <span className="block font-serif text-lg leading-tight">{shortName(person.name)}</span>
+                        <span className="flex items-center gap-1.5 font-serif text-lg leading-tight">
+                          {shortName(person.name)}
+                          {personHasArchive(person.id) && <ArchiveMark />}
+                        </span>
                         <span className="text-xs text-muted">
                           {relationshipLabel(person)} · {lifespan(person)}
                         </span>

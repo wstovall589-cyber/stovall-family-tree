@@ -14,6 +14,8 @@ import {
 } from '../lib/genealogy'
 import { places } from '../lib/places'
 import { timelineEntries } from '../lib/timeline'
+import { personHasArchive } from '../lib/archive'
+import { ArchiveMark } from './ui'
 import type { AppView, BranchFilter } from '../types'
 
 const VIEWS: { id: AppView; label: string; icon: ReactNode }[] = [
@@ -242,7 +244,10 @@ export function CommandPalette() {
               >
                 <span className="w-[4.5rem] shrink-0 text-[10px] uppercase tracking-[0.08em] text-faint">{hit.group}</span>
                 <span className="min-w-0">
-                  <span className="block truncate font-serif text-[17px] leading-tight">{hit.title}</span>
+                  <span className="flex items-center gap-1.5 truncate font-serif text-[17px] leading-tight">
+                    {hit.title}
+                    {hit.group === 'People' && personHasArchive(hit.id) && <ArchiveMark />}
+                  </span>
                   <span className="block truncate text-xs text-muted">{hit.subtitle}</span>
                 </span>
               </button>

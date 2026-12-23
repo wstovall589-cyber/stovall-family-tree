@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useApp } from '../app-state'
+import { personHasArchive } from '../lib/archive'
 import { byId, closeHousehold, closeSiblings, extractYear, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName } from '../lib/genealogy'
 import type { Person } from '../types'
 
@@ -81,8 +82,9 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
                 data-person-id={node.id}
                 data-sibling={sibling ? 'true' : undefined}
                 data-kin={node.kin}
+                onPointerDown={(event) => event.stopPropagation()}
                 onClick={() => app.openPerson(node.id)}
-                className={`absolute overflow-hidden rounded-lg border px-2 py-1 text-left ${sibling ? 'border-dashed shadow-none' : 'shadow-sm'}`}
+                className={`absolute overflow-hidden rounded-lg border px-2 py-1 text-left touch-manipulation ${sibling ? 'border-dashed shadow-none' : 'shadow-sm'}`}
                 style={{
                   left: node.x,
                   top: node.y,
@@ -93,6 +95,9 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
                   opacity: dim ? 0.35 : 1,
                 }}
               >
+                {personHasArchive(person.id) && (
+                  <span title="Original document" aria-label="Original document" className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-[#C4A15A] ring-1 ring-white" />
+                )}
                 <span className="block truncate font-serif text-[13px] leading-tight" style={{ color: colors.ink }}>
                   {shortName(person.name)}
                 </span>

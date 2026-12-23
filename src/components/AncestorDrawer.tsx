@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import { useApp } from '../app-state'
 import {
   byId,
@@ -18,9 +19,9 @@ import {
   spousePerson,
   unresolvedParents,
 } from '../lib/genealogy'
-import { photosForPerson } from '../lib/archive'
+import { articlesForPerson, photosForPerson, storiesForPerson, type ArchivePhoto } from '../lib/archive'
 import { timelineEntries } from '../lib/timeline'
-import { ConfidenceBadge, SourceLink } from './ui'
+import { ArchiveMark, ConfidenceBadge, SourceLink } from './ui'
 
 type Tab = 'story' | 'family' | 'sources' | 'notes'
 
@@ -28,7 +29,12 @@ export function AncestorDrawer() {
   const app = useApp()
   const person = app.personId ? byId.get(app.personId) : undefined
   const [tab, setTab] = useState<Tab>('story')
-  useEffect(() => setTab('story'), [app.personId])
+  const [scan, setScan] = useState<ArchivePhoto | null>(null)
+  useEffect(() => {
+    setTab('story')
+    setScan(null)
+  }, [app.personId])
+  const scans = person ? photosForPerson(person.id) : []
 
   return (
     <aside
@@ -57,6 +63,12 @@ export function AncestorDrawer() {
             <div className="mt-3 flex flex-wrap items-center gap-2">
               <ConfidenceBadge confidence={person.confidence} />
               <span className="text-xs uppercase tracking-[0.14em] text-faint">Generation {person.generation}</span>
+              {scans.length > 0 && (
+                <span className="inline-flex items-center gap-1.5 text-xs text-[#7A5A28]">
+                  <ArchiveMark label={`${scans.length} original document${scans.length === 1 ? '' : 's'}`} />
+                  {scans.length} original {scans.length === 1 ? 'document' : 'documents'}
+                </span>
+              )}
               {person.familysearch_pid && (
                 <a
                   href={familySearchUrl(person.familysearch_pid)}
@@ -101,6 +113,7 @@ export function AncestorDrawer() {
             </div>
           </div>
           <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4 pb-24">
+            <PersonRecord personId={person.id} onOpenScan={setScan} />
             {tab === 'story' && <Story personId={person.id} notes={person.notes} occupations={person.occupations} />}
             {tab === 'family' && <Family personId={person.id} spouseText={person.spouse} />}
             {tab === 'sources' && <Sources personId={person.id} />}
@@ -112,6 +125,7 @@ export function AncestorDrawer() {
           </div>
         </>
       )}
+      {scan && createPortal(<ScanLightbox scan={scan} onClose={() => setScan(null)} />, document.body)}
     </aside>
   )
 }
@@ -127,19 +141,153 @@ function Portrait({ id, name }: { id: string; name: string }) {
   )
 }
 
+function PersonRecord({ personId, onOpenScan }: { personId: string; onOpenScan: (scan: ArchivePhoto) => void }) {
+  const app = useApp()
+  const scans = photosForPerson(personId)
+  const stories = storiesForPerson(personId)
+  const articles = articlesForPerson(personId)
+  const person = byId.get(personId)
+  const family = person
+    ? [
+        ...resolvedParents(person).map((relative) => ({ id: relative.id, role: 'Parent' })),
+        ...(spousePerson(person) ? [{ id: spousePerson(person)!.id, role: 'Spouse' }] : []),
+        ...profileChildren(person).map((relative) => ({ id: relative.id, role: 'Child' })),
+      ]
+    : []
+  if (!scans.length && !stories.length && !articles.length && !family.length) return null
+  return (
+    <div className="mb-6 space-y-5">
+      {scans.length > 0 && (
+        <section>
+          <h3 className="text-[11px] uppercase tracking-[0.16em] text-faint">Artifacts & primary scans</h3>
+          <ul className="mt-2 space-y-2">
+            {scans.map((scan) => (
+              <li key={scan.filename}>
+                <button
+                  type="button"
+                  onClick={() => onOpenScan(scan)}
+                  className="flex w-full items-center gap-3 rounded-2xl border border-line bg-white p-2 text-left shadow-sm"
+                >
+                  <img src={scan.src} alt="" className="h-16 w-16 shrink-0 rounded-xl object-cover" />
+                  <span className="min-w-0">
+                    <span className="block font-serif text-[16px] leading-tight">{scan.title}</span>
+                    <span className="mt-1 line-clamp-2 block text-xs leading-5 text-muted">{scan.caption}</span>
+                    <span className="mt-1 block text-[11px] text-faint">{scan.attribution}</span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {family.length > 0 && (
+        <section>
+          <h3 className="text-[11px] uppercase tracking-[0.16em] text-faint">Family</h3>
+          <div className="mt-2 flex flex-wrap gap-1.5">
+            {family.map((relative) => {
+              const profile = byId.get(relative.id)
+              if (!profile) return null
+              return (
+                <button
+                  key={`${relative.role}-${relative.id}`}
+                  type="button"
+                  onClick={() => app.openPerson(relative.id)}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-2.5 py-1 text-left text-xs"
+                >
+                  {personHasMark(relative.id) && <ArchiveMark />}
+                  <span className="font-serif text-[13px]">{shortName(profile.name)}</span>
+                  <span className="text-muted">{relative.role}</span>
+                </button>
+              )
+            })}
+          </div>
+        </section>
+      )}
+      {stories.length > 0 && (
+        <section>
+          <h3 className="text-[11px] uppercase tracking-[0.16em] text-faint">Stories</h3>
+          <ul className="mt-2 space-y-1">
+            {stories.map((story) => (
+              <li key={story.id}>
+                <button type="button" className="text-left font-serif text-[16px] leading-tight underline decoration-[#E0D5C8] underline-offset-4" onClick={() => app.openArtifact(story.id)}>
+                  {story.title}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {articles.length > 0 && (
+        <section>
+          <h3 className="text-[11px] uppercase tracking-[0.16em] text-faint">Research articles</h3>
+          <ul className="mt-2 space-y-1">
+            {articles.map((article) => (
+              <li key={article.id}>
+                <button type="button" className="text-left font-serif text-[16px] leading-tight underline decoration-[#E0D5C8] underline-offset-4" onClick={() => app.openArtifact(article.id)}>
+                  {article.title}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {person && person.sources.length > 0 && (
+        <section>
+          <h3 className="text-[11px] uppercase tracking-[0.16em] text-faint">Primary sources</h3>
+          <ul className="mt-2 space-y-2">
+            {person.sources.slice(0, 4).map((source) => (
+              <li key={source.title}>
+                <SourceLink url={source.url}>{source.title}</SourceLink>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  )
+}
+
+function personHasMark(id: string): boolean {
+  return photosForPerson(id).length > 0
+}
+
+function ScanLightbox({ scan, onClose }: { scan: ArchivePhoto; onClose: () => void }) {
+  return (
+    <div className="fixed inset-0 z-[80] flex flex-col bg-[#141311]/95 text-[#F4EFE6]" role="dialog" aria-label={scan.title}>
+      <div className="flex items-start justify-between gap-3 px-4 py-3">
+        <div className="min-w-0">
+          <h3 className="font-serif text-2xl leading-tight">{scan.title}</h3>
+          <p className="mt-1 text-xs text-[#C8BEB0]">{scan.attribution}</p>
+        </div>
+        <button aria-label="Close scan" className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white/10 text-lg" onClick={onClose}>
+          ×
+        </button>
+      </div>
+      <div className="flex min-h-0 flex-1 items-center justify-center px-4">
+        <img src={scan.src} alt={scan.title} className="max-h-full max-w-full object-contain" />
+      </div>
+      <div className="space-y-3 px-4 py-4">
+        <p className="text-sm leading-6 text-[#E7E0D4]">{scan.caption}</p>
+        <p className="text-xs text-[#C8BEB0]">{scan.license}</p>
+        <div className="flex flex-wrap gap-3 text-sm">
+          <a href={scan.src} download={scan.filename} className="underline decoration-white/30 underline-offset-4">
+            Download scan
+          </a>
+          {scan.source_url.startsWith('http') && (
+            <a href={scan.source_url} target="_blank" rel="noreferrer" className="underline decoration-white/30 underline-offset-4">
+              Open source
+            </a>
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function Story({ personId, notes, occupations }: { personId: string; notes: string; occupations: string[] }) {
   const stories = timelineEntries('all', 'story').filter((entry) => entry.personIds.includes(personId)).slice(0, 5)
-  const archives = photosForPerson(personId)
   return (
     <div className="space-y-5">
-      {archives.map((photo) => (
-        <figure key={photo.filename}>
-          <img src={photo.src} alt={photo.title} className="w-full rounded-2xl object-cover" />
-          <figcaption className="mt-2 text-xs leading-5 text-muted">
-            {photo.caption} {photo.attribution}. {photo.license}.
-          </figcaption>
-        </figure>
-      ))}
       <p className="font-narrative text-[17px] leading-8 text-[#2A2622]">{notes}</p>
       {occupations.length > 0 && (
         <div>

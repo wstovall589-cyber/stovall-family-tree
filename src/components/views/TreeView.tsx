@@ -18,7 +18,8 @@ import {
   shortName,
   unresolvedParents,
 } from '../../lib/genealogy'
-import { ConfidenceBadge } from '../ui'
+import { personHasArchive } from '../../lib/archive'
+import { ArchiveMark, ConfidenceBadge } from '../ui'
 import type { TreeMode } from '../../types'
 
 export function TreeView() {
@@ -131,8 +132,9 @@ function CloseFamilyStrip() {
               key={person.id}
               data-person-id={person.id}
               onClick={() => app.openPerson(person.id)}
-              className="rounded-full border border-dashed border-line bg-[#FBF9F6] px-2 py-0.5 font-serif text-[13px] leading-tight hover:border-ink"
+              className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-line bg-[#FBF9F6] px-2 py-0.5 font-serif text-[13px] leading-tight hover:border-ink"
             >
+              {personHasArchive(person.id) && <ArchiveMark />}
               {shortName(person.name)}
             </button>
           ))}
@@ -160,7 +162,10 @@ function Pedigree({ id, maxGen, depth = 0 }: { id: string; maxGen: number; depth
       >
         <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#EFE8DC] font-serif text-sm">{monogram(person.name)}</span>
         <span className="min-w-0 flex-1">
-          <span className="block font-serif text-[17px] leading-tight">{shortName(person.name)}</span>
+          <span className="flex items-center gap-1.5 font-serif text-[17px] leading-tight">
+            {shortName(person.name)}
+            {personHasArchive(person.id) && <ArchiveMark />}
+          </span>
           <span className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
             <span className="text-xs text-muted">
               Gen {person.generation} · {lifespan(person)}
@@ -179,8 +184,9 @@ function Pedigree({ id, maxGen, depth = 0 }: { id: string; maxGen: number; depth
               key={item.person.id}
               data-person-id={item.person.id}
               onClick={() => app.openPerson(item.person.id)}
-              className="rounded-full border border-dashed border-line bg-[#FBF9F6] px-2.5 py-1 text-left text-xs"
+              className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-line bg-[#FBF9F6] px-2.5 py-1 text-left text-xs"
             >
+              {personHasArchive(item.person.id) && <ArchiveMark />}
               <span className="font-serif">{shortName(item.person.name)}</span>
               <span className="ml-1 text-muted">{item.kin}</span>
             </button>
