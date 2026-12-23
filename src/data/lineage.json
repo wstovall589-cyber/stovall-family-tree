@@ -1,0 +1,1566 @@
+{
+  "subject": "William Fletcher Stovall III (Fletcher Stovall)",
+  "compiled_date": "2026-12-22",
+  "generations_traced_verified_or_probable": 13,
+  "generations_including_unverified_tradition": 14,
+  "earliest_documented_year": 1555,
+  "earliest_documented_place": "Cranleigh / Albury, Surrey, England",
+  "people": [
+    {
+      "id": "gen1-william-fletcher-stovall-iii",
+      "generation": 1,
+      "line": "paternal",
+      "name": "William Fletcher Stovall III (Fletcher Stovall)",
+      "birth_date": "Living",
+      "birth_place": "United States",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen2-william-fletcher-stovall-jr",
+        "gen2-jamie-marie-collett"
+      ],
+      "children": [],
+      "occupations": [
+        "National Sales Manager, Alcoholic Beverage Division, TransChemical, Inc."
+      ],
+      "notes": "Resides in Kirkwood, Missouri (St. Louis County). Provided starting anchors on Dec 22, 2026 (paternal Stovall line, grandmother Corinne Maxwell, mother's maiden name Collett).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "User-provided anchor (Fletcher Stovall, Dec 22, 2026)",
+          "url": "user-anchor://2026-12-22",
+          "excerpt": "Legal name William Fletcher Stovall III; father born 1968 or 1969 in Houston, TX; grandfather born 1932 in Mississippi."
+        }
+      ]
+    },
+    {
+      "id": "gen2-william-fletcher-stovall-jr",
+      "generation": 2,
+      "line": "paternal",
+      "name": "William Fletcher Stovall Jr.",
+      "birth_date": "1968 (1968 or 1969 per user)",
+      "birth_place": "Houston, Harris County, Texas",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Jamie Marie Collett (Stovall)",
+      "parents": [
+        "gen3-william-fletcher-stovall-sr",
+        "gen3-corinne-stovall"
+      ],
+      "children": [
+        "gen1-william-fletcher-stovall-iii"
+      ],
+      "occupations": [
+        "President, TCI Products Co.",
+        "Director & Treasurer, Transit Terminal, Inc."
+      ],
+      "notes": "Resides in Chesterfield, Missouri (St. Louis County). Public corporate filings list him as Director/Treasurer of Transit Terminal, Inc. alongside William Fletcher Stovall Sr. and Marilyn Stovall-Fitzgerald.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "TRANSIT TERMINAL, INC. — Missouri Secretary of State Entity Record (via Exa/OpenCorporates)",
+          "url": "https://exa.ai/library/legal/entity/4vm0t2sywx1",
+          "excerpt": "Officers: William Fletcher Stovall, Sr (president, director); William Fletcher Stovall, Jr (director, treasurer); Marilyn Stovall-Fitzgerald (director, secretary)."
+        },
+        {
+          "title": "TCI PRODUCTS CO. — Corporate Entity Record",
+          "url": "https://exa.ai/library/legal/entity/n2fwkrzjhn8",
+          "excerpt": "William Fletcher Stovall Jr. listed as President of TCI Products Co."
+        },
+        {
+          "title": "User-provided anchor (Fletcher Stovall, Dec 22, 2026)",
+          "url": "user-anchor://2026-12-22",
+          "excerpt": "Father William Fletcher Stovall Jr. born 1968 or 1969 in Houston, TX."
+        }
+      ],
+      "spouse_id": "gen2-jamie-marie-collett"
+    },
+    {
+      "id": "gen3-william-fletcher-stovall-sr",
+      "generation": 3,
+      "line": "paternal",
+      "name": "William Fletcher Stovall Sr. (Fletcher Stovall)",
+      "birth_date": "1932-09-26",
+      "birth_place": "Greenville, Washington County, Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Corinne Maxwell Stovall",
+      "parents": [
+        "gen4-john-askew-stovall-sr",
+        "gen4-willie-o-fletcher"
+      ],
+      "children": [
+        "gen2-william-fletcher-stovall-jr"
+      ],
+      "occupations": [
+        "Founder & President, TransChemical, Inc. (est. 1974)",
+        "President & Director, Transit Terminal, Inc."
+      ],
+      "notes": "Born September 26, 1932 in Mississippi (family home in Greenville, Washington County, MS). Founded TransChemical, Inc. in St. Louis in 1974 (which became a permitted distilled spirits plant in 1985). Resides in Chesterfield, Missouri (also past address in Fort Myers, FL). Confirmed as son of John Askew Stovall Sr. and Willie O. Fletcher via obituaries of his mother (2002) and brothers John A. Stovall Jr. (1999) and Peter Stovall (2008).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
+          "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
+          "excerpt": "Survivors include two sons and their wives, Fletcher and Corinne Stovall of St. Louis, Missouri and Peter and Merle Anne Stovall of Mt. Home, Arkansas; daughter and her husband, Christine and Bob Green of Troy."
+        },
+        {
+          "title": "John A. Stovall Jr. Obituary (Feb 1999, Destin, FL) — GenealogyBuff Okaloosa County Archive",
+          "url": "https://www.genealogybuff.com/uco/webbbs_config.pl/read/1001",
+          "excerpt": "His living brothers and sister are Fletcher Stovall of St. Louis, Peter Stovall of Mountain Home, Ark., and Christine Green of Troy, Ala."
+        },
+        {
+          "title": "Avantis (TransChemical) — Our History",
+          "url": "https://avantisusa.com/our-company/",
+          "excerpt": "1974: TransChemical, Inc. founded by Fletcher Stovall. 1985: TransChemical, Inc. becomes a permitted distilled spirits plant."
+        },
+        {
+          "title": "MyLife Public Record Summary — William Fletcher Stovall (age 94, Chesterfield, MO)",
+          "url": "https://www.mylife.com/william-stovall/e225972766812",
+          "excerpt": "Date of Birth: 09/26/1932; lives in Chesterfield, MO; past address 419 E De Soto Ave, Saint Louis, MO 63147."
+        }
+      ],
+      "spouse_id": "gen3-corinne-stovall"
+    },
+    {
+      "id": "gen3-corinne-stovall",
+      "generation": 3,
+      "line": "paternal-grandmother-maxwell",
+      "name": "Corinne Maxwell Stovall",
+      "birth_date": "1938-06-29",
+      "birth_place": "United States (birthplace needs confirmation)",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "William Fletcher Stovall Sr.",
+      "parents": [],
+      "children": [
+        "gen2-william-fletcher-stovall-jr"
+      ],
+      "occupations": [],
+      "notes": "Maiden name Maxwell, confirmed by grandson Fletcher Stovall (Dec 22, 2026). Born June 29, 1938 (living; resides in Chesterfield, Missouri and Fort Myers, Lee County, Florida). Confirmed as wife of Fletcher Stovall Sr. in the obituaries of her mother-in-law Willie Fletcher Stovall (2002) and brother-in-law Peter Stovall (2008). Her parents and earlier Maxwell ancestors are not yet linked in open public records and await confirmation of her parents' names or hometown.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
+          "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
+          "excerpt": "Survivors include two sons and their wives, Fletcher and Corinne Stovall of St. Louis, Missouri..."
+        },
+        {
+          "title": "User-provided anchor (Fletcher Stovall, Dec 22, 2026)",
+          "url": "user-anchor://2026-12-22",
+          "excerpt": "Grandmother Corinne's maiden name is Maxwell."
+        },
+        {
+          "title": "Florida Voter Directory — Lee County Public Voter Record (Corinne M Stovall)",
+          "url": "https://www.floridavoterdirectory.com/person/118592378/corinne-m-stovall",
+          "excerpt": "Corinne M Stovall, born June 29, 1938, Fort Myers, Lee County, FL; associated with William F Stovall Sr."
+        }
+      ],
+      "spouse_id": "gen3-william-fletcher-stovall-sr"
+    },
+    {
+      "id": "gen4-john-askew-stovall-sr",
+      "generation": 4,
+      "line": "paternal",
+      "name": "John Askew Stovall Sr. (John A. Stovall)",
+      "birth_date": "1902-02-14",
+      "birth_place": "Greenville, Washington County, Mississippi",
+      "death_date": "1957-05",
+      "death_place": "Mississippi / Missouri (SSN issued MO; family in Washington Co., MS)",
+      "spouse": "Willie O. Fletcher",
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [
+        "John Askew Stovall Jr. (1927-1999)",
+        "gen3-william-fletcher-stovall-sr",
+        "Peter Stovall (1938-2008)",
+        "Christine (Stovall) Green",
+        "Nancey Anne (Stovall) Catledge"
+      ],
+      "occupations": [
+        "Sheriff and Tax Collector of Washington County, Mississippi"
+      ],
+      "notes": "Born Feb 14, 1902 in Greenville, MS, son of Peter Simpson Stovall and Annie Read Askew. Attended the University of Mississippi (Class of 1924, Sigma Alpha Epsilon, Mississippi Gamma chapter). Served as Sheriff and Tax Collector of Washington County, Mississippi in the mid-1940s. Died May 1957.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Stovall Family History — Social Security Applications & Claims Index (SortedByName)",
+          "url": "https://sortedbyname.com/letter_s/stovall/index_142.html",
+          "excerpt": "John Askew Stovall Sr., b. Feb 14, 1902, Greenville, MS, son of Peter S. Stovall and Annie R. Askew, d. May 1957; son John Askew Stovall Jr., b. Dec 20, 1927, Greenville, MS, parents John A. Stovall and Willie Fletcher."
+        },
+        {
+          "title": "The Record of Sigma Alpha Epsilon, Vol. 66 No. 4 (Dec 1946)",
+          "url": "https://saearchives.net/wp-content/uploads/2023/10/1946_Dec_the_record_Vol66_No4__.pdf",
+          "excerpt": "Lists John Askew Stovall Jr. initiated into Mississippi Gamma as son of John A. Stovall '24."
+        },
+        {
+          "title": "Greenville Delta Democrat-Times (Mar 25, 1946, p. 1)",
+          "url": "https://newspaperarchive.com/greenville-delta-democrat-times-mar-25-1946-p-1/",
+          "excerpt": "John A. Stovall listed as Sheriff and Tax Collector of Washington County, Mississippi."
+        },
+        {
+          "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
+          "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
+          "excerpt": "Preceded in death by her husband, John A. Stovall, Sr."
+        }
+      ]
+    },
+    {
+      "id": "gen4-willie-o-fletcher",
+      "generation": 4,
+      "line": "maternal-spouse",
+      "name": "Willie O. Fletcher (Stovall)",
+      "birth_date": "abt 1907",
+      "birth_place": "Mississippi",
+      "death_date": "2002-07-31",
+      "death_place": "Troy, Pike County, Alabama",
+      "spouse": "John Askew Stovall Sr.",
+      "parents": [
+        "Mrs. N. E. Fletcher of Cleveland, Mississippi"
+      ],
+      "children": [
+        "John Askew Stovall Jr. (1927-1999)",
+        "gen3-william-fletcher-stovall-sr",
+        "Peter Stovall (1938-2008)",
+        "Christine (Stovall) Green",
+        "Nancey Anne (Stovall) Catledge"
+      ],
+      "occupations": [],
+      "notes": "Origin of the 'Fletcher' middle name carried by three generations of William Fletcher Stovalls. Daughter of Mrs. N. E. Fletcher of Cleveland, Bolivar County, MS (served as Executor of her mother's estate in Mississippi Supreme Court case Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966)). Died July 31, 2002 at age 95 in Troy, AL; buried Aug 3, 2002 in Stoneville-Leland Cemetery, Stoneville, Washington County, MS.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
+          "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
+          "excerpt": "Willie Fletcher Stovall, 95, of Troy, died July 31, 2002; burial in Stoneville Cemetery in Leland, Miss."
+        },
+        {
+          "title": "Mississippi Obituary Archive — Stoneville Death Notice (2002)",
+          "url": "https://www.genlookups.com/ms/webbbs_config.pl/noframes/read/73",
+          "excerpt": "Graveside services for Willie Fletcher Stovall, 95, of Troy, Ala., in Leland-Stoneville Cemetery, Stoneville."
+        },
+        {
+          "title": "Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966) — CourtListener",
+          "url": "https://www.courtlistener.com/opinion/7495705/fletcher-v-nemitz/",
+          "excerpt": "Revived by daughter Mrs. Willie Fletcher Stovall, Executor of the Estate of Mrs. N. E. Fletcher of Cleveland, Mississippi."
+        }
+      ]
+    },
+    {
+      "id": "gen5-peter-simpson-stovall",
+      "generation": 5,
+      "line": "paternal",
+      "name": "Peter Simpson Stovall (P. S. Stovall)",
+      "birth_date": "1863-08-28",
+      "birth_place": "Mississippi / Lawrence County, Alabama (sources cite MS or Lawrence Co., AL; parents lived in Pontotoc Co., MS by 1860)",
+      "death_date": "1922-09-12",
+      "death_place": "Mississippi (Hinds or Washington County)",
+      "spouse": "Anna (Annie) Read Askew",
+      "parents": [
+        "gen6-william-tatum-stovall",
+        "gen6-sara-clementine-ewing"
+      ],
+      "children": [
+        "Lee Tatom Stovall",
+        "Bessie May Stovall (b. ~1891)",
+        "Christine Stovall",
+        "Roy S. (LeRoy) Stovall",
+        "Louise Askew Stovall (b. 1901)",
+        "Russell Harris Stovall",
+        "gen4-john-askew-stovall-sr",
+        "Mabel Stovall (b. 1904)",
+        "William Tatom Stovall",
+        "Mary Read Stovall",
+        "Joseph Pendleton Stovall (1908-1954)",
+        "Peter Simpson Stovall Jr. (1909-2000)",
+        "Clement Ewing Stovall (1912-1993)",
+        "Annie L. Stovall",
+        "G. Lurline Stovall"
+      ],
+      "occupations": [
+        "31st State Treasurer of Mississippi (Jan 15, 1912 – Jan 17, 1916)",
+        "1915 Democratic Gubernatorial Candidate (finished 5th, 6,706 votes)"
+      ],
+      "notes": "Prominent Mississippi political figure from Clinton (Hinds County) and Greenville (Washington County). Served as 31st Mississippi State Treasurer (1912–1916). A historic postcard of 'Home of P. S. Stovall, Clinton, Mississippi' is preserved in the Mississippi Department of Archives and History. Member of Sigma Alpha Epsilon (Mississippi Gamma). Married Anna Read Askew on Nov 1, 1888 (or 1889) in Panola County / Tupelo, MS; family records credit them with 13–18 children.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Wikipedia — Mississippi State Treasurer (Official List)",
+          "url": "https://en.wikipedia.org/wiki/Mississippi_State_Treasurer",
+          "excerpt": "Peter Simpson Stovall, 31st State Treasurer of Mississippi, Democratic, January 15, 1912 – January 17, 1916."
+        },
+        {
+          "title": "Jewel Davis Scarborough, Southern Kith and Kin, Vol. 4 (1958) — Internet Archive",
+          "url": "https://archive.org/stream/southernkithkinr04scar/southernkithkinr04scar_djvu.txt",
+          "excerpt": "Entry 1-7-5: Peter Simpson Stovall, b. Aug 28, 1863, d. 1922, son of Dr. William Tatom Stovall and Sarah Clementine Ewing; married Annie Read Askew; elected State Treasurer of Mississippi Nov 7, 1911."
+        },
+        {
+          "title": "WikiTree — Dr. William Tatum Stovall (Stovall-2)",
+          "url": "https://www.wikitree.com/wiki/Stovall-2",
+          "excerpt": "Lists Peter Simpson Stovall (1863–1922) as son of Dr. William Tatum Stovall and Sara Clementine Ewing."
+        },
+        {
+          "title": "Mississippi Dept. of Archives & History — Cooper Postcard Collection",
+          "url": "https://da.mdah.ms.gov/series/cooper/detail/19055",
+          "excerpt": "'Home of P. S. Stovall, Clinton, Mississippi.' (Hinds County)."
+        }
+      ]
+    },
+    {
+      "id": "gen5-anna-read-askew",
+      "generation": 5,
+      "line": "maternal-spouse",
+      "name": "Anna (Annie) Read Askew (Stovall)",
+      "birth_date": "1871-01-17",
+      "birth_place": "Panola County, Mississippi",
+      "death_date": "1958-03-21",
+      "death_place": "Greenville, Washington County, Mississippi",
+      "spouse": "Peter Simpson Stovall",
+      "parents": [
+        "John Outlaw Askew (1839-1921)",
+        "Mary Sophronia Read (1841-1918)"
+      ],
+      "children": [
+        "gen4-john-askew-stovall-sr"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Confederate veteran John Outlaw Askew (1839–1921) and Mary Sophronia Read (1841–1918) of Askew, Panola County, Mississippi — the community named for the Askew family. Granddaughter of Aaron Outlaw Askew (1804 NC–1881 MS) and Lenora Hewlett (1812–1841). Identified as 'Mrs. P. S. Stovall of Greenville, Miss.' in her father's Nov 22, 1921 Commercial Appeal obituary.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Find a Grave — John Outlaw Askew (Memorial #21599334)",
+          "url": "https://www.findagrave.com/memorial/21599334/john_outlaw-askew",
+          "excerpt": "Daughter Anna Read b. Jan 17, 1871; 1921 Memphis Commercial Appeal obituary lists surviving daughter 'Mrs. P. S. Stovall of Greenville, Miss.'"
+        }
+      ]
+    },
+    {
+      "id": "gen6-william-tatum-stovall",
+      "generation": 6,
+      "line": "paternal",
+      "name": "Dr. William Tatum (Tatom) Stovall",
+      "birth_date": "1828-10-26",
+      "birth_place": "Moulton, Lawrence County, Alabama",
+      "death_date": "1906-12-05",
+      "death_place": "Leland, Washington County, Mississippi",
+      "spouse": "Sara Clementine Ewing (m. May 20, 1852, Lawrence Co., AL; d. May 12, 1873); 2nd Lucy J. Ratliff (m. Oct 7, 1874, Itawamba Co., MS)",
+      "parents": [
+        "gen7-william-stovall",
+        "gen7-cynthia-ann-tatom"
+      ],
+      "children": [
+        "Lucilla Stovall (1854-1895)",
+        "Virginia 'Jennie' (Stovall) Long (1855-1934)",
+        "Joseph 'Jody' Stovall (1857-1933)",
+        "Cynthia Rebecca Stovall (1859-1920)",
+        "gen5-peter-simpson-stovall",
+        "Adeline Stovall (b. 1867)",
+        "Sally Clementine Stovall (1869-1952)"
+      ],
+      "occupations": [
+        "Physician (M.D.)"
+      ],
+      "notes": "Born in Moulton, Lawrence County, Alabama; practiced medicine in Alabama and Mississippi (appears in the 1860 US Census in Pontotoc County, Mississippi). Died at age 78 in Leland, Washington County, Mississippi — establishing the family's long connection to the Leland/Greenville area.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Dr. William Tatum Stovall (Stovall-2)",
+          "url": "https://www.wikitree.com/wiki/Stovall-2",
+          "excerpt": "Born 26 Oct 1828 Moulton, Lawrence County, AL; died 5 Dec 1906 Leland, Washington County, MS; son of William Stovall and Cynthia Ann Tatom; married Sara Clementine Ewing 20 May 1852; father of Peter Simpson Stovall (1863–1922)."
+        },
+        {
+          "title": "Jewel Davis Scarborough, Southern Kith and Kin, Vol. 4 (1958)",
+          "url": "https://archive.org/stream/southernkithkinr04scar/southernkithkinr04scar_djvu.txt",
+          "excerpt": "Documents Dr. William Tatom Stovall (1828–1906), son of William Stovall and Cynthia Ann Tatom, and his son Peter Simpson Stovall."
+        }
+      ]
+    },
+    {
+      "id": "gen6-sara-clementine-ewing",
+      "generation": 6,
+      "line": "maternal-spouse",
+      "name": "Sara (Sarah) Clementine Ewing (Stovall)",
+      "birth_date": null,
+      "birth_place": "Alabama (likely)",
+      "death_date": "1873-05-12",
+      "death_place": "Mississippi",
+      "spouse": "Dr. William Tatum Stovall",
+      "parents": [],
+      "children": [
+        "gen5-peter-simpson-stovall"
+      ],
+      "occupations": [],
+      "notes": "Married Dr. William Tatum Stovall on May 20, 1852 in Lawrence County, Alabama. Mother of Peter Simpson Stovall and six siblings. Her name was carried forward in grandson Clement Ewing Stovall (1912–1993).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Dr. William Tatum Stovall (Stovall-2)",
+          "url": "https://www.wikitree.com/wiki/Stovall-2",
+          "excerpt": "Husband of Sara Clementine (Ewing) Stovall — married 20 May 1852 (to 12 May 1873) in Lawrence, Alabama."
+        }
+      ]
+    },
+    {
+      "id": "gen7-william-stovall",
+      "generation": 7,
+      "line": "paternal",
+      "name": "William Stovall",
+      "birth_date": "1780-04-18",
+      "birth_place": "Granville County, North Carolina",
+      "death_date": "1865-11-09",
+      "death_place": "Verona, Lee County, Mississippi",
+      "spouse": "Cynthia Ann Tatom (m. 1805, Georgia); 2nd Nancy Johnson (m. Apr 30, 1843, Lawrence Co., AL)",
+      "parents": [
+        "gen8-josiah-stovall-sr",
+        "gen8-mary-polly-hicks"
+      ],
+      "children": [
+        "Amanda E. (Stovall) Bennett",
+        "Absalom Lewis Stovall",
+        "Mary Ann (Stovall) Carruth",
+        "Nancy Louise (Stovall) Harris",
+        "Emily Menville (Stovall) Russell",
+        "gen6-william-tatum-stovall"
+      ],
+      "occupations": [
+        "Planter / Farmer"
+      ],
+      "notes": "Born in Granville County, NC during the Revolutionary War; moved with his parents to Wilkes/Lincoln County, Georgia, then settled in Lawrence County, Alabama (1850 US Census, District 8, Lawrence Co., AL), and later moved to northeastern Mississippi, dying in Verona, Lee County, MS at age 85. One of 17–18 children of Josiah Stovall Sr. and Mary 'Polly' Hicks.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — William Stovall (Stovall-79)",
+          "url": "https://www.wikitree.com/wiki/Stovall-79",
+          "excerpt": "Born 18 Apr 1780 Granville, NC; died 9 Nov 1865 Verona, Lee, MS; son of Josiah Stovall Sr. and Mary Polly Hicks; married Cynthia Ann Tatom in 1805 in Georgia; father of William Tatum Stovall."
+        },
+        {
+          "title": "WikiTree — Dr. William Tatum Stovall (Stovall-2)",
+          "url": "https://www.wikitree.com/wiki/Stovall-2",
+          "excerpt": "Lists William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831) as parents."
+        }
+      ]
+    },
+    {
+      "id": "gen7-cynthia-ann-tatom",
+      "generation": 7,
+      "line": "maternal-spouse",
+      "name": "Cynthia Ann Tatom (Stovall)",
+      "birth_date": "1788-03-07",
+      "birth_place": "Granville County, North Carolina",
+      "death_date": "1831-06-24",
+      "death_place": "Lawrence County, Alabama (likely)",
+      "spouse": "William Stovall",
+      "parents": [
+        "Abner Tatom (abt 1755-1819)",
+        "Mary Curren (abt 1753-aft 1819)"
+      ],
+      "children": [
+        "gen6-william-tatum-stovall"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Abner Tatom and Mary Curren. Four of Josiah Stovall Sr.'s children married into the Tatom family in Georgia/North Carolina.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Dr. William Tatum Stovall (Stovall-2)",
+          "url": "https://www.wikitree.com/wiki/Stovall-2",
+          "excerpt": "Cynthia Ann Tatom (07 Mar 1788 – 24 Jun 1831), daughter of Abner Tatom and Mary Curren."
+        }
+      ]
+    },
+    {
+      "id": "gen8-josiah-stovall-sr",
+      "generation": 8,
+      "line": "paternal",
+      "name": "Pvt. Josiah Stovall Sr.",
+      "birth_date": "1749",
+      "birth_place": "Henrico / Lunenburg County, Colony of Virginia",
+      "death_date": "1798-11-20",
+      "death_place": "Lincoln County (formerly Wilkes County), Georgia",
+      "spouse": "Mary 'Polly' Hicks (m. abt 1768)",
+      "parents": [
+        "gen9-john-stovall-sr",
+        "gen9-dorcas-stovall"
+      ],
+      "children": [
+        "Mary Stovall",
+        "Drury Stovall",
+        "David Joseph Stovall Sr.",
+        "Charles Green Stovall",
+        "Josiah Stovall Jr.",
+        "Ralph Stovall (1776-1841)",
+        "Sarah (Stovall) Holmes",
+        "gen7-william-stovall",
+        "Margaret (Stovall) Lewis",
+        "Lucy (Stovall) Kennon",
+        "Henry Stovall",
+        "John Stovall",
+        "Anna Stovall",
+        "Elizabeth (Stovall) Tatom",
+        "Lewis Stovall",
+        "Priscilla (Stovall) Harvey",
+        "Thomas Stovall",
+        "Gilbert Stovall"
+      ],
+      "occupations": [
+        "Planter",
+        "Private, Granville County Regiment, North Carolina Militia (American Revolution)"
+      ],
+      "notes": "Recognized Revolutionary War Patriot: DAR Patriot Ancestor #A110795 and NSSAR Patriot Ancestor #299119 (Private & Patriotic Service, Granville County Regiment, NC Militia). After the war, received a land grant in Wilkes (later Lincoln) County, Georgia, where he established a plantation and died in 1798 leaving his widow Mary 'Polly' Hicks and 17–18 children.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Pvt. Josiah Stovall Sr. (Stovall-52)",
+          "url": "https://www.wikitree.com/wiki/Stovall-52",
+          "excerpt": "DAR Patriot Ancestor A110795; NSSAR Ancestor #299119. Born 1749 Lunenburg/Henrico Co., VA; died 20 Nov 1798 Lincoln Co., GA; son of John Stovall Sr. and Dorcas."
+        },
+        {
+          "title": "Ralph Stovall Family Cemetery Transcription — Hinds County, MS (MSGenWeb)",
+          "url": "http://msgw.org/hinds/cem_ralph_stovall_fam.html",
+          "excerpt": "Widow of Revolutionary War soldier Josiah Stovall (d. GA 1798) and his children moved to Hinds County, MS."
+        }
+      ]
+    },
+    {
+      "id": "gen8-mary-polly-hicks",
+      "generation": 8,
+      "line": "maternal-spouse",
+      "name": "Mary 'Polly' Hicks (Stovall)",
+      "birth_date": "1751-11-20",
+      "birth_place": "Hanover County, Colony of Virginia",
+      "death_date": "1845-12-12",
+      "death_place": "Hinds County, Mississippi",
+      "spouse": "Pvt. Josiah Stovall Sr.",
+      "parents": [
+        "William Hicks (abt 1730-abt 1800)",
+        "Sarah Reeves (1726-1792)"
+      ],
+      "children": [
+        "gen7-william-stovall"
+      ],
+      "occupations": [
+        "Frontier Matriarch"
+      ],
+      "notes": "Known in Mississippi family lore as 'The Iron Lady.' After her husband Josiah died in Georgia in 1798, she led her minor and adult children west to the Mississippi Territory (~1814), settling in Pike/Walthall County and later Hinds County, MS. Lived to age 94 and is buried in the Ralph Stovall Family Cemetery near Byram, Hinds County, MS.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Mary Polly (Hicks) Stovall (Hicks-973)",
+          "url": "https://www.wikitree.com/wiki/Hicks-973",
+          "excerpt": "Born 20 Nov 1751 Hanover Co., VA; died 12 Dec 1845 Hinds Co., MS (age 94)."
+        },
+        {
+          "title": "Ralph Stovall Family Cemetery Transcription — Hinds County, MS",
+          "url": "http://msgw.org/hinds/cem_ralph_stovall_fam.html",
+          "excerpt": "Stovall, Mary Hicks, wf of Josiah b. VA 20 Nov 1751 d. 12 Dec 1845."
+        }
+      ]
+    },
+    {
+      "id": "gen9-john-stovall-sr",
+      "generation": 9,
+      "line": "paternal",
+      "name": "John Stovall Sr.",
+      "birth_date": "abt 1700 (1700–1702)",
+      "birth_place": "Henrico County, Colony of Virginia",
+      "death_date": "1781-07 (will dated 1781-07-29, probated Nov 1781)",
+      "death_place": "Granville County, North Carolina",
+      "spouse": "Dorcas (maiden name unproven; often listed as Drury)",
+      "parents": [
+        "gen10-bartholomew-stovall",
+        "gen10-anne-burton"
+      ],
+      "children": [
+        "Bartholomew Stovall",
+        "Delilah (Stovall) Pinson",
+        "John Stovall Jr. (1737-1820)",
+        "Elizabeth (Stovall) Poole",
+        "William Stovall",
+        "Thomas Hugh Stovall",
+        "George Porter Stovall Sr.",
+        "gen8-josiah-stovall-sr",
+        "Drury Stovall Sr. (1752-1826)",
+        "Ann (Stovall) Griffin",
+        "Benjamin John Stovall"
+      ],
+      "occupations": [
+        "Planter",
+        "Granville County Militia (1754)",
+        "Revolutionary War Patriotic Service (supplies)"
+      ],
+      "notes": "Son of immigrant Bartholomew Stovall and Anne Burton. Held land on Deep Creek in Goochland County, VA (~1732–1748) and Couch's Creek in Lunenburg County, VA (~1748–1750) before settling on Grassy Creek in Granville County, NC in 1750. Served in the 1754 Granville County Militia and provided patriotic support during the American Revolution. Will dated July 29, 1781, probated Nov 1781 (Granville County, NC Deed Book I, pp. 313–314).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Pvt. Josiah Stovall Sr. (Stovall-52)",
+          "url": "https://www.wikitree.com/wiki/Stovall-52",
+          "excerpt": "Son of John Stovall Sr. (1700–1781) and Dorcas; John's will dated 29 July 1781 in Granville County, NC."
+        },
+        {
+          "title": "WikiTree — Dorcas Stovall (Drury-216)",
+          "url": "https://www.wikitree.com/wiki/Drury-216",
+          "excerpt": "Cites Goochland Co., VA land deeds (1734), Lunenburg Co. tithes (1748–50), 1750 move to Grassy Creek, Granville Co., NC, and Granville Co. will (1781)."
+        }
+      ]
+    },
+    {
+      "id": "gen9-dorcas-stovall",
+      "generation": 9,
+      "line": "maternal-spouse",
+      "name": "Dorcas (maiden name unproven) Stovall",
+      "birth_date": "abt 1711",
+      "birth_place": "Colony of Virginia",
+      "death_date": "aft 1781",
+      "death_place": "Granville County, North Carolina",
+      "spouse": "John Stovall Sr.",
+      "parents": [],
+      "children": [
+        "gen8-josiah-stovall-sr"
+      ],
+      "occupations": [],
+      "notes": "Signed dower rights on John Stovall Sr.'s 1734 Goochland County, VA deed and named in his July 29, 1781 Granville County, NC will. Frequently listed in older trees as 'Dorcas Drury' or 'Dorcas Poole,' but DAR, SAR, and WikiTree Stovall Name Study all note her maiden name remains unproven.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Dorcas Stovall (Drury-216)",
+          "url": "https://www.wikitree.com/wiki/Drury-216",
+          "excerpt": "It is generally accepted that her maiden name is unknown, and that the name Drury is based on her son by this name; both SAR and DAR indicate this fact."
+        }
+      ]
+    },
+    {
+      "id": "gen10-bartholomew-stovall",
+      "generation": 10,
+      "line": "paternal",
+      "name": "Bartholomew Stovall (Stoffold / Stovold) Sr.",
+      "birth_date": "1665-08-24 (some sources cite 1664-08-24; christened Nov 11, 1683)",
+      "birth_place": "Albury Parish, Surrey, England",
+      "death_date": "1721-05-01",
+      "death_place": "Deep Creek / Deep Bottom, Henrico County (now Powhatan County), Colony of Virginia",
+      "spouse": "Anne Burton (m. Aug 8, 1693, St. John's Church, Henrico County, VA)",
+      "parents": [
+        "gen11-george-stovold",
+        "gen11-joan-tickner"
+      ],
+      "children": [
+        "Hagar (Stovall) Tabor",
+        "George Stovall Sr. (abt 1695-1786)",
+        "William T. Stovall (abt 1703-1736)",
+        "Bartholomew Stovall Jr.",
+        "Hannah (Stovall) Learwood (1699-1773)",
+        "gen9-john-stovall-sr",
+        "Thomas Stovall"
+      ],
+      "occupations": [
+        "Indentured Servant (1684–1688)",
+        "Virginia Planter & Landowner"
+      ],
+      "notes": "The immigrant progenitor of the American Stovall family. On July 7, 1684, Bartholomew (who signed with his mark) bound himself by indenture to merchant John Bright for four years to pay his passage, sailing aboard the ship 'Booth' to Jamestown, Virginia in late 1684. Married Anne Burton (orphan of Thomas Burton) on Aug 8, 1693 in Henrico County, VA. On Aug 16, 1715, received a Virginia Land Grant for 318 acres on the south side of the James River at Deep Creek (then Henrico Co., now Powhatan Co., ~30 miles west of Richmond). Executed his will June 14, 1718; died May 1, 1721.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8, Virginia Project)",
+          "url": "https://www.wikitree.com/wiki/Stoffold-8",
+          "excerpt": "Born Aug 24, 1664/65 Albury, Surrey, England; signed indenture July 7, 1684 to John Bright; sailed on ship Booth to Jamestown, VA; married Anne Burton Aug 8, 1693; 1715 patent for 318 acres at Deep Creek, Henrico Co., VA; died May 1, 1721."
+        },
+        {
+          "title": "Neil D. Thompson, FASG — The Family of Bartholomew Stovall: Eight Generations of Stovalls in England and America (Stovall Family Association, 1993/2021)",
+          "url": "https://stovall.org/product/the-family-of-bartholomew-stovall-eight-generations-of-stovalls-in-england-and-america/",
+          "excerpt": "Definitive scholarly genealogy documenting Bartholomew Stovall's Albury, Surrey origins and American descendants."
+        }
+      ]
+    },
+    {
+      "id": "gen10-anne-burton",
+      "generation": 10,
+      "line": "maternal-spouse",
+      "name": "Anne Burton (Stovall)",
+      "birth_date": "abt 1663",
+      "birth_place": "Henrico County, Colony of Virginia",
+      "death_date": "bef 1736-10-02",
+      "death_place": "Henrico County, Colony of Virginia",
+      "spouse": "Bartholomew Stovall Sr.",
+      "parents": [
+        "Thomas Burton (dec'd by 1699)"
+      ],
+      "children": [
+        "gen9-john-stovall-sr"
+      ],
+      "occupations": [],
+      "notes": "Married Bartholomew Stovall on Aug 8, 1693 in Henrico County, VA. On Dec 1, 1699, Henrico County Court records note Bartholomew Stovall 'who marryed one of the orphan's of Thos. Burton, dec'd' acknowledged receipt of his wife's portion.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)",
+          "url": "https://www.wikitree.com/wiki/Stoffold-8",
+          "excerpt": "Cites Aug 8, 1693 Henrico County marriage license and Dec 1, 1699 Henrico County Court record naming her orphan of Thomas Burton, dec'd."
+        }
+      ]
+    },
+    {
+      "id": "gen11-george-stovold",
+      "generation": 11,
+      "line": "paternal",
+      "name": "George Stovold (Stoffold)",
+      "birth_date": "1623-04-09 (baptized)",
+      "birth_place": "Albury (Alborough), Surrey, England",
+      "death_date": "1665-11 (buried Nov 3 or Nov 8, 1665)",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Joan Tickner (bapt. Apr 9, 1623 – bur. May 4, 1675; m. Oct 15, 1653, Albury, Surrey)",
+      "parents": [
+        "gen12-george-stovold-jr",
+        "gen12-margaret-farley"
+      ],
+      "children": [
+        "gen10-bartholomew-stovall"
+      ],
+      "occupations": [
+        "Surrey Parishioner / Yeoman"
+      ],
+      "notes": "Died in November 1665 just weeks after the birth of his son Bartholomew (Aug 1665), during the year of the Great Plague of London/Surrey.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)",
+          "url": "https://www.wikitree.com/wiki/Stoffold-8",
+          "excerpt": "Parents: George Stovold (09 Apr 1623 – 08 Nov 1665, Albury, Surrey) and Joan Tickner (09 Apr 1623 – 04 May 1675, Albury, Surrey)."
+        },
+        {
+          "title": "Neil D. Thompson, FASG — The Family of Bartholomew Stovall (1993/2021)",
+          "url": "https://stovall.org/product/the-family-of-bartholomew-stovall-eight-generations-of-stovalls-in-england-and-america/",
+          "excerpt": "Documents George Stovold (1623–1665) and Joan Tickner of Albury, Surrey, England."
+        }
+      ]
+    },
+    {
+      "id": "gen12-george-stovold-jr",
+      "generation": 12,
+      "line": "paternal",
+      "name": "George Stovold Jr.",
+      "birth_date": "1588-10-11",
+      "birth_place": "Albury, Surrey, England",
+      "death_date": "1657-02-26",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Margaret Farley (1593, Farley Green, Surrey – Feb 26, 1657, Albury, Surrey)",
+      "parents": [
+        "gen13-george-stovold-sr",
+        "gen13-lettice-stone"
+      ],
+      "children": [
+        "gen11-george-stovold"
+      ],
+      "occupations": [],
+      "notes": "Documented in Albury, Surrey parish records and Neil D. Thompson's English Stovall study. Married Margaret Farley, daughter of Richard Farley (1558–1621) and Elizabeth Aldridge (1568–1595) of Farley Green, Albury, Surrey.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)",
+          "url": "https://www.wikitree.com/wiki/Stoffold-8",
+          "excerpt": "Grandparents: George Stovold Jr. (11 Oct 1588 – 26 Feb 1657, Albury, Surrey) and Margaret Farley (1593 – 26 Feb 1657, Farley Green, Surrey)."
+        }
+      ]
+    },
+    {
+      "id": "gen13-george-stovold-sr",
+      "generation": 13,
+      "line": "paternal",
+      "name": "George Stovold Sr.",
+      "birth_date": "1555",
+      "birth_place": "Cranleigh, Surrey, England",
+      "death_date": "1609-02-16",
+      "death_place": "Albury / Cranleigh, Surrey, England",
+      "spouse": "Lettice Stone (1558 – Apr 26, 1646, Farley Green, Albury, Surrey)",
+      "parents": [
+        "gen14-john-stovold"
+      ],
+      "children": [
+        "gen12-george-stovold-jr"
+      ],
+      "occupations": [],
+      "notes": "Earliest generation with specific Surrey parish dates in Neil D. Thompson's and WikiTree's Albury/Cranleigh Stovold pedigree. Married Lettice Stone (1558–1646).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)",
+          "url": "https://www.wikitree.com/wiki/Stoffold-8",
+          "excerpt": "Great-grandparents: George Stovold (1555 – 16 Feb 1609, Cranleigh, Surrey) and Lettice Stone (1558 – 26 Apr 1646, Farley Green, Albury, Surrey)."
+        }
+      ]
+    },
+    {
+      "id": "gen14-john-stovold",
+      "generation": 14,
+      "line": "paternal",
+      "name": "John Stovold",
+      "birth_date": "abt 1532",
+      "birth_place": "Surrey, England",
+      "death_date": null,
+      "death_place": "Surrey, England",
+      "spouse": null,
+      "parents": [],
+      "children": [
+        "gen13-george-stovold-sr"
+      ],
+      "occupations": [],
+      "notes": "Included in many Stovall family trees as father of George Stovold (1555–1609), but WikiTree's Stovall Name Study explicitly warns: 'While many family trees have this information and this person, there are no records found to substantiate this information.'",
+      "confidence": "needs_confirmation",
+      "sources": [
+        {
+          "title": "WikiTree — John Stovold (Stovold-33)",
+          "url": "https://www.wikitree.com/wiki/Stovold-33",
+          "excerpt": "While many family trees have this information and this person, there are no records found to substantiate this information."
+        }
+      ]
+    },
+    {
+      "id": "gen2-jamie-marie-collett",
+      "generation": 2,
+      "line": "maternal-collett",
+      "name": "Jamie Marie Collett (Stovall)",
+      "birth_date": "1972-08-16",
+      "birth_place": "Madison, Dane County, Wisconsin",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "William Fletcher Stovall Jr.",
+      "spouse_id": "gen2-william-fletcher-stovall-jr",
+      "parents": [
+        "gen3-kent-groff-collett",
+        "gen3-constance-hagen"
+      ],
+      "children": [
+        "gen1-william-fletcher-stovall-iii"
+      ],
+      "occupations": [],
+      "notes": "Born August 16, 1972 in Madison, Wisconsin; eldest of four children of Kent Groff Collett and Constance Hagen. Attended Oakville Senior High School in St. Louis County, Missouri (class of 1990). Resides in Chesterfield, Missouri. Confirmed as granddaughter 'Jamie (Fletcher, Jr.) Stovall' in the December 2021 obituary of Groff Collett and in the Collett Family History Archive (Ref. 43T24).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Grandchildren include 'Jamie (Fletcher, Jr.) Stovall', linking the Collett and Stovall families."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T24",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43T24 Jamie Marie Collett was born at Madison in Wisconsin on 16th August 1972, eldest of the four children of Kent Groff Collett and Constance Hagen; married Fletcher Stovall junior."
+        },
+        {
+          "title": "User-provided anchor (Fletcher Stovall, Dec 22, 2026)",
+          "url": "user-anchor://2026-12-22",
+          "excerpt": "Mother's maiden name is Collett."
+        }
+      ]
+    },
+    {
+      "id": "gen3-kent-groff-collett",
+      "generation": 3,
+      "line": "maternal-collett",
+      "name": "Kent Groff Collett",
+      "birth_date": "1952-11-13",
+      "birth_place": "Appleton, Outagamie County, Wisconsin",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Constance Hagen (m. 1972, div.)",
+      "spouse_id": "gen3-constance-hagen",
+      "parents": [
+        "gen4-groff-collett",
+        "gen4-lila-grace-wiggin"
+      ],
+      "children": [
+        "gen2-jamie-marie-collett"
+      ],
+      "occupations": [
+        "Manufacturer's Representative (St. Louis, MO)"
+      ],
+      "notes": "Born November 13, 1952 in Appleton, Wisconsin, son of Groff Collett and Lila Grace Wiggin. Attended Bucknell University in Pennsylvania and earned a marketing degree from the University of Wisconsin. Married Constance Hagen on January 22, 1972 at the Moravian Church in Wisconsin Rapids (four children: Jamie, Roberta, and twins Jefferey and Gregory; later divorced). Moved to St. Louis, Missouri. Collett Family History Archive Ref. 43S121.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Survived by children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43S121",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43S121 Kent Groff Collett born at Appleton, Wisconsin on 13th November 1952; married Constance Hagen on 22nd January 1972 at Moravian Church in Wisconsin Rapids; lived in St. Louis, Missouri."
+        }
+      ]
+    },
+    {
+      "id": "gen3-constance-hagen",
+      "generation": 3,
+      "line": "maternal-collett",
+      "name": "Constance 'Connie' Hagen (Collett / Worden)",
+      "birth_date": "Living / Unknown",
+      "birth_place": "Wisconsin (probable)",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Kent Groff Collett (m. 1972, div.); later Bob Worden",
+      "spouse_id": "gen3-kent-groff-collett",
+      "parents": [],
+      "children": [
+        "gen2-jamie-marie-collett"
+      ],
+      "occupations": [],
+      "notes": "Married Kent Groff Collett on January 22, 1972 at the Moravian Church in Wisconsin Rapids, Wisconsin. Mother of Jamie Marie, Roberta Ann, Jefferey Charles, and Gregory Groff Collett. Later divorced and married Bob Worden (lived in Oakville, MO and Custer, WI).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43S121",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "Married Kent Groff Collett on 22nd January 1972 at the Moravian Church in Wisconsin Rapids; four children including Jamie Marie Collett."
+        },
+        {
+          "title": "DeVenney and Collett plan to exchange vows July 29 — St. Louis Call Newspapers (July 25, 2006)",
+          "url": "https://callnewspapers.com/devenney-and-collett-plan-to-exchange-vows-july-29/",
+          "excerpt": "Jefferey Collett, son of Kent Collett and Connie and Bob Worden of Oakville and Custer, Wis."
+        }
+      ]
+    },
+    {
+      "id": "gen4-groff-collett",
+      "generation": 4,
+      "line": "maternal-collett",
+      "name": "Groff Collett",
+      "birth_date": "1923-05-08",
+      "birth_place": "Atchison, Atchison County, Kansas",
+      "death_date": "2021-12-28",
+      "death_place": "De Pere, Brown County, Wisconsin",
+      "spouse": "Lila Grace Wiggin (m. June 29, 1946, Oak Park, IL)",
+      "spouse_id": "gen4-lila-grace-wiggin",
+      "parents": [
+        "gen5-william-barrow-collett-jr",
+        "gen5-vera-frances-groff"
+      ],
+      "children": [
+        "gen3-kent-groff-collett"
+      ],
+      "occupations": [
+        "Vice President, Consolidated Papers, Inc. (Wisconsin Rapids, WI; retired 1988)",
+        "US Navy Electronic Technician (1944–1946)",
+        "1990 Citizen of the Year, Wisconsin Rapids Area Chamber of Commerce"
+      ],
+      "notes": "Born May 8, 1923 in Atchison, Kansas; grew up in Detroit, MI and St. Joseph, MO (Central High School). Earned his mathematics degree at Kenyon College and an MS in Business & Engineering Administration from MIT (1949), interrupting college to serve in the US Navy during WWII (1944–1946). Married Lila Grace Wiggin for 75 years. Retired in 1988 as VP at Consolidated Papers, Inc. An avid family genealogist, Groff personally documented and contributed this American branch to the Collett Family History Archive (Ref. 43R204). Fun family connection: his daughter Tama Mobisson is the mother of Grammy-nominated recording artist Jidenna Mobisson (first cousin to Jamie Collett Stovall).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Born May 8, 1923 in Atchison, KS to Vera Groff Collett and William Barrow Collett, Jr.; died Dec 28, 2021 in De Pere, WI at age 98. Kenyon College, MIT, US Navy (1944–1946), VP at Consolidated Papers, Inc."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43R204",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43R204 Groff Collett born at Atchison on 8th May 1923; married Lila Grace Wiggin on 29th June 1946 at Oak Park, IL; MIT MS 1949; VP Consolidated Papers 1966–1988."
+        }
+      ]
+    },
+    {
+      "id": "gen4-lila-grace-wiggin",
+      "generation": 4,
+      "line": "maternal-collett",
+      "name": "Lila Grace Wiggin (Collett)",
+      "birth_date": "1923-04-06",
+      "birth_place": "Pittsburgh, Allegheny County, Pennsylvania",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Groff Collett (m. June 29, 1946, Oak Park, IL)",
+      "spouse_id": "gen4-groff-collett",
+      "parents": [],
+      "children": [
+        "gen3-kent-groff-collett"
+      ],
+      "occupations": [],
+      "notes": "Born April 6, 1923 in Pittsburgh, Pennsylvania, daughter of Parker Elloit Wiggin (b. Ellsworth, KS) and Gladys Florence Wegele (b. Pittsburgh, PA). Attended Denison University in Granville, Ohio, where she met Groff Collett in 1942. Married Groff on June 29, 1946 in Oak Park, Illinois; they shared 75 years of marriage. Survived Groff in December 2021.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Married Lila Grace Wiggin on June 29, 1946 in Oak Park, Illinois; survived by wife Lila Wiggin Collett after 75 years of marriage."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43R204",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "Lila Grace Wiggin born at Pittsburgh on 6th April 1923; attended Denison College in Granville, Ohio."
+        }
+      ]
+    },
+    {
+      "id": "gen5-william-barrow-collett-jr",
+      "generation": 5,
+      "line": "maternal-collett",
+      "name": "Lt. Col. William Barrow Collett Jr. (II)",
+      "birth_date": "1895-09-02",
+      "birth_place": "Atchison, Atchison County, Kansas",
+      "death_date": "1956-05-17",
+      "death_place": "Evanston, Cook County, Illinois",
+      "spouse": "Vera Frances Groff (m. Sept 3, 1919, Nortonville, KS)",
+      "spouse_id": "gen5-vera-frances-groff",
+      "parents": [
+        "gen6-robert-william-barrow-collett",
+        "gen6-annie-heermance"
+      ],
+      "children": [
+        "gen4-groff-collett"
+      ],
+      "occupations": [
+        "WWI Military Aviator — 139th & 12th Aero Squadrons (France); Commander, Ferry Pilot Landing Field at Gamaches on the Somme",
+        "WWII US Army Air Corps Officer (Captain to Lt. Col.; Dow Field, Bangor, ME & England, 1942–1945)",
+        "Banker & Life Insurance Executive"
+      ],
+      "notes": "Born September 2, 1895 in Atchison, Kansas; attended Culver Military Academy in Indiana. Trained as an American Cadet with the Royal Flying Corps of Canada, commissioned 2nd Lt. at Fort Worth, TX (Feb 14, 1918), and flew rotary-engine Nieuports in France with the 139th and 12th Aero Squadrons. Commanded the Ferry Pilot Landing Field at Gamaches on the Somme and served post-Armistice at Orly near Paris (declining command of the Paris Peace Conference courier service to return home). Returned to active duty in WWII (April 1942–1945), serving as second-in-command at Dow Field, Bangor, ME (B-17 embarkation point) and in England, retiring as Lt. Colonel. Buried at Arlington National Cemetery (Section 3, Grave 2206A). Collett Family History Archive Ref. 43Q102.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43Q102",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43Q102 William Barrow Collett II born Atchison, KS 2 Sept 1895; WWI 139th & 12th Aero Squadrons; WWII Lt. Col. US Air Corps; died Evanston, IL 17 May 1956; buried Arlington National Cemetery Section 3 Grave 2206A."
+        },
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Groff Collett born May 8, 1923 in Atchison, Kansas to Vera Groff Collett and William Barrow Collett, Jr."
+        }
+      ]
+    },
+    {
+      "id": "gen5-vera-frances-groff",
+      "generation": 5,
+      "line": "maternal-collett",
+      "name": "Vera Frances Groff (Collett)",
+      "birth_date": "1890-07-13",
+      "birth_place": "Nortonville, Jefferson County, Kansas",
+      "death_date": "1985-10-22",
+      "death_place": "Wisconsin Rapids, Wood County, Wisconsin",
+      "spouse": "Lt. Col. William Barrow Collett Jr. (m. Sept 3, 1919)",
+      "spouse_id": "gen5-william-barrow-collett-jr",
+      "parents": [],
+      "children": [
+        "gen4-groff-collett"
+      ],
+      "occupations": [],
+      "notes": "Born July 13, 1890 in Nortonville, Jefferson County, Kansas, daughter of William Downing Groff and Florence Lacy Webb. Met William Barrow Collett Jr. in 1916 while he worked at the First National Bank of Nortonville; married September 3, 1919. Survived her husband by nearly 30 years and is buried beside him at Arlington National Cemetery.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43Q102",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "Vera Frances Groff born 13 July 1890; married William Barrow Collett II on 3 Sept 1919 at Nortonville, KS; died 22 Oct 1985 at Wisconsin Rapids, WI; buried at Arlington National Cemetery."
+        }
+      ]
+    },
+    {
+      "id": "gen6-robert-william-barrow-collett",
+      "generation": 6,
+      "line": "maternal-collett",
+      "name": "Robert William Barrow Collett (William Barrow Collett Sr.)",
+      "birth_date": "1860-07-31",
+      "birth_place": "Liverpool, Lancashire, England",
+      "death_date": "1930-09-01",
+      "death_place": "Cleveland, Cuyahoga County, Ohio",
+      "spouse": "Annie Heermance",
+      "spouse_id": "gen6-annie-heermance",
+      "parents": [
+        "gen7-john-collett-1832",
+        "gen7-mary-elizabeth-heuston"
+      ],
+      "children": [
+        "gen5-william-barrow-collett-jr"
+      ],
+      "occupations": [
+        "Clerk (1880 Census)",
+        "Life Insurance Executive"
+      ],
+      "notes": "Born July 31, 1860 in Liverpool, England. As a young boy, crossed the Atlantic from Liverpool to New York aboard the sailing ship 'City of Baltimore' (arriving April 24, 1867) with his mother Mary and younger sister Eliza, joining his father John Collett in Atchison, Kansas. Upon becoming a naturalized US citizen on January 11, 1916 (age 55), dropped his first name 'Robert' to become William Barrow Collett. Buried at Mount Vernon Cemetery in Atchison, Kansas. Collett Family History Archive Ref. 43P66.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43P66",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43P66 Robert William Barrow Collett born Liverpool 31 July 1860; sailed aboard 'City of Baltimore' arriving New York 24 April 1867; naturalized 11 Jan 1916; died Cleveland, OH 1 Sept 1930; buried Mount Vernon Cemetery, Atchison, KS."
+        }
+      ]
+    },
+    {
+      "id": "gen6-annie-heermance",
+      "generation": 6,
+      "line": "maternal-collett",
+      "name": "Annie Heermance (Collett)",
+      "birth_date": "1855-02-26",
+      "birth_place": "Glenco, New York",
+      "death_date": "After 1930 (buried Mount Vernon Cemetery, Atchison, KS)",
+      "death_place": "United States",
+      "spouse": "Robert William Barrow Collett",
+      "spouse_id": "gen6-robert-william-barrow-collett",
+      "parents": [],
+      "children": [
+        "gen5-william-barrow-collett-jr"
+      ],
+      "occupations": [],
+      "notes": "Born February 26, 1855 in Glenco, New York (baptised July 31, 1855), daughter of Henry Philip Heermance and Elizabeth Fonda. Married William Barrow Collett Sr. and raised their family in Atchison, Kansas; buried at Mount Vernon Cemetery, Atchison, Kansas.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43P66",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "Annie Heermance, daughter of Henry Philip Heermance and Elizabeth Fonda; born Glenco, NY 26 Feb 1855; buried Mount Vernon Cemetery, Atchison, KS."
+        }
+      ]
+    },
+    {
+      "id": "gen7-john-collett-1832",
+      "generation": 7,
+      "line": "maternal-collett",
+      "name": "John Collett",
+      "birth_date": "1832-12-09",
+      "birth_place": "Great Haywood, Colwich, Staffordshire, England",
+      "death_date": "1911-11-17",
+      "death_place": "Richland Township, Vernon County, Missouri",
+      "spouse": "Mary Elizabeth Heuston (m. ca. 1857)",
+      "spouse_id": "gen7-mary-elizabeth-heuston",
+      "parents": [
+        "gen8-john-collett-1796",
+        "gen8-mary-elizabeth-barrow"
+      ],
+      "children": [
+        "gen6-robert-william-barrow-collett"
+      ],
+      "occupations": [
+        "Merchant, Broker & Commercial Traveller (Liverpool)",
+        "Property Speculator & Broker (Kansas / Missouri)"
+      ],
+      "notes": "Born December 9, 1832 at Great Haywood, Staffordshire (baptised May 11, 1834 at Colwich). Worked as a merchant and broker in Liverpool before emigrating to America around 1865 with his two eldest daughters, settling in Atchison, Kansas (where his wife Mary and son Robert William Barrow joined him in 1867). Sold his Atchison house at 915 North 5th Street to his son in 1886 and later lived in Woodbine, KS and Richards, Vernon County, Missouri. Buried at White Cemetery near Richards, Missouri. Collett Family History Archive Ref. 43O11.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43O11",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "43O11 John Collett born Great Haywood, Staffordshire 9 Dec 1832; baptised Colwich 11 May 1834; emigrated to Atchison, KS; died Richland Township, Vernon County, MO 17 Nov 1911; buried White Cemetery near Richards, MO."
+        }
+      ]
+    },
+    {
+      "id": "gen7-mary-elizabeth-heuston",
+      "generation": 7,
+      "line": "maternal-collett",
+      "name": "Mary Elizabeth Heuston (Collett)",
+      "birth_date": "1837-11-19",
+      "birth_place": "Ireland / England",
+      "death_date": "1927-12-15",
+      "death_place": "Kansas City, Missouri",
+      "spouse": "John Collett (m. ca. 1857)",
+      "spouse_id": "gen7-john-collett-1832",
+      "parents": [],
+      "children": [
+        "gen6-robert-william-barrow-collett"
+      ],
+      "occupations": [],
+      "notes": "Born November 19, 1837, daughter of Robert Heuston of Tipperary, Ireland and Elizabeth Tydd of England. Sailed from Liverpool to New York aboard the 'City of Baltimore' (arriving April 24, 1867) with her young children William and Eliza to reunite with her husband in Atchison, Kansas. Later lived at Edgewood Farm near Richards, MO and died in Kansas City on December 15, 1927 at age 90.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43O11",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "Mary Elizabeth Heuston born 19 Nov 1837, daughter of Robert Heuston of Tipperary and Elizabeth Tydd of England; sailed aboard 'City of Baltimore' 1867; died Kansas City 15 Dec 1927."
+        }
+      ]
+    },
+    {
+      "id": "gen8-john-collett-1796",
+      "generation": 8,
+      "line": "maternal-collett",
+      "name": "John Collett",
+      "birth_date": "1796-10-25",
+      "birth_place": "Snead Farm, Colwich, Staffordshire, England",
+      "death_date": "1840-10-10",
+      "death_place": "Great Haywood, Staffordshire, England",
+      "spouse": "Mary Elizabeth Barrow (m. June 25, 1828, Wolverhampton)",
+      "spouse_id": "gen8-mary-elizabeth-barrow",
+      "parents": [
+        "gen9-john-collett-1764"
+      ],
+      "children": [
+        "gen7-john-collett-1832"
+      ],
+      "occupations": [
+        "Gentleman Farmer & Brewer (Great Haywood, Staffordshire)"
+      ],
+      "notes": "Born October 25, 1796 at Snead Farm, Colwich, Staffordshire. Spent his life in Great Haywood as a gentleman farmer and brewer — a remarkable early beverage-industry echo of his 5x great-grandson Fletcher Stovall's career! Died October 10, 1840 at age 44 from a fractured spine six weeks after being thrown from his horse-drawn gig (reported in the Staffordshire Advertiser). Collett Family History Archive Ref. 43N4.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43N4",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "43N4 John Collett born 25 Oct 1796 at Snead Farm, Staffordshire; married Mary Elizabeth Barrow by licence at Wolverhampton 25 June 1828; gentleman farmer and brewer at Great Haywood; died 10 Oct 1840."
+        }
+      ]
+    },
+    {
+      "id": "gen8-mary-elizabeth-barrow",
+      "generation": 8,
+      "line": "maternal-collett",
+      "name": "Mary Elizabeth Barrow (Collett)",
+      "birth_date": "1804-06-02",
+      "birth_place": "Wolverhampton, Staffordshire, England",
+      "death_date": "Unknown",
+      "death_place": "Staffordshire, England",
+      "spouse": "John Collett (m. June 25, 1828, Wolverhampton)",
+      "spouse_id": "gen8-john-collett-1796",
+      "parents": [],
+      "children": [
+        "gen7-john-collett-1832"
+      ],
+      "occupations": [],
+      "notes": "Born June 2, 1804 in Wolverhampton, Staffordshire (baptised March 9, 1806 at St. Peter's Church, Wolverhampton), daughter of Thomas and Hannah Barrow. Her maiden name 'Barrow' became a multi-generational middle name in the Collett family (Robert William Barrow Collett, William Barrow Collett II, and William Barrow Collett III).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43N4",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "Mary Elizabeth Barrow born 2 June 1804 in Wolverhampton, daughter of Thomas and Hannah Barrow; married John Collett 25 June 1828."
+        }
+      ]
+    },
+    {
+      "id": "gen9-john-collett-1764",
+      "generation": 9,
+      "line": "maternal-collett",
+      "name": "John Collett",
+      "birth_date": "1764-11-10",
+      "birth_place": "Staffordshire, England (baptised Kinver / Kinfare Jan 4, 1766)",
+      "death_date": "1828",
+      "death_place": "Colwich, Staffordshire, England",
+      "spouse": "Ann Winfield (1772–1846; m. Nov 10, 1794)",
+      "parents": [
+        "gen10-benjamin-collett"
+      ],
+      "children": [
+        "gen8-john-collett-1796"
+      ],
+      "occupations": [
+        "Farmer (Snead Farm, Colwich, Staffordshire)"
+      ],
+      "notes": "Born November 10, 1764 in Staffordshire, son of Benjamin Collett and Sarah Malpas; baptised at Kinfare (Kinver, near Stourbridge) January 4, 1766. Married Ann Winfield (1772–Feb 13, 1846) on November 10, 1794; farmed at Snead Farm in Colwich. Buried with Ann at St. Michael's & All Angels Churchyard, Colwich, Staffordshire. Collett Family History Archive Ref. 43M7.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43M7",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "43M7 John Collett born 10 Nov 1764, son of Benjamin Collett and Sarah Malpas; baptised Kinfare 4 Jan 1766; married Ann Winfield 10 Nov 1794; died 1828, buried St. Michael's & All Angels, Colwich."
+        }
+      ]
+    },
+    {
+      "id": "gen10-benjamin-collett",
+      "generation": 10,
+      "line": "maternal-collett",
+      "name": "Benjamin Collett",
+      "birth_date": "ca. 1740–1744",
+      "birth_place": "Colwich or Mavesyn Ridware, Staffordshire, England",
+      "death_date": "After 1771",
+      "death_place": "Staffordshire, England",
+      "spouse": "Sarah Malpas (bapt. Nov 5, 1744, Kings Bromley; m. March 1, 1764)",
+      "parents": [
+        "gen11-thomas-collett-1717"
+      ],
+      "children": [
+        "gen9-john-collett-1764"
+      ],
+      "occupations": [
+        "Iron Slitter (Kings Bromley, Staffordshire)"
+      ],
+      "notes": "Born ca. 1740–1744 in Staffordshire. Married Sarah Malpas at Kings Bromley on March 1, 1764. Recorded in the 1770 Staffordshire County Quarter Sessions as an iron slitter of Kings Bromley. His placement as son of Thomas Collett (Ref. 43K7) is supported by parish proximity and the Collett Y-DNA study (Collett Family History Archive Ref. 43L13).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43L13",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "43L13 Benjamin Collett born ca. 1740–1744; married Sarah Malpas at Kings Bromley 1 March 1764; iron slitter in 1770 Staffordshire Quarter Sessions; linked to 43K7 Thomas Collett via parish & DNA study."
+        }
+      ]
+    },
+    {
+      "id": "gen11-thomas-collett-1717",
+      "generation": 11,
+      "line": "maternal-collett",
+      "name": "Thomas Collett",
+      "birth_date": "ca. 1715 (bapt. 1717-04-14)",
+      "birth_place": "Mavesyn Ridware, Staffordshire, England",
+      "death_date": "After 1796",
+      "death_place": "Brereton / Longdon, Staffordshire, England",
+      "spouse": "Ellen Perkin (m. Feb 10, 1734, Rugeley, Staffordshire)",
+      "parents": [
+        "gen12-william-collett-1682"
+      ],
+      "children": [
+        "gen10-benjamin-collett"
+      ],
+      "occupations": [],
+      "notes": "Baptised April 14, 1717 at Mavesyn Ridware, Staffordshire; moved to Brereton at age 10 (per his 1796 deposition in a Brereton/Longdon boundary dispute). Married Ellen Perkin at Rugeley on February 10, 1734. Collett Family History Archive Ref. 43K7.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43K7",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "43K7 Thomas Collett baptised Mavesyn Ridware 14 April 1717; married Ellen Perkin at Rugeley 10 Feb 1734; gave 1796 boundary deposition at Brereton."
+        }
+      ]
+    },
+    {
+      "id": "gen12-william-collett-1682",
+      "generation": 12,
+      "line": "maternal-collett",
+      "name": "William Collett",
+      "birth_date": "1682 (bapt. 1682-12-03)",
+      "birth_place": "Mavesyn Ridware, Staffordshire, England",
+      "death_date": "Unknown",
+      "death_place": "Staffordshire, England",
+      "spouse": "Maria (2nd wife)",
+      "parents": [
+        "gen13-thomas-collett-1646"
+      ],
+      "children": [
+        "gen11-thomas-collett-1717"
+      ],
+      "occupations": [],
+      "notes": "Baptised December 3, 1682 (as Guilielmus Collett) at Mavesyn Ridware, Staffordshire. Father of Thomas Collett (bapt. 1717) by his second wife Maria. Collett Family History Archive Ref. 43J6.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43J6",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "43J6 William Collett baptised 3 Dec 1682 at Mavesyn Ridware; father of 43K7 Thomas Collett (1717) with second wife Maria."
+        }
+      ]
+    },
+    {
+      "id": "gen13-thomas-collett-1646",
+      "generation": 13,
+      "line": "maternal-collett",
+      "name": "Thomas Collett",
+      "birth_date": "1646",
+      "birth_place": "Mavesyn Ridware, Staffordshire, England",
+      "death_date": "Unknown",
+      "death_place": "Mavesyn Ridware, Staffordshire, England",
+      "spouse": "Maria (m. 1671, Mavesyn Ridware)",
+      "parents": [],
+      "children": [
+        "gen12-william-collett-1682"
+      ],
+      "occupations": [],
+      "notes": "Earliest named ancestor of the Staffordshire Collett line (Part 43, Ref. 43I2). Born 1646 at Mavesyn Ridware, Staffordshire; married Maria there in 1671.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43I2",
+          "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
+          "excerpt": "43I2 Thomas Collett born at Mavesyn Ridware in 1646; married Maria in 1671."
+        }
+      ]
+    }
+  ],
+  "migration_stops": [
+    {
+      "line": "paternal-stovall",
+      "year_range": "1555–1684",
+      "place": "Cranleigh & Albury, Surrey, England",
+      "lat": 51.2219,
+      "lng": -0.4878,
+      "generation": "Gen 13–10",
+      "summary": "English origins of the Stovold/Stoffold family in rural Surrey; Bartholomew Stovall born in Albury Parish in 1664/65."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1684–1750",
+      "place": "Jamestown, Henrico (Powhatan), Goochland & Lunenburg Counties, Virginia",
+      "lat": 37.5407,
+      "lng": -77.9189,
+      "generation": "Gen 10–8",
+      "summary": "Bartholomew Stovall sailed to Jamestown aboard the 'Booth' in 1684 as a four-year indentured servant, later patenting 318 acres at Deep Creek (Henrico/Powhatan Co.) in 1715; son John Stovall Sr. and grandson Josiah Stovall Sr. born in Virginia."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1750–1785",
+      "place": "Grassy Creek, Granville County, North Carolina",
+      "lat": 36.3046,
+      "lng": -78.6514,
+      "generation": "Gen 9–7",
+      "summary": "John Stovall Sr. settled on Grassy Creek in 1750; Josiah Stovall Sr. served as a Private in the Granville County Regiment, NC Militia during the American Revolution (DAR Patriot #A110795); son William Stovall born here in 1780."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1785–1814",
+      "place": "Wilkes / Lincoln County, Georgia",
+      "lat": 33.7907,
+      "lng": -82.4526,
+      "generation": "Gen 8–7",
+      "summary": "Josiah Stovall Sr. settled on a post-Revolutionary War land grant and died in Lincoln County in 1798; son William Stovall married Cynthia Ann Tatom in Georgia in 1805."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1814–1855",
+      "place": "Moulton, Lawrence County, Alabama",
+      "lat": 34.4812,
+      "lng": -87.2917,
+      "generation": "Gen 7–6",
+      "summary": "William Stovall and Cynthia Ann Tatom moved west to Alabama; Dr. William Tatum Stovall was born in Moulton on Oct 26, 1828 and married Sara Clementine Ewing there in 1852."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1855–1889",
+      "place": "Verona (Lee Co.), Pontotoc Co. & Panola Co., Mississippi",
+      "lat": 34.1943,
+      "lng": -88.7164,
+      "generation": "Gen 7–5",
+      "summary": "William Stovall died in Verona, Lee County, MS in 1865; Dr. William Tatum Stovall lived in Pontotoc County (1860); Peter Simpson Stovall married Anna Read Askew of Panola County, MS in 1888/89."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1889–1916",
+      "place": "Clinton, Hinds County, Mississippi",
+      "lat": 32.3415,
+      "lng": -90.3218,
+      "generation": "Gen 5",
+      "summary": "Peter Simpson Stovall lived in Clinton (where his great-grandmother Mary 'Polly' Hicks Stovall had died in 1845) and served as 31st Mississippi State Treasurer (1912–1916)."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1902–1958",
+      "place": "Greenville & Leland / Stoneville, Washington County, Mississippi",
+      "lat": 33.4101,
+      "lng": -91.0618,
+      "generation": "Gen 6–3",
+      "summary": "Dr. William Tatum Stovall died in Leland (1906); John Askew Stovall Sr. (b. 1902, Greenville; Sheriff & Tax Collector of Washington County) and Willie O. Fletcher raised their family in Greenville, where William Fletcher Stovall Sr. was born Sept 26, 1932."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1968–1974",
+      "place": "Houston, Harris County, Texas",
+      "lat": 29.7604,
+      "lng": -95.3698,
+      "generation": "Gen 3–2",
+      "summary": "William Fletcher Stovall Jr. born in Houston, TX (1968/69); Transchemical Incorporated originally formed as a Texas corporation in 1974."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1974–Present",
+      "place": "St. Louis, Chesterfield & Kirkwood, Missouri",
+      "lat": 38.627,
+      "lng": -90.1994,
+      "generation": "Gen 3–1",
+      "summary": "William Fletcher Stovall Sr. founded TransChemical, Inc. in St. Louis in 1974; three generations of the Stovall family live and work in the St. Louis area."
+    },
+    {
+      "line": "maternal-collett",
+      "year_range": "1646–1857",
+      "place": "Mavesyn Ridware, Colwich & Great Haywood, Staffordshire, England",
+      "lat": 52.7852,
+      "lng": -2.0117,
+      "generation": "Gen 13–7 (Thomas Collett to John Collett)",
+      "summary": "Over two centuries in Staffordshire parishes — from Thomas Collett (1646) at Mavesyn Ridware to iron slitter Benjamin Collett (1764) and Great Haywood gentleman farmer & brewer John Collett (1796–1840)."
+    },
+    {
+      "line": "maternal-collett",
+      "year_range": "1857–1867",
+      "place": "Liverpool, Lancashire, England",
+      "lat": 53.4084,
+      "lng": -2.9916,
+      "generation": "Gen 7–6 (John Collett & Robert William Barrow Collett)",
+      "summary": "John Collett worked as a merchant and broker in Liverpool; his son Robert William Barrow Collett was born here in 1860 before crossing the Atlantic aboard the sailing ship 'City of Baltimore' in April 1867."
+    },
+    {
+      "line": "maternal-collett",
+      "year_range": "1867–1925",
+      "place": "Atchison & Nortonville, Kansas",
+      "lat": 39.5631,
+      "lng": -95.1216,
+      "generation": "Gen 7–4 (John Collett to Groff Collett)",
+      "summary": "Four generations anchored in northeast Kansas — John Collett, William Barrow Collett Sr. (buried Mount Vernon Cemetery), WWI aviator William Barrow Collett Jr., and Groff Collett (born Atchison, 1923)."
+    },
+    {
+      "line": "maternal-collett",
+      "year_range": "1926–1946",
+      "place": "Detroit, Michigan → St. Joseph, Missouri → Oak Park, Illinois",
+      "lat": 39.7675,
+      "lng": -94.8467,
+      "generation": "Gen 5–4 (William Barrow Collett Jr. & Groff Collett)",
+      "summary": "Childhood and young adulthood of Groff Collett, culminating in his June 29, 1946 marriage to Lila Grace Wiggin in Oak Park, Illinois after WWII Navy service."
+    },
+    {
+      "line": "maternal-collett",
+      "year_range": "1949–2021",
+      "place": "Appleton, Wisconsin Rapids & Madison, Wisconsin",
+      "lat": 44.3836,
+      "lng": -89.8174,
+      "generation": "Gen 4–2 (Groff Collett, Kent Groff Collett & Jamie Marie Collett)",
+      "summary": "Groff Collett rose to VP at Consolidated Papers in Wisconsin Rapids; his son Kent was born in Appleton (1952) and granddaughter Jamie Marie Collett was born in Madison (1972)."
+    },
+    {
+      "line": "maternal-collett",
+      "year_range": "1980s–Present",
+      "place": "Oakville & Chesterfield, St. Louis County, Missouri",
+      "lat": 38.6631,
+      "lng": -90.5771,
+      "generation": "Gen 3–1 (Kent Collett, Jamie Collett Stovall & William Fletcher Stovall III)",
+      "summary": "Kent Collett relocated to St. Louis County; Jamie Marie Collett graduated from Oakville Senior High School (1990) and married William Fletcher Stovall Jr., uniting the Staffordshire Collett and Surrey Stovall lines."
+    }
+  ],
+  "gaps_and_questions": [
+    {
+      "area": "Generation 2–3 Family Connections",
+      "question": "Is Marilyn Stovall FitzGerald (who bought majority interest in TransChemical in 2016) your aunt (William Fletcher Stovall Sr.'s daughter) or another relative?",
+      "why_it_matters": "Public corporate filings list her alongside William Fletcher Stovall Sr. and Jr. on Transit Terminal, Inc., so confirming her exact relationship ensures living family members are placed accurately on the interactive tree."
+    },
+    {
+      "area": "Generation 14 (Pre-1555 England)",
+      "question": "Note only (no action needed): John Stovold (b. ~1532, Surrey) appears in many online Stovall trees, but Stovall Family Association researchers note no surviving parish record proves him as the father of George Stovold (1555–1609).",
+      "why_it_matters": "Kept flagged as 'needs_confirmation' so the tree distinguishes proven Surrey parish records from unverified tradition."
+    },
+    {
+      "area": "Paternal Grandmother Line (Corinne Maxwell Stovall)",
+      "question": "Who are Corinne Maxwell Stovall's parents, and where was she born (June 29, 1938)?",
+      "why_it_matters": "Corinne Maxwell Stovall (b. June 29, 1938, living; Chesterfield, MO & Fort Myers, FL) is verified as wife of William Fletcher Stovall Sr., but her parents' names and birthplace are not yet indexed in open online obituaries or census transcriptions. Sharing her parents' names or hometown will unlock the Maxwell branch."
+    },
+    {
+      "area": "Maternal Collett Branch — Pre-1764 Staffordshire Link (Gen 10–13)",
+      "question": "Can primary Staffordshire parish records further corroborate Benjamin Collett's (ca. 1740–1744) link to Thomas Collett (bapt. 1717)?",
+      "why_it_matters": "Generations 1–9 of the Collett line (back to John Collett, b. Nov 10, 1764 in Staffordshire) are verified via obituaries, passenger lists, Arlington National Cemetery & Kansas/Missouri records, and Groff Collett's own genealogy. Generations 10–13 (back to 1646 Mavesyn Ridware) are tagged probable via parish proximity and the Collett DNA study."
+    },
+    {
+      "area": "Maternal Grandmother Line (Constance 'Connie' Hagen)",
+      "question": "Who are Constance Hagen's parents in Wisconsin?",
+      "why_it_matters": "Constance Hagen married Kent Groff Collett in Wisconsin Rapids, WI on Jan 22, 1972 (mother of Jamie Marie Collett Stovall). Adding her parents' names would open the Hagen maternal-grandmother branch."
+    }
+  ],
+  "branches": [
+    {
+      "id": "paternal-stovall",
+      "label": "Stovall (Paternal)",
+      "origin": "Surrey, England (1555)",
+      "generations_traced": 13,
+      "generations_verified": 11,
+      "color": "#8B5E3C"
+    },
+    {
+      "id": "maternal-collett",
+      "label": "Collett (Maternal)",
+      "origin": "Staffordshire, England (1646)",
+      "generations_traced": 13,
+      "generations_verified": 9,
+      "color": "#2E6F6B"
+    },
+    {
+      "id": "paternal-grandmother-maxwell",
+      "label": "Maxwell (Paternal Grandmother)",
+      "origin": "United States (1938 — parents awaiting confirmation)",
+      "generations_traced": 3,
+      "generations_verified": 3,
+      "color": "#6B5B95"
+    }
+  ]
+}

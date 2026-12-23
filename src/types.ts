@@ -1,0 +1,74 @@
+export type Confidence = 'verified' | 'probable' | 'needs_confirmation'
+
+export type LineId =
+  | 'paternal'
+  | 'maternal-spouse'
+  | 'paternal-grandmother-maxwell'
+  | 'maternal-collett'
+
+export interface Source {
+  title: string
+  url: string
+  excerpt: string
+}
+
+export interface Person {
+  id: string
+  generation: number
+  line: LineId
+  name: string
+  birth_date: string | null
+  birth_place: string | null
+  death_date: string | null
+  death_place: string | null
+  spouse: string | null
+  spouse_id?: string
+  parents: string[]
+  children: string[]
+  occupations: string[]
+  notes: string
+  confidence: Confidence
+  sources: Source[]
+}
+
+export interface MigrationStop {
+  line: 'paternal-stovall' | 'maternal-collett'
+  year_range: string
+  place: string
+  lat: number
+  lng: number
+  generation: string
+  summary: string
+}
+
+export interface Gap {
+  area: string
+  question: string
+  why_it_matters: string
+}
+
+export interface BranchMeta {
+  id: string
+  label: string
+  origin: string
+  generations_traced: number
+  generations_verified: number
+  color: string
+}
+
+export interface LineageFile {
+  subject: string
+  compiled_date: string
+  generations_traced_verified_or_probable: number
+  generations_including_unverified_tradition: number
+  earliest_documented_year: number
+  earliest_documented_place: string
+  people: Person[]
+  migration_stops: MigrationStop[]
+  gaps_and_questions: Gap[]
+  branches: BranchMeta[]
+}
+
+export type BranchFilter = 'all' | 'stovall' | 'collett' | 'allied'
+export type AppView = 'tree' | 'artifacts' | 'timeline' | 'places' | 'summary'
+export type TreeMode = 'fan' | 'list'
