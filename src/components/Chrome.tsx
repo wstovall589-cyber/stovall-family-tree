@@ -5,6 +5,7 @@ import {
   BRANCH_SHORT,
   branchOf,
   lineage,
+  lineageStats,
   lifespan,
   people,
   relationshipLabel,
@@ -53,8 +54,7 @@ export function Header() {
           <div className="absolute left-0 top-12 z-40 w-72 rounded-2xl border border-line bg-paper p-4 shadow-float">
             <p className="font-serif text-xl">The Stovall Family Tree</p>
             <p className="mt-1 text-sm leading-relaxed text-muted">
-              Compiled {lineage.compiled_date} for {lineage.subject}. Thirteen documented generations, from{' '}
-              {lineage.earliest_documented_place}. Badges mark what is verified, probable, or still open.
+              Compiled {lineage.compiled_date} for {lineage.subject}. {lineageStats().generations} generations, {lineageStats().people} people, {lineageStats().stops} migration stops, from {lineage.earliest_documented_place}. {lineageStats().verified} verified, {lineageStats().probable} probable, {lineageStats().needsConfirmation} needs confirmation.
             </p>
             <button
               className="mt-3 text-sm underline decoration-[#E0D5C8] underline-offset-4"

@@ -9,6 +9,7 @@ import {
   namedChildren,
   pathToRoot,
   profileChildren,
+  familySearchUrl,
   relationshipLabel,
   resolvedParents,
   ROOT_ID,
@@ -56,6 +57,16 @@ export function AncestorDrawer() {
             <div className="mt-3 flex flex-wrap items-center gap-2">
               <ConfidenceBadge confidence={person.confidence} />
               <span className="text-xs uppercase tracking-[0.14em] text-faint">Generation {person.generation}</span>
+              {person.familysearch_pid && (
+                <a
+                  href={familySearchUrl(person.familysearch_pid)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="rounded-full border border-line bg-white px-2 py-0.5 text-[11px] tracking-wide text-muted hover:text-ink"
+                >
+                  FamilySearch {person.familysearch_pid}
+                </a>
+              )}
             </div>
             <p className="mt-3 text-sm leading-relaxed text-[#3C3832]">
               {person.birth_place ? `Born ${person.birth_place}. ` : ''}
@@ -194,7 +205,7 @@ function Family({ personId, spouseText }: { personId: string; spouseText: string
         {spouse ? <PersonCard id={spouse.id} /> : spouseText ? <NamedRow name={spouseText} /> : <Empty label="No spouse recorded." />}
         {spouse && spouseText && /2nd|second/i.test(spouseText) && <p className="px-1 text-xs leading-5 text-muted">Full spouse note: {spouseText}</p>}
       </Group>
-      <Group title="Siblings">
+      <Group title={siblings.profiles.length ? `Siblings · ${siblings.profiles.length}` : 'Siblings'}>
         {siblings.profiles.map((sibling) => (
           <PersonCard key={sibling.id} id={sibling.id} />
         ))}
@@ -203,7 +214,7 @@ function Family({ personId, spouseText }: { personId: string; spouseText: string
         ))}
         {siblings.profiles.length === 0 && siblings.named.length === 0 && <Empty label="No siblings named in the record." />}
       </Group>
-      <Group title="Children">
+      <Group title={children.length ? `Children · ${children.length}` : 'Children'}>
         {children.map((child) => (
           <PersonCard key={child.id} id={child.id} />
         ))}

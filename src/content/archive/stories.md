@@ -113,3 +113,29 @@ For over a century, genealogists assumed **Anne Burton** (wife of Bartholomew St
 **John Askew Stovall Sr.** served as **Sheriff and Tax Collector of Washington County, Mississippi** in Greenville and married **Willie O. Fletcher** of Cleveland, MS — giving the family the middle/first name **Fletcher** carried by three generations of William Fletcher Stovalls. Their son **William Fletcher Stovall Sr.** (born Sept 26, 1932 in Greenville, MS) moved into the chemical industry and founded **TransChemical, Inc.** in **1974** — the family business where William Fletcher Stovall III carries the legacy forward today.
 
 *Source: Mississippi public & family records; user-provided anchors.*
+---
+
+## 13. A Third Revolutionary War Patriot — Pvt. John McWhorter & the Great Wagon Road
+**Ancestors:** Major John J. McWhorter (1714–1769), Lt. Hance Campbell McWhorter Sr. (1735–1773) & Pvt. John McWhorter (1758–1840) — *Paternal Stovall → Ewing → McWhorter line (Gen 10–8)*
+
+Unlocking **Sarah Clementine Ewing's** parents via FamilySearch uncovered a **third verified Revolutionary War Patriot** in Fletcher Stovall's direct ancestry — alongside Pvt. Josiah Stovall Sr. and Capt. Johannes Abraham Fonda — and traced three consecutive generations of Scots-Irish military leadership down the colonial Great Wagon Road. **Major John J. McWhorter** (1714–1769) and **Mary Ann Hamilton** settled in **Pencader, New Castle County, Delaware**, where their son **Lt. Hance Campbell McWhorter Sr.** was born in 1735 before moving south to Rowan County, North Carolina and York County, South Carolina (buried at historic Bethesda Presbyterian Church Cemetery). His son **Pvt. John McWhorter** (1758–1840) served as a **Private in the South Carolina Militia** during the American Revolution, married **Rhoda Simril** (granddaughter of Rev. John Henry Barry of Cecil County, Maryland and daughter of Lancaster County, PA migrant James Simril), and pushed west through Tennessee to **Mount Hope, Lawrence County, Alabama**, where he died in 1840.
+
+*Source: FamilySearch Records KG12-F64 (13 sources), L4BQ-CPZ, KN8K-Q63, L8ST-DDD (14 sources), L8SR-LH1.*
+
+---
+
+## 14. Sixteen Children in Mississippi — The Peter Simpson Stovall & Anna Read Askew Household
+**Ancestors:** Peter Simpson Stovall (1863–1922) & Anna Read Askew (1871–1958) — *Paternal Stovall line (Gen 5)*
+
+Not only did **Peter Simpson Stovall** serve as the **31st State Treasurer of Mississippi** (1912–1916) and run for Governor in 1915 — he and his wife **Anna Read Askew** (married November 1, 1888 in Longtown, Panola County, Mississippi) also raised one of the largest families in the entire tree: **sixteen documented children** born between 1888 and 1913! Their children — Lee, Bess, Annie Christine, Lillian, Ernest, Russell Harris, Louise Askew, **John Askew Stovall Sr.** (future Sheriff of Washington County), Peter Simpson, Mabel, William Tatum, Mary Read, Joseph Pendleton, Clement Ewing, Annie Louise, and Gladys Lurlyne — carried forward the family names of the Askew, Read, Tatum, and Ewing lines across the Mississippi Delta.
+
+*Source: FamilySearch Family Group LHL7-TSY & KCNV-JXQ; 1900–1920 US Federal Censuses.*
+
+---
+
+## 15. Two Generations of Frontier Medicine — Webb & Groff of Nortonville, Kansas
+**Ancestors:** Dr. Ralph DeWit Webb MD (1839–1906), Florence Lacy Webb (1868–1903) & Dr. William Downing Groff (1865–1936) — *Maternal Collett → Groff → Webb line (Gen 7–6)*
+
+When young **William Downing Groff** arrived in **Nortonville, Jefferson County, Kansas** from Pennsylvania in 1887, he went to work clerking in the drugstore of seasoned pioneer physician **Dr. Ralph DeWit Webb MD** (1839–1906), who had married **Frances Amelia Gage** in Hocking County, Ohio on New Year's Day 1867 before moving west to Leavenworth and Nortonville. The mentorship quickly became both a business and a family dynasty: Groff became junior partner in the well-known **Webb & Groff** drugstore and medical practice, married Dr. Webb's daughter **Florence Lacy Webb** (1868–1903), and went on to practice medicine across Northeast Kansas for more than forty years — passing the apothecary tradition to his son **Webb William Groff** (1899–1945), who was named directly for his physician grandfather.
+
+*Source: FamilySearch Records M7G6-SMY, M7G6-S9C, LW5S-FPM (5 sources), LH6T-TX4 (11 sources); The Nortonville News (23 Aug 1895).*

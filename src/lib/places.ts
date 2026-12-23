@@ -45,6 +45,13 @@ const KEYWORDS = [
   ['allenwood', 'union county'],
   ['nortonville'],
   ['ellsworth', 'pittsburgh'],
+  ['pencader', 'new castle', 'delaware'],
+  ['cecil'],
+  ['chestnut level', 'drumore', 'lancaster'],
+  ['york county', 'rock hill'],
+  ['mount hope', 'rowan county', 'kentucky', 'tennessee'],
+  ['lycoming', 'williamsport'],
+  ['hocking', 'leavenworth'],
 ]
 
 function stopBranch(line: string): BranchId {
@@ -62,6 +69,7 @@ export const places: PlaceLink[] = lineage.migration_stops.map((stop, index) => 
       if (index === 9) return branchOf(person) !== 'maternal-collett' || /kirkwood|st\. louis/i.test(hay)
       if (index === 20) return branchOf(person) === 'paternal-burton-hatcher' || /hatcher|burton|cobbs/i.test(hay)
       if (index === 1) return branchOf(person) !== 'paternal-burton-hatcher'
+      if (index === 4) return person.line !== 'paternal-allied-south'
       return true
     })
     .map((person) => person.id)
@@ -72,6 +80,7 @@ export const routeLines: { line: string; branch: BranchId; label: string; color:
   { line: 'paternal-stovall', branch: 'paternal-stovall', label: 'Stovall · Surrey to St. Louis', color: branchMeta('paternal-stovall').color },
   { line: 'paternal-burton-hatcher', branch: 'paternal-burton-hatcher', label: 'Burton & Hatcher · Henrico', color: branchMeta('paternal-burton-hatcher').color },
   { line: 'paternal-askew-outlaw-read', branch: 'paternal-askew-outlaw-read', label: 'Askew & Read · Norfolk to Illinois', color: branchMeta('paternal-askew-outlaw-read').color },
+  { line: 'paternal-allied-south', branch: 'paternal-stovall', label: 'Ewing & McWhorter · Delaware to Alabama', color: '#6B3E2A' },
   { line: 'maternal-collett', branch: 'maternal-collett', label: 'Collett · Staffordshire to St. Louis', color: branchMeta('maternal-collett').color },
   { line: 'maternal-heermance-fonda', branch: 'maternal-heermance-fonda', label: 'Fonda · Friesland to the Hudson', color: branchMeta('maternal-heermance-fonda').color },
   { line: 'maternal-groff-wiggin', branch: 'maternal-groff-wiggin', label: 'Groff · Pennsylvania to Kansas', color: branchMeta('maternal-groff-wiggin').color },

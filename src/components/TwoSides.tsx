@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useApp } from '../app-state'
-import { byId, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName } from '../lib/genealogy'
+import { byId, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName, siblingRecords } from '../lib/genealogy'
 import type { Person } from '../types'
 
 const NODE_W = 156
@@ -27,8 +27,9 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
 
   useEffect(() => {
     const width = frame.current?.clientWidth ?? 1100
-    setCamera({ x: 0, y: 0, k: openingScale(width, maxGeneration) })
-  }, [maxGeneration])
+    const height = frame.current?.clientHeight ?? 700
+    setCamera({ x: 0, y: 0, k: openingScale(width, height, layout.height, maxGeneration) })
+  }, [layout.height, maxGeneration])
 
   return (
     <div
@@ -107,7 +108,8 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
           label="Reset view"
           onClick={() => {
             const width = frame.current?.clientWidth ?? 1100
-            setCamera({ x: 0, y: 0, k: openingScale(width, maxGeneration) })
+            const height = frame.current?.clientHeight ?? 700
+            setCamera({ x: 0, y: 0, k: openingScale(width, height, layout.height, maxGeneration) })
           }}
         >
           ↺
@@ -210,26 +212,45 @@ function layoutBranch(rootId: string, maxGeneration: number) {
     if (!person || seen.has(id)) return { nodes: [], height: NODE_H, anchor: NODE_H / 2 }
     seen.add(id)
     const parents = chartParents(person, maxGeneration)
-    if (!parents.length) {
-      return { nodes: [{ id, depth, y: 0, parentIds: [] }], height: NODE_H, anchor: NODE_H / 2 }
-    }
-    let cursor = 0
     const nodes: LocalNode[] = []
     const anchors: number[] = []
-    for (const parent of parents) {
-      const sub = walk(parent.id, depth + 1)
-      if (!sub.nodes.length) continue
-      for (const node of sub.nodes) nodes.push({ ...node, y: node.y + cursor })
-      anchors.push(cursor + sub.anchor)
-      cursor += sub.height + ROW
+    if (parents.length) {
+      let cursor = 0
+      for (const parent of parents) {
+        const sub = walk(parent.id, depth + 1)
+        if (!sub.nodes.length) continue
+        for (const node of sub.nodes) nodes.push({ ...node, y: node.y + cursor })
+        anchors.push(cursor + sub.anchor)
+        cursor += sub.height + ROW
+      }
     }
-    if (!anchors.length) {
-      return { nodes: [{ id, depth, y: 0, parentIds: [] }], height: NODE_H, anchor: NODE_H / 2 }
+    const anchor = anchors.length ? (anchors[0] + anchors[anchors.length - 1]) / 2 : NODE_H / 2
+    const parentIds = parents.map((parent) => parent.id)
+    const y = anchor - NODE_H / 2
+    nodes.push({ id, depth, y, parentIds })
+    const siblings = siblingRecords(person).profiles.filter(
+      (sibling) => !seen.has(sibling.id) && sibling.generation <= maxGeneration && sibling.generation <= 5,
+    )
+    const above = siblings.filter((_, index) => index % 2 === 0)
+    const below = siblings.filter((_, index) => index % 2 === 1)
+    above.forEach((sibling, index) => {
+      seen.add(sibling.id)
+      nodes.push({ id: sibling.id, depth, y: y - (index + 1) * (NODE_H + ROW), parentIds: [] })
+    })
+    below.forEach((sibling, index) => {
+      seen.add(sibling.id)
+      nodes.push({ id: sibling.id, depth, y: y + NODE_H + ROW + index * (NODE_H + ROW), parentIds: [] })
+    })
+    let minY = 0
+    let maxY = NODE_H
+    for (const node of nodes) {
+      minY = Math.min(minY, node.y)
+      maxY = Math.max(maxY, node.y + NODE_H)
     }
-    const total = cursor - ROW
-    const anchor = (anchors[0] + anchors[anchors.length - 1]) / 2
-    nodes.push({ id, depth, y: anchor - NODE_H / 2, parentIds: parents.map((parent) => parent.id) })
-    return { nodes, height: Math.max(total, NODE_H), anchor }
+    if (minY < 0) {
+      for (const node of nodes) node.y -= minY
+    }
+    return { nodes, height: Math.max(maxY - Math.min(minY, 0), NODE_H), anchor: anchor - Math.min(minY, 0) }
   }
   return walk(rootId, 0)
 }
@@ -243,9 +264,11 @@ function chartParents(person: Person, maxGeneration: number): Person[] {
   return parents
 }
 
-function openingScale(width: number, maxGeneration: number) {
-  if (width < 800) return Math.min(0.72, (width * 0.88) / 740)
-  return maxGeneration >= 17 ? 0.34 : 0.92
+function openingScale(width: number, frameHeight: number, layoutHeight: number, maxGeneration: number) {
+  const fit = (frameHeight * 0.82) / Math.max(layoutHeight, 1)
+  if (width < 800) return Math.min(0.62, Math.max(0.34, fit))
+  if (maxGeneration >= 17) return Math.min(0.36, Math.max(0.2, fit))
+  return Math.min(0.86, Math.max(0.62, fit))
 }
 
 function clamp(value: number, min: number, max: number) {

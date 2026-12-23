@@ -172,15 +172,15 @@ export const chapters: Chapter[] = [
       },
       {
         type: 'p',
-        text: 'Peter Simpson Stovall, their son, was born 28 August 1863. Sources place the birth in Mississippi or in Lawrence County, Alabama; his parents were in Pontotoc County by 1860, and the conflict is left visible in his profile. He married Anna Read Askew on 1 November 1888 or 1889. Family records give them between thirteen and eighteen children. He lived at Clinton, in Hinds County — a postcard of “Home of P. S. Stovall, Clinton, Mississippi” is in the state archives — and at Greenville. Elected treasurer on 7 November 1911, he served until 17 January 1916 and finished fifth in the 1915 Democratic primary, with 6,706 votes. He died 12 September 1922.{{2}}',
+        text: 'Peter Simpson Stovall, their son, was born 28 August 1863. Sources place the birth in Mississippi or in Lawrence County, Alabama; his parents were in Pontotoc County by 1860, and the conflict is left visible in his profile. He married Anna Read Askew on 1 November 1888 or 1889. The compilation records all sixteen of their children. He lived at Clinton, in Hinds County — a postcard of “Home of P. S. Stovall, Clinton, Mississippi” is in the state archives — and at Greenville. Elected treasurer on 7 November 1911, he served until 17 January 1916 and finished fifth in the 1915 Democratic primary, with 6,706 votes. He died 12 September 1922.{{2}}',
       },
       {
         type: 'p',
-        text: 'Anna was born 17 January 1871 in Panola County, daughter of Confederate veteran John Outlaw Askew and Mary Sophronia Read of Askew, the community named for the family. She died 21 March 1958 in Greenville. Her parents are named on her profile. They are not carried further in this compilation.{{3}}',
+        text: 'Anna was born 17 January 1871 in Panola County, daughter of Confederate veteran John Outlaw Askew and Mary Sophronia Read of Askew, the community named for the family. She died 21 March 1958 in Greenville. Her parents have profiles, and the Askew, Outlaw, and Read lines continue in this tree.{{3}}',
       },
       {
         type: 'p',
-        text: 'Their son John Askew Stovall Sr. was born 14 February 1902 in Greenville. He was in the University of Mississippi class of 1924 and in Sigma Alpha Epsilon, Mississippi Gamma. The Greenville Delta Democrat-Times of 25 March 1946 names him Sheriff and Tax Collector of Washington County. He died in May 1957. His wife, Willie O. Fletcher, was born about 1907 in Mississippi. She is the source of the middle name carried by three Williams. Her mother was Mrs. N. E. Fletcher of Cleveland; Willie served as executor in Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966). The father’s name is still open. Willie died 31 July 2002 in Troy, Alabama, aged 95, and was buried in Stoneville-Leland Cemetery.{{4}}',
+        text: 'Their son John Askew Stovall Sr. was born 14 February 1902 in Greenville. He was in the University of Mississippi class of 1924 and in Sigma Alpha Epsilon, Mississippi Gamma. The Greenville Delta Democrat-Times of 25 March 1946 names him Sheriff and Tax Collector of Washington County. He died in May 1957. His wife, Willie O. Fletcher, was born 26 September 1906 in Washington County, Mississippi, daughter of William Fletcher and Nancy E. Floyd. Nancy is the Mrs. N. E. Fletcher of Cleveland named when Willie served as executor in Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966). Willie died 27 July 2002 in Stoneville; an obituary noted in Troy, Alabama gives 31 July 2002.{{4}}',
       },
     ],
     notes: [

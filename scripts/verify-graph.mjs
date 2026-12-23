@@ -4,8 +4,11 @@ const data = JSON.parse(readFileSync(new URL('../src/data/lineage.json', import.
 const ids = new Set(data.people.map((person) => person.id))
 const errors = []
 
-if (data.people.length !== 112) errors.push(`people ${data.people.length}`)
-if (data.migration_stops.length !== 27) errors.push(`stops ${data.migration_stops.length}`)
+if (data.people.length !== 239) errors.push(`people ${data.people.length}`)
+if (data.migration_stops.length !== 34) errors.push(`stops ${data.migration_stops.length}`)
+const counts = { verified: 0, probable: 0, needs_confirmation: 0 }
+for (const person of data.people) counts[person.confidence] = (counts[person.confidence] ?? 0) + 1
+if (counts.verified !== 198 || counts.probable !== 40 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
 if (data.generations_traced_verified_or_probable !== 17) errors.push('generations')
 if (data.earliest_documented_year !== 1500) errors.push('year')
 
@@ -33,10 +36,20 @@ function reachesRoot(start) {
   const seen = new Set()
   while (queue.length) {
     const id = queue.shift()
-    if (id === root) return true
-    if (seen.has(id)) continue
+    if (!id || seen.has(id)) continue
     seen.add(id)
-    for (const child of childOf.get(id) ?? []) queue.push(child)
+    const down = [id]
+    const downSeen = new Set()
+    while (down.length) {
+      const current = down.shift()
+      if (!current || downSeen.has(current)) continue
+      downSeen.add(current)
+      if (current === root) return true
+      for (const child of childOf.get(current) ?? []) down.push(child)
+    }
+    for (const parent of byId.get(id)?.parents ?? []) {
+      if (ids.has(parent)) queue.push(parent)
+    }
   }
   return false
 }

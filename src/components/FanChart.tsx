@@ -106,12 +106,12 @@ export function FanChart({ maxGeneration }: { maxGeneration: number }) {
                   {person ? `. ${confidenceLabel(person.confidence)}` : '. Named in the record'}
                 </title>
               </path>
-              {labelFits(node.label, r0, r1, a0, a1) && (
+              {wedgeLabel(node.label, r0, r1, a0, a1) && (
                 <>
                   <path id={`arc-${cssId(node.key)}`} d={arc(CX, CY, (r0 + r1) / 2, a0, a1)} fill="none" />
-                  <text fill={colors.ink} fontSize={fontSize(r0, r1, a0, a1, node.label)} fontFamily="Instrument Serif, Georgia, serif" pointerEvents="none">
+                  <text fill={colors.ink} fontSize={fontSize(r0, r1, a0, a1, wedgeLabel(node.label, r0, r1, a0, a1) ?? node.label)} fontFamily="Instrument Serif, Georgia, serif" pointerEvents="none">
                     <textPath href={`#arc-${cssId(node.key)}`} startOffset="50%" textAnchor="middle">
-                      {node.label}
+                      {wedgeLabel(node.label, r0, r1, a0, a1)}
                     </textPath>
                   </text>
                 </>
@@ -224,7 +224,14 @@ function semicircle(cx: number, cy: number, radius: number) {
 function labelFits(label: string, r0: number, r1: number, a0: number, a1: number) {
   const mid = (r0 + r1) / 2
   const length = (a0 - a1) * mid
-  return length > label.length * 6.2
+  return length > label.length * 7.2 + 8
+}
+
+function wedgeLabel(label: string, r0: number, r1: number, a0: number, a1: number): string | null {
+  if (labelFits(label, r0, r1, a0, a1)) return label
+  const last = label.split(' ').at(-1) ?? ''
+  if (last && last !== label && labelFits(last, r0, r1, a0, a1)) return last
+  return null
 }
 
 function fontSize(r0: number, r1: number, a0: number, a1: number, label: string) {

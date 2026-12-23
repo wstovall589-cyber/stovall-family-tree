@@ -2,13 +2,19 @@ import { useEffect, useRef, useState } from 'react'
 import { useApp } from '../../app-state'
 import { chapters, type Block, type Chapter } from '../../content/chapters'
 import { artifacts } from '../../lib/artifacts'
-import { byId, lineage, people, shortName } from '../../lib/genealogy'
+import { byId, lineage, lineageStats, patriots, shortName } from '../../lib/genealogy'
 import { compiledLabel } from '../../lib/timeline'
 
 export function SummaryView() {
   const app = useApp()
   const [menu, setMenu] = useState(false)
   const scroller = useRef<HTMLDivElement>(null)
+  const stats = lineageStats()
+  const patriotList = patriots()
+  const archiveItems = artifacts.filter((item) => item.kind === 'Photograph' || item.kind === 'Story' || item.kind === 'Article')
+  const storyCount = archiveItems.filter((item) => item.kind === 'Story').length
+  const articleCount = archiveItems.filter((item) => item.kind === 'Article').length
+  const photoCount = archiveItems.filter((item) => item.kind === 'Photograph').length
 
   useEffect(() => {
     if (app.chapter === 'cover') {
@@ -54,8 +60,25 @@ export function SummaryView() {
             </h1>
             <p className="mt-4 font-serif text-xl italic text-[#5C5348]">{lineage.earliest_documented_year}–2026</p>
             <p className="mx-auto mt-6 max-w-md font-narrative text-lg leading-8 text-[#3A342C]">
-              Compiled {compiledLabel} for William Fletcher Stovall III. {lineage.generations_traced_verified_or_probable} generations,{' '}
-              {people.length} people, from {lineage.earliest_documented_place}.
+              Compiled {compiledLabel} for William Fletcher Stovall III. {stats.generations} generations, {stats.people} people, {stats.stops} migration stops, from {lineage.earliest_documented_place}.
+            </p>
+            <dl className="mx-auto mt-6 grid max-w-xl grid-cols-2 gap-2 text-left sm:grid-cols-4">
+              <Stat label="Verified" value={stats.verified} />
+              <Stat label="Probable" value={stats.probable} />
+              <Stat label="Needs confirmation" value={stats.needsConfirmation} />
+              <Stat label="Stories" value={storyCount} />
+            </dl>
+            <p className="mx-auto mt-4 max-w-xl text-sm leading-6 text-muted">
+              {patriotList.length} Revolutionary War {patriotList.length === 1 ? 'patriot' : 'patriots'}:{' '}
+              {patriotList.map((person, index) => (
+                <span key={person.id}>
+                  {index > 0 && (index === patriotList.length - 1 ? ', and ' : ', ')}
+                  <button className="underline decoration-[#E0D5C8] underline-offset-4" onClick={() => app.openPerson(person.id)}>
+                    {shortName(person.name)}
+                  </button>
+                </span>
+              ))}
+              .
             </p>
             <div className="relative mt-6 flex justify-center">
               <button className="rounded-full border border-line bg-white px-4 py-2 text-sm shadow-sm" onClick={() => setMenu((open) => !open)}>
@@ -102,12 +125,10 @@ export function SummaryView() {
             <p className="text-[11px] uppercase tracking-[0.16em] text-faint">Saved in full</p>
             <h2 className="mt-2 font-serif text-4xl">The historical archive</h2>
             <p className="mt-4 font-narrative text-lg leading-8">
-              Twelve stories and seven articles from the compilation, plus the two open-access photographs. Each one opens in the archive.
+              {storyCount} stories and {articleCount} articles from the compilation, plus {photoCount} open-access {photoCount === 1 ? 'photograph' : 'photographs'}. Each one opens in the archive.
             </p>
             <ul className="mt-6 divide-y divide-line border-y border-line">
-              {artifacts
-                .filter((item) => item.kind === 'Photograph' || item.kind === 'Story' || item.kind === 'Article')
-                .map((item) => (
+              {archiveItems.map((item) => (
                   <li key={item.id}>
                     <button
                       className="flex w-full items-baseline gap-4 py-3 text-left"
@@ -142,6 +163,15 @@ export function SummaryView() {
         </article>
       </div>
       </div>
+    </div>
+  )
+}
+
+function Stat({ label, value }: { label: string; value: number }) {
+  return (
+    <div className="rounded-2xl border border-line bg-white px-3 py-2">
+      <dt className="text-[11px] uppercase tracking-[0.14em] text-faint">{label}</dt>
+      <dd className="font-serif text-2xl leading-tight">{value}</dd>
     </div>
   )
 }

@@ -28,6 +28,7 @@ export interface Person {
   death_place: string | null
   spouse: string | null
   spouse_id?: string
+  familysearch_pid?: string | null
   parents: string[]
   children: string[]
   occupations: string[]

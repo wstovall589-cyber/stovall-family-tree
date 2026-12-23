@@ -119,9 +119,15 @@
           "title": "MyLife Public Record Summary — William Fletcher Stovall (age 94, Chesterfield, MO)",
           "url": "https://www.mylife.com/william-stovall/e225972766812",
           "excerpt": "Date of Birth: 09/26/1932; lives in Chesterfield, MO; past address 419 E De Soto Ave, Saint Louis, MO 63147."
+        },
+        {
+          "title": "FamilySearch Person Record — William Fletcher Stovall Sr. (Fletcher Stovall) (GBMH-F4W)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GBMH-F4W",
+          "excerpt": "FamilySearch record for William Fletcher Stovall Sr. (b. 26 Sep 1932, Greenville, Washington Co., MS), son of John Askew Stovall Sr. and Willie Fletcher."
         }
       ],
-      "spouse_id": "gen3-corinne-stovall"
+      "spouse_id": "gen3-corinne-stovall",
+      "familysearch_pid": "GBMH-F4W"
     },
     {
       "id": "gen3-corinne-stovall",
@@ -174,16 +180,17 @@
         "gen5-anna-read-askew"
       ],
       "children": [
-        "John Askew Stovall Jr. (1927-1999)",
+        "gen3-nancy-ann-stovall",
+        "gen3-john-askew-stovall-jr",
         "gen3-william-fletcher-stovall-sr",
-        "Peter Stovall (1938-2008)",
-        "Christine (Stovall) Green",
-        "Nancey Anne (Stovall) Catledge"
+        "gen3-peter-simpson-stovall-1938",
+        "gen3-christine-green"
       ],
       "occupations": [
-        "Sheriff and Tax Collector of Washington County, Mississippi"
+        "Sheriff and Tax Collector of Washington County, Mississippi",
+        "Funeral Director"
       ],
-      "notes": "Born Feb 14, 1902 in Greenville, MS, son of Peter Simpson Stovall and Annie Read Askew. Attended the University of Mississippi (Class of 1924, Sigma Alpha Epsilon, Mississippi Gamma chapter). Served as Sheriff and Tax Collector of Washington County, Mississippi in the mid-1940s. Died May 1957.",
+      "notes": "Born Feb 14, 1902 in Greenville, MS, son of Peter Simpson Stovall and Annie Read Askew. Attended the University of Mississippi (Class of 1924, Sigma Alpha Epsilon, Mississippi Gamma chapter). Served as Sheriff and Tax Collector of Washington County, Mississippi in the mid-1940s. Died May 1957. FamilySearch records additionally document his occupation as funeral director, WWII draft registration on 16 Feb 1942, 1910–1950 Mississippi residences, and his parents' marriage on 1 Nov 1888 in Longtown, Panola County, MS.",
       "confidence": "verified",
       "sources": [
         {
@@ -205,31 +212,39 @@
           "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
           "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
           "excerpt": "Preceded in death by her husband, John A. Stovall, Sr."
+        },
+        {
+          "title": "FamilySearch Person Record — John Askew Stovall Sr. (John A. Stovall) (9JHW-DD2)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9JHW-DD2",
+          "excerpt": "FamilySearch record for John Askew Stovall Sr. (1902–1957): occupation funeral director; WWII draft registration 16 Feb 1942; 1910–1950 census residences in Mississippi; parents Peter Simpson Stovall & Anna Read Askew married 1 Nov 1888 in Longtown, Panola Co., MS."
         }
-      ]
+      ],
+      "familysearch_pid": "9JHW-DD2",
+      "spouse_id": "gen4-willie-o-fletcher"
     },
     {
       "id": "gen4-willie-o-fletcher",
       "generation": 4,
       "line": "maternal-spouse",
       "name": "Willie O. Fletcher (Stovall)",
-      "birth_date": "abt 1907",
-      "birth_place": "Mississippi",
-      "death_date": "2002-07-31",
-      "death_place": "Troy, Pike County, Alabama",
+      "birth_date": "1906-09-26",
+      "birth_place": "Washington County, Mississippi",
+      "death_date": "2002-07-27",
+      "death_place": "Stoneville, Washington County, Mississippi (obituary in Troy, Pike County, AL notes 31 Jul 2002)",
       "spouse": "John Askew Stovall Sr.",
       "parents": [
+        "gen5-william-fletcher",
         "gen5-mrs-n-e-fletcher"
       ],
       "children": [
-        "John Askew Stovall Jr. (1927-1999)",
+        "gen3-nancy-ann-stovall",
+        "gen3-john-askew-stovall-jr",
         "gen3-william-fletcher-stovall-sr",
-        "Peter Stovall (1938-2008)",
-        "Christine (Stovall) Green",
-        "Nancey Anne (Stovall) Catledge"
+        "gen3-peter-simpson-stovall-1938",
+        "gen3-christine-green"
       ],
       "occupations": [],
-      "notes": "Origin of the 'Fletcher' middle name carried by three generations of William Fletcher Stovalls. Daughter of Mrs. N. E. Fletcher of Cleveland, Bolivar County, MS (served as Executor of her mother's estate in Mississippi Supreme Court case Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966)). Died July 31, 2002 at age 95 in Troy, AL; buried Aug 3, 2002 in Stoneville-Leland Cemetery, Stoneville, Washington County, MS.",
+      "notes": "Origin of the 'Fletcher' middle name carried by three generations of William Fletcher Stovalls. Verified via FamilySearch (G6Q7-P2R) as Willie Fletcher, born 26 Sep 1906 in Washington County, MS, daughter of William Fletcher (1867–1933) and Nancy E. Floyd (1886–1966, previously known as 'Mrs. N. E. Fletcher of Cleveland, MS'). Served as Executor of her mother's estate in Mississippi Supreme Court case Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966). FamilySearch records death 27 Jul 2002 in Stoneville, MS (Troy Messenger obituary notes 31 Jul 2002 in Troy, AL); buried Aug 3, 2002 in Stoneville-Leland Cemetery, Stoneville, Washington County, MS.",
       "confidence": "verified",
       "sources": [
         {
@@ -246,8 +261,15 @@
           "title": "Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966) — CourtListener",
           "url": "https://www.courtlistener.com/opinion/7495705/fletcher-v-nemitz/",
           "excerpt": "Revived by daughter Mrs. Willie Fletcher Stovall, Executor of the Estate of Mrs. N. E. Fletcher of Cleveland, Mississippi."
+        },
+        {
+          "title": "FamilySearch Person Record — Willie O. Fletcher (Stovall) (G6Q7-P2R)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G6Q7-P2R",
+          "excerpt": "FamilySearch record for Willie Fletcher (b. 26 Sep 1906, Washington Co., MS; d. 27 Jul 2002, Stoneville, MS), daughter of William Fletcher (LD6S-QH2) and Nancy E. Floyd (LD6S-M6L)."
         }
-      ]
+      ],
+      "familysearch_pid": "G6Q7-P2R",
+      "spouse_id": "gen4-john-askew-stovall-sr"
     },
     {
       "id": "gen5-peter-simpson-stovall",
@@ -264,27 +286,28 @@
         "gen6-sara-clementine-ewing"
       ],
       "children": [
-        "Lee Tatom Stovall",
-        "Bessie May Stovall (b. ~1891)",
-        "Christine Stovall",
-        "Roy S. (LeRoy) Stovall",
-        "Louise Askew Stovall (b. 1901)",
-        "Russell Harris Stovall",
+        "gen4-lee-stovall",
+        "gen4-bess-stovall",
+        "gen4-annie-christine-stovall",
+        "gen4-lillian-stovall",
+        "gen4-ernest-stovall",
+        "gen4-russell-harris-stovall",
+        "gen4-louise-askew-stovall",
         "gen4-john-askew-stovall-sr",
-        "Mabel Stovall (b. 1904)",
-        "William Tatom Stovall",
-        "Mary Read Stovall",
-        "Joseph Pendleton Stovall (1908-1954)",
-        "Peter Simpson Stovall Jr. (1909-2000)",
-        "Clement Ewing Stovall (1912-1993)",
-        "Annie L. Stovall",
-        "G. Lurline Stovall"
+        "gen4-peter-simpson-stovall-1903",
+        "gen4-mabel-stovall",
+        "gen4-william-tatum-stovall-1905",
+        "gen4-mary-read-stovall",
+        "gen4-joseph-pendleton-stovall-1908",
+        "gen4-clement-ewing-stovall",
+        "gen4-annie-louise-stovall",
+        "gen4-gladys-lurlyne-stovall"
       ],
       "occupations": [
         "31st State Treasurer of Mississippi (Jan 15, 1912 – Jan 17, 1916)",
         "1915 Democratic Gubernatorial Candidate (finished 5th, 6,706 votes)"
       ],
-      "notes": "Prominent Mississippi political figure from Clinton (Hinds County) and Greenville (Washington County). Served as 31st Mississippi State Treasurer (1912–1916). A historic postcard of 'Home of P. S. Stovall, Clinton, Mississippi' is preserved in the Mississippi Department of Archives and History. Member of Sigma Alpha Epsilon (Mississippi Gamma). Married Anna Read Askew on Nov 1, 1888 (or 1889) in Panola County / Tupelo, MS; family records credit them with 13–18 children.",
+      "notes": "Prominent Mississippi political figure from Clinton (Hinds County) and Greenville (Washington County). Served as 31st Mississippi State Treasurer (1912–1916). A historic postcard of 'Home of P. S. Stovall, Clinton, Mississippi' is preserved in the Mississippi Department of Archives and History. Member of Sigma Alpha Epsilon (Mississippi Gamma). Married Anna Read Askew on Nov 1, 1888 (or 1889) in Panola County / Tupelo, MS; family records credit them with 13–18 children. Married Anna Read Askew on 1 Nov 1888 in Longtown, Panola County, MS; FamilySearch documents all 16 children of their marriage.",
       "confidence": "verified",
       "sources": [
         {
@@ -306,8 +329,15 @@
           "title": "Mississippi Dept. of Archives & History — Cooper Postcard Collection",
           "url": "https://da.mdah.ms.gov/series/cooper/detail/19055",
           "excerpt": "'Home of P. S. Stovall, Clinton, Mississippi.' (Hinds County)."
+        },
+        {
+          "title": "FamilySearch Person Record — Peter Simpson Stovall (P. S. Stovall) (LHL7-TSY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-TSY",
+          "excerpt": "FamilySearch record for Peter Simpson Stovall (1863–1922), married Anna Read Askew on 1 Nov 1888 in Longtown, Panola Co., MS; father of 16 documented children."
         }
-      ]
+      ],
+      "familysearch_pid": "LHL7-TSY",
+      "spouse_id": "gen5-anna-read-askew"
     },
     {
       "id": "gen5-anna-read-askew",
@@ -324,7 +354,22 @@
         "gen6-mary-sophronia-read"
       ],
       "children": [
-        "gen4-john-askew-stovall-sr"
+        "gen4-lee-stovall",
+        "gen4-bess-stovall",
+        "gen4-annie-christine-stovall",
+        "gen4-lillian-stovall",
+        "gen4-ernest-stovall",
+        "gen4-russell-harris-stovall",
+        "gen4-louise-askew-stovall",
+        "gen4-john-askew-stovall-sr",
+        "gen4-peter-simpson-stovall-1903",
+        "gen4-mabel-stovall",
+        "gen4-william-tatum-stovall-1905",
+        "gen4-mary-read-stovall",
+        "gen4-joseph-pendleton-stovall-1908",
+        "gen4-clement-ewing-stovall",
+        "gen4-annie-louise-stovall",
+        "gen4-gladys-lurlyne-stovall"
       ],
       "occupations": [],
       "notes": "Daughter of Confederate veteran John Outlaw Askew (1839–1921) and Mary Sophronia Read (1841–1918) of Askew, Panola County, Mississippi — the community named for the Askew family. Granddaughter of Aaron Outlaw Askew (1804 NC–1881 MS) and Lenora Hewlett (1812–1841). Identified as 'Mrs. P. S. Stovall of Greenville, Miss.' in her father's Nov 22, 1921 Commercial Appeal obituary. Daughter of Confederate veteran John Outlaw Askew (for whose family Askew, Panola County, MS was named) and Mary Sophronia Read (born in Decatur, IL, daughter of Macon County Probate Judge Dr. Thomas Hill Read).",
@@ -334,8 +379,15 @@
           "title": "Find a Grave — John Outlaw Askew (Memorial #21599334)",
           "url": "https://www.findagrave.com/memorial/21599334/john_outlaw-askew",
           "excerpt": "Daughter Anna Read b. Jan 17, 1871; 1921 Memphis Commercial Appeal obituary lists surviving daughter 'Mrs. P. S. Stovall of Greenville, Miss.'"
+        },
+        {
+          "title": "FamilySearch Person Record — Anna (Annie) Read Askew (Stovall) (KCNV-JXQ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KCNV-JXQ",
+          "excerpt": "FamilySearch record for Anna Read Askew (1871–1958), married Peter Simpson Stovall on 1 Nov 1888 in Longtown, Panola Co., MS; mother of 16 documented children."
         }
-      ]
+      ],
+      "familysearch_pid": "KCNV-JXQ",
+      "spouse_id": "gen5-peter-simpson-stovall"
     },
     {
       "id": "gen6-william-tatum-stovall",
@@ -352,13 +404,13 @@
         "gen7-cynthia-ann-tatom"
       ],
       "children": [
-        "Lucilla Stovall (1854-1895)",
-        "Virginia 'Jennie' (Stovall) Long (1855-1934)",
-        "Joseph 'Jody' Stovall (1857-1933)",
-        "Cynthia Rebecca Stovall (1859-1920)",
+        "gen5-lucella-stovall",
+        "gen5-virginia-stovall",
+        "gen5-joseph-pendleton-stovall",
+        "gen5-cynthia-rebecca-stovall",
         "gen5-peter-simpson-stovall",
-        "Adeline Stovall (b. 1867)",
-        "Sally Clementine Stovall (1869-1952)"
+        "gen5-mary-adeline-stovall",
+        "gen5-sara-clementine-sallie-stovall"
       ],
       "occupations": [
         "Physician (M.D.)"
@@ -375,33 +427,56 @@
           "title": "Jewel Davis Scarborough, Southern Kith and Kin, Vol. 4 (1958)",
           "url": "https://archive.org/stream/southernkithkinr04scar/southernkithkinr04scar_djvu.txt",
           "excerpt": "Documents Dr. William Tatom Stovall (1828–1906), son of William Stovall and Cynthia Ann Tatom, and his son Peter Simpson Stovall."
+        },
+        {
+          "title": "FamilySearch Person Record — Dr. William Tatum (Tatom) Stovall (LHL7-R1K)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-R1K",
+          "excerpt": "FamilySearch record for Dr. William Tatum Stovall (1828–1906), married Sarah Clementine Ewing in 1852 in Lawrence Co., AL."
         }
-      ]
+      ],
+      "familysearch_pid": "LHL7-R1K",
+      "spouse_id": "gen6-sara-clementine-ewing"
     },
     {
       "id": "gen6-sara-clementine-ewing",
       "generation": 6,
       "line": "maternal-spouse",
-      "name": "Sara (Sarah) Clementine Ewing (Stovall)",
-      "birth_date": null,
-      "birth_place": "Alabama (likely)",
+      "name": "Sarah Clementine Ewing (Stovall)",
+      "birth_date": "1832-08-14",
+      "birth_place": "Moulton, Lawrence County, Alabama",
       "death_date": "1873-05-12",
-      "death_place": "Mississippi",
+      "death_place": "Longtown, Panola County, Mississippi (buried Ebenezer Church Cemetery, Senatobia, Tate County, MS)",
       "spouse": "Dr. William Tatum Stovall",
-      "parents": [],
+      "parents": [
+        "gen7-joseph-ewing",
+        "gen7-rebecca-mcwhorter"
+      ],
       "children": [
-        "gen5-peter-simpson-stovall"
+        "gen5-lucella-stovall",
+        "gen5-virginia-stovall",
+        "gen5-joseph-pendleton-stovall",
+        "gen5-cynthia-rebecca-stovall",
+        "gen5-peter-simpson-stovall",
+        "gen5-mary-adeline-stovall",
+        "gen5-sara-clementine-sallie-stovall"
       ],
       "occupations": [],
-      "notes": "Married Dr. William Tatum Stovall on May 20, 1852 in Lawrence County, Alabama. Mother of Peter Simpson Stovall and six siblings. Her name was carried forward in grandson Clement Ewing Stovall (1912–1993).",
+      "notes": "Born 14 Aug 1832 in Moulton, Lawrence County, AL; daughter of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875). Married Dr. William Tatum Stovall on May 20, 1852 in Lawrence County, Alabama; mother of Peter Simpson Stovall and six siblings. Died 12 May 1873 in Longtown, Panola County, MS and buried at Ebenezer Church Cemetery, Senatobia, Tate County, MS. Verified via FamilySearch (LCRN-1H5, 9 sources).",
       "confidence": "verified",
       "sources": [
         {
           "title": "WikiTree — Dr. William Tatum Stovall (Stovall-2)",
           "url": "https://www.wikitree.com/wiki/Stovall-2",
           "excerpt": "Husband of Sara Clementine (Ewing) Stovall — married 20 May 1852 (to 12 May 1873) in Lawrence, Alabama."
+        },
+        {
+          "title": "FamilySearch Person Record — Sarah Clementine Ewing (Stovall) (LCRN-1H5)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LCRN-1H5",
+          "excerpt": "FamilySearch record (9 sources) for Sarah Clementine Ewing (14 Aug 1832 Moulton, Lawrence Co., AL – 12 May 1873 Longtown, Panola Co., MS; buried Ebenezer Church Cemetery, Senatobia, Tate Co., MS), daughter of Joseph Ewing and Rebecca McWhorter."
         }
-      ]
+      ],
+      "familysearch_pid": "LCRN-1H5",
+      "spouse_id": "gen6-william-tatum-stovall"
     },
     {
       "id": "gen7-william-stovall",
@@ -418,11 +493,11 @@
         "gen8-mary-polly-hicks"
       ],
       "children": [
-        "Amanda E. (Stovall) Bennett",
-        "Absalom Lewis Stovall",
-        "Mary Ann (Stovall) Carruth",
-        "Nancy Louise (Stovall) Harris",
-        "Emily Menville (Stovall) Russell",
+        "gen6-amanda-e-stovall",
+        "gen6-absolem-lewis-stovall",
+        "gen6-mary-ann-stovall",
+        "gen6-nancy-louise-stovall",
+        "gen6-emily-menville-stovall",
         "gen6-william-tatum-stovall"
       ],
       "occupations": [
@@ -441,7 +516,8 @@
           "url": "https://www.wikitree.com/wiki/Stovall-2",
           "excerpt": "Lists William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831) as parents."
         }
-      ]
+      ],
+      "spouse_id": "gen7-cynthia-ann-tatom"
     },
     {
       "id": "gen7-cynthia-ann-tatom",
@@ -458,6 +534,11 @@
         "gen8-mary-curren"
       ],
       "children": [
+        "gen6-amanda-e-stovall",
+        "gen6-absolem-lewis-stovall",
+        "gen6-mary-ann-stovall",
+        "gen6-nancy-louise-stovall",
+        "gen6-emily-menville-stovall",
         "gen6-william-tatum-stovall"
       ],
       "occupations": [],
@@ -469,7 +550,8 @@
           "url": "https://www.wikitree.com/wiki/Stovall-2",
           "excerpt": "Cynthia Ann Tatom (07 Mar 1788 – 24 Jun 1831), daughter of Abner Tatom and Mary Curren."
         }
-      ]
+      ],
+      "spouse_id": "gen7-william-stovall"
     },
     {
       "id": "gen8-josiah-stovall-sr",
@@ -967,8 +1049,14 @@
           "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43R204",
           "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
           "excerpt": "43R204 Groff Collett born at Atchison on 8th May 1923; married Lila Grace Wiggin on 29th June 1946 at Oak Park, IL; MIT MS 1949; VP Consolidated Papers 1966–1988."
+        },
+        {
+          "title": "FamilySearch Person Record — Groff Collett (L1N9-7QS)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L1N9-7QS",
+          "excerpt": "FamilySearch record for Groff Collett (1923–2021), son of William Barrow Collett Jr. and Vera Francis Groff."
         }
-      ]
+      ],
+      "familysearch_pid": "L1N9-7QS"
     },
     {
       "id": "gen4-lila-grace-wiggin",
@@ -1020,14 +1108,15 @@
         "gen6-annie-heermance"
       ],
       "children": [
-        "gen4-groff-collett"
+        "gen4-groff-collett",
+        "gen4-william-barrow-collett-iii"
       ],
       "occupations": [
         "WWI Military Aviator — 139th & 12th Aero Squadrons (France); Commander, Ferry Pilot Landing Field at Gamaches on the Somme",
         "WWII US Army Air Corps Officer (Captain to Lt. Col.; Dow Field, Bangor, ME & England, 1942–1945)",
         "Banker & Life Insurance Executive"
       ],
-      "notes": "Born September 2, 1895 in Atchison, Kansas; attended Culver Military Academy in Indiana. Trained as an American Cadet with the Royal Flying Corps of Canada, commissioned 2nd Lt. at Fort Worth, TX (Feb 14, 1918), and flew rotary-engine Nieuports in France with the 139th and 12th Aero Squadrons. Commanded the Ferry Pilot Landing Field at Gamaches on the Somme and served post-Armistice at Orly near Paris (declining command of the Paris Peace Conference courier service to return home). Returned to active duty in WWII (April 1942–1945), serving as second-in-command at Dow Field, Bangor, ME (B-17 embarkation point) and in England, retiring as Lt. Colonel. Buried at Arlington National Cemetery (Section 3, Grave 2206A). Collett Family History Archive Ref. 43Q102.",
+      "notes": "Born September 2, 1895 in Atchison, Kansas; attended Culver Military Academy in Indiana. Trained as an American Cadet with the Royal Flying Corps of Canada, commissioned 2nd Lt. at Fort Worth, TX (Feb 14, 1918), and flew rotary-engine Nieuports in France with the 139th and 12th Aero Squadrons. Commanded the Ferry Pilot Landing Field at Gamaches on the Somme and served post-Armistice at Orly near Paris (declining command of the Paris Peace Conference courier service to return home). Returned to active duty in WWII (April 1942–1945), serving as second-in-command at Dow Field, Bangor, ME (B-17 embarkation point) and in England, retiring as Lt. Colonel. Buried at Arlington National Cemetery (Section 3, Grave 2206A). Collett Family History Archive Ref. 43Q102. FamilySearch (L8SW-QFQ, 14 sources) confirms his marriage to Vera Francis Groff on 3 Sep 1919 in Nortonville, Kansas and documents their older son William Barrow Collett III (1921–1952).",
       "confidence": "verified",
       "sources": [
         {
@@ -1039,8 +1128,14 @@
           "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
           "url": "https://www.ryanfh.com/obituaries/groff-collett",
           "excerpt": "Groff Collett born May 8, 1923 in Atchison, Kansas to Vera Groff Collett and William Barrow Collett, Jr."
+        },
+        {
+          "title": "FamilySearch Person Record — Lt. Col. William Barrow Collett Jr. (II) (L8SW-QFQ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8SW-QFQ",
+          "excerpt": "FamilySearch record (14 sources) for Lt. Col. William Barrow Collett Jr. (1895–1956), married Vera Francis Groff on 3 Sep 1919 in Nortonville, KS."
         }
-      ]
+      ],
+      "familysearch_pid": "L8SW-QFQ"
     },
     {
       "id": "gen5-vera-frances-groff",
@@ -1050,7 +1145,7 @@
       "birth_date": "1890-07-13",
       "birth_place": "Nortonville, Jefferson County, Kansas",
       "death_date": "1985-10-22",
-      "death_place": "Wisconsin Rapids, Wood County, Wisconsin",
+      "death_place": "Wisconsin Rapids, Wood County, Wisconsin (buried Arlington National Cemetery, Arlington, VA)",
       "spouse": "Lt. Col. William Barrow Collett Jr. (m. Sept 3, 1919)",
       "spouse_id": "gen5-william-barrow-collett-jr",
       "parents": [
@@ -1058,7 +1153,8 @@
         "gen6-florence-webb"
       ],
       "children": [
-        "gen4-groff-collett"
+        "gen4-groff-collett",
+        "gen4-william-barrow-collett-iii"
       ],
       "occupations": [],
       "notes": "Born July 13, 1890 in Nortonville, Jefferson County, Kansas, daughter of William Downing Groff and Florence Lacy Webb. Met William Barrow Collett Jr. in 1916 while he worked at the First National Bank of Nortonville; married September 3, 1919. Survived her husband by nearly 30 years and is buried beside him at Arlington National Cemetery. Daughter of pioneer northeast Kansas physician Dr. William D. Groff (1865–1936, originally of Allenwood, Union County, PA) and Florence Webb of Nortonville, KS; listed as 'Mrs. William Collett of St. Joseph, Mo.' in her father's 1936 obituary.",
@@ -1073,8 +1169,14 @@
           "title": "The Winchester Star (Winchester, KS), 25 Sep 1936 — Dr. W. D. Groff Obituary",
           "url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html",
           "excerpt": "Surviving daughters include Mrs. William Collett of St. Joseph, Mo. (Vera Frances Groff)."
+        },
+        {
+          "title": "FamilySearch Person Record — Vera Frances Groff (Collett) (LHQR-ZHT)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHQR-ZHT",
+          "excerpt": "FamilySearch record (6 sources) for Vera Francis Groff (13 Jul 1890 Nortonville, KS – 22 Oct 1985 Wisconsin Rapids, WI; buried Arlington, VA)."
         }
-      ]
+      ],
+      "familysearch_pid": "LHQR-ZHT"
     },
     {
       "id": "gen6-robert-william-barrow-collett",
@@ -1092,7 +1194,8 @@
         "gen7-mary-elizabeth-heuston"
       ],
       "children": [
-        "gen5-william-barrow-collett-jr"
+        "gen5-william-barrow-collett-jr",
+        "gen5-mary-elizabeth-collett"
       ],
       "occupations": [
         "Clerk (1880 Census)",
@@ -1110,8 +1213,14 @@
           "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264: W. B. Collett",
           "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
           "excerpt": "Detailed biography of W. B. Collett, his father John Collett, and his Dec 1886 marriage to Annie Heermance of Hudson, NY."
+        },
+        {
+          "title": "FamilySearch Person Record — Robert William Barrow Collett (William Barrow Collett Sr.) (GJYF-P6D)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GJYF-P6D",
+          "excerpt": "FamilySearch record for William Barrow Collett Sr. (1860–1930)."
         }
-      ]
+      ],
+      "familysearch_pid": "GJYF-P6D"
     },
     {
       "id": "gen6-annie-heermance",
@@ -1129,7 +1238,8 @@
         "gen7-elizabeth-melius-fonda"
       ],
       "children": [
-        "gen5-william-barrow-collett-jr"
+        "gen5-william-barrow-collett-jr",
+        "gen5-mary-elizabeth-collett"
       ],
       "occupations": [
         "High School Teacher (Atchison High School)"
@@ -1151,8 +1261,14 @@
           "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264",
           "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
           "excerpt": "Came to Atchison with her mother in 1883 from Hudson, NY; 'one of the old Holland families of New York' and taught in Atchison High School."
+        },
+        {
+          "title": "FamilySearch Person Record — Annie Heermance (Collett) (LWJ5-15M)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LWJ5-15M",
+          "excerpt": "FamilySearch record for Annie Heermance Collett (1855–1937)."
         }
-      ]
+      ],
+      "familysearch_pid": "LWJ5-15M"
     },
     {
       "id": "gen7-john-collett-1832",
@@ -1188,8 +1304,14 @@
           "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264",
           "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
           "excerpt": "Detailed career sketch of John Collett of Wolverhampton, Liverpool, Atchison, Kansas City, St. Paul, and Richards, MO."
+        },
+        {
+          "title": "FamilySearch Person Record — John Collett (GJTD-7HW)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GJTD-7HW",
+          "excerpt": "FamilySearch record for John Collett (1832–1911)."
         }
-      ]
+      ],
+      "familysearch_pid": "GJTD-7HW"
     },
     {
       "id": "gen7-mary-elizabeth-heuston",
@@ -1219,8 +1341,14 @@
           "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264",
           "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
           "excerpt": "Identifies Mary (Heuston) Collett as a native of Tipperary, Ireland."
+        },
+        {
+          "title": "FamilySearch Person Record — Mary Elizabeth Heuston (Collett) (GJYD-QPT)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GJYD-QPT",
+          "excerpt": "FamilySearch record for Mary Elizabeth Heuston Collett."
         }
-      ]
+      ],
+      "familysearch_pid": "GJYD-QPT"
     },
     {
       "id": "gen8-john-collett-1796",
@@ -2334,26 +2462,38 @@
       "id": "gen5-mrs-n-e-fletcher",
       "generation": 5,
       "line": "paternal-allied-south",
-      "name": "Mrs. N. E. Fletcher",
-      "birth_date": "Unknown",
-      "birth_place": "Mississippi (likely)",
-      "death_date": "Unknown",
-      "death_place": "Cleveland, Bolivar County, Mississippi (likely)",
-      "spouse": "N. E. Fletcher (given name needs confirmation)",
-      "parents": [],
+      "name": "Nancy E. Floyd (Fletcher)",
+      "birth_date": "1886-01",
+      "birth_place": "Silver Creek, Lawrence County, Mississippi",
+      "death_date": "1966-03-16",
+      "death_place": "Cleveland, Bolivar County, Mississippi (buried Old Cleveland Cemetery)",
+      "spouse": "William Fletcher (1867–1933)",
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
       "children": [
-        "gen4-willie-o-fletcher"
+        "gen4-nancy-fletcher",
+        "gen4-willie-o-fletcher",
+        "gen4-john-floyd-fletcher"
       ],
       "occupations": [],
-      "notes": "Mother of Willie O. Fletcher (ca. 1907–2002), who married Sheriff John Askew Stovall Sr. in 1927; documented as 'Mrs. N. E. Fletcher of Cleveland, Mississippi' in Mississippi marriage/society records. Her husband's full name and earlier Fletcher origins remain open for confirmation.",
+      "notes": "Previously listed as 'Mrs. N. E. Fletcher of Cleveland, Mississippi' from 1927 society records and Fletcher v. Nemitz (Miss. 1966); now fully identified via FamilySearch (LD6S-M6L, 7 sources) as Nancy E. Floyd, born Jan 1886 in Silver Creek, Lawrence County, MS, daughter of John Frederick Floyd and Sarah Seletha Nelson. Married William Fletcher (1867–1933). Died 16 Mar 1966 and buried in Old Cleveland Cemetery, Cleveland, Bolivar County, MS.",
       "confidence": "verified",
       "sources": [
         {
           "title": "Mississippi Wedding/Society Record (1927, existing tree anchor)",
           "url": "https://www.genlookups.com/ms/webbbs_config.pl/noframes/read/73",
           "excerpt": "Identifies Willie O. Fletcher as daughter of Mrs. N. E. Fletcher of Cleveland, Bolivar County, Mississippi."
+        },
+        {
+          "title": "FamilySearch Person Record — Nancy E. Floyd (Fletcher) (LD6S-M6L)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LD6S-M6L",
+          "excerpt": "FamilySearch record (7 sources) for Nancy E. Floyd (b. Jan 1886, Silver Creek, Lawrence Co., MS; d. 16 Mar 1966; buried Old Cleveland Cemetery, Cleveland, Bolivar Co., MS), wife of William Fletcher and mother of Nancy, Willie, and John Floyd Fletcher."
         }
-      ]
+      ],
+      "familysearch_pid": "LD6S-M6L",
+      "spouse_id": "gen5-william-fletcher"
     },
     {
       "id": "gen7-henry-philip-heermance",
@@ -3191,15 +3331,21 @@
       "id": "gen6-william-d-groff",
       "generation": 6,
       "line": "maternal-groff-wiggin",
-      "name": "Dr. William D. Groff",
-      "birth_date": "1865",
+      "name": "Dr. William Downing Groff",
+      "birth_date": "1865-10-09",
       "birth_place": "Allenwood, Union County, Pennsylvania",
       "death_date": "1936-09-19",
-      "death_place": "Williamsport, Pennsylvania (buried Nortonville Cemetery, Jefferson County, Kansas)",
-      "spouse": "Florence Webb",
-      "parents": [],
+      "death_place": "Williamsport, Lycoming County, Pennsylvania (buried Nortonville Cemetery, Jefferson County, Kansas)",
+      "spouse": "Florence Lacy Webb (1868–1903)",
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
       "children": [
-        "gen5-vera-frances-groff"
+        "gen5-vera-frances-groff",
+        "gen5-hazel-catherine-groff",
+        "gen5-john-ralph-groff",
+        "gen5-webb-william-groff"
       ],
       "occupations": [
         "Physician (40+ years in Northeast Kansas)",
@@ -3213,33 +3359,53 @@
           "title": "The Nortonville News (23 Aug 1895) & The Winchester Star (25 Sep 1936) — Dr. W. D. Groff",
           "url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html",
           "excerpt": "Born Union Co., PA 1865; parents in Allenwood, PA; moved to Nortonville, KS 1887; 40+ years physician; d. 19 Sep 1936 Williamsport, PA; survived by daughter Mrs. William Collett of St. Joseph, Mo."
+        },
+        {
+          "title": "FamilySearch Person Record — Dr. William Downing Groff (LH6T-TX4)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LH6T-TX4",
+          "excerpt": "FamilySearch record (11 sources) for Dr. William Downing Groff (9 Oct 1865 Allenwood, PA – 19 Sep 1936 Williamsport, PA; buried Nortonville, KS), son of John Groff and Catharine A. Moore."
         }
-      ]
+      ],
+      "familysearch_pid": "LH6T-TX4",
+      "spouse_id": "gen6-florence-webb"
     },
     {
       "id": "gen6-florence-webb",
       "generation": 6,
       "line": "maternal-groff-wiggin",
-      "name": "Florence Webb (Groff)",
-      "birth_date": "Unknown",
-      "birth_place": "Kansas / Ohio (likely)",
-      "death_date": "Unknown",
+      "name": "Florence Lacy Webb (Groff)",
+      "birth_date": "1868-06-05",
+      "birth_place": "Leavenworth, Leavenworth County, Kansas",
+      "death_date": "1903-01-09",
       "death_place": "Nortonville, Jefferson County, Kansas",
-      "spouse": "Dr. William D. Groff (1865–1936)",
-      "parents": [],
+      "spouse": "Dr. William Downing Groff (1865–1936)",
+      "parents": [
+        "gen7-ralph-dewit-webb",
+        "gen7-frances-amelia-gage"
+      ],
       "children": [
-        "gen5-vera-frances-groff"
+        "gen5-vera-frances-groff",
+        "gen5-hazel-catherine-groff",
+        "gen5-john-ralph-groff",
+        "gen5-webb-william-groff"
       ],
       "occupations": [],
-      "notes": "Wife of Dr. William D. Groff of Nortonville, Jefferson County, Kansas and mother of Vera Frances Groff Collett and druggist Webb Groff (1899–1945).",
+      "notes": "Born 5 Jun 1868 in Leavenworth, Kansas, daughter of Dr. Ralph DeWit Webb MD (1839–1906) and Frances Amelia Gage (1846–1874). Married her father's pharmacy/medical partner Dr. William Downing Groff; mother of Vera Francis, Hazel Catherine, John Ralph, and Webb William Groff. Died young on 9 Jan 1903 in Nortonville, Jefferson County, KS at age 34. Verified on FamilySearch (LW5S-FPM, 5 sources).",
       "confidence": "verified",
       "sources": [
         {
           "title": "The Winchester Star (18 Feb 1966) — Webb Groff Memorial",
           "url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html",
           "excerpt": "Identifies Webb Groff (b. 31 Mar 1899, Nortonville) as 'the son of the late Dr. W. D. Groff and Florence Webb Groff.'"
+        },
+        {
+          "title": "FamilySearch Person Record — Florence Lacy Webb (Groff) (LW5S-FPM)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LW5S-FPM",
+          "excerpt": "FamilySearch record (5 sources) for Florence Lacy Webb (5 Jun 1868 Leavenworth, KS – 9 Jan 1903 Nortonville, KS), daughter of Dr. Ralph DeWit Webb MD and Frances Amelia Gage."
         }
-      ]
+      ],
+      "familysearch_pid": "LW5S-FPM",
+      "spouse_id": "gen6-william-d-groff"
     },
     {
       "id": "gen5-parker-elliot-wiggin",
@@ -3396,6 +3562,3600 @@
           "excerpt": "Lila Grace Glenn, wife of Charles Wegele and mother of Gladys Florence Wegele."
         }
       ]
+    },
+    {
+      "id": "gen3-nancy-ann-stovall",
+      "generation": 3,
+      "line": "paternal",
+      "name": "Nancy Ann Stovall (Catledge)",
+      "birth_date": "1926",
+      "birth_place": "Mississippi",
+      "death_date": "1979",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen4-john-askew-stovall-sr",
+        "gen4-willie-o-fletcher"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sister of William Fletcher Stovall Sr.; daughter of Sheriff John Askew Stovall Sr. and Willie Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Nancy Ann Stovall (Catledge) (G9T8-DLR)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G9T8-DLR",
+          "excerpt": "Verified on FamilySearch (PID G9T8-DLR)."
+        }
+      ],
+      "familysearch_pid": "G9T8-DLR"
+    },
+    {
+      "id": "gen3-john-askew-stovall-jr",
+      "generation": 3,
+      "line": "paternal",
+      "name": "John Askew Stovall Jr.",
+      "birth_date": "1927",
+      "birth_place": "Mississippi",
+      "death_date": "1999",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen4-john-askew-stovall-sr",
+        "gen4-willie-o-fletcher"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Brother of William Fletcher Stovall Sr.; son of Sheriff John Askew Stovall Sr. and Willie Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Askew Stovall Jr. (G9WX-D5W)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G9WX-D5W",
+          "excerpt": "Verified on FamilySearch (PID G9WX-D5W)."
+        }
+      ],
+      "familysearch_pid": "G9WX-D5W"
+    },
+    {
+      "id": "gen3-peter-simpson-stovall-1938",
+      "generation": 3,
+      "line": "paternal",
+      "name": "Peter Simpson Stovall",
+      "birth_date": "1938",
+      "birth_place": "Mississippi",
+      "death_date": "2008",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen4-john-askew-stovall-sr",
+        "gen4-willie-o-fletcher"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Brother of William Fletcher Stovall Sr.; named for his grandfather, Mississippi State Treasurer Peter Simpson Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Peter Simpson Stovall (G6Q7-RWT)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G6Q7-RWT",
+          "excerpt": "Verified on FamilySearch (PID G6Q7-RWT)."
+        }
+      ],
+      "familysearch_pid": "G6Q7-RWT"
+    },
+    {
+      "id": "gen3-christine-green",
+      "generation": 3,
+      "line": "paternal",
+      "name": "Christine Stovall Green",
+      "birth_date": "1940",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen4-john-askew-stovall-sr",
+        "gen4-willie-o-fletcher"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sister of William Fletcher Stovall Sr.; daughter of Sheriff John Askew Stovall Sr. and Willie Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Christine Stovall Green (G89S-BW3)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G89S-BW3",
+          "excerpt": "Verified on FamilySearch (PID G89S-BW3)."
+        }
+      ],
+      "familysearch_pid": "G89S-BW3"
+    },
+    {
+      "id": "gen4-lee-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Lee Stovall",
+      "birth_date": "1888",
+      "birth_place": "Mississippi",
+      "death_date": "1935",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Lee Stovall (LHL7-TY6)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-TY6",
+          "excerpt": "Verified on FamilySearch (PID LHL7-TY6)."
+        }
+      ],
+      "familysearch_pid": "LHL7-TY6"
+    },
+    {
+      "id": "gen4-bess-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Bess Stovall",
+      "birth_date": "1891",
+      "birth_place": "Mississippi",
+      "death_date": "1980",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Bess Stovall (KD34-XLJ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KD34-XLJ",
+          "excerpt": "Verified on FamilySearch (PID KD34-XLJ)."
+        }
+      ],
+      "familysearch_pid": "KD34-XLJ"
+    },
+    {
+      "id": "gen4-annie-christine-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Annie Christine Stovall",
+      "birth_date": "1894",
+      "birth_place": "Mississippi",
+      "death_date": "1917",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Annie Christine Stovall (KC4S-CSG)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KC4S-CSG",
+          "excerpt": "Verified on FamilySearch (PID KC4S-CSG)."
+        }
+      ],
+      "familysearch_pid": "KC4S-CSG"
+    },
+    {
+      "id": "gen4-lillian-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Lillian Stovall",
+      "birth_date": "1896",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Lillian Stovall (96CQ-WSM)",
+          "url": "https://www.familysearch.org/en/tree/person/details/96CQ-WSM",
+          "excerpt": "Verified on FamilySearch (PID 96CQ-WSM)."
+        }
+      ],
+      "familysearch_pid": "96CQ-WSM"
+    },
+    {
+      "id": "gen4-ernest-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Ernest Stovall",
+      "birth_date": "1899",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Ernest Stovall (LHL7-YSR)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-YSR",
+          "excerpt": "Verified on FamilySearch (PID LHL7-YSR)."
+        }
+      ],
+      "familysearch_pid": "LHL7-YSR"
+    },
+    {
+      "id": "gen4-russell-harris-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Russell Harris Stovall",
+      "birth_date": "1900",
+      "birth_place": "Mississippi",
+      "death_date": "1936",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Russell Harris Stovall (G4XN-TGR)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G4XN-TGR",
+          "excerpt": "Verified on FamilySearch (PID G4XN-TGR)."
+        }
+      ],
+      "familysearch_pid": "G4XN-TGR"
+    },
+    {
+      "id": "gen4-louise-askew-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Louise Askew Stovall",
+      "birth_date": "1901",
+      "birth_place": "Mississippi",
+      "death_date": "1910",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Louise Askew Stovall (KCV3-7KJ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KCV3-7KJ",
+          "excerpt": "Verified on FamilySearch (PID KCV3-7KJ)."
+        }
+      ],
+      "familysearch_pid": "KCV3-7KJ"
+    },
+    {
+      "id": "gen4-peter-simpson-stovall-1903",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Peter Simpson Stovall",
+      "birth_date": "1903",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Peter Simpson Stovall (96CQ-WSQ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/96CQ-WSQ",
+          "excerpt": "Verified on FamilySearch (PID 96CQ-WSQ)."
+        }
+      ],
+      "familysearch_pid": "96CQ-WSQ"
+    },
+    {
+      "id": "gen4-mabel-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Mabel Stovall",
+      "birth_date": "1904",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mabel Stovall (96CQ-WS7)",
+          "url": "https://www.familysearch.org/en/tree/person/details/96CQ-WS7",
+          "excerpt": "Verified on FamilySearch (PID 96CQ-WS7)."
+        }
+      ],
+      "familysearch_pid": "96CQ-WS7"
+    },
+    {
+      "id": "gen4-william-tatum-stovall-1905",
+      "generation": 4,
+      "line": "paternal",
+      "name": "William Tatum Stovall",
+      "birth_date": "1905",
+      "birth_place": "Mississippi",
+      "death_date": "1988",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — William Tatum Stovall (G6FY-HJS)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G6FY-HJS",
+          "excerpt": "Verified on FamilySearch (PID G6FY-HJS)."
+        }
+      ],
+      "familysearch_pid": "G6FY-HJS"
+    },
+    {
+      "id": "gen4-mary-read-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Mary Read Stovall",
+      "birth_date": "1907",
+      "birth_place": "Mississippi",
+      "death_date": "1998",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary Read Stovall (G9T8-D3C)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G9T8-D3C",
+          "excerpt": "Verified on FamilySearch (PID G9T8-D3C)."
+        }
+      ],
+      "familysearch_pid": "G9T8-D3C"
+    },
+    {
+      "id": "gen4-joseph-pendleton-stovall-1908",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Joseph Pendleton Stovall",
+      "birth_date": "1908",
+      "birth_place": "Mississippi",
+      "death_date": "1954",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Joseph Pendleton Stovall (KZCX-S5V)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KZCX-S5V",
+          "excerpt": "Verified on FamilySearch (PID KZCX-S5V)."
+        }
+      ],
+      "familysearch_pid": "KZCX-S5V"
+    },
+    {
+      "id": "gen4-clement-ewing-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Clement Ewing Stovall",
+      "birth_date": "1912",
+      "birth_place": "Mississippi",
+      "death_date": "1993",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Clement Ewing Stovall (LHL7-Y7S)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-Y7S",
+          "excerpt": "Verified on FamilySearch (PID LHL7-Y7S)."
+        }
+      ],
+      "familysearch_pid": "LHL7-Y7S"
+    },
+    {
+      "id": "gen4-annie-louise-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Annie Louise Stovall",
+      "birth_date": "1913",
+      "birth_place": "Mississippi",
+      "death_date": "2001",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Annie Louise Stovall (G2LB-W4M)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G2LB-W4M",
+          "excerpt": "Verified on FamilySearch (PID G2LB-W4M)."
+        }
+      ],
+      "familysearch_pid": "G2LB-W4M"
+    },
+    {
+      "id": "gen4-gladys-lurlyne-stovall",
+      "generation": 4,
+      "line": "paternal",
+      "name": "Gladys Lurlyne Stovall",
+      "birth_date": null,
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch & Mississippi Census Family Group — Peter Simpson Stovall (LHL7-TSY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-TSY",
+          "excerpt": "Listed among the 16 children of Peter Simpson Stovall and Anna Read Askew."
+        }
+      ]
+    },
+    {
+      "id": "gen5-lucella-stovall",
+      "generation": 5,
+      "line": "paternal",
+      "name": "Lucella Stovall",
+      "birth_date": "1853",
+      "birth_place": null,
+      "death_date": "1895",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-tatum-stovall",
+        "gen6-sara-clementine-ewing"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling of Peter Simpson Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Lucella Stovall (LHL7-TQT)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-TQT",
+          "excerpt": "Verified on FamilySearch (PID LHL7-TQT)."
+        }
+      ],
+      "familysearch_pid": "LHL7-TQT"
+    },
+    {
+      "id": "gen5-virginia-stovall",
+      "generation": 5,
+      "line": "paternal",
+      "name": "Virginia 'Jennie' Stovall",
+      "birth_date": "1855",
+      "birth_place": null,
+      "death_date": "1934",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-tatum-stovall",
+        "gen6-sara-clementine-ewing"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling of Peter Simpson Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Virginia 'Jennie' Stovall (KZW9-YKY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KZW9-YKY",
+          "excerpt": "Verified on FamilySearch (PID KZW9-YKY)."
+        }
+      ],
+      "familysearch_pid": "KZW9-YKY"
+    },
+    {
+      "id": "gen5-joseph-pendleton-stovall",
+      "generation": 5,
+      "line": "paternal",
+      "name": "Joseph Pendleton Stovall",
+      "birth_date": "1857",
+      "birth_place": null,
+      "death_date": "1933",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-tatum-stovall",
+        "gen6-sara-clementine-ewing"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling of Peter Simpson Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Joseph Pendleton Stovall (LHL7-YMH)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHL7-YMH",
+          "excerpt": "Verified on FamilySearch (PID LHL7-YMH)."
+        }
+      ],
+      "familysearch_pid": "LHL7-YMH"
+    },
+    {
+      "id": "gen5-cynthia-rebecca-stovall",
+      "generation": 5,
+      "line": "paternal",
+      "name": "Cynthia Rebecca Stovall",
+      "birth_date": "1861",
+      "birth_place": null,
+      "death_date": "1943",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-tatum-stovall",
+        "gen6-sara-clementine-ewing"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling of Peter Simpson Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Cynthia Rebecca Stovall (M3DM-3HB)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M3DM-3HB",
+          "excerpt": "Verified on FamilySearch (PID M3DM-3HB)."
+        }
+      ],
+      "familysearch_pid": "M3DM-3HB"
+    },
+    {
+      "id": "gen5-mary-adeline-stovall",
+      "generation": 5,
+      "line": "paternal",
+      "name": "Mary Adeline Stovall",
+      "birth_date": "1867",
+      "birth_place": null,
+      "death_date": "1931",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-tatum-stovall",
+        "gen6-sara-clementine-ewing"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling of Peter Simpson Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary Adeline Stovall (LHLW-WHV)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LHLW-WHV",
+          "excerpt": "Verified on FamilySearch (PID LHLW-WHV)."
+        }
+      ],
+      "familysearch_pid": "LHLW-WHV"
+    },
+    {
+      "id": "gen5-sara-clementine-sallie-stovall",
+      "generation": 5,
+      "line": "paternal",
+      "name": "Sara Clementine 'Sallie' Stovall",
+      "birth_date": "1869",
+      "birth_place": null,
+      "death_date": "1952",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-tatum-stovall",
+        "gen6-sara-clementine-ewing"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling of Peter Simpson Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Sara Clementine 'Sallie' Stovall (LLWD-LJ2)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LLWD-LJ2",
+          "excerpt": "Verified on FamilySearch (PID LLWD-LJ2)."
+        }
+      ],
+      "familysearch_pid": "LLWD-LJ2"
+    },
+    {
+      "id": "gen6-amanda-e-stovall",
+      "generation": 6,
+      "line": "paternal",
+      "name": "Amanda E. Stovall",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-william-stovall",
+        "gen7-cynthia-ann-tatom"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William Tatum Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Amanda E. Stovall (KFYS-C8B)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KFYS-C8B",
+          "excerpt": "Verified on FamilySearch (PID KFYS-C8B)."
+        }
+      ],
+      "familysearch_pid": "KFYS-C8B"
+    },
+    {
+      "id": "gen6-absolem-lewis-stovall",
+      "generation": 6,
+      "line": "paternal",
+      "name": "Rev. Absolem Lewis Stovall",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-william-stovall",
+        "gen7-cynthia-ann-tatom"
+      ],
+      "children": [],
+      "occupations": [
+        "Minister"
+      ],
+      "notes": "Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William Tatum Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Rev. Absolem Lewis Stovall (LQ5D-TZX)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LQ5D-TZX",
+          "excerpt": "Verified on FamilySearch (PID LQ5D-TZX)."
+        }
+      ],
+      "familysearch_pid": "LQ5D-TZX"
+    },
+    {
+      "id": "gen6-mary-ann-stovall",
+      "generation": 6,
+      "line": "paternal",
+      "name": "Mary Ann Stovall",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-william-stovall",
+        "gen7-cynthia-ann-tatom"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William Tatum Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary Ann Stovall (LH8N-BPB)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LH8N-BPB",
+          "excerpt": "Verified on FamilySearch (PID LH8N-BPB)."
+        }
+      ],
+      "familysearch_pid": "LH8N-BPB"
+    },
+    {
+      "id": "gen6-nancy-louise-stovall",
+      "generation": 6,
+      "line": "paternal",
+      "name": "Nancy Louise Stovall",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-william-stovall",
+        "gen7-cynthia-ann-tatom"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William Tatum Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Nancy Louise Stovall (LZ6Q-8PQ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LZ6Q-8PQ",
+          "excerpt": "Verified on FamilySearch (PID LZ6Q-8PQ)."
+        }
+      ],
+      "familysearch_pid": "LZ6Q-8PQ"
+    },
+    {
+      "id": "gen6-emily-menville-stovall",
+      "generation": 6,
+      "line": "paternal",
+      "name": "Emily Menville Stovall",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-william-stovall",
+        "gen7-cynthia-ann-tatom"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William Tatum Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Emily Menville Stovall (LDRL-S6N)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LDRL-S6N",
+          "excerpt": "Verified on FamilySearch (PID LDRL-S6N)."
+        }
+      ],
+      "familysearch_pid": "LDRL-S6N"
+    },
+    {
+      "id": "gen4-nancy-fletcher",
+      "generation": 4,
+      "line": "paternal-allied-south",
+      "name": "Nancy Fletcher",
+      "birth_date": "1904",
+      "birth_place": "Mississippi",
+      "death_date": "1982",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-william-fletcher",
+        "gen5-mrs-n-e-fletcher"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sister of Willie Fletcher Stovall; daughter of William Fletcher and Nancy E. Floyd.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Nancy Fletcher (G95M-SZZ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G95M-SZZ",
+          "excerpt": "Verified on FamilySearch (PID G95M-SZZ)."
+        }
+      ],
+      "familysearch_pid": "G95M-SZZ"
+    },
+    {
+      "id": "gen4-john-floyd-fletcher",
+      "generation": 4,
+      "line": "paternal-allied-south",
+      "name": "John Floyd Fletcher",
+      "birth_date": "1908",
+      "birth_place": "Mississippi",
+      "death_date": "1965",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen5-william-fletcher",
+        "gen5-mrs-n-e-fletcher"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Brother of Willie Fletcher Stovall; son of William Fletcher and Nancy E. Floyd.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Floyd Fletcher (LD6Q-8SB)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LD6Q-8SB",
+          "excerpt": "Verified on FamilySearch (PID LD6Q-8SB)."
+        }
+      ],
+      "familysearch_pid": "LD6Q-8SB"
+    },
+    {
+      "id": "gen5-william-fletcher",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "William Fletcher",
+      "birth_date": "1867",
+      "birth_place": "Mississippi",
+      "death_date": "1933",
+      "death_place": "Cleveland, Bolivar County, Mississippi (buried Old Cleveland Cemetery)",
+      "spouse": "Nancy E. Floyd (1886–1966)",
+      "parents": [
+        "gen6-john-fletcher",
+        "gen6-mary-ann-french"
+      ],
+      "children": [
+        "gen4-nancy-fletcher",
+        "gen4-willie-o-fletcher",
+        "gen4-john-floyd-fletcher"
+      ],
+      "occupations": [],
+      "notes": "Father of Willie Fletcher Stovall and origin of the 'Fletcher' family name. Verified via FamilySearch (LD6S-QH2, 4 sources); buried in Old Cleveland Cemetery, Cleveland, Bolivar County, Mississippi.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — William Fletcher (LD6S-QH2)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LD6S-QH2",
+          "excerpt": "FamilySearch record (4 sources) for William Fletcher (1867–1933), buried Old Cleveland Cemetery, Cleveland, Bolivar Co., MS; husband of Nancy E. Floyd."
+        }
+      ],
+      "spouse_id": "gen5-mrs-n-e-fletcher",
+      "familysearch_pid": "LD6S-QH2"
+    },
+    {
+      "id": "gen5-charles-henry-fletcher",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Charles Henry Fletcher",
+      "birth_date": "1857",
+      "birth_place": "Mississippi",
+      "death_date": "1925",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-fletcher",
+        "gen6-mary-ann-french"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of William Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Charles Henry Fletcher (KVL5-JLX)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KVL5-JLX",
+          "excerpt": "Verified on FamilySearch (PID KVL5-JLX)."
+        }
+      ],
+      "familysearch_pid": "KVL5-JLX"
+    },
+    {
+      "id": "gen5-oliver-fletcher",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Oliver Fletcher",
+      "birth_date": "1859",
+      "birth_place": "Mississippi",
+      "death_date": "1860",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-fletcher",
+        "gen6-mary-ann-french"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of William Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Oliver Fletcher (GWB8-PWZ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GWB8-PWZ",
+          "excerpt": "Verified on FamilySearch (PID GWB8-PWZ)."
+        }
+      ],
+      "familysearch_pid": "GWB8-PWZ"
+    },
+    {
+      "id": "gen5-olivia-fletcher",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Olivia Fletcher",
+      "birth_date": "1861",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-fletcher",
+        "gen6-mary-ann-french"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of William Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Olivia Fletcher (L25S-YH9)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L25S-YH9",
+          "excerpt": "Verified on FamilySearch (PID L25S-YH9)."
+        }
+      ],
+      "familysearch_pid": "L25S-YH9"
+    },
+    {
+      "id": "gen5-john-fletcher-1864",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "John Fletcher",
+      "birth_date": "1864",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-fletcher",
+        "gen6-mary-ann-french"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of William Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Fletcher (L25S-YCV)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L25S-YCV",
+          "excerpt": "Verified on FamilySearch (PID L25S-YCV)."
+        }
+      ],
+      "familysearch_pid": "L25S-YCV"
+    },
+    {
+      "id": "gen5-wille-fletcher",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Wille Fletcher",
+      "birth_date": "1868",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-fletcher",
+        "gen6-mary-ann-french"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of William Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Wille Fletcher (L25S-Y8J)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L25S-Y8J",
+          "excerpt": "Verified on FamilySearch (PID L25S-Y8J)."
+        }
+      ],
+      "familysearch_pid": "L25S-Y8J"
+    },
+    {
+      "id": "gen6-john-fletcher",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "John Fletcher",
+      "birth_date": "1828-03-15",
+      "birth_place": "Good Hope, Leake County, Mississippi",
+      "death_date": "aft 1880",
+      "death_place": "Mississippi",
+      "spouse": "Mary Ann French (m. 7 Feb 1857, Rankin Co., MS)",
+      "parents": [
+        "gen7-asa-fletcher-sr",
+        "gen7-rebecca-elizabeth-ratliff"
+      ],
+      "children": [
+        "gen5-charles-henry-fletcher",
+        "gen5-oliver-fletcher",
+        "gen5-olivia-fletcher",
+        "gen5-john-fletcher-1864",
+        "gen5-william-fletcher",
+        "gen5-wille-fletcher"
+      ],
+      "occupations": [],
+      "notes": "Born 15 Mar 1828 in Good Hope, Leake County, Mississippi; married Mary Ann French on 7 Feb 1857 in Rankin County, MS. Verified on FamilySearch (946T-7LJ, 5 sources).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Fletcher (946T-7LJ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/946T-7LJ",
+          "excerpt": "FamilySearch record (5 sources) for John Fletcher, b. 15 Mar 1828 Good Hope, Leake Co., MS, d. aft. 1880 MS; m. Mary Ann French 7 Feb 1857 Rankin Co., MS."
+        }
+      ],
+      "spouse_id": "gen6-mary-ann-french",
+      "familysearch_pid": "946T-7LJ"
+    },
+    {
+      "id": "gen6-mary-ann-french",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Mary Ann French (Fletcher)",
+      "birth_date": "1840",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "John Fletcher (m. 7 Feb 1857, Rankin Co., MS)",
+      "parents": [],
+      "children": [
+        "gen5-charles-henry-fletcher",
+        "gen5-oliver-fletcher",
+        "gen5-olivia-fletcher",
+        "gen5-john-fletcher-1864",
+        "gen5-william-fletcher",
+        "gen5-wille-fletcher"
+      ],
+      "occupations": [],
+      "notes": "Born 1840 in Mississippi; married John Fletcher on 7 Feb 1857 in Rankin County, MS. Verified on FamilySearch (946T-7LP, 7 sources).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary Ann French (Fletcher) (946T-7LP)",
+          "url": "https://www.familysearch.org/en/tree/person/details/946T-7LP",
+          "excerpt": "FamilySearch record (7 sources) for Mary Ann French, b. 1840 MS; m. John Fletcher 7 Feb 1857 Rankin Co., MS."
+        }
+      ],
+      "spouse_id": "gen6-john-fletcher",
+      "familysearch_pid": "946T-7LP"
+    },
+    {
+      "id": "gen7-asa-fletcher-sr",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Asa Fletcher Sr.",
+      "birth_date": "1795",
+      "birth_place": null,
+      "death_date": "1878",
+      "death_place": null,
+      "spouse": "Rebecca Elizabeth Ratliff (m. 20 Mar 1822, Alabama)",
+      "parents": [],
+      "children": [
+        "gen6-robert-leanders-fletcher",
+        "gen6-james-newton-fletcher",
+        "gen6-mary-fletcher",
+        "gen6-harriot-fletcher",
+        "gen6-john-fletcher",
+        "gen6-susan-fletcher",
+        "gen6-elizabeth-ann-fletcher"
+      ],
+      "occupations": [],
+      "notes": "Pioneer Fletcher ancestor; married Rebecca Elizabeth Ratliff on 20 Mar 1822 in Alabama before settling in Mississippi.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Asa Fletcher Sr. (L7FS-1JW)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L7FS-1JW",
+          "excerpt": "Verified on FamilySearch (PID L7FS-1JW)."
+        }
+      ],
+      "spouse_id": "gen7-rebecca-elizabeth-ratliff",
+      "familysearch_pid": "L7FS-1JW"
+    },
+    {
+      "id": "gen7-rebecca-elizabeth-ratliff",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Rebecca Elizabeth Ratliff (Fletcher)",
+      "birth_date": "1797",
+      "birth_place": null,
+      "death_date": "1870",
+      "death_place": null,
+      "spouse": "Asa Fletcher Sr. (m. 20 Mar 1822, Alabama)",
+      "parents": [],
+      "children": [
+        "gen6-robert-leanders-fletcher",
+        "gen6-james-newton-fletcher",
+        "gen6-mary-fletcher",
+        "gen6-harriot-fletcher",
+        "gen6-john-fletcher",
+        "gen6-susan-fletcher",
+        "gen6-elizabeth-ann-fletcher"
+      ],
+      "occupations": [],
+      "notes": "Married Asa Fletcher Sr. on 20 Mar 1822 in Alabama; mother of John Fletcher and six siblings.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Rebecca Elizabeth Ratliff (Fletcher) (LZZ9-FRL)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LZZ9-FRL",
+          "excerpt": "Verified on FamilySearch (PID LZZ9-FRL)."
+        }
+      ],
+      "spouse_id": "gen7-asa-fletcher-sr",
+      "familysearch_pid": "LZZ9-FRL"
+    },
+    {
+      "id": "gen6-robert-leanders-fletcher",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Robert Leanders Fletcher",
+      "birth_date": "1823",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-asa-fletcher-sr",
+        "gen7-rebecca-elizabeth-ratliff"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); sibling of John Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Robert Leanders Fletcher (MW9S-7JN)",
+          "url": "https://www.familysearch.org/en/tree/person/details/MW9S-7JN",
+          "excerpt": "Verified on FamilySearch (PID MW9S-7JN)."
+        }
+      ],
+      "familysearch_pid": "MW9S-7JN"
+    },
+    {
+      "id": "gen6-james-newton-fletcher",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "James Newton Fletcher",
+      "birth_date": "1824",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-asa-fletcher-sr",
+        "gen7-rebecca-elizabeth-ratliff"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); sibling of John Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — James Newton Fletcher (2BLY-ZGP)",
+          "url": "https://www.familysearch.org/en/tree/person/details/2BLY-ZGP",
+          "excerpt": "Verified on FamilySearch (PID 2BLY-ZGP)."
+        }
+      ],
+      "familysearch_pid": "2BLY-ZGP"
+    },
+    {
+      "id": "gen6-mary-fletcher",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Mary Fletcher",
+      "birth_date": "1824",
+      "birth_place": null,
+      "death_date": "1845",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-asa-fletcher-sr",
+        "gen7-rebecca-elizabeth-ratliff"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); sibling of John Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary Fletcher (LKHG-9WT)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LKHG-9WT",
+          "excerpt": "Verified on FamilySearch (PID LKHG-9WT)."
+        }
+      ],
+      "familysearch_pid": "LKHG-9WT"
+    },
+    {
+      "id": "gen6-harriot-fletcher",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Harriot Fletcher",
+      "birth_date": "1826",
+      "birth_place": null,
+      "death_date": "1830",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-asa-fletcher-sr",
+        "gen7-rebecca-elizabeth-ratliff"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); sibling of John Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Harriot Fletcher (K46V-33P)",
+          "url": "https://www.familysearch.org/en/tree/person/details/K46V-33P",
+          "excerpt": "Verified on FamilySearch (PID K46V-33P)."
+        }
+      ],
+      "familysearch_pid": "K46V-33P"
+    },
+    {
+      "id": "gen6-susan-fletcher",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Susan Fletcher",
+      "birth_date": "1830",
+      "birth_place": null,
+      "death_date": "1919",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-asa-fletcher-sr",
+        "gen7-rebecca-elizabeth-ratliff"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); sibling of John Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Susan Fletcher (LJ2M-N3G)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LJ2M-N3G",
+          "excerpt": "Verified on FamilySearch (PID LJ2M-N3G)."
+        }
+      ],
+      "familysearch_pid": "LJ2M-N3G"
+    },
+    {
+      "id": "gen6-elizabeth-ann-fletcher",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Elizabeth Ann Fletcher",
+      "birth_date": "1832",
+      "birth_place": null,
+      "death_date": "1870",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-asa-fletcher-sr",
+        "gen7-rebecca-elizabeth-ratliff"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); sibling of John Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Family Group — Asa Fletcher Sr. (L7FS-1JW)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L7FS-1JW",
+          "excerpt": "Listed among children of Asa Fletcher Sr. and Rebecca Elizabeth Ratliff (1832–1870)."
+        }
+      ]
+    },
+    {
+      "id": "gen5-exer-l-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Exer L. Floyd",
+      "birth_date": "1878",
+      "birth_place": "Mississippi",
+      "death_date": "1967",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Exer L. Floyd (9M4B-BSC)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9M4B-BSC",
+          "excerpt": "Verified on FamilySearch (PID 9M4B-BSC)."
+        }
+      ],
+      "familysearch_pid": "9M4B-BSC"
+    },
+    {
+      "id": "gen5-byron-buford-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Byron Buford Floyd",
+      "birth_date": "1882",
+      "birth_place": "Mississippi",
+      "death_date": "1913",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Byron Buford Floyd (M912-WFJ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M912-WFJ",
+          "excerpt": "Verified on FamilySearch (PID M912-WFJ)."
+        }
+      ],
+      "familysearch_pid": "M912-WFJ"
+    },
+    {
+      "id": "gen5-lawson-l-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Lawson L. Floyd",
+      "birth_date": "1882",
+      "birth_place": "Mississippi",
+      "death_date": "1920",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Lawson L. Floyd (94L6-M3Y)",
+          "url": "https://www.familysearch.org/en/tree/person/details/94L6-M3Y",
+          "excerpt": "Verified on FamilySearch (PID 94L6-M3Y)."
+        }
+      ],
+      "familysearch_pid": "94L6-M3Y"
+    },
+    {
+      "id": "gen5-beulah-elizabeth-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Beulah Elizabeth Floyd",
+      "birth_date": "1884",
+      "birth_place": "Mississippi",
+      "death_date": "1973",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Beulah Elizabeth Floyd (9M4B-B3F)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9M4B-B3F",
+          "excerpt": "Verified on FamilySearch (PID 9M4B-B3F)."
+        }
+      ],
+      "familysearch_pid": "9M4B-B3F"
+    },
+    {
+      "id": "gen5-john-bunyan-floyd-sr",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Dr. John Bunyan Floyd Sr.",
+      "birth_date": "1888",
+      "birth_place": "Mississippi",
+      "death_date": "1966",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [
+        "Physician"
+      ],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Dr. John Bunyan Floyd Sr. (KZYD-P1X)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KZYD-P1X",
+          "excerpt": "Verified on FamilySearch (PID KZYD-P1X)."
+        }
+      ],
+      "familysearch_pid": "KZYD-P1X"
+    },
+    {
+      "id": "gen5-myrtle-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Myrtle Floyd",
+      "birth_date": "1890",
+      "birth_place": "Mississippi",
+      "death_date": "1903",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Myrtle Floyd (GS9P-PKL)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GS9P-PKL",
+          "excerpt": "Verified on FamilySearch (PID GS9P-PKL)."
+        }
+      ],
+      "familysearch_pid": "GS9P-PKL"
+    },
+    {
+      "id": "gen5-james-reece-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "James Reece Floyd",
+      "birth_date": "1892",
+      "birth_place": "Mississippi",
+      "death_date": "1944",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — James Reece Floyd (97K9-RG3)",
+          "url": "https://www.familysearch.org/en/tree/person/details/97K9-RG3",
+          "excerpt": "Verified on FamilySearch (PID 97K9-RG3)."
+        }
+      ],
+      "familysearch_pid": "97K9-RG3"
+    },
+    {
+      "id": "gen5-kracy-j-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Kracy J. Floyd",
+      "birth_date": "1894",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Kracy J. Floyd (LR79-7KD)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LR79-7KD",
+          "excerpt": "Verified on FamilySearch (PID LR79-7KD)."
+        }
+      ],
+      "familysearch_pid": "LR79-7KD"
+    },
+    {
+      "id": "gen5-ruby-m-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Ruby M. Floyd",
+      "birth_date": "1895",
+      "birth_place": "Mississippi",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Ruby M. Floyd (9M4B-BQF)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9M4B-BQF",
+          "excerpt": "Verified on FamilySearch (PID 9M4B-BQF)."
+        }
+      ],
+      "familysearch_pid": "9M4B-BQF"
+    },
+    {
+      "id": "gen5-nelson-lee-harris-floyd",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Nelson Lee Harris Floyd",
+      "birth_date": "1896",
+      "birth_place": "Mississippi",
+      "death_date": "1947",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-john-frederick-floyd",
+        "gen6-sarah-seletha-nelson"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sibling of Nancy E. Floyd Fletcher.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Nelson Lee Harris Floyd (94LD-X1Z)",
+          "url": "https://www.familysearch.org/en/tree/person/details/94LD-X1Z",
+          "excerpt": "Verified on FamilySearch (PID 94LD-X1Z)."
+        }
+      ],
+      "familysearch_pid": "94LD-X1Z"
+    },
+    {
+      "id": "gen6-john-frederick-floyd",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "John Frederick Floyd",
+      "birth_date": "1854-04-14",
+      "birth_place": "Simpson County, Mississippi",
+      "death_date": "1898-08-28",
+      "death_place": "Cleveland, Bolivar County, Mississippi",
+      "spouse": "Sarah Seletha Nelson (m. 30 Sep 1877, Lawrence Co., MS)",
+      "parents": [
+        "gen7-james-harris-floyd",
+        "gen7-exer-love-womack"
+      ],
+      "children": [
+        "gen5-exer-l-floyd",
+        "gen5-byron-buford-floyd",
+        "gen5-lawson-l-floyd",
+        "gen5-beulah-elizabeth-floyd",
+        "gen5-mrs-n-e-fletcher",
+        "gen5-john-bunyan-floyd-sr",
+        "gen5-myrtle-floyd",
+        "gen5-james-reece-floyd",
+        "gen5-kracy-j-floyd",
+        "gen5-ruby-m-floyd",
+        "gen5-nelson-lee-harris-floyd"
+      ],
+      "occupations": [],
+      "notes": "Born 14 Apr 1854 in Simpson County, MS; married Sarah Seletha Nelson on 30 Sep 1877 in Lawrence County, MS; buried in Cleveland, MS. Verified on FamilySearch (KC75-PV9, 12 sources).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Frederick Floyd (KC75-PV9)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KC75-PV9",
+          "excerpt": "FamilySearch record (12 sources) for John Frederick Floyd (14 Apr 1854 – 28 Aug 1898), buried Cleveland, MS."
+        }
+      ],
+      "spouse_id": "gen6-sarah-seletha-nelson",
+      "familysearch_pid": "KC75-PV9"
+    },
+    {
+      "id": "gen6-sarah-seletha-nelson",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Sarah Seletha Nelson (Floyd)",
+      "birth_date": "1860",
+      "birth_place": "Lawrence County, Mississippi",
+      "death_date": "1929-10-30",
+      "death_place": "Mississippi",
+      "spouse": "John Frederick Floyd (m. 30 Sep 1877, Lawrence Co., MS)",
+      "parents": [
+        "gen7-zachariah-nelson",
+        "gen7-elizabeth-jane-miller"
+      ],
+      "children": [
+        "gen5-exer-l-floyd",
+        "gen5-byron-buford-floyd",
+        "gen5-lawson-l-floyd",
+        "gen5-beulah-elizabeth-floyd",
+        "gen5-mrs-n-e-fletcher",
+        "gen5-john-bunyan-floyd-sr",
+        "gen5-myrtle-floyd",
+        "gen5-james-reece-floyd",
+        "gen5-kracy-j-floyd",
+        "gen5-ruby-m-floyd",
+        "gen5-nelson-lee-harris-floyd"
+      ],
+      "occupations": [],
+      "notes": "Born 1860 in Lawrence County, MS; married John Frederick Floyd on 30 Sep 1877 in Lawrence County, MS; mother of 11 children including Nancy E. Floyd Fletcher. Verified on FamilySearch (KD16-GZ2, 13 sources).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Sarah Seletha Nelson (Floyd) (KD16-GZ2)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KD16-GZ2",
+          "excerpt": "FamilySearch record (13 sources) for Sarah Seletha Nelson (1860 – 30 Oct 1929), m. John Frederick Floyd 30 Sep 1877 Lawrence Co., MS."
+        }
+      ],
+      "spouse_id": "gen6-john-frederick-floyd",
+      "familysearch_pid": "KD16-GZ2"
+    },
+    {
+      "id": "gen7-james-harris-floyd",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "James Harris Floyd",
+      "birth_date": "1823",
+      "birth_place": null,
+      "death_date": "1863",
+      "death_place": null,
+      "spouse": "Exer Love Womack (m. 1847, MS)",
+      "parents": [],
+      "children": [
+        "gen6-john-frederick-floyd"
+      ],
+      "occupations": [],
+      "notes": "Father of John Frederick Floyd; married Exer Love Womack in 1847 in Mississippi.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — James Harris Floyd (27DY-N6P)",
+          "url": "https://www.familysearch.org/en/tree/person/details/27DY-N6P",
+          "excerpt": "Verified on FamilySearch (PID 27DY-N6P)."
+        }
+      ],
+      "spouse_id": "gen7-exer-love-womack",
+      "familysearch_pid": "27DY-N6P"
+    },
+    {
+      "id": "gen7-exer-love-womack",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Exer Love Womack (Floyd)",
+      "birth_date": "1827",
+      "birth_place": null,
+      "death_date": "1857",
+      "death_place": null,
+      "spouse": "James Harris Floyd (m. 1847, MS)",
+      "parents": [],
+      "children": [
+        "gen6-john-frederick-floyd"
+      ],
+      "occupations": [],
+      "notes": "Mother of John Frederick Floyd; married James Harris Floyd in 1847 in Mississippi.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Exer Love Womack (Floyd) (L1LL-8RL)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L1LL-8RL",
+          "excerpt": "Verified on FamilySearch (PID L1LL-8RL)."
+        }
+      ],
+      "spouse_id": "gen7-james-harris-floyd",
+      "familysearch_pid": "L1LL-8RL"
+    },
+    {
+      "id": "gen7-zachariah-nelson",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Zachariah Nelson",
+      "birth_date": "1827",
+      "birth_place": null,
+      "death_date": "1910",
+      "death_place": null,
+      "spouse": "Elizabeth Jane Miller (m. 1858, Wilkinson Co., MS)",
+      "parents": [],
+      "children": [
+        "gen6-sarah-seletha-nelson"
+      ],
+      "occupations": [],
+      "notes": "Father of Sarah Seletha Nelson; married Elizabeth Jane Miller in 1858 in Wilkinson County, Mississippi.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Zachariah Nelson (9KD9-XN7)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KD9-XN7",
+          "excerpt": "Verified on FamilySearch (PID 9KD9-XN7)."
+        }
+      ],
+      "spouse_id": "gen7-elizabeth-jane-miller",
+      "familysearch_pid": "9KD9-XN7"
+    },
+    {
+      "id": "gen7-elizabeth-jane-miller",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Elizabeth Jane Miller (Nelson)",
+      "birth_date": "1838",
+      "birth_place": null,
+      "death_date": "1918",
+      "death_place": null,
+      "spouse": "Zachariah Nelson (m. 1858, Wilkinson Co., MS)",
+      "parents": [],
+      "children": [
+        "gen6-sarah-seletha-nelson"
+      ],
+      "occupations": [],
+      "notes": "Mother of Sarah Seletha Nelson; married Zachariah Nelson in 1858 in Wilkinson County, Mississippi.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Elizabeth Jane Miller (Nelson) (KGCQ-S4V)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KGCQ-S4V",
+          "excerpt": "Verified on FamilySearch (PID KGCQ-S4V)."
+        }
+      ],
+      "spouse_id": "gen7-zachariah-nelson",
+      "familysearch_pid": "KGCQ-S4V"
+    },
+    {
+      "id": "gen6-william-ewing",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "William Ewing",
+      "birth_date": "1821",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-joseph-ewing",
+        "gen7-rebecca-mcwhorter"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sarah Clementine Ewing Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — William Ewing (G2GG-9FD)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G2GG-9FD",
+          "excerpt": "Verified on FamilySearch (PID G2GG-9FD)."
+        }
+      ],
+      "familysearch_pid": "G2GG-9FD"
+    },
+    {
+      "id": "gen6-james-sims-ewing",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "James Sims Ewing",
+      "birth_date": "1825",
+      "birth_place": null,
+      "death_date": "1881",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-joseph-ewing",
+        "gen7-rebecca-mcwhorter"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sarah Clementine Ewing Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — James Sims Ewing (K8LK-1K9)",
+          "url": "https://www.familysearch.org/en/tree/person/details/K8LK-1K9",
+          "excerpt": "Verified on FamilySearch (PID K8LK-1K9)."
+        }
+      ],
+      "familysearch_pid": "K8LK-1K9"
+    },
+    {
+      "id": "gen6-susan-jane-ewing",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Susan Jane Ewing",
+      "birth_date": "1826",
+      "birth_place": null,
+      "death_date": "1910",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-joseph-ewing",
+        "gen7-rebecca-mcwhorter"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sarah Clementine Ewing Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Susan Jane Ewing (KV24-D4Q)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KV24-D4Q",
+          "excerpt": "Verified on FamilySearch (PID KV24-D4Q)."
+        }
+      ],
+      "familysearch_pid": "KV24-D4Q"
+    },
+    {
+      "id": "gen6-violet-druscilla-ewing",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Violet Druscilla Ewing",
+      "birth_date": "1827",
+      "birth_place": null,
+      "death_date": "1858",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-joseph-ewing",
+        "gen7-rebecca-mcwhorter"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sarah Clementine Ewing Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Violet Druscilla Ewing (K4YD-7BX)",
+          "url": "https://www.familysearch.org/en/tree/person/details/K4YD-7BX",
+          "excerpt": "Verified on FamilySearch (PID K4YD-7BX)."
+        }
+      ],
+      "familysearch_pid": "K4YD-7BX"
+    },
+    {
+      "id": "gen6-rebecca-caroline-ewing",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "Rebecca Caroline Ewing",
+      "birth_date": "1834",
+      "birth_place": null,
+      "death_date": "1892",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-joseph-ewing",
+        "gen7-rebecca-mcwhorter"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sarah Clementine Ewing Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Rebecca Caroline Ewing (G91P-Q42)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G91P-Q42",
+          "excerpt": "Verified on FamilySearch (PID G91P-Q42)."
+        }
+      ],
+      "familysearch_pid": "G91P-Q42"
+    },
+    {
+      "id": "gen6-john-ewing",
+      "generation": 6,
+      "line": "paternal-allied-south",
+      "name": "John Ewing",
+      "birth_date": "1836",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-joseph-ewing",
+        "gen7-rebecca-mcwhorter"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sarah Clementine Ewing Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Ewing (G2GG-VY4)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G2GG-VY4",
+          "excerpt": "Verified on FamilySearch (PID G2GG-VY4)."
+        }
+      ],
+      "familysearch_pid": "G2GG-VY4"
+    },
+    {
+      "id": "gen7-joseph-ewing",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Joseph Ewing",
+      "birth_date": "1793-12-16",
+      "birth_place": "Kentucky",
+      "death_date": "1841-09-26",
+      "death_place": "Lawrence County, Alabama",
+      "spouse": "Rebecca McWhorter (m. 5 Dec 1820, Madison Co., AL)",
+      "parents": [
+        "gen8-charles-ewing"
+      ],
+      "children": [
+        "gen6-william-ewing",
+        "gen6-james-sims-ewing",
+        "gen6-susan-jane-ewing",
+        "gen6-violet-druscilla-ewing",
+        "gen6-sara-clementine-ewing",
+        "gen6-rebecca-caroline-ewing",
+        "gen6-john-ewing"
+      ],
+      "occupations": [],
+      "notes": "Born 16 Dec 1793 in Kentucky; married Rebecca McWhorter on 5 Dec 1820 in Madison County, Alabama; died 26 Sep 1841 in Lawrence County, AL. Verified on FamilySearch (L8QB-Y5Y, 4 sources); paternal link to Charles Ewing (GKDG-23J) is probable.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Joseph Ewing (L8QB-Y5Y)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8QB-Y5Y",
+          "excerpt": "FamilySearch record (4 sources) for Joseph Ewing (16 Dec 1793 KY – 26 Sep 1841 Lawrence Co., AL)."
+        }
+      ],
+      "spouse_id": "gen7-rebecca-mcwhorter",
+      "familysearch_pid": "L8QB-Y5Y"
+    },
+    {
+      "id": "gen7-rebecca-mcwhorter",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Rebecca McWhorter (Ewing)",
+      "birth_date": "1800-08-04",
+      "birth_place": "Tennessee",
+      "death_date": "1875-03-14",
+      "death_place": "Tupelo, Lee County, Mississippi (buried Glenwood Cemetery)",
+      "spouse": "Joseph Ewing (m. 5 Dec 1820, Madison Co., AL)",
+      "parents": [
+        "gen8-john-mcwhorter",
+        "gen8-rhoda-simril"
+      ],
+      "children": [
+        "gen6-william-ewing",
+        "gen6-james-sims-ewing",
+        "gen6-susan-jane-ewing",
+        "gen6-violet-druscilla-ewing",
+        "gen6-sara-clementine-ewing",
+        "gen6-rebecca-caroline-ewing",
+        "gen6-john-ewing"
+      ],
+      "occupations": [],
+      "notes": "Born 4 Aug 1800 in Tennessee, daughter of Revolutionary War Patriot Pvt. John McWhorter and Rhoda Simril; married Joseph Ewing on 5 Dec 1820 in Madison County, AL; died 14 Mar 1875 in Tupelo, Lee County, MS and buried in Glenwood Cemetery.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Rebecca McWhorter (Ewing) (L8QB-YXY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8QB-YXY",
+          "excerpt": "Verified on FamilySearch (PID L8QB-YXY)."
+        }
+      ],
+      "spouse_id": "gen7-joseph-ewing",
+      "familysearch_pid": "L8QB-YXY"
+    },
+    {
+      "id": "gen8-charles-ewing",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Charles Ewing",
+      "birth_date": "1775",
+      "birth_place": null,
+      "death_date": "1846",
+      "death_place": null,
+      "spouse": null,
+      "parents": [],
+      "children": [
+        "gen7-joseph-ewing",
+        "gen7-elizabeth-betsy-ewing"
+      ],
+      "occupations": [],
+      "notes": "Listed on FamilySearch (GKDG-23J) as father of Joseph Ewing (1793–1841) and Elizabeth 'Betsy' Ewing (b. 1796); marked probable because FamilySearch currently attaches 0 primary sources to this profile.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Charles Ewing (GKDG-23J)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GKDG-23J",
+          "excerpt": "FamilySearch profile GKDG-23J (0 attached sources; marked probable pending primary-record confirmation)."
+        }
+      ],
+      "familysearch_pid": "GKDG-23J"
+    },
+    {
+      "id": "gen7-elizabeth-betsy-ewing",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Elizabeth 'Betsy' Ewing",
+      "birth_date": "1796",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen8-charles-ewing"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Daughter of Charles Ewing (GKDG-23J); probable sister of Joseph Ewing.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Elizabeth 'Betsy' Ewing (97GX-CX1)",
+          "url": "https://www.familysearch.org/en/tree/person/details/97GX-CX1",
+          "excerpt": "Verified on FamilySearch (PID 97GX-CX1)."
+        }
+      ],
+      "familysearch_pid": "97GX-CX1"
+    },
+    {
+      "id": "gen8-john-mcwhorter",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Pvt. John McWhorter",
+      "birth_date": "1758",
+      "birth_place": "Rowan County, North Carolina",
+      "death_date": "1840-03-04",
+      "death_place": "Mount Hope, Lawrence County, Alabama",
+      "spouse": "Rhoda Simril (1765–1834)",
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [
+        "gen7-hance-campbell-mcwhorter-1792",
+        "gen7-rhoda-mcwhorter",
+        "gen7-rebecca-mcwhorter",
+        "gen7-sarah-mcwhorter",
+        "gen7-jane-mcwhorter",
+        "gen7-violet-barry-mcwhorter",
+        "gen7-james-simrall-mcwhorter"
+      ],
+      "occupations": [
+        "Revolutionary War Patriot — Private, South Carolina Militia"
+      ],
+      "notes": "Third verified Revolutionary War Patriot in Fletcher Stovall's direct ancestry! Born 1758 in Rowan County, NC; served as a Private in the South Carolina Militia during the American Revolution; migrated via Tennessee to Mount Hope, Lawrence County, Alabama where he died 4 Mar 1840. Verified on FamilySearch (KG12-F64, 13 sources).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Pvt. John McWhorter (KG12-F64)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KG12-F64",
+          "excerpt": "FamilySearch record (13 sources) for Pvt. John McWhorter (1758 Rowan Co., NC – 4 Mar 1840 Mount Hope, Lawrence Co., AL), Revolutionary War Patriot, SC Militia."
+        }
+      ],
+      "spouse_id": "gen8-rhoda-simril",
+      "familysearch_pid": "KG12-F64"
+    },
+    {
+      "id": "gen8-rhoda-simril",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Rhoda Simril (McWhorter)",
+      "birth_date": "1765",
+      "birth_place": "Rowan County, North Carolina",
+      "death_date": "1834",
+      "death_place": "Mount Hope, Lawrence County, Alabama (buried Rock Springs Cemetery)",
+      "spouse": "Pvt. John McWhorter (1758–1840)",
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [
+        "gen7-hance-campbell-mcwhorter-1792",
+        "gen7-rhoda-mcwhorter",
+        "gen7-rebecca-mcwhorter",
+        "gen7-sarah-mcwhorter",
+        "gen7-jane-mcwhorter",
+        "gen7-violet-barry-mcwhorter",
+        "gen7-james-simrall-mcwhorter"
+      ],
+      "occupations": [],
+      "notes": "Born 1765 in Rowan County, NC, daughter of James Simril and Violet Barry; married Revolutionary War Patriot Pvt. John McWhorter; died 1834 in Mount Hope, Lawrence County, AL and buried at Rock Springs Cemetery.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Rhoda Simril (McWhorter) (L8ST-68Z)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8ST-68Z",
+          "excerpt": "Verified on FamilySearch (PID L8ST-68Z)."
+        }
+      ],
+      "spouse_id": "gen8-john-mcwhorter",
+      "familysearch_pid": "L8ST-68Z"
+    },
+    {
+      "id": "gen7-hance-campbell-mcwhorter-1792",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Hance Campbell McWhorter",
+      "birth_date": "1792",
+      "birth_place": null,
+      "death_date": "1822",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen8-john-mcwhorter",
+        "gen8-rhoda-simril"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of Rebecca McWhorter Ewing.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Hance Campbell McWhorter (L8QB-YHS)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8QB-YHS",
+          "excerpt": "Verified on FamilySearch (PID L8QB-YHS)."
+        }
+      ],
+      "familysearch_pid": "L8QB-YHS"
+    },
+    {
+      "id": "gen7-rhoda-mcwhorter",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Rhoda McWhorter",
+      "birth_date": "1796",
+      "birth_place": null,
+      "death_date": "1860",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen8-john-mcwhorter",
+        "gen8-rhoda-simril"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of Rebecca McWhorter Ewing.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Rhoda McWhorter (L8QB-YC7)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8QB-YC7",
+          "excerpt": "Verified on FamilySearch (PID L8QB-YC7)."
+        }
+      ],
+      "familysearch_pid": "L8QB-YC7"
+    },
+    {
+      "id": "gen7-sarah-mcwhorter",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Sarah McWhorter",
+      "birth_date": "1801",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen8-john-mcwhorter",
+        "gen8-rhoda-simril"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of Rebecca McWhorter Ewing.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Sarah McWhorter (L8QB-YJD)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8QB-YJD",
+          "excerpt": "Verified on FamilySearch (PID L8QB-YJD)."
+        }
+      ],
+      "familysearch_pid": "L8QB-YJD"
+    },
+    {
+      "id": "gen7-jane-mcwhorter",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Jane McWhorter",
+      "birth_date": "1805",
+      "birth_place": null,
+      "death_date": "1867",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen8-john-mcwhorter",
+        "gen8-rhoda-simril"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of Rebecca McWhorter Ewing.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Jane McWhorter (KHQR-TQS)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KHQR-TQS",
+          "excerpt": "Verified on FamilySearch (PID KHQR-TQS)."
+        }
+      ],
+      "familysearch_pid": "KHQR-TQS"
+    },
+    {
+      "id": "gen7-violet-barry-mcwhorter",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "Violet Barry McWhorter",
+      "birth_date": "1810",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen8-john-mcwhorter",
+        "gen8-rhoda-simril"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of Rebecca McWhorter Ewing.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Violet Barry McWhorter (L8QB-YNR)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8QB-YNR",
+          "excerpt": "Verified on FamilySearch (PID L8QB-YNR)."
+        }
+      ],
+      "familysearch_pid": "L8QB-YNR"
+    },
+    {
+      "id": "gen7-james-simrall-mcwhorter",
+      "generation": 7,
+      "line": "paternal-allied-south",
+      "name": "James Simrall McWhorter",
+      "birth_date": "1811",
+      "birth_place": null,
+      "death_date": "1891",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen8-john-mcwhorter",
+        "gen8-rhoda-simril"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of Rebecca McWhorter Ewing.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — James Simrall McWhorter (LC2Q-BX9)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LC2Q-BX9",
+          "excerpt": "Verified on FamilySearch (PID LC2Q-BX9)."
+        }
+      ],
+      "familysearch_pid": "LC2Q-BX9"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-kg12-fb6",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (KG12-FB6)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (KG12-FB6).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (KG12-FB6) (KG12-FB6)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KG12-FB6",
+          "excerpt": "Verified on FamilySearch (PID KG12-FB6)."
+        }
+      ],
+      "familysearch_pid": "KG12-FB6"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-l6kh-4sg",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (L6KH-4SG)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (L6KH-4SG).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (L6KH-4SG) (L6KH-4SG)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L6KH-4SG",
+          "excerpt": "Verified on FamilySearch (PID L6KH-4SG)."
+        }
+      ],
+      "familysearch_pid": "L6KH-4SG"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-p668-7zp",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (P668-7ZP)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (P668-7ZP).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (P668-7ZP) (P668-7ZP)",
+          "url": "https://www.familysearch.org/en/tree/person/details/P668-7ZP",
+          "excerpt": "Verified on FamilySearch (PID P668-7ZP)."
+        }
+      ],
+      "familysearch_pid": "P668-7ZP"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-9jnj-blk",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (9JNJ-BLK)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (9JNJ-BLK).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (9JNJ-BLK) (9JNJ-BLK)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9JNJ-BLK",
+          "excerpt": "Verified on FamilySearch (PID 9JNJ-BLK)."
+        }
+      ],
+      "familysearch_pid": "9JNJ-BLK"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-lzqp-y9z",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (LZQP-Y9Z)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (LZQP-Y9Z).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (LZQP-Y9Z) (LZQP-Y9Z)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LZQP-Y9Z",
+          "excerpt": "Verified on FamilySearch (PID LZQP-Y9Z)."
+        }
+      ],
+      "familysearch_pid": "LZQP-Y9Z"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-pf2c-dkh",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (PF2C-DKH)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (PF2C-DKH).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (PF2C-DKH) (PF2C-DKH)",
+          "url": "https://www.familysearch.org/en/tree/person/details/PF2C-DKH",
+          "excerpt": "Verified on FamilySearch (PID PF2C-DKH)."
+        }
+      ],
+      "familysearch_pid": "PF2C-DKH"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-l8h1-7vw",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (L8H1-7VW)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (L8H1-7VW).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (L8H1-7VW) (L8H1-7VW)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8H1-7VW",
+          "excerpt": "Verified on FamilySearch (PID L8H1-7VW)."
+        }
+      ],
+      "familysearch_pid": "L8H1-7VW"
+    },
+    {
+      "id": "gen8-mcwhorter-sibling-l8st-6hc",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "McWhorter Sibling (L8ST-6HC)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-hance-campbell-mcwhorter-sr",
+        "gen9-sarah-winslow"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–1773) and Sarah Winslow (1737–1783), documented on FamilySearch (L8ST-6HC).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — McWhorter Sibling (L8ST-6HC) (L8ST-6HC)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8ST-6HC",
+          "excerpt": "Verified on FamilySearch (PID L8ST-6HC)."
+        }
+      ],
+      "familysearch_pid": "L8ST-6HC"
+    },
+    {
+      "id": "gen9-hance-campbell-mcwhorter-sr",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "Lt. Hance Campbell McWhorter Sr.",
+      "birth_date": "1735",
+      "birth_place": "Pencader, New Castle County, Delaware",
+      "death_date": "1773-04-29",
+      "death_place": "York County, South Carolina (buried Bethesda Presbyterian Church Cemetery)",
+      "spouse": "Sarah Winslow (m. 3 Mar 1759, Rowan Co., NC)",
+      "parents": [
+        "gen10-john-j-mcwhorter",
+        "gen10-mary-ann-hamilton"
+      ],
+      "children": [
+        "gen8-john-mcwhorter",
+        "gen8-mcwhorter-sibling-kg12-fb6",
+        "gen8-mcwhorter-sibling-l6kh-4sg",
+        "gen8-mcwhorter-sibling-p668-7zp",
+        "gen8-mcwhorter-sibling-9jnj-blk",
+        "gen8-mcwhorter-sibling-lzqp-y9z",
+        "gen8-mcwhorter-sibling-pf2c-dkh",
+        "gen8-mcwhorter-sibling-l8h1-7vw",
+        "gen8-mcwhorter-sibling-l8st-6hc"
+      ],
+      "occupations": [
+        "Colonial Militia Lieutenant"
+      ],
+      "notes": "Born 1735 in Pencader, New Castle County, Delaware; married Sarah Winslow on 3 Mar 1759 in Rowan County, NC; died 29 Apr 1773 in York County, South Carolina and buried at historic Bethesda Presbyterian Church Cemetery. Father of Pvt. John McWhorter and 8 siblings.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Lt. Hance Campbell McWhorter Sr. (L4BQ-CPZ)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L4BQ-CPZ",
+          "excerpt": "Verified on FamilySearch (PID L4BQ-CPZ)."
+        }
+      ],
+      "spouse_id": "gen9-sarah-winslow",
+      "familysearch_pid": "L4BQ-CPZ"
+    },
+    {
+      "id": "gen9-sarah-winslow",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "Sarah Winslow (McWhorter)",
+      "birth_date": "1737-07-02",
+      "birth_place": "Virginia",
+      "death_date": "1783-12-22",
+      "death_place": "York County, South Carolina",
+      "spouse": "Lt. Hance Campbell McWhorter Sr. (m. 3 Mar 1759, Rowan Co., NC)",
+      "parents": [
+        "gen10-benjamin-winslow",
+        "gen10-mary-white"
+      ],
+      "children": [
+        "gen8-john-mcwhorter",
+        "gen8-mcwhorter-sibling-kg12-fb6",
+        "gen8-mcwhorter-sibling-l6kh-4sg",
+        "gen8-mcwhorter-sibling-p668-7zp",
+        "gen8-mcwhorter-sibling-9jnj-blk",
+        "gen8-mcwhorter-sibling-lzqp-y9z",
+        "gen8-mcwhorter-sibling-pf2c-dkh",
+        "gen8-mcwhorter-sibling-l8h1-7vw",
+        "gen8-mcwhorter-sibling-l8st-6hc"
+      ],
+      "occupations": [],
+      "notes": "Born 2 Jul 1737 in Virginia, daughter of Benjamin Winslow and Mary White; married Lt. Hance Campbell McWhorter Sr. on 3 Mar 1759 in Rowan County, NC; died 22 Dec 1783 in York County, South Carolina.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Sarah Winslow (McWhorter) (GDYG-6RC)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GDYG-6RC",
+          "excerpt": "Verified on FamilySearch (PID GDYG-6RC)."
+        }
+      ],
+      "spouse_id": "gen9-hance-campbell-mcwhorter-sr",
+      "familysearch_pid": "GDYG-6RC"
+    },
+    {
+      "id": "gen10-john-j-mcwhorter",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "Major John J. McWhorter",
+      "birth_date": "1714",
+      "birth_place": null,
+      "death_date": "1769",
+      "death_place": null,
+      "spouse": "Mary Ann Hamilton (1716–1770)",
+      "parents": [],
+      "children": [
+        "gen9-hance-campbell-mcwhorter-sr"
+      ],
+      "occupations": [
+        "Colonial Militia Major"
+      ],
+      "notes": "Father of Lt. Hance Campbell McWhorter Sr.; Scots-Irish colonial ancestor in Delaware/Carolinas.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Major John J. McWhorter (KN8K-Q63)",
+          "url": "https://www.familysearch.org/en/tree/person/details/KN8K-Q63",
+          "excerpt": "Verified on FamilySearch (PID KN8K-Q63)."
+        }
+      ],
+      "spouse_id": "gen10-mary-ann-hamilton",
+      "familysearch_pid": "KN8K-Q63"
+    },
+    {
+      "id": "gen10-mary-ann-hamilton",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "Mary Ann Hamilton (McWhorter)",
+      "birth_date": "1716",
+      "birth_place": null,
+      "death_date": "1770",
+      "death_place": null,
+      "spouse": "Major John J. McWhorter (1714–1769)",
+      "parents": [],
+      "children": [
+        "gen9-hance-campbell-mcwhorter-sr"
+      ],
+      "occupations": [],
+      "notes": "Wife of Major John J. McWhorter and mother of Lt. Hance Campbell McWhorter Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary Ann Hamilton (McWhorter) (9V5H-LPG)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9V5H-LPG",
+          "excerpt": "Verified on FamilySearch (PID 9V5H-LPG)."
+        }
+      ],
+      "spouse_id": "gen10-john-j-mcwhorter",
+      "familysearch_pid": "9V5H-LPG"
+    },
+    {
+      "id": "gen10-benjamin-winslow",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "Benjamin Winslow",
+      "birth_date": "1689",
+      "birth_place": null,
+      "death_date": "1759",
+      "death_place": null,
+      "spouse": "Mary White (m. ca. 1720, NC)",
+      "parents": [],
+      "children": [
+        "gen9-sarah-winslow"
+      ],
+      "occupations": [],
+      "notes": "Father of Sarah Winslow McWhorter; married Mary White ca. 1720 in North Carolina.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Benjamin Winslow (G7XF-KXK)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G7XF-KXK",
+          "excerpt": "Verified on FamilySearch (PID G7XF-KXK)."
+        }
+      ],
+      "spouse_id": "gen10-mary-white",
+      "familysearch_pid": "G7XF-KXK"
+    },
+    {
+      "id": "gen10-mary-white",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "Mary White (Winslow)",
+      "birth_date": "1706",
+      "birth_place": null,
+      "death_date": "1776",
+      "death_place": null,
+      "spouse": "Benjamin Winslow (m. ca. 1720, NC)",
+      "parents": [],
+      "children": [
+        "gen9-sarah-winslow"
+      ],
+      "occupations": [],
+      "notes": "Wife of Benjamin Winslow (m. ca. 1720 NC) and mother of Sarah Winslow McWhorter.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary White (Winslow) (PN6V-CQC)",
+          "url": "https://www.familysearch.org/en/tree/person/details/PN6V-CQC",
+          "excerpt": "Verified on FamilySearch (PID PN6V-CQC)."
+        }
+      ],
+      "spouse_id": "gen10-benjamin-winslow",
+      "familysearch_pid": "PN6V-CQC"
+    },
+    {
+      "id": "gen8-simril-sibling-9cm7-898",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (9CM7-898)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (9CM7-898).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (9CM7-898) (9CM7-898)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9CM7-898",
+          "excerpt": "Verified on FamilySearch (PID 9CM7-898)."
+        }
+      ],
+      "familysearch_pid": "9CM7-898"
+    },
+    {
+      "id": "gen8-simril-sibling-ldrb-cwy",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (LDRB-CWY)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (LDRB-CWY).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (LDRB-CWY) (LDRB-CWY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LDRB-CWY",
+          "excerpt": "Verified on FamilySearch (PID LDRB-CWY)."
+        }
+      ],
+      "familysearch_pid": "LDRB-CWY"
+    },
+    {
+      "id": "gen8-simril-sibling-g66k-mxy",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (G66K-MXY)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (G66K-MXY).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (G66K-MXY) (G66K-MXY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G66K-MXY",
+          "excerpt": "Verified on FamilySearch (PID G66K-MXY)."
+        }
+      ],
+      "familysearch_pid": "G66K-MXY"
+    },
+    {
+      "id": "gen8-simril-sibling-g66v-hcb",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (G66V-HCB)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (G66V-HCB).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (G66V-HCB) (G66V-HCB)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G66V-HCB",
+          "excerpt": "Verified on FamilySearch (PID G66V-HCB)."
+        }
+      ],
+      "familysearch_pid": "G66V-HCB"
+    },
+    {
+      "id": "gen8-simril-sibling-l6gc-fcb",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (L6GC-FCB)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (L6GC-FCB).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (L6GC-FCB) (L6GC-FCB)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L6GC-FCB",
+          "excerpt": "Verified on FamilySearch (PID L6GC-FCB)."
+        }
+      ],
+      "familysearch_pid": "L6GC-FCB"
+    },
+    {
+      "id": "gen8-simril-sibling-lzlc-vcw",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (LZLC-VCW)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (LZLC-VCW).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (LZLC-VCW) (LZLC-VCW)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LZLC-VCW",
+          "excerpt": "Verified on FamilySearch (PID LZLC-VCW)."
+        }
+      ],
+      "familysearch_pid": "LZLC-VCW"
+    },
+    {
+      "id": "gen8-simril-sibling-27nt-d8s",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (27NT-D8S)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (27NT-D8S).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (27NT-D8S) (27NT-D8S)",
+          "url": "https://www.familysearch.org/en/tree/person/details/27NT-D8S",
+          "excerpt": "Verified on FamilySearch (PID 27NT-D8S)."
+        }
+      ],
+      "familysearch_pid": "27NT-D8S"
+    },
+    {
+      "id": "gen8-simril-sibling-l8st-dk5",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Simril Sibling (L8ST-DK5)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen9-james-simril",
+        "gen9-violet-barry"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Violet Barry (1738–bef. 1803), documented on FamilySearch (L8ST-DK5).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Simril Sibling (L8ST-DK5) (L8ST-DK5)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8ST-DK5",
+          "excerpt": "Verified on FamilySearch (PID L8ST-DK5)."
+        }
+      ],
+      "familysearch_pid": "L8ST-DK5"
+    },
+    {
+      "id": "gen9-james-simril",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "James Simril",
+      "birth_date": "1735",
+      "birth_place": "Chestnut Level, Drumore Township, Lancaster County, Pennsylvania",
+      "death_date": "aft 1792-02-18",
+      "death_place": "York County, South Carolina",
+      "spouse": "Violet Barry (m. 11 Feb 1762, Rowan Co., NC)",
+      "parents": [
+        "gen10-james-simril-sr",
+        "gen10-margaret-ware"
+      ],
+      "children": [
+        "gen8-rhoda-simril",
+        "gen8-simril-sibling-9cm7-898",
+        "gen8-simril-sibling-ldrb-cwy",
+        "gen8-simril-sibling-g66k-mxy",
+        "gen8-simril-sibling-g66v-hcb",
+        "gen8-simril-sibling-l6gc-fcb",
+        "gen8-simril-sibling-lzlc-vcw",
+        "gen8-simril-sibling-27nt-d8s",
+        "gen8-simril-sibling-l8st-dk5"
+      ],
+      "occupations": [],
+      "notes": "Born 1735 in Chestnut Level, Drumore Township, Lancaster County, Pennsylvania; migrated south along the Great Wagon Road to Rowan County, NC (m. Violet Barry 11 Feb 1762) and York County, South Carolina. Verified on FamilySearch (L8ST-DDD, 14 sources).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — James Simril (L8ST-DDD)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8ST-DDD",
+          "excerpt": "FamilySearch record (14 sources) for James Simril (1735 Lancaster Co., PA – aft. 18 Feb 1792 York Co., SC)."
+        }
+      ],
+      "spouse_id": "gen9-violet-barry",
+      "familysearch_pid": "L8ST-DDD"
+    },
+    {
+      "id": "gen9-violet-barry",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "Violet Barry (Simril)",
+      "birth_date": "1738",
+      "birth_place": "Cecil County, Maryland",
+      "death_date": "bef 1803-11-10",
+      "death_place": "York County, South Carolina (buried Ebenezer Presbyterian Cemetery, Rock Hill, SC)",
+      "spouse": "James Simril (m. 11 Feb 1762, Rowan Co., NC)",
+      "parents": [
+        "gen10-john-henry-barry",
+        "gen10-catherine-porter"
+      ],
+      "children": [
+        "gen8-rhoda-simril",
+        "gen8-simril-sibling-9cm7-898",
+        "gen8-simril-sibling-ldrb-cwy",
+        "gen8-simril-sibling-g66k-mxy",
+        "gen8-simril-sibling-g66v-hcb",
+        "gen8-simril-sibling-l6gc-fcb",
+        "gen8-simril-sibling-lzlc-vcw",
+        "gen8-simril-sibling-27nt-d8s",
+        "gen8-simril-sibling-l8st-dk5"
+      ],
+      "occupations": [],
+      "notes": "Born 1738 in Cecil County, Maryland, daughter of Rev. John Henry Barry and Catherine Porter; married James Simril on 11 Feb 1762 in Rowan County, NC; buried at Ebenezer Presbyterian Cemetery in Rock Hill, York County, South Carolina.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Violet Barry (Simril) (L8SR-LH1)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8SR-LH1",
+          "excerpt": "Verified on FamilySearch (PID L8SR-LH1)."
+        }
+      ],
+      "spouse_id": "gen9-james-simril",
+      "familysearch_pid": "L8SR-LH1"
+    },
+    {
+      "id": "gen10-james-simril-sr",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "James Simril Sr.",
+      "birth_date": "1710",
+      "birth_place": null,
+      "death_date": "1735",
+      "death_place": null,
+      "spouse": "Margaret Ware (1712–1765)",
+      "parents": [],
+      "children": [
+        "gen9-james-simril"
+      ],
+      "occupations": [],
+      "notes": "Father of James Simril of Lancaster County, PA and York County, SC.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — James Simril Sr. (G8R8-NBT)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G8R8-NBT",
+          "excerpt": "Verified on FamilySearch (PID G8R8-NBT)."
+        }
+      ],
+      "spouse_id": "gen10-margaret-ware",
+      "familysearch_pid": "G8R8-NBT"
+    },
+    {
+      "id": "gen10-margaret-ware",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "Margaret Ware (Simril)",
+      "birth_date": "1712",
+      "birth_place": null,
+      "death_date": "1765",
+      "death_place": null,
+      "spouse": "James Simril Sr. (1710–1735)",
+      "parents": [],
+      "children": [
+        "gen9-james-simril"
+      ],
+      "occupations": [],
+      "notes": "Wife of James Simril Sr. and mother of James Simril.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Margaret Ware (Simril) (G46J-XVY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/G46J-XVY",
+          "excerpt": "Verified on FamilySearch (PID G46J-XVY)."
+        }
+      ],
+      "spouse_id": "gen10-james-simril-sr",
+      "familysearch_pid": "G46J-XVY"
+    },
+    {
+      "id": "gen10-john-henry-barry",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "Rev. John Henry Barry",
+      "birth_date": "1715",
+      "birth_place": null,
+      "death_date": "1751",
+      "death_place": null,
+      "spouse": "Catherine Porter (m. ca. 1733, Cecil Co., MD)",
+      "parents": [],
+      "children": [
+        "gen9-violet-barry"
+      ],
+      "occupations": [
+        "Minister"
+      ],
+      "notes": "Presbyterian/colonial minister in Cecil County, Maryland; married Catherine Porter ca. 1733; father of Violet Barry Simril.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Rev. John Henry Barry (GS3G-X4B)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GS3G-X4B",
+          "excerpt": "Verified on FamilySearch (PID GS3G-X4B)."
+        }
+      ],
+      "spouse_id": "gen10-catherine-porter",
+      "familysearch_pid": "GS3G-X4B"
+    },
+    {
+      "id": "gen10-catherine-porter",
+      "generation": 10,
+      "line": "paternal-allied-south",
+      "name": "Catherine Porter (Barry)",
+      "birth_date": "1714",
+      "birth_place": null,
+      "death_date": "1787",
+      "death_place": null,
+      "spouse": "Rev. John Henry Barry (m. ca. 1733, Cecil Co., MD)",
+      "parents": [],
+      "children": [
+        "gen9-violet-barry"
+      ],
+      "occupations": [],
+      "notes": "Wife of Rev. John Henry Barry (m. ca. 1733, Cecil Co., MD) and mother of Violet Barry Simril.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Catherine Porter (Barry) (GSHL-VWN)",
+          "url": "https://www.familysearch.org/en/tree/person/details/GSHL-VWN",
+          "excerpt": "Verified on FamilySearch (PID GSHL-VWN)."
+        }
+      ],
+      "spouse_id": "gen10-john-henry-barry",
+      "familysearch_pid": "GSHL-VWN"
+    },
+    {
+      "id": "gen4-william-barrow-collett-iii",
+      "generation": 4,
+      "line": "maternal-collett",
+      "name": "William Barrow Collett III",
+      "birth_date": "1921-08-07",
+      "birth_place": "Atchison, Atchison County, Kansas",
+      "death_date": "1952-01-13",
+      "death_place": "Detroit, Wayne County, Michigan",
+      "spouse": null,
+      "parents": [
+        "gen5-william-barrow-collett-jr",
+        "gen5-vera-frances-groff"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Older brother of Groff Collett; born 7 Aug 1921 in Atchison, KS and died 13 Jan 1952 in Detroit, MI at age 30.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — William Barrow Collett III (L8SW-QNN)",
+          "url": "https://www.familysearch.org/en/tree/person/details/L8SW-QNN",
+          "excerpt": "Verified on FamilySearch (PID L8SW-QNN)."
+        }
+      ],
+      "familysearch_pid": "L8SW-QNN"
+    },
+    {
+      "id": "gen5-mary-elizabeth-collett",
+      "generation": 5,
+      "line": "maternal-collett",
+      "name": "Mary Elizabeth Collett",
+      "birth_date": "1888",
+      "birth_place": null,
+      "death_date": "1969",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-robert-william-barrow-collett",
+        "gen6-annie-heermance"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sister of Lt. Col. William Barrow Collett Jr.; daughter of William Barrow Collett Sr. and Annie Heermance.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mary Elizabeth Collett (LWJ5-15H)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LWJ5-15H",
+          "excerpt": "Verified on FamilySearch (PID LWJ5-15H)."
+        }
+      ],
+      "familysearch_pid": "LWJ5-15H"
+    },
+    {
+      "id": "gen5-hazel-catherine-groff",
+      "generation": 5,
+      "line": "maternal-groff-wiggin",
+      "name": "Hazel Catherine Groff",
+      "birth_date": "1892",
+      "birth_place": "Nortonville, Jefferson County, Kansas",
+      "death_date": "1959",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-d-groff",
+        "gen6-florence-webb"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sister of Vera Francis Groff Collett; daughter of Dr. William Downing Groff and Florence Lacy Webb.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Hazel Catherine Groff (M7G6-9VM)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M7G6-9VM",
+          "excerpt": "Verified on FamilySearch (PID M7G6-9VM)."
+        }
+      ],
+      "familysearch_pid": "M7G6-9VM"
+    },
+    {
+      "id": "gen5-john-ralph-groff",
+      "generation": 5,
+      "line": "maternal-groff-wiggin",
+      "name": "John Ralph Groff",
+      "birth_date": "1894",
+      "birth_place": "Nortonville, Jefferson County, Kansas",
+      "death_date": "1977",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-d-groff",
+        "gen6-florence-webb"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Brother of Vera Francis Groff Collett; son of Dr. William Downing Groff and Florence Lacy Webb.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Ralph Groff (9KBD-RKS)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KBD-RKS",
+          "excerpt": "Verified on FamilySearch (PID 9KBD-RKS)."
+        }
+      ],
+      "familysearch_pid": "9KBD-RKS"
+    },
+    {
+      "id": "gen5-webb-william-groff",
+      "generation": 5,
+      "line": "maternal-groff-wiggin",
+      "name": "Webb William Groff",
+      "birth_date": "1899",
+      "birth_place": "Nortonville, Jefferson County, Kansas",
+      "death_date": "1945",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen6-william-d-groff",
+        "gen6-florence-webb"
+      ],
+      "children": [],
+      "occupations": [
+        "Druggist"
+      ],
+      "notes": "Brother of Vera Francis Groff Collett; Nortonville druggist who flew by airplane from the Topeka fair to Williamsport, PA in September 1936 to reach his father Dr. William Downing Groff's bedside.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Webb William Groff (LH6T-RYG)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LH6T-RYG",
+          "excerpt": "Verified on FamilySearch (PID LH6T-RYG)."
+        }
+      ],
+      "familysearch_pid": "LH6T-RYG"
+    },
+    {
+      "id": "gen6-groff-sibling-lrsc-7y3",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Groff Sibling (LRSC-7Y3)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine A. Moore (1829–1898), documented on FamilySearch (LRSC-7Y3).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Groff Sibling (LRSC-7Y3) (LRSC-7Y3)",
+          "url": "https://www.familysearch.org/en/tree/person/details/LRSC-7Y3",
+          "excerpt": "Verified on FamilySearch (PID LRSC-7Y3)."
+        }
+      ],
+      "familysearch_pid": "LRSC-7Y3"
+    },
+    {
+      "id": "gen6-groff-sibling-9kbd-rvv",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Groff Sibling (9KBD-RVV)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine A. Moore (1829–1898), documented on FamilySearch (9KBD-RVV).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Groff Sibling (9KBD-RVV) (9KBD-RVV)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KBD-RVV",
+          "excerpt": "Verified on FamilySearch (PID 9KBD-RVV)."
+        }
+      ],
+      "familysearch_pid": "9KBD-RVV"
+    },
+    {
+      "id": "gen6-groff-sibling-m7g6-s33",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Groff Sibling (M7G6-S33)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine A. Moore (1829–1898), documented on FamilySearch (M7G6-S33).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Groff Sibling (M7G6-S33) (M7G6-S33)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M7G6-S33",
+          "excerpt": "Verified on FamilySearch (PID M7G6-S33)."
+        }
+      ],
+      "familysearch_pid": "M7G6-S33"
+    },
+    {
+      "id": "gen6-groff-sibling-9kbd-rv2",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Groff Sibling (9KBD-RV2)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine A. Moore (1829–1898), documented on FamilySearch (9KBD-RV2).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Groff Sibling (9KBD-RV2) (9KBD-RV2)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KBD-RV2",
+          "excerpt": "Verified on FamilySearch (PID 9KBD-RV2)."
+        }
+      ],
+      "familysearch_pid": "9KBD-RV2"
+    },
+    {
+      "id": "gen6-groff-sibling-9kbd-rvl",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Groff Sibling (9KBD-RVL)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine A. Moore (1829–1898), documented on FamilySearch (9KBD-RVL).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Groff Sibling (9KBD-RVL) (9KBD-RVL)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KBD-RVL",
+          "excerpt": "Verified on FamilySearch (PID 9KBD-RVL)."
+        }
+      ],
+      "familysearch_pid": "9KBD-RVL"
+    },
+    {
+      "id": "gen6-groff-sibling-m7g6-s32",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Groff Sibling (M7G6-S32)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine A. Moore (1829–1898), documented on FamilySearch (M7G6-S32).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Groff Sibling (M7G6-S32) (M7G6-S32)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M7G6-S32",
+          "excerpt": "Verified on FamilySearch (PID M7G6-S32)."
+        }
+      ],
+      "familysearch_pid": "M7G6-S32"
+    },
+    {
+      "id": "gen6-groff-sibling-9kbd-rv5",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Groff Sibling (9KBD-RV5)",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-john-groff",
+        "gen7-catharine-a-moore"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine A. Moore (1829–1898), documented on FamilySearch (9KBD-RV5).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Groff Sibling (9KBD-RV5) (9KBD-RV5)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KBD-RV5",
+          "excerpt": "Verified on FamilySearch (PID 9KBD-RV5)."
+        }
+      ],
+      "familysearch_pid": "9KBD-RV5"
+    },
+    {
+      "id": "gen7-john-groff",
+      "generation": 7,
+      "line": "maternal-groff-wiggin",
+      "name": "John Groff",
+      "birth_date": "1827",
+      "birth_place": "Pennsylvania",
+      "death_date": "1901",
+      "death_place": "Pennsylvania",
+      "spouse": "Catharine A. Moore (m. 1852, Lycoming Co., PA)",
+      "parents": [],
+      "children": [
+        "gen6-william-d-groff",
+        "gen6-groff-sibling-lrsc-7y3",
+        "gen6-groff-sibling-9kbd-rvv",
+        "gen6-groff-sibling-m7g6-s33",
+        "gen6-groff-sibling-9kbd-rv2",
+        "gen6-groff-sibling-9kbd-rvl",
+        "gen6-groff-sibling-m7g6-s32",
+        "gen6-groff-sibling-9kbd-rv5"
+      ],
+      "occupations": [],
+      "notes": "Father of Dr. William Downing Groff and seven siblings; married Catharine A. Moore in 1852 in Lycoming County, Pennsylvania.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — John Groff (9KBD-RVR)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KBD-RVR",
+          "excerpt": "Verified on FamilySearch (PID 9KBD-RVR)."
+        }
+      ],
+      "spouse_id": "gen7-catharine-a-moore",
+      "familysearch_pid": "9KBD-RVR"
+    },
+    {
+      "id": "gen7-catharine-a-moore",
+      "generation": 7,
+      "line": "maternal-groff-wiggin",
+      "name": "Catharine A. Moore (Groff)",
+      "birth_date": "1829",
+      "birth_place": "Pennsylvania",
+      "death_date": "1898",
+      "death_place": "Pennsylvania",
+      "spouse": "John Groff (m. 1852, Lycoming Co., PA)",
+      "parents": [],
+      "children": [
+        "gen6-william-d-groff",
+        "gen6-groff-sibling-lrsc-7y3",
+        "gen6-groff-sibling-9kbd-rvv",
+        "gen6-groff-sibling-m7g6-s33",
+        "gen6-groff-sibling-9kbd-rv2",
+        "gen6-groff-sibling-9kbd-rvl",
+        "gen6-groff-sibling-m7g6-s32",
+        "gen6-groff-sibling-9kbd-rv5"
+      ],
+      "occupations": [],
+      "notes": "Mother of Dr. William Downing Groff and seven siblings; married John Groff in 1852 in Lycoming County, Pennsylvania.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Catharine A. Moore (Groff) (9KBD-RVT)",
+          "url": "https://www.familysearch.org/en/tree/person/details/9KBD-RVT",
+          "excerpt": "Verified on FamilySearch (PID 9KBD-RVT)."
+        }
+      ],
+      "spouse_id": "gen7-john-groff",
+      "familysearch_pid": "9KBD-RVT"
+    },
+    {
+      "id": "gen7-ralph-dewit-webb",
+      "generation": 7,
+      "line": "maternal-groff-wiggin",
+      "name": "Dr. Ralph DeWit Webb MD",
+      "birth_date": "1839",
+      "birth_place": null,
+      "death_date": "1906",
+      "death_place": "Nortonville, Jefferson County, Kansas",
+      "spouse": "Frances Amelia Gage (m. 1 Jan 1867, Hocking Co., OH)",
+      "parents": [],
+      "children": [
+        "gen6-florence-webb",
+        "gen6-mabel-webb"
+      ],
+      "occupations": [
+        "Physician (MD)",
+        "Druggist (Senior Partner, Webb & Groff)"
+      ],
+      "notes": "Physician and druggist in Nortonville, Jefferson County, Kansas; married Frances Amelia Gage on 1 Jan 1867 in Hocking County, Ohio. Hired young William Downing Groff as a clerk in 1887 and formed the renowned Webb & Groff medical/drugstore partnership—before Groff married his daughter Florence Lacy Webb.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Dr. Ralph DeWit Webb MD (M7G6-SMY)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M7G6-SMY",
+          "excerpt": "Verified on FamilySearch (PID M7G6-SMY)."
+        }
+      ],
+      "spouse_id": "gen7-frances-amelia-gage",
+      "familysearch_pid": "M7G6-SMY"
+    },
+    {
+      "id": "gen7-frances-amelia-gage",
+      "generation": 7,
+      "line": "maternal-groff-wiggin",
+      "name": "Frances Amelia Gage (Webb)",
+      "birth_date": "1846",
+      "birth_place": null,
+      "death_date": "1874",
+      "death_place": null,
+      "spouse": "Dr. Ralph DeWit Webb MD (m. 1 Jan 1867, Hocking Co., OH)",
+      "parents": [],
+      "children": [
+        "gen6-florence-webb",
+        "gen6-mabel-webb"
+      ],
+      "occupations": [],
+      "notes": "Married Dr. Ralph DeWit Webb MD on 1 Jan 1867 in Hocking County, Ohio; mother of Florence Lacy Webb and Mabel Webb.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Frances Amelia Gage (Webb) (M7G6-S9C)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M7G6-S9C",
+          "excerpt": "Verified on FamilySearch (PID M7G6-S9C)."
+        }
+      ],
+      "spouse_id": "gen7-ralph-dewit-webb",
+      "familysearch_pid": "M7G6-S9C"
+    },
+    {
+      "id": "gen6-mabel-webb",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Mabel Webb",
+      "birth_date": "1870",
+      "birth_place": null,
+      "death_date": "1890",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen7-ralph-dewit-webb",
+        "gen7-frances-amelia-gage"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sister of Florence Lacy Webb Groff; daughter of Dr. Ralph DeWit Webb MD and Frances Amelia Gage; died at age 20.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "FamilySearch Person Record — Mabel Webb (M7G6-S9J)",
+          "url": "https://www.familysearch.org/en/tree/person/details/M7G6-S9J",
+          "excerpt": "Verified on FamilySearch (PID M7G6-S9J)."
+        }
+      ],
+      "familysearch_pid": "M7G6-S9J"
     }
   ],
   "migration_stops": [
@@ -3641,6 +7401,69 @@
       "lng": -79.9959,
       "generation": "Gen 6–4",
       "summary": "Convergence of the Wiggin (Ellsworth, KS; Staffordshire & Wexford roots) and Wegele/Glenn (Pittsburgh, PA; Baden, Germany roots) lines in Lila Grace Wiggin (b. 1923, Pittsburgh, PA, wife of Groff Collett)."
+    },
+    {
+      "line": "paternal-allied-south",
+      "year_range": "1714–1750",
+      "place": "Pencader, New Castle County, Delaware",
+      "lat": 39.6196,
+      "lng": -75.7366,
+      "generation": "Gen 10–9",
+      "summary": "Scots-Irish colonial settlement of Major John J. McWhorter and birthplace of Lt. Hance Campbell McWhorter Sr. (1735) before migrating south down the Great Wagon Road."
+    },
+    {
+      "line": "paternal-allied-south",
+      "year_range": "1733–1760",
+      "place": "Cecil County, Maryland",
+      "lat": 39.5739,
+      "lng": -75.9463,
+      "generation": "Gen 10–9",
+      "summary": "Home of Rev. John Henry Barry and Catherine Porter (m. ca. 1733) and birthplace of Violet Barry (1738)."
+    },
+    {
+      "line": "paternal-allied-south",
+      "year_range": "1735–1760",
+      "place": "Chestnut Level, Drumore Twp, Lancaster County, Pennsylvania",
+      "lat": 39.8112,
+      "lng": -76.2105,
+      "generation": "Gen 10–9",
+      "summary": "Birthplace of James Simril (1735) in the Scots-Irish Presbyterian settlement of Chestnut Level before moving south to Rowan County, NC and York County, SC."
+    },
+    {
+      "line": "paternal-allied-south",
+      "year_range": "1760–1803",
+      "place": "York County & Rock Hill, South Carolina",
+      "lat": 34.9249,
+      "lng": -81.0251,
+      "generation": "Gen 9–8",
+      "summary": "Home and burial ground of Lt. Hance Campbell McWhorter Sr. (Bethesda Presbyterian), Sarah Winslow, James Simril, and Violet Barry (Ebenezer Presbyterian, Rock Hill); Pvt. John McWhorter served in the South Carolina Militia here."
+    },
+    {
+      "line": "paternal-allied-south",
+      "year_range": "1793–1820",
+      "place": "Kentucky & Tennessee → Lawrence County, Alabama",
+      "lat": 36.1627,
+      "lng": -86.7816,
+      "generation": "Gen 8–7",
+      "summary": "Westward frontier migration of Joseph Ewing (b. 1793 KY), Rebecca McWhorter (b. 1800 TN), and Pvt. John McWhorter to Madison and Lawrence Counties, Alabama."
+    },
+    {
+      "line": "maternal-groff-wiggin",
+      "year_range": "1827–1901",
+      "place": "Lycoming County & Williamsport, Pennsylvania",
+      "lat": 41.2412,
+      "lng": -77.0011,
+      "generation": "Gen 7–6",
+      "summary": "Home of John Groff and Catharine A. Moore (m. 1852, Lycoming Co., PA) and birthplace region of Dr. William Downing Groff."
+    },
+    {
+      "line": "maternal-groff-wiggin",
+      "year_range": "1867–1868",
+      "place": "Hocking County, Ohio → Leavenworth, Kansas",
+      "lat": 39.5389,
+      "lng": -82.4794,
+      "generation": "Gen 7–6",
+      "summary": "Marriage of Dr. Ralph DeWit Webb MD and Frances Amelia Gage (1 Jan 1867, Hocking Co., OH) before moving west to Leavenworth and Nortonville, Kansas."
     }
   ],
   "gaps_and_questions": [
@@ -3670,14 +7493,16 @@
       "why_it_matters": "Constance Hagen married Kent Groff Collett in Wisconsin Rapids, WI on Jan 22, 1972 (mother of Jamie Marie Collett Stovall). Adding her parents' names would open the Hagen maternal-grandmother branch."
     },
     {
-      "area": "Sara Clementine Ewing (Gen 6, m. Dr. William Tatum Stovall)",
-      "question": "Who were Sara Clementine Ewing's parents in Alabama (likely Lawrence County, AL) before her marriage to Dr. William Tatum Stovall and death on May 12, 1873?",
-      "why_it_matters": "Her exact Ewing parents are not yet conclusively indexed in open online records; confirming them would unlock the Ewing Scots-Irish line."
+      "area": "RESOLVED — Sarah Clementine Ewing (Gen 6, m. Dr. William Tatum Stovall)",
+      "status": "resolved",
+      "question": "RESOLVED via FamilySearch (Dec 22, 2026): Parents verified as Joseph Ewing (1793–1841, L8QB-Y5Y) and Rebecca McWhorter (1800–1875, L8QB-YXY).",
+      "why_it_matters": "Unlocked 4 additional generations back to 1689–1715 across the Ewing, McWhorter, Simril, Winslow, and Barry lines—including a 3rd Revolutionary War Patriot, Pvt. John McWhorter (SC Militia)."
     },
     {
-      "area": "Willie O. Fletcher's Father (Gen 5, Cleveland, Bolivar County, MS)",
-      "question": "What was the full given name of N. E. Fletcher (husband of Mrs. N. E. Fletcher of Cleveland, MS, parents of Willie O. Fletcher Stovall)?",
-      "why_it_matters": "This is the origin of the 'Fletcher' name carried by three generations of William Fletcher Stovalls."
+      "area": "RESOLVED — Willie O. Fletcher's Parents (Gen 5, Cleveland, Bolivar County, MS)",
+      "status": "resolved",
+      "question": "RESOLVED via FamilySearch (Dec 22, 2026): Parents verified as William Fletcher (1867–1933, LD6S-QH2) and Nancy E. Floyd (1886–1966, LD6S-M6L, previously 'Mrs. N. E. Fletcher').",
+      "why_it_matters": "Unlocked 3 additional generations across the Fletcher, French, Ratliff, Floyd, Womack, Nelson, and Miller lines in Mississippi and Alabama back to 1795."
     }
   ],
   "branches": [

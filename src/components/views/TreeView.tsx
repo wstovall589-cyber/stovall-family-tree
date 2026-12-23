@@ -10,6 +10,7 @@ import {
   matchesBranch,
   monogram,
   resolvedParents,
+  lineageStats,
   ROOT_ID,
   shortName,
   unresolvedParents,
@@ -19,6 +20,7 @@ import type { TreeMode } from '../../types'
 
 export function TreeView() {
   const app = useApp()
+  const stats = lineageStats()
   const [maxGen, setMaxGen] = useState(app.treeMode === 'sides' ? 8 : 13)
 
   return (
@@ -80,8 +82,11 @@ export function TreeView() {
           </label>
         )}
       </div>
+      <p className="px-3 pb-1 text-[11px] text-muted">
+        {stats.verified} verified · {stats.probable} probable · {stats.needsConfirmation} needs confirmation · {stats.stops} places
+      </p>
       <div className="relative min-h-0 flex-1">
-      {app.treeMode !== 'list' && (
+      {app.treeMode === 'fan' && (
         <div className="pointer-events-none absolute bottom-3 left-3 z-20 hidden max-w-[220px] flex-col gap-1 rounded-2xl border border-line bg-white/90 px-3 py-2 text-[11px] text-muted shadow-sm sm:flex">
           {BRANCH_SHORT.map((branch) => (
             <span key={branch.id} className="inline-flex items-center gap-2">

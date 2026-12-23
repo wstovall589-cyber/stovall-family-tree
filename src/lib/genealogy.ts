@@ -273,6 +273,11 @@ export function relationshipLabel(person: Person): string {
   if (person.id === ROOT_ID) return 'Home person'
   const path = pathToRoot(person.id)
   if (path.at(-1)?.id !== ROOT_ID) {
+    const parentOnPath = resolvedParents(person).find((parent) => pathToRoot(parent.id).at(-1)?.id === ROOT_ID)
+    const direct = parentOnPath
+      ? profileChildren(parentOnPath).find((child) => child.id !== person.id && pathToRoot(child.id).at(-1)?.id === ROOT_ID)
+      : undefined
+    if (direct) return `Sibling of ${shortName(direct.name)}`
     const meta = branchMeta(branchOf(person))
     return `${sideOf(person) === 'maternal' ? 'Maternal' : 'Paternal'} allied · ${meta.label}`
   }
@@ -382,15 +387,60 @@ export function fanNodes(maxGeneration: number): FanNode[] {
   return nodes
 }
 
+export function reachesHome(id: string): boolean {
+  const seen = new Set<string>()
+  const stack = [id]
+  while (stack.length) {
+    const current = stack.pop()
+    if (!current || seen.has(current)) continue
+    seen.add(current)
+    if (pathToRoot(current).at(-1)?.id === ROOT_ID) return true
+    const person = byId.get(current)
+    if (!person) continue
+    for (const parentId of person.parents) {
+      if (byId.has(parentId)) stack.push(parentId)
+    }
+  }
+  return false
+}
+
+export function lineageStats() {
+  return {
+    people: people.length,
+    verified: people.filter((person) => person.confidence === 'verified').length,
+    probable: people.filter((person) => person.confidence === 'probable').length,
+    needsConfirmation: people.filter((person) => person.confidence === 'needs_confirmation').length,
+    generations: lineage.generations_traced_verified_or_probable,
+    stops: lineage.migration_stops.length,
+    year: lineage.earliest_documented_year,
+  }
+}
+
+export function patriots(): Person[] {
+  return people
+    .filter((person) => {
+      if (!reachesHome(person.id)) return false
+      const occupations = person.occupations.join(' ')
+      if (/\brevolutionary war patriot\b/i.test(occupations)) return true
+      return /american revolution/i.test(occupations) && /\b(private|captain|militia)\b/i.test(occupations)
+    })
+    .sort((a, b) => a.name.localeCompare(b.name))
+}
+
+export function familySearchUrl(pid: string): string {
+  return `https://www.familysearch.org/en/tree/person/details/${pid}`
+}
+
 export function graphProblems(): string[] {
   const problems: string[] = []
-  if (people.length !== 112) problems.push(`expected 112 people, found ${people.length}`)
-  if (lineage.migration_stops.length !== 27) problems.push(`expected 27 migration stops, found ${lineage.migration_stops.length}`)
   const allied = new Set(['gen11-william-hatcher-jr', 'gen12-william-hatcher-sr'])
   for (const person of people) {
-    const reaches = pathToRoot(person.id).at(-1)?.id === ROOT_ID
-    if (!reaches && !allied.has(person.id)) problems.push(`no path to Fletcher: ${person.id}`)
+    if (!reachesHome(person.id) && !allied.has(person.id)) problems.push(`no path to Fletcher: ${person.id}`)
+    for (const parentId of person.parents) {
+      if (!byId.has(parentId)) problems.push(`missing parent ${parentId} of ${person.id}`)
+    }
   }
+  if (!lineage.migration_stops.length) problems.push('no migration stops')
   return problems
 }
 
@@ -399,7 +449,7 @@ export function searchPeople(query: string): Person[] {
   if (!needle) return []
   return people
     .map((person) => {
-      const hay = [person.name, person.birth_place, person.death_place, person.notes, person.occupations.join(' '), person.spouse ?? '']
+      const hay = [person.name, person.birth_place, person.death_place, person.notes, person.occupations.join(' '), person.spouse ?? '', person.familysearch_pid ?? '']
         .join(' ')
         .toLowerCase()
       let score = 0
