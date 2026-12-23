@@ -6,6 +6,8 @@ import {
   BRANCH_SHORT,
   branchMeta,
   byId,
+  closeFamilyGroups,
+  closeSiblings,
   lifespan,
   matchesBranch,
   monogram,
@@ -21,7 +23,7 @@ import type { TreeMode } from '../../types'
 export function TreeView() {
   const app = useApp()
   const stats = lineageStats()
-  const [maxGen, setMaxGen] = useState(app.treeMode === 'sides' ? 8 : 13)
+  const [maxGen, setMaxGen] = useState(app.treeMode === 'sides' ? 4 : 13)
 
   return (
     <div className="flex h-full flex-col">
@@ -44,7 +46,7 @@ export function TreeView() {
               key={mode}
               onClick={() => {
                 app.setTreeMode(mode)
-                if (mode === 'sides') setMaxGen((value) => (value > 10 ? 8 : value))
+                if (mode === 'sides') setMaxGen((value) => (value > 6 ? 4 : value))
                 if (mode === 'fan') setMaxGen((value) => (value === 8 || value === 17 ? value : 13))
               }}
               className={`rounded-full px-3 py-1 ${app.treeMode === mode ? 'bg-ink text-[#F7F6F2]' : 'text-muted'}`}
@@ -85,6 +87,7 @@ export function TreeView() {
       <p className="px-3 pb-1 text-[11px] text-muted">
         {stats.verified} verified · {stats.probable} probable · {stats.needsConfirmation} needs confirmation · {stats.stops} places
       </p>
+      {app.treeMode === 'fan' && <CloseFamilyStrip />}
       <div className="relative min-h-0 flex-1">
       {app.treeMode === 'fan' && (
         <div className="pointer-events-none absolute bottom-3 left-3 z-20 hidden max-w-[220px] flex-col gap-1 rounded-2xl border border-line bg-white/90 px-3 py-2 text-[11px] text-muted shadow-sm sm:flex">
@@ -108,6 +111,31 @@ export function TreeView() {
         </div>
       )}
       </div>
+    </div>
+  )
+}
+
+function CloseFamilyStrip() {
+  const app = useApp()
+  const groups = closeFamilyGroups()
+  if (!groups.length) return null
+  return (
+    <div className="z-20 flex flex-wrap gap-2 px-3 pb-2">
+      {groups.map((group) => (
+        <div key={group.label} className="flex items-center gap-1 rounded-2xl border border-line bg-white/95 px-2 py-1 shadow-sm">
+          <span className="px-1 text-[10px] uppercase tracking-[0.12em] text-faint">{group.label}</span>
+          {group.people.map((person) => (
+            <button
+              key={person.id}
+              data-person-id={person.id}
+              onClick={() => app.openPerson(person.id)}
+              className="rounded-full border border-dashed border-line bg-[#FBF9F6] px-2 py-0.5 font-serif text-[13px] leading-tight hover:border-ink"
+            >
+              {shortName(person.name)}
+            </button>
+          ))}
+        </div>
+      ))}
     </div>
   )
 }
@@ -139,6 +167,21 @@ function Pedigree({ id, maxGen, depth = 0 }: { id: string; maxGen: number; depth
           </span>
         </span>
       </button>
+      {person.generation <= 3 && closeSiblings(person).length > 0 && (
+        <div className="mb-2 ml-12 flex flex-wrap gap-1.5">
+          {closeSiblings(person).map((sibling) => (
+            <button
+              key={sibling.id}
+              data-person-id={sibling.id}
+              onClick={() => app.openPerson(sibling.id)}
+              className="rounded-full border border-dashed border-line bg-[#FBF9F6] px-2.5 py-1 text-left text-xs"
+            >
+              <span className="font-serif">{shortName(sibling.name)}</span>
+              <span className="ml-1 text-muted">Sibling</span>
+            </button>
+          ))}
+        </div>
+      )}
       {parents.map((parent) => (
         <Pedigree key={parent.id} id={parent.id} maxGen={maxGen} depth={depth + 1} />
       ))}

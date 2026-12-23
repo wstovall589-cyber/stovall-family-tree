@@ -2,10 +2,10 @@
 
 **Subject:** William Fletcher Stovall III (Fletcher Stovall)  
 **Compiled:** December 22, 2026 (Updated with signed-in FamilySearch.org verification)  
-**Total People Documented:** **239** (**198 verified**, **40 probable**, **1 needs confirmation**)  
+**Total People Documented:** **248** (**207 verified**, **40 probable**, **1 needs confirmation**)  
 **Maximum Generation Depth:** **17 generations** (back to **ca. 1500** in Lutkewierum, Friesland, Netherlands via the maternal Fonda line; **15 generations / ca. 1510** in Albury, Surrey, England via the paternal Stovall–Tickner–Frauncis line)  
 **Geographic Migration Stops:** **34** (across the Netherlands, England, Ireland, Germany, Colonial Virginia, Delaware, Maryland, New Netherland / New York, Pennsylvania, Ohio, North Carolina, South Carolina, Georgia, Kentucky, Tennessee, Alabama, Illinois, Kansas, Mississippi, Missouri, Texas, and Wisconsin)  
-**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**239 individuals**, **78 families**, **235 sources** — validated with zero broken references)  
+**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**248 individuals**, **78 families**, **246 sources** — validated with zero broken references)  
 **Historical Archive:** `archive/stories.md` (15 primary-sourced stories), `archive/articles/` (7 primary-sourced historical articles), `archive/media/` (2 verified open-access historical photos + `manifest.json`)
 
 ---
@@ -21,7 +21,13 @@
   - **Bartholomew Stovall Sr.** (1665–1721, sailed aboard the *Booth* to Jamestown in 1684 on a 4-year indenture, patented 318 acres at Deep Creek in 1715); **Pvt. Josiah Stovall Sr.** (1749–1798, **1st Revolutionary War Patriot**, DAR #A110795).
   - **Dr. William Tatum Stovall** (`LHL7-R1K`, 1828–1906) & **Sarah Clementine Ewing** (`LCRN-1H5`, 1832–1873; m. 1852 Lawrence Co., AL) — 7 documented children + 5 siblings of Dr. William Tatum Stovall.
   - **Peter Simpson Stovall** (`LHL7-TSY`, 1863–1922, 31st State Treasurer of Mississippi) & **Anna Read Askew** (`KCNV-JXQ`, 1871–1958; m. 1 Nov 1888 Longtown, Panola Co., MS) — **all 16 children** now individually documented!
-  - **John Askew Stovall Sr.** (`9JHW-DD2`, 1902–1957, Sheriff of Washington Co., MS & funeral director; WWII draft reg. 16 Feb 1942) & **Willie O. Fletcher** (`G6Q7-P2R`, 1906–2002) — all 5 children documented, including **William Fletcher Stovall Sr.** (`GBMH-F4W`, b. 26 Sep 1932, founded TransChemical, Inc. in 1974).
+  - **Close-Generation Stovall & Collett Siblings (Gen 1–4, Verified Dec 22, 2026):**
+  - **Gen 1:** **Dylan Thomas Stovall** (b. 2001, brother of William Fletcher Stovall III).
+  - **Gen 2 (Paternal):** **Marilyn Stovall FitzGerald** (sister of William Fletcher Stovall Jr.; majority owner of TransChemical, Inc. since 2016; Director & Secretary, Transit Terminal, Inc.).
+  - **Gen 2 (Maternal Collett):** **Roberta Ann Collett (Neuwirth)** (b. 1977), **Jefferey Charles Collett** (b. 1978, twin), and **Gregory Groff Collett** (b. 1978, twin) — siblings of Jamie Marie Collett (Stovall).
+  - **Gen 3 (Maternal Collett):** **Tama Louise Collett (Mobisson)** (b. 1948), **Chrisanne Collett (Freund / Waldo)** (b. 1949), and **Leslie Wiggin Collett (Moss)** (b. 1961) — siblings of Kent Groff Collett.
+  - **Gen 4 (Maternal Collett):** **Catherine Ann 'Kate' Collett (Buck)** (b. 1924, Atchison, KS) — sister of Groff Collett.
+- **John Askew Stovall Sr.** (`9JHW-DD2`, 1902–1957, Sheriff of Washington Co., MS & funeral director; WWII draft reg. 16 Feb 1942) & **Willie O. Fletcher** (`G6Q7-P2R`, 1906–2002) — all 5 children documented, including **William Fletcher Stovall Sr.** (`GBMH-F4W`, b. 26 Sep 1932, founded TransChemical, Inc. in 1974).
 
 ### 2. Paternal Allied — Fletcher, French, Ratliff, Floyd, Womack & Nelson Lines (Gen 4–7, AL / MS — RESOLVED via FamilySearch!)
 - **Willie O. Fletcher** (`G6Q7-P2R`, 26 Sep 1906 Washington Co., MS – 27 Jul 2002 Stoneville, MS) + siblings **Nancy Fletcher** (`G95M-SZZ`, 1904–1982) & **John Floyd Fletcher** (`LD6Q-8SB`, 1908–1965).
@@ -57,6 +63,7 @@
 ## Research Gaps — Resolved & Remaining
 - **RESOLVED (Dec 22, 2026 via FamilySearch):** **Willie O. Fletcher's parents** confirmed as **William Fletcher** (`LD6S-QH2`, 1867–1933) and **Nancy E. Floyd** (`LD6S-M6L`, 1886–1966), unlocking the Fletcher/French/Ratliff and Floyd/Womack/Nelson/Miller lines back to 1795.
 - **RESOLVED (Dec 22, 2026 via FamilySearch):** **Sarah Clementine Ewing's parents** confirmed as **Joseph Ewing** (`L8QB-Y5Y`, 1793–1841) and **Rebecca McWhorter** (`L8QB-YXY`, 1800–1875), unlocking the Ewing, McWhorter, Simril, Winslow, and Barry lines back to 1689–1715.
+- **RESOLVED (Dec 22, 2026):** Close-generation siblings added for Gen 1 (Dylan Thomas Stovall), Gen 2 (Marilyn Stovall FitzGerald; Roberta, Jefferey & Gregory Collett), Gen 3 (Tama, Chrisanne & Leslie Collett; enriched obituary dates/spouses for John Jr., Peter, Christine & Nancy Stovall), and Gen 4 (Catherine Ann Collett Buck).
 - **Still Open:**
   - **Corinne Maxwell Stovall** (b. June 29, 1938): parents & birthplace awaiting family confirmation.
   - **Constance "Connie" Hagen** (m. Kent Groff Collett, 1972, Wisconsin Rapids, WI): parents not yet confirmed in open records.

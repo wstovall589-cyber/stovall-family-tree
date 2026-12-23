@@ -4,11 +4,11 @@ const data = JSON.parse(readFileSync(new URL('../src/data/lineage.json', import.
 const ids = new Set(data.people.map((person) => person.id))
 const errors = []
 
-if (data.people.length !== 239) errors.push(`people ${data.people.length}`)
+if (data.people.length !== 248) errors.push(`people ${data.people.length}`)
 if (data.migration_stops.length !== 34) errors.push(`stops ${data.migration_stops.length}`)
 const counts = { verified: 0, probable: 0, needs_confirmation: 0 }
 for (const person of data.people) counts[person.confidence] = (counts[person.confidence] ?? 0) + 1
-if (counts.verified !== 198 || counts.probable !== 40 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
+if (counts.verified !== 207 || counts.probable !== 40 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
 if (data.generations_traced_verified_or_probable !== 17) errors.push('generations')
 if (data.earliest_documented_year !== 1500) errors.push('year')
 

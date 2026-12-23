@@ -49,7 +49,8 @@
         "gen3-corinne-stovall"
       ],
       "children": [
-        "gen1-william-fletcher-stovall-iii"
+        "gen1-william-fletcher-stovall-iii",
+        "gen1-dylan-thomas-stovall"
       ],
       "occupations": [
         "President, TCI Products Co.",
@@ -91,7 +92,8 @@
         "gen4-willie-o-fletcher"
       ],
       "children": [
-        "gen2-william-fletcher-stovall-jr"
+        "gen2-william-fletcher-stovall-jr",
+        "gen2-marilyn-stovall-fitzgerald"
       ],
       "occupations": [
         "Founder & President, TransChemical, Inc. (est. 1974)",
@@ -141,7 +143,8 @@
       "spouse": "William Fletcher Stovall Sr.",
       "parents": [],
       "children": [
-        "gen2-william-fletcher-stovall-jr"
+        "gen2-william-fletcher-stovall-jr",
+        "gen2-marilyn-stovall-fitzgerald"
       ],
       "occupations": [],
       "notes": "Maiden name Maxwell, confirmed by grandson Fletcher Stovall (Dec 22, 2026). Born June 29, 1938 (living; resides in Chesterfield, Missouri and Fort Myers, Lee County, Florida). Confirmed as wife of Fletcher Stovall Sr. in the obituaries of her mother-in-law Willie Fletcher Stovall (2002) and brother-in-law Peter Stovall (2008). Her parents and earlier Maxwell ancestors are not yet linked in open public records and await confirmation of her parents' names or hometown.",
@@ -924,7 +927,8 @@
         "gen3-constance-hagen"
       ],
       "children": [
-        "gen1-william-fletcher-stovall-iii"
+        "gen1-william-fletcher-stovall-iii",
+        "gen1-dylan-thomas-stovall"
       ],
       "occupations": [],
       "notes": "Born August 16, 1972 in Madison, Wisconsin; eldest of four children of Kent Groff Collett and Constance Hagen. Attended Oakville Senior High School in St. Louis County, Missouri (class of 1990). Resides in Chesterfield, Missouri. Confirmed as granddaughter 'Jamie (Fletcher, Jr.) Stovall' in the December 2021 obituary of Groff Collett and in the Collett Family History Archive (Ref. 43T24).",
@@ -963,7 +967,10 @@
         "gen4-lila-grace-wiggin"
       ],
       "children": [
-        "gen2-jamie-marie-collett"
+        "gen2-jamie-marie-collett",
+        "gen2-roberta-ann-collett",
+        "gen2-jefferey-charles-collett",
+        "gen2-gregory-groff-collett"
       ],
       "occupations": [
         "Manufacturer's Representative (St. Louis, MO)"
@@ -996,7 +1003,10 @@
       "spouse_id": "gen3-kent-groff-collett",
       "parents": [],
       "children": [
-        "gen2-jamie-marie-collett"
+        "gen2-jamie-marie-collett",
+        "gen2-roberta-ann-collett",
+        "gen2-jefferey-charles-collett",
+        "gen2-gregory-groff-collett"
       ],
       "occupations": [],
       "notes": "Married Kent Groff Collett on January 22, 1972 at the Moravian Church in Wisconsin Rapids, Wisconsin. Mother of Jamie Marie, Roberta Ann, Jefferey Charles, and Gregory Groff Collett. Later divorced and married Bob Worden (lived in Oakville, MO and Custer, WI).",
@@ -1030,7 +1040,10 @@
         "gen5-vera-frances-groff"
       ],
       "children": [
-        "gen3-kent-groff-collett"
+        "gen3-kent-groff-collett",
+        "gen3-tama-louise-collett",
+        "gen3-chrisanne-collett",
+        "gen3-leslie-wiggin-collett"
       ],
       "occupations": [
         "Vice President, Consolidated Papers, Inc. (Wisconsin Rapids, WI; retired 1988)",
@@ -1074,7 +1087,10 @@
         "gen5-gladys-florence-wegele"
       ],
       "children": [
-        "gen3-kent-groff-collett"
+        "gen3-kent-groff-collett",
+        "gen3-tama-louise-collett",
+        "gen3-chrisanne-collett",
+        "gen3-leslie-wiggin-collett"
       ],
       "occupations": [],
       "notes": "Born April 6, 1923 in Pittsburgh, Pennsylvania, daughter of Parker Elloit Wiggin (b. Ellsworth, KS) and Gladys Florence Wegele (b. Pittsburgh, PA). Attended Denison University in Granville, Ohio, where she met Groff Collett in 1942. Married Groff on June 29, 1946 in Oak Park, Illinois; they shared 75 years of marriage. Survived Groff in December 2021. Daughter of Parker Elliot Wiggin (born Ellsworth, KS) and Gladys Florence Wegele (born Pittsburgh, Allegheny Co., PA).",
@@ -1109,7 +1125,8 @@
       ],
       "children": [
         "gen4-groff-collett",
-        "gen4-william-barrow-collett-iii"
+        "gen4-william-barrow-collett-iii",
+        "gen4-catherine-ann-collett"
       ],
       "occupations": [
         "WWI Military Aviator — 139th & 12th Aero Squadrons (France); Commander, Ferry Pilot Landing Field at Gamaches on the Somme",
@@ -1154,7 +1171,8 @@
       ],
       "children": [
         "gen4-groff-collett",
-        "gen4-william-barrow-collett-iii"
+        "gen4-william-barrow-collett-iii",
+        "gen4-catherine-ann-collett"
       ],
       "occupations": [],
       "notes": "Born July 13, 1890 in Nortonville, Jefferson County, Kansas, daughter of William Downing Groff and Florence Lacy Webb. Met William Barrow Collett Jr. in 1916 while he worked at the First National Bank of Nortonville; married September 3, 1919. Survived her husband by nearly 30 years and is buried beside him at Arlington National Cemetery. Daughter of pioneer northeast Kansas physician Dr. William D. Groff (1865–1936, originally of Allenwood, Union County, PA) and Florence Webb of Nortonville, KS; listed as 'Mrs. William Collett of St. Joseph, Mo.' in her father's 1936 obituary.",
@@ -3569,7 +3587,7 @@
       "line": "paternal",
       "name": "Nancy Ann Stovall (Catledge)",
       "birth_date": "1926",
-      "birth_place": "Mississippi",
+      "birth_place": "Greenville, Washington County, Mississippi",
       "death_date": "1979",
       "death_place": null,
       "spouse": null,
@@ -3579,13 +3597,23 @@
       ],
       "children": [],
       "occupations": [],
-      "notes": "Sister of William Fletcher Stovall Sr.; daughter of Sheriff John Askew Stovall Sr. and Willie Fletcher.",
+      "notes": "Born 1926 in Greenville, Mississippi; eldest child of Sheriff John Askew Stovall Sr. and Willie O. Fletcher and sister of William Fletcher Stovall Sr. Married into the Catledge family; died in 1979. Confirmed as predeceased daughter/sister ('Nancey Anne Catledge' / 'Nancy Anne Catledge') in the obituaries of her mother Willie Fletcher Stovall (2002) and brother Peter Stovall (2008).",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — Nancy Ann Stovall (Catledge) (G9T8-DLR)",
           "url": "https://www.familysearch.org/en/tree/person/details/G9T8-DLR",
           "excerpt": "Verified on FamilySearch (PID G9T8-DLR)."
+        },
+        {
+          "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
+          "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
+          "excerpt": "Preceded in death by her husband, John A. Stovall, Sr.; daughter, Nancey Anne Catledge and a son, John A. Stovall, Jr."
+        },
+        {
+          "title": "Peter Stovall Obituary (Jan 24, 1938 – Nov 21, 2008) — Roller Funeral Homes, Mountain Home, AR",
+          "url": "https://www.rollerfuneralhomes.com/obituaries/Peter-Stovall?obId=47850418",
+          "excerpt": "Preceded in death by his parents; a brother: John A. Stovall; a sister: Nancy Anne Catledge."
         }
       ],
       "familysearch_pid": "G9T8-DLR"
@@ -3595,24 +3623,38 @@
       "generation": 3,
       "line": "paternal",
       "name": "John Askew Stovall Jr.",
-      "birth_date": "1927",
-      "birth_place": "Mississippi",
-      "death_date": "1999",
-      "death_place": null,
-      "spouse": null,
+      "birth_date": "1927-12-20",
+      "birth_place": "Greenville, Washington County, Mississippi",
+      "death_date": "1999-02-13",
+      "death_place": "Destin, Okaloosa County, Florida",
+      "spouse": "Mary Ellen Griffin Stovall",
       "parents": [
         "gen4-john-askew-stovall-sr",
         "gen4-willie-o-fletcher"
       ],
       "children": [],
-      "occupations": [],
-      "notes": "Brother of William Fletcher Stovall Sr.; son of Sheriff John Askew Stovall Sr. and Willie Fletcher.",
+      "occupations": [
+        "U.S. Marine Corps Veteran",
+        "Ordained Southern Baptist Minister",
+        "Educator (Auburn University, Arkansas Polytechnic College, Okaloosa County Schools)"
+      ],
+      "notes": "Born December 20, 1927 in Greenville, Mississippi; eldest brother of William Fletcher Stovall Sr., son of Sheriff John Askew Stovall Sr. and Willie O. Fletcher. Served in the U.S. Marine Corps; graduated from the University of Mississippi and University of Southern Mississippi. Ordained Southern Baptist minister in the 1950s; taught at Auburn University and Arkansas Polytechnic College (1956–1969) and at Wright and Longwood Elementary schools (1970–1989). Died unexpectedly of heart failure on February 13, 1999 in Destin, Florida shortly after his daily swim at Henderson Beach State Park. Survived by wife Mary Ellen Griffin Stovall and children Millie Johnecheck, Olivia Boggs, Esther Crumpton, and Roy Stovall.",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — John Askew Stovall Jr. (G9WX-D5W)",
           "url": "https://www.familysearch.org/en/tree/person/details/G9WX-D5W",
           "excerpt": "Verified on FamilySearch (PID G9WX-D5W)."
+        },
+        {
+          "title": "John A. Stovall Jr. Obituary (Feb 1999, Destin, FL) — GenealogyBuff Okaloosa County Archive",
+          "url": "https://www.genealogybuff.com/uco/webbbs_config.pl/read/1001",
+          "excerpt": "John A. Stovall Jr. of Destin, Fla., died unexpectedly Feb. 13, 1999; born 1927 in Greenville, Miss.; survived by wife Mary Ellen Griffin Stovall, four children, mother Willie Fletcher Stovall, and siblings Fletcher, Peter, and Christine Green."
+        },
+        {
+          "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
+          "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
+          "excerpt": "Preceded in death by her husband, John A. Stovall, Sr.; daughter, Nancey Anne Catledge and a son, John A. Stovall, Jr."
         }
       ],
       "familysearch_pid": "G9WX-D5W"
@@ -3622,24 +3664,37 @@
       "generation": 3,
       "line": "paternal",
       "name": "Peter Simpson Stovall",
-      "birth_date": "1938",
-      "birth_place": "Mississippi",
-      "death_date": "2008",
-      "death_place": null,
-      "spouse": null,
+      "birth_date": "1938-01-24",
+      "birth_place": "Greenville, Washington County, Mississippi",
+      "death_date": "2008-11-21",
+      "death_place": "Springfield, Missouri (resident of Mountain Home, Arkansas; buried Mulberry Cemetery)",
+      "spouse": "Merle Ann Cole (m. Oct 23, 1964, Opelika, AL; 1943–2026)",
       "parents": [
         "gen4-john-askew-stovall-sr",
         "gen4-willie-o-fletcher"
       ],
       "children": [],
-      "occupations": [],
-      "notes": "Brother of William Fletcher Stovall Sr.; named for his grandfather, Mississippi State Treasurer Peter Simpson Stovall.",
+      "occupations": [
+        "Pharmacist & Owner, Stovall Pharmacy (Mountain Home, AR)",
+        "U.S. Army Veteran"
+      ],
+      "notes": "Born January 24, 1938 in Greenville, Mississippi; brother of William Fletcher Stovall Sr. and named for his grandfather, Mississippi State Treasurer Peter Simpson Stovall. Graduated from Auburn University with a degree in pharmacy; U.S. Army veteran. Married Merle Ann Cole on October 23, 1964 in Opelika, Alabama. Owned Stovall Pharmacy in Mountain Home, Arkansas and later worked at Wal-Mart Pharmacy in Flippin. Died November 21, 2008 at St. John's Regional Health Center in Springfield, Missouri (buried Mulberry Cemetery, Mulberry, AR). Survived by wife Merle Ann Stovall and children Peter, CW4 Cole, Lee, and Dallas Stovall.",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — Peter Simpson Stovall (G6Q7-RWT)",
           "url": "https://www.familysearch.org/en/tree/person/details/G6Q7-RWT",
           "excerpt": "Verified on FamilySearch (PID G6Q7-RWT)."
+        },
+        {
+          "title": "Peter Stovall Obituary (Jan 24, 1938 – Nov 21, 2008) — Roller Funeral Homes, Mountain Home, AR",
+          "url": "https://www.rollerfuneralhomes.com/obituaries/Peter-Stovall?obId=47850418",
+          "excerpt": "Born Jan 24, 1938 in Greenville, MS to John A. and Willie O. Fletcher Stovall; married Merle Ann Cole Oct 23, 1964 in Opelika, AL; died Nov 21, 2008 in Springfield, MO; survived by wife, four children, brother Fletcher (Corinne) Stovall, and sister Christine Green."
+        },
+        {
+          "title": "Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)",
+          "url": "https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661",
+          "excerpt": "Survivors include two sons and their wives, Fletcher and Corinne Stovall of St. Louis, Missouri and Peter and Merle Anne Stovall of Mt. Home, Arkansas."
         }
       ],
       "familysearch_pid": "G6Q7-RWT"
@@ -3649,24 +3704,36 @@
       "generation": 3,
       "line": "paternal",
       "name": "Christine Stovall Green",
-      "birth_date": "1940",
-      "birth_place": "Mississippi",
-      "death_date": null,
-      "death_place": null,
-      "spouse": null,
+      "birth_date": "1940-02-11",
+      "birth_place": "Greenville, Washington County, Mississippi",
+      "death_date": "2011-01-17",
+      "death_place": "Troy, Pike County, Alabama (buried Old Lebanon Cemetery)",
+      "spouse": "Bob Green",
       "parents": [
         "gen4-john-askew-stovall-sr",
         "gen4-willie-o-fletcher"
       ],
       "children": [],
-      "occupations": [],
-      "notes": "Sister of William Fletcher Stovall Sr.; daughter of Sheriff John Askew Stovall Sr. and Willie Fletcher.",
+      "occupations": [
+        "Founder & Director, Troy Save-A-Life (25 years)"
+      ],
+      "notes": "Born February 11, 1940 in Greenville, Mississippi; youngest sibling of William Fletcher Stovall Sr., daughter of Sheriff John Askew Stovall Sr. and Willie O. Fletcher. Attended Auburn University. Married Bob Green (who preceded her in death). Founder and guiding force for 25 years of Troy Save-A-Life and pianist/Sunday School teacher at Old Lebanon Church in Troy, Alabama. Died January 17, 2011 in Troy, Alabama at age 70 (buried Old Lebanon Cemetery). Survived by sons Mark and Michael Green and brother Fletcher (Corinne) Stovall.",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — Christine Stovall Green (G89S-BW3)",
           "url": "https://www.familysearch.org/en/tree/person/details/G89S-BW3",
           "excerpt": "Verified on FamilySearch (PID G89S-BW3)."
+        },
+        {
+          "title": "Christine Stovall Green Obituary (Feb 11, 1940 – Jan 17, 2011) — Dillard Funeral Home, Troy, AL",
+          "url": "https://www.dillardfh.com/obituaries/Christine-Stovall-Green?obId=23955300",
+          "excerpt": "Christine Stovall Green, February 11, 1940 – January 17, 2011."
+        },
+        {
+          "title": "Christine Stovall Green Obituary — The Troy Messenger (Jan 18, 2011)",
+          "url": "https://www.troymessenger.com/obituaries/christine-stovall-green-16426",
+          "excerpt": "Mrs. Christine Stovall Green, age 70 of Troy, died Jan 17, 2011; born in Greenville, MS; attended Auburn University; preceded in death by husband Bob Green and parents John Stovall Sr. and Willie Stovall; survived by sons Mark and Michael Green and brother Fletcher and Corrine Stovall."
         }
       ],
       "familysearch_pid": "G89S-BW3"
@@ -7156,6 +7223,299 @@
         }
       ],
       "familysearch_pid": "M7G6-S9J"
+    },
+    {
+      "id": "gen1-dylan-thomas-stovall",
+      "generation": 1,
+      "line": "paternal",
+      "name": "Dylan Thomas Stovall",
+      "birth_date": "2001",
+      "birth_place": "United States",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen2-william-fletcher-stovall-jr",
+        "gen2-jamie-marie-collett"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Brother of William Fletcher Stovall III (Fletcher Stovall); son of William Fletcher Stovall Jr. and Jamie Marie Collett (Stovall). Born in 2001 (living).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "User confirmation (Fletcher Stovall, Dec 22, 2026)",
+          "url": "user-anchor://2026-12-22",
+          "excerpt": "Confirmed brother Dylan Thomas Stovall, born in 2001."
+        }
+      ]
+    },
+    {
+      "id": "gen2-marilyn-stovall-fitzgerald",
+      "generation": 2,
+      "line": "paternal",
+      "name": "Marilyn Stovall FitzGerald (Marilyn Stovall)",
+      "birth_date": null,
+      "birth_place": "United States",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen3-william-fletcher-stovall-sr",
+        "gen3-corinne-stovall"
+      ],
+      "children": [],
+      "occupations": [
+        "Majority Owner, TransChemical, Inc. (since 2016)",
+        "Director & Secretary, Transit Terminal, Inc."
+      ],
+      "notes": "Sister of William Fletcher Stovall Jr. and daughter of William Fletcher Stovall Sr. and Corinne Maxwell Stovall (confirmed by nephew Fletcher Stovall, Dec 22, 2026). Purchased majority interest in TransChemical, Inc. in 2016, leading to WBENC women-owned business certification in 2017; also listed as Director & Secretary of Transit Terminal, Inc. alongside William Fletcher Stovall Sr. and Jr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "User confirmation (Fletcher Stovall, Dec 22, 2026)",
+          "url": "user-anchor://2026-12-22",
+          "excerpt": "Confirmed aunt Marilyn Stovall (father William Fletcher Stovall Jr.'s sister)."
+        },
+        {
+          "title": "TRANSIT TERMINAL, INC. — Missouri Secretary of State Entity Record (via Exa/OpenCorporates)",
+          "url": "https://exa.ai/library/legal/entity/4vm0t2sywx1",
+          "excerpt": "Officers: William Fletcher Stovall, Sr (president, director); William Fletcher Stovall, Jr (director, treasurer); Marilyn Stovall-Fitzgerald (director, secretary)."
+        },
+        {
+          "title": "Avantis (TransChemical) — Our History",
+          "url": "https://avantisusa.com/our-company/",
+          "excerpt": "2016: Marilyn Stovall FitzGerald purchase majority interest. 2017: WBENC certification is achieved."
+        }
+      ]
+    },
+    {
+      "id": "gen2-roberta-ann-collett",
+      "generation": 2,
+      "line": "maternal-collett",
+      "name": "Roberta Ann Collett (Neuwirth)",
+      "birth_date": "1977-05-19",
+      "birth_place": "Wisconsin Rapids, Wood County, Wisconsin",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Matthew Neuwirth (m. Jan 11, 2003, St. Louis, MO)",
+      "parents": [
+        "gen3-kent-groff-collett",
+        "gen3-constance-hagen"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Born May 19, 1977 in Wisconsin Rapids, Wisconsin; second of four children of Kent Groff Collett and Constance 'Connie' Hagen and sister of Jamie Marie Collett (Stovall). Married Matthew Neuwirth on January 11, 2003 in St. Louis, Missouri (son Nicolas David Neuwirth, b. Feb 12, 2008). Named 'Roberta (Matthew) Neuwirth' in grandfather Groff Collett's December 2021 obituary. Collett Family History Archive Ref. 43T25.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Grandchildren include 'Jamie (Fletcher, Jr.) Stovall, Roberta (Matthew) Neuwirth, Jefferey (Chrissy) Collett, Gregory (Laura) Collett'."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T25",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43T25 Roberta Ann Collett was born at Wisconsin Rapids on 19th May 1977. On 11th January 2003 she married Matthew Neuwirth at St Louis in Missouri."
+        }
+      ]
+    },
+    {
+      "id": "gen2-jefferey-charles-collett",
+      "generation": 2,
+      "line": "maternal-collett",
+      "name": "Jefferey Charles Collett",
+      "birth_date": "1978-12-03",
+      "birth_place": "Fond du Lac, Fond du Lac County, Wisconsin",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Christina 'Chrissy' Brianne DeVenney (m. July 29, 2006, Columbia, MO)",
+      "parents": [
+        "gen3-kent-groff-collett",
+        "gen3-constance-hagen"
+      ],
+      "children": [],
+      "occupations": [
+        "Account Manager, Von Hoffmann Corp."
+      ],
+      "notes": "Born December 3, 1978 in Fond du Lac, Fond du Lac County, Wisconsin; twin brother of Gregory Groff Collett and brother of Jamie Marie Collett (Stovall), son of Kent Groff Collett and Constance 'Connie' Hagen. Married Christina ('Chrissy') Brianne DeVenney on July 29, 2006 at First Christian Church in Columbia, Missouri. Named 'Jefferey (Chrissy) Collett' in grandfather Groff Collett's December 2021 obituary. Collett Family History Archive Ref. 43T26.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Grandchildren include 'Jefferey (Chrissy) Collett'."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T26",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43T26 Jefferey Charles Collett was the twin brother of Gregory, born at Fond du Lac in Fond du Lac County on 3rd December 1978. Married Christina (Chrissy) Brianne de Venney on 29th July 2006 at First Christian Church in Columbia, Missouri."
+        },
+        {
+          "title": "DeVenney and Collett plan to exchange vows July 29 — St. Louis Call Newspapers (July 25, 2006)",
+          "url": "https://callnewspapers.com/devenney-and-collett-plan-to-exchange-vows-july-29/",
+          "excerpt": "Jefferey Collett, son of Kent Collett and Connie and Bob Worden of Oakville and Custer, Wis., and Christina DeVenney plan a July 29 wedding at First Christian Church in Columbia."
+        }
+      ]
+    },
+    {
+      "id": "gen2-gregory-groff-collett",
+      "generation": 2,
+      "line": "maternal-collett",
+      "name": "Gregory Groff Collett",
+      "birth_date": "1978-12-03",
+      "birth_place": "Fond du Lac County, Wisconsin",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Laura",
+      "parents": [
+        "gen3-kent-groff-collett",
+        "gen3-constance-hagen"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Born December 3, 1978 in Fond du Lac County, Wisconsin; twin brother of Jefferey Charles Collett and youngest of four children of Kent Groff Collett and Constance 'Connie' Hagen (brother of Jamie Marie Collett Stovall). Married Laura. Named 'Gregory (Laura) Collett' in grandfather Groff Collett's December 2021 obituary. Collett Family History Archive Ref. 43T27.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Grandchildren include 'Gregory (Laura) Collett'."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T27",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43T27 Gregory Groff Collett was born at Fond du Lac County on 3rd December 1978, twin brother of Jefferey and youngest child of Kent Groff Collett and Constance Hagen; married Laura."
+        }
+      ]
+    },
+    {
+      "id": "gen3-tama-louise-collett",
+      "generation": 3,
+      "line": "maternal-collett",
+      "name": "Tama Louise Collett (Mobisson)",
+      "birth_date": "1948-10-14",
+      "birth_place": "Boston, Suffolk County, Massachusetts",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Prof. Oliver Udemmadu Ogbonnia Mobisson (m. Oct 4, 1969, Cambridge, MA; d. before Dec 2021)",
+      "parents": [
+        "gen4-groff-collett",
+        "gen4-lila-grace-wiggin"
+      ],
+      "children": [],
+      "occupations": [
+        "Staff Accountant, Pilgrim Healthcare"
+      ],
+      "notes": "Born October 14, 1948 in Boston, Massachusetts; eldest child of Groff Collett and Lila Grace Wiggin and sister of Kent Groff Collett. Attended Rockford College in Illinois. Married MIT graduate student and computer scientist Prof. Oliver Udemmadu Ogbonnia Mobisson (b. Apr 23, 1943, Awo-Idemili, Orlu, Nigeria) on October 4, 1969 in Cambridge, MA. Lived in Nigeria from 1985 to 1991 before returning to Wisconsin Rapids and Boston. Mother of Geoffrey, Kathrine, Laura, and Grammy-nominated recording artist Jidenna Theodore Mobisson (b. May 4, 1985). Collett Family History Archive Ref. 43S119.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss. Preceded in death by son-in-law Oliver Mobission."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43S119",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43S119 Tama Louise Collett was born in Boston, Massachusetts on 14th October 1948; married Oliver Udemmadu Ogbonnia Mobisson on 4th October 1969 at Cambridge; mother of Geoffrey, Kathrine, Laura, and Jidenna Theodore Mobisson."
+        }
+      ]
+    },
+    {
+      "id": "gen3-chrisanne-collett",
+      "generation": 3,
+      "line": "maternal-collett",
+      "name": "Chrisanne Collett (Freund / Waldo)",
+      "birth_date": "1949-12-24",
+      "birth_place": "Appleton, Outagamie County, Wisconsin",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Douglas Harold Freund (m. June 30, 1979, div.); Jeffrey Mark Waldo (m. July 24, 1997)",
+      "parents": [
+        "gen4-groff-collett",
+        "gen4-lila-grace-wiggin"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Born December 24, 1949 in Appleton, Outagamie County, Wisconsin; second child of Groff Collett and Lila Grace Wiggin and sister of Kent Groff Collett. Married (1) Douglas Harold Freund on June 30, 1979 in Wisconsin Rapids, WI (daughters Kori Elise and Kristin Ashley Freund; later divorced), and (2) Jeffrey Mark Waldo on July 24, 1997 (stepchildren Michael Lee and Elizabeth Ann Waldo). Named 'Chrisanne (Jeffrey) Waldo' in Groff Collett's December 2021 obituary. Collett Family History Archive Ref. 43S120.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43S120",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43S120 Chrisanne Collett was born at Appleton, Wisconsin on 24th December 1949; married (1) Douglas Harold Freund (1979, div.) and (2) Jeffrey Mark Waldo on 24th July 1997."
+        }
+      ]
+    },
+    {
+      "id": "gen3-leslie-wiggin-collett",
+      "generation": 3,
+      "line": "maternal-collett",
+      "name": "Leslie Wiggin Collett (Moss)",
+      "birth_date": "1961-08-17",
+      "birth_place": "Wisconsin Rapids, Wood County, Wisconsin",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Stephen John Moss (m. Oct 1, 1988, Wisconsin Rapids, WI)",
+      "parents": [
+        "gen4-groff-collett",
+        "gen4-lila-grace-wiggin"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Born August 17, 1961 in Wisconsin Rapids, Wood County, Wisconsin; youngest child of Groff Collett and Lila Grace Wiggin and sister of Kent Groff Collett. Earned a degree in mathematics from the University of Wisconsin–Platteville. Married Stephen John Moss (b. Mar 23, 1961, WI) on October 1, 1988 in Wisconsin Rapids, WI; resided in De Pere, Wisconsin as of 2021. Children: Alexander Stephen, Laura Kathrine, and Samuel Patrick Moss. Collett Family History Archive Ref. 43S122.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43S122",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43S122 Leslie Wiggin Collett was born at Wisconsin Rapids on 17th August 1961; earned mathematics degree from UW-Platteville; married Stephen John Moss on 1st October 1988; resided in De Pere, Wisconsin."
+        }
+      ]
+    },
+    {
+      "id": "gen4-catherine-ann-collett",
+      "generation": 4,
+      "line": "maternal-collett",
+      "name": "Catherine Ann 'Kate' Collett (Buck)",
+      "birth_date": "1924-11-15",
+      "birth_place": "Atchison, Atchison County, Kansas",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Robert 'Bob' Louis Buck (m. May 10, 1952, Chicago, IL; 1921–2009)",
+      "parents": [
+        "gen5-william-barrow-collett-jr",
+        "gen5-vera-frances-groff"
+      ],
+      "children": [],
+      "occupations": [
+        "Nursery School Educator"
+      ],
+      "notes": "Born November 15, 1924 in Atchison, Kansas; sister of Groff Collett and William Barrow Collett III, daughter of Lt. Col. William Barrow Collett Jr. and Vera Frances Groff. Graduated from Central High School in St. Joseph, MO (1942) and earned a degree in Nursery School Education from Boston University (1950); taught in Oak Park, Chicago (Girls' Latin School), and Elgin, IL. Married Robert ('Bob') Louis Buck (1921–2009) on May 10, 1952 in Chicago; moved to Barrington, IL in 1965. Survived brother Groff Collett in December 2021. Collett Family History Archive Ref. 43R205.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)",
+          "url": "https://www.ryanfh.com/obituaries/groff-collett",
+          "excerpt": "Siblings: Sister, Catherine Buck. Preceded in death by brother William Barrow Collett III and in-law Robert L. Buck."
+        },
+        {
+          "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43R205",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "43R205 Catherine Ann Collett was born at Atchison on 15th November 1924; graduated Boston University (1950); married Robert (Bob) Louis Buck on 10th May 1952 in Chicago; moved to Barrington, Illinois."
+        }
+      ]
     }
   ],
   "migration_stops": [
@@ -7468,9 +7828,10 @@
   ],
   "gaps_and_questions": [
     {
-      "area": "Generation 2–3 Family Connections",
-      "question": "Is Marilyn Stovall FitzGerald (who bought majority interest in TransChemical in 2016) your aunt (William Fletcher Stovall Sr.'s daughter) or another relative?",
-      "why_it_matters": "Public corporate filings list her alongside William Fletcher Stovall Sr. and Jr. on Transit Terminal, Inc., so confirming her exact relationship ensures living family members are placed accurately on the interactive tree."
+      "area": "RESOLVED — Generation 1–3 Close Siblings (Dec 22, 2026)",
+      "question": "RESOLVED (Dec 22, 2026): Fletcher confirmed Marilyn Stovall FitzGerald as his aunt (William Fletcher Stovall Jr.'s sister) and Dylan Thomas Stovall (b. 2001) as his brother; public obituaries & the Collett Family History Archive also verified Jamie Marie Collett's 3 siblings (Roberta, Jefferey, Gregory), Kent Groff Collett's 3 siblings (Tama, Chrisanne, Leslie), and Groff Collett's sister Catherine.",
+      "why_it_matters": "Public corporate filings list her alongside William Fletcher Stovall Sr. and Jr. on Transit Terminal, Inc., so confirming her exact relationship ensures living family members are placed accurately on the interactive tree.",
+      "status": "resolved"
     },
     {
       "area": "Generation 14 (Pre-1555 England)",

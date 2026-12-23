@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useApp } from '../app-state'
-import { byId, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName, siblingRecords } from '../lib/genealogy'
+import { byId, closeSiblings, extractYear, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName } from '../lib/genealogy'
 import type { Person } from '../types'
 
 const NODE_W = 156
@@ -13,6 +13,7 @@ interface LocalNode {
   depth: number
   y: number
   parentIds: string[]
+  sibling?: boolean
 }
 
 export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
@@ -71,18 +72,20 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
             if (!person) return null
             const colors = paletteFor(person)
             const dim = !matchesBranch(person, app.branch)
+            const sibling = Boolean(node.sibling)
             return (
               <button
                 key={node.id}
                 data-person-id={node.id}
+                data-sibling={sibling ? 'true' : undefined}
                 onClick={() => app.openPerson(node.id)}
-                className="absolute overflow-hidden rounded-lg border px-2 py-1 text-left shadow-sm"
+                className={`absolute overflow-hidden rounded-lg border px-2 py-1 text-left ${sibling ? 'border-dashed shadow-none' : 'shadow-sm'}`}
                 style={{
                   left: node.x,
                   top: node.y,
                   width: node.id === ROOT_ID ? 176 : NODE_W,
                   height: node.id === ROOT_ID ? 58 : NODE_H,
-                  background: colors.fill,
+                  background: sibling ? '#FBF9F6' : colors.fill,
                   borderColor: colors.accent,
                   opacity: dim ? 0.35 : 1,
                 }}
@@ -90,7 +93,7 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
                 <span className="block truncate font-serif text-[13px] leading-tight" style={{ color: colors.ink }}>
                   {shortName(person.name)}
                 </span>
-                <span className="block truncate text-[10px] text-[#6F675E]">{lifespan(person)}</span>
+                <span className="block truncate text-[10px] text-[#6F675E]">{sibling ? `Sibling · ${lifespan(person)}` : lifespan(person)}</span>
               </button>
             )
           })}
@@ -133,7 +136,7 @@ function buildLayout(maxGeneration: number) {
   const motherId = root?.parents[1]
   const left = fatherId ? layoutBranch(fatherId, maxGeneration) : null
   const right = motherId ? layoutBranch(motherId, maxGeneration) : null
-  const nodes: { id: string; x: number; y: number }[] = []
+  const nodes: { id: string; x: number; y: number; sibling?: boolean }[] = []
   const edges: { key: string; d: string }[] = []
 
   const placeSide = (tree: ReturnType<typeof layoutBranch> | null, direction: -1 | 1) => {
@@ -142,7 +145,7 @@ function buildLayout(maxGeneration: number) {
     for (const node of tree.nodes) {
       const x = direction * (node.depth + 1) * COL + (direction < 0 ? -NODE_W : 0)
       const y = node.y + shift
-      nodes.push({ id: node.id, x, y })
+      nodes.push({ id: node.id, x, y, sibling: node.sibling })
     }
   }
   placeSide(left, -1)
@@ -151,21 +154,41 @@ function buildLayout(maxGeneration: number) {
   const rootX = -88
   const rootY = -29
   nodes.push({ id: ROOT_ID, x: rootX, y: rootY })
+  if (root) {
+    const { above, below } = splitByBirth(root, closeSiblings(root).filter((sibling) => sibling.generation <= maxGeneration))
+    above.forEach((sibling, index) => {
+      nodes.push({
+        id: sibling.id,
+        x: rootX + (176 - NODE_W) / 2,
+        y: rootY - (index + 1) * (NODE_H + ROW),
+        sibling: true,
+      })
+    })
+    below.forEach((sibling, index) => {
+      nodes.push({
+        id: sibling.id,
+        x: rootX + (176 - NODE_W) / 2,
+        y: rootY + 58 + ROW + index * (NODE_H + ROW),
+        sibling: true,
+      })
+    })
+  }
 
   const at = new Map(nodes.map((node) => [node.id, node]))
   const connect = (fromId: string, toId: string) => {
     const from = at.get(fromId)
     const to = at.get(toId)
     if (!from || !to) return
-    const x1 = from.x + (from.id === ROOT_ID ? 176 : NODE_W) / 2
-    const y1 = from.y + (from.id === ROOT_ID ? 58 : NODE_H) / 2
-    const x2 = to.x + NODE_W / 2
-    const y2 = to.y + NODE_H / 2
-    const mid = (x1 + x2) / 2
-    edges.push({ key: `${fromId}-${toId}`, d: `M ${x1} ${y1} C ${mid} ${y1}, ${mid} ${y2}, ${x2} ${y2}` })
+    edges.push({ key: `${fromId}-${toId}`, d: elbow(from, to) })
   }
   if (fatherId) connect(ROOT_ID, fatherId)
   if (motherId) connect(ROOT_ID, motherId)
+  if (root) {
+    for (const sibling of closeSiblings(root)) {
+      if (!at.has(sibling.id)) continue
+      for (const parentId of root.parents) connect(sibling.id, parentId)
+    }
+  }
   for (const tree of [left, right]) {
     if (!tree) continue
     for (const node of tree.nodes) {
@@ -228,18 +251,17 @@ function layoutBranch(rootId: string, maxGeneration: number) {
     const parentIds = parents.map((parent) => parent.id)
     const y = anchor - NODE_H / 2
     nodes.push({ id, depth, y, parentIds })
-    const siblings = siblingRecords(person).profiles.filter(
-      (sibling) => !seen.has(sibling.id) && sibling.generation <= maxGeneration && sibling.generation <= 5,
+    const { above, below } = splitByBirth(
+      person,
+      closeSiblings(person).filter((sibling) => !seen.has(sibling.id) && sibling.generation <= maxGeneration),
     )
-    const above = siblings.filter((_, index) => index % 2 === 0)
-    const below = siblings.filter((_, index) => index % 2 === 1)
     above.forEach((sibling, index) => {
       seen.add(sibling.id)
-      nodes.push({ id: sibling.id, depth, y: y - (index + 1) * (NODE_H + ROW), parentIds: [] })
+      nodes.push({ id: sibling.id, depth, y: y - (index + 1) * (NODE_H + ROW), parentIds, sibling: true })
     })
     below.forEach((sibling, index) => {
       seen.add(sibling.id)
-      nodes.push({ id: sibling.id, depth, y: y + NODE_H + ROW + index * (NODE_H + ROW), parentIds: [] })
+      nodes.push({ id: sibling.id, depth, y: y + NODE_H + ROW + index * (NODE_H + ROW), parentIds, sibling: true })
     })
     let minY = 0
     let maxY = NODE_H
@@ -253,6 +275,32 @@ function layoutBranch(rootId: string, maxGeneration: number) {
     return { nodes, height: Math.max(maxY - Math.min(minY, 0), NODE_H), anchor: anchor - Math.min(minY, 0) }
   }
   return walk(rootId, 0)
+}
+
+function splitByBirth(person: Person, siblings: Person[]) {
+  const mine = extractYear(person.birth_date)
+  const above: Person[] = []
+  const below: Person[] = []
+  for (const sibling of siblings) {
+    const year = extractYear(sibling.birth_date)
+    if (mine != null && year != null && year < mine) above.push(sibling)
+    else below.push(sibling)
+  }
+  above.sort((a, b) => (extractYear(b.birth_date) ?? 0) - (extractYear(a.birth_date) ?? 0))
+  below.sort((a, b) => (extractYear(a.birth_date) ?? 9999) - (extractYear(b.birth_date) ?? 9999) || a.name.localeCompare(b.name))
+  return { above, below }
+}
+
+function elbow(from: { id: string; x: number; y: number }, to: { id: string; x: number; y: number }) {
+  const fromW = from.id === ROOT_ID ? 176 : NODE_W
+  const fromH = from.id === ROOT_ID ? 58 : NODE_H
+  const goingLeft = to.x + NODE_W / 2 < from.x + fromW / 2
+  const x1 = goingLeft ? from.x : from.x + fromW
+  const y1 = from.y + fromH / 2
+  const x2 = goingLeft ? to.x + NODE_W : to.x
+  const y2 = to.y + NODE_H / 2
+  const lane = (x1 + x2) / 2
+  return `M ${x1} ${y1} H ${lane} V ${y2} H ${x2}`
 }
 
 function chartParents(person: Person, maxGeneration: number): Person[] {

@@ -193,6 +193,38 @@ export function namedChildren(person: Person): string[] {
   return person.children.filter((child) => !byId.has(child))
 }
 
+export function closeSiblings(person: Person): Person[] {
+  return siblingRecords(person)
+    .profiles.filter((sibling) => sibling.generation <= 3)
+    .sort((a, b) => (extractYear(a.birth_date) ?? 9999) - (extractYear(b.birth_date) ?? 9999) || a.name.localeCompare(b.name))
+}
+
+export interface CloseGroup {
+  label: string
+  people: Person[]
+}
+
+export function closeFamilyGroups(): CloseGroup[] {
+  const root = byId.get(ROOT_ID)
+  if (!root) return []
+  const groups: CloseGroup[] = []
+  const own = closeSiblings(root)
+  if (own.length) groups.push({ label: 'Fletcher’s siblings', people: own })
+  const [father, mother] = resolvedParents(root)
+  const add = (person: Person | undefined, label: string) => {
+    if (!person) return
+    const siblings = closeSiblings(person)
+    if (siblings.length) groups.push({ label, people: siblings })
+    for (const grand of resolvedParents(person)) {
+      const theirs = closeSiblings(grand)
+      if (theirs.length) groups.push({ label: `Siblings of ${shortName(grand.name)}`, people: theirs })
+    }
+  }
+  add(father, 'Dad’s siblings')
+  add(mother, 'Mom’s siblings')
+  return groups
+}
+
 export function siblingRecords(person: Person): { profiles: Person[]; named: string[] } {
   const profiles = new Map<string, Person>()
   const named = new Set<string>()

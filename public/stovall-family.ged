@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR STOVALL_TREE
 2 NAME Stovall & Collett Family Tree Research Archive
-2 VERS 3.0
+2 VERS 3.1
 1 DEST ANY
 1 DATE 22 DEC 2026
 1 SUBM @SUBM1@
@@ -318,7 +318,7 @@
 2 DATE ABT 1700
 2 PLAC Henrico County, Colony of Virginia
 1 DEAT
-2 DATE 1781
+2 DATE ABT 1781
 2 PLAC Granville County, North Carolina
 1 OCCU Planter
 1 OCCU Granville County Militia (1754)
@@ -340,7 +340,7 @@
 2 DATE ABT 1711
 2 PLAC Colony of Virginia
 1 DEAT
-2 DATE AFT 1781
+2 DATE ABT 1781
 2 PLAC Granville County, North Carolina
 1 FAMS @F12@
 1 NOTE Generation 9 | Branch: maternal-spouse | Confidence: verified. Spouse(s): John Stovall Sr.. Signed dower rights on John Stovall Sr.'s 1734 Goochland County, VA deed and named in hi
@@ -352,7 +352,7 @@
 1 NAME Bartholomew /Stovall/ Sr.
 1 REFN gen10-bartholomew-stovall
 1 BIRT
-2 DATE 1665
+2 DATE ABT 1665
 2 PLAC Albury Parish, Surrey, England
 1 DEAT
 2 DATE 1 MAY 1721
@@ -377,7 +377,7 @@
 2 DATE ABT 1663
 2 PLAC Henrico County, Colony of Virginia
 1 DEAT
-2 DATE BEF 2 OCT 1736
+2 DATE ABT 1736
 2 PLAC Henrico County, Colony of Virginia
 1 FAMC @F16@
 1 FAMS @F14@
@@ -396,7 +396,7 @@
 1 NAME George /Stovold/
 1 REFN gen11-george-stovold
 1 BIRT
-2 DATE 1623
+2 DATE ABT 1623
 2 PLAC Albury (Alborough), Surrey, England
 1 DEAT
 2 DATE ABT 1665
@@ -763,7 +763,7 @@
 2 DATE ABT 1740
 2 PLAC Colwich or Mavesyn Ridware, Staffordshire, England
 1 DEAT
-2 DATE 1771
+2 DATE ABT 1771
 2 PLAC Staffordshire, England
 1 OCCU Iron Slitter (Kings Bromley, Staffordshire)
 1 FAMC @F31@
@@ -781,7 +781,7 @@
 2 DATE ABT 1715
 2 PLAC Mavesyn Ridware, Staffordshire, England
 1 DEAT
-2 DATE 1796
+2 DATE ABT 1796
 2 PLAC Brereton / Longdon, Staffordshire, England
 1 FAMC @F32@
 1 FAMS @F31@
@@ -794,7 +794,7 @@
 1 NAME William /Collett/
 1 REFN gen12-william-collett-1682
 1 BIRT
-2 DATE 1682
+2 DATE ABT 1682
 2 PLAC Mavesyn Ridware, Staffordshire, England
 1 DEAT
 2 PLAC Staffordshire, England
@@ -837,7 +837,7 @@
 1 NAME Bartholomew /Tickner/
 1 REFN gen12-bartholomew-tickner
 1 BIRT
-2 DATE 1570
+2 DATE ABT 1570
 2 PLAC Albury, Surrey, England
 1 DEAT
 2 DATE 15 OCT 1653
@@ -935,7 +935,7 @@
 1 NAME Thomas Burton of /Cobbs/
 1 REFN gen11-thomas-burton-of-cobbs
 1 BIRT
-2 DATE BEF 1628
+2 DATE ABT 1628
 2 PLAC England (uncertain)
 1 DEAT
 2 DATE ABT 1685
@@ -955,7 +955,7 @@
 2 DATE ABT 1640
 2 PLAC Colony of Virginia
 1 DEAT
-2 DATE 1699
+2 DATE ABT 1699
 2 PLAC Henrico County, Colony of Virginia
 1 FAMS @F16@
 1 NOTE Generation 11 | Branch: paternal-burton-hatcher | Confidence: verified. Spouse(s): 1st William Hatcher Jr. (d. 1670); 2nd Thomas Burton of Cobbs (m. 1670, d. 1685); 3rd John Stewar
@@ -986,7 +986,7 @@
 2 DATE ABT 1613
 2 PLAC England
 1 DEAT
-2 DATE BEF 1 APR 1680
+2 DATE ABT 1680
 2 PLAC Henrico County, Colony of Virginia
 1 OCCU English Merchant
 1 OCCU Virginia Planter (1,000+ acres)
@@ -1036,7 +1036,7 @@
 2 DATE ABT 1755
 2 PLAC Granville County, Province of North Carolina
 1 DEAT
-2 DATE 1819
+2 DATE ABT 1819
 2 PLAC Madison County, Alabama
 1 OCCU Planter
 1 FAMC @F38@
@@ -1056,7 +1056,7 @@
 2 DATE ABT 1753
 2 PLAC Granville County, Province of North Carolina
 1 DEAT
-2 DATE AFT 1819
+2 DATE ABT 1819
 2 PLAC Madison County, Alabama
 1 FAMS @F11@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. Spouse(s): Abner Tatom (m. abt 3 May 1780, Granville County, NC). Named in the 15 July 1819 Madison County, Ala
@@ -1230,7 +1230,7 @@
 2 DATE ABT 1745
 2 PLAC Isle of Wight County, Colony of Virginia
 1 DEAT
-2 DATE 1815
+2 DATE ABT 1815
 2 PLAC Bertie County, North Carolina
 1 OCCU Planter
 1 FAMS @F42@
@@ -1301,7 +1301,7 @@
 1 SOUR @S86@
 2 NOTE Lists wife Ann (Rice) Outlaw, married 1714 Norfolk County, VA.
 0 @I72@ INDI
-1 NAME Edward /Outlaw/ I
+1 NAME Edward Outlaw /I/
 1 REFN gen12-edward-outlaw-i
 1 BIRT
 2 DATE ABT 1652
@@ -1401,7 +1401,7 @@
 1 NAME Hendrick /Heermans/
 1 REFN gen10-hendrick-heermans
 1 BIRT
-2 DATE BEF 3 SEP 1681
+2 DATE ABT 1681
 2 PLAC Province of New York
 1 DEAT
 2 DATE 1750
@@ -1417,7 +1417,7 @@
 1 NAME Annetie van /Wagenen/
 1 REFN gen10-annetie-van-wagenen
 1 BIRT
-2 DATE BEF 7 SEP 1684
+2 DATE ABT 1684
 2 PLAC Province of New York
 1 DEAT
 2 PLAC Dutchess County, Province of New York
@@ -1433,7 +1433,7 @@
 2 DATE ABT 1650
 2 PLAC Drenthe, Netherlands / New Netherland
 1 DEAT
-2 DATE AFT 1700
+2 DATE ABT 1700
 2 PLAC Kingston / Ulster County, Province of New York
 1 OCCU Colonial New York Settler
 1 FAMC @F51@
@@ -1549,7 +1549,7 @@
 1 NAME Capt. Johannes Abraham /Fonda/
 1 REFN gen9-johannes-abraham-fonda
 1 BIRT
-2 DATE 1749
+2 DATE ABT 1749
 2 PLAC Catskill, Greene County, New York (bapt. Linlithgo Reformed Church, Livingston, NY)
 1 DEAT
 2 DATE 1810
@@ -1584,7 +1584,7 @@
 1 NAME Capt. Abraham Janse /Fonda/
 1 REFN gen10-abraham-janse-fonda
 1 BIRT
-2 DATE 1707
+2 DATE ABT 1707
 2 PLAC Albany, Albany County, Province of New York
 1 DEAT
 2 DATE 30 JUL 1762
@@ -1602,7 +1602,7 @@
 1 NAME Jannetje Hallenbeck 'Jane' /Muller/
 1 REFN gen10-jannetje-muller
 1 BIRT
-2 DATE 1719
+2 DATE ABT 1719
 2 PLAC Claverack, Columbia County, Province of New York
 1 DEAT
 2 DATE 16 DEC 1812
@@ -1648,7 +1648,7 @@
 1 NAME Douw Jellis /Fonda/
 1 REFN gen12-douw-jellis-fonda
 1 BIRT
-2 DATE 1641
+2 DATE ABT 1641
 2 PLAC Amsterdam, Noord-Holland, Dutch Republic (bapt. Nieuwe Kerk)
 1 DEAT
 2 DATE 22 NOV 1700
@@ -1721,7 +1721,7 @@
 2 DATE 1580
 2 PLAC Aegum, Friesland, Dutch Republic (Netherlands)
 1 DEAT
-2 DATE BEF 27 JUL 1670
+2 DATE ABT 1670
 2 PLAC Aegum, Friesland, Dutch Republic (Netherlands)
 1 OCCU Frisian Landholder
 1 FAMC @F60@
@@ -1794,7 +1794,7 @@
 2 DATE 1515
 2 PLAC Friesland, Netherlands
 1 DEAT
-2 DATE AFT 17 MAY 1556
+2 DATE ABT 1556
 2 PLAC Friesland, Netherlands
 1 FAMS @F62@
 1 NOTE Generation 17 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Both Hennedr (b. 1500, Lutkewierum, Friesland). Generation 17 ancestor in Friesland, Netherlands
@@ -1943,54 +1943,93 @@
 1 _FSFTID G9T8-DLR
 1 BIRT
 2 DATE 1926
-2 PLAC Mississippi
+2 PLAC Greenville, Washington County, Mississippi
 1 DEAT
 2 DATE 1979
 1 FAMC @F3@
-1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G9T8-DLR. Sister of William Fletcher Stovall Sr.; daughter of Sheriff John Askew Stovall Sr. and Willie Fl
-2 CONC etcher.
+1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G9T8-DLR. Born 1926 in Greenville, Mississippi; eldest child of Sheriff John Askew Stovall Sr. and Willie 
+2 CONC O. Fletcher and sister of William Fletcher Stovall Sr. Married into the Catledge family; died in 1979. Confirmed as predeceased daughter/sister ('Nancey Anne Catledge' / 'Nancy Ann
+2 CONC e Catledge') in the obituaries of her mother Willie Fletcher Stovall (2002) and brother Peter Stovall (2008).
 1 SOUR @S109@
 2 NOTE Verified on FamilySearch (PID G9T8-DLR).
+1 SOUR @S4@
+2 NOTE Preceded in death by her husband, John A. Stovall, Sr.; daughter, Nancey Anne Catledge and a son, John A. Stovall, Jr.
+1 SOUR @S110@
+2 NOTE Preceded in death by his parents; a brother: John A. Stovall; a sister: Nancy Anne Catledge.
 0 @I114@ INDI
 1 NAME John Askew /Stovall/ Jr.
 1 REFN gen3-john-askew-stovall-jr
 1 _FSFTID G9WX-D5W
 1 BIRT
-2 DATE 1927
-2 PLAC Mississippi
+2 DATE 20 DEC 1927
+2 PLAC Greenville, Washington County, Mississippi
 1 DEAT
-2 DATE 1999
+2 DATE 13 FEB 1999
+2 PLAC Destin, Okaloosa County, Florida
+1 OCCU U.S. Marine Corps Veteran
+1 OCCU Ordained Southern Baptist Minister
+1 OCCU Educator (Auburn University, Arkansas Polytechnic College, Okaloosa County Schools)
 1 FAMC @F3@
-1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G9WX-D5W. Brother of William Fletcher Stovall Sr.; son of Sheriff John Askew Stovall Sr. and Willie Fletch
-2 CONC er.
-1 SOUR @S110@
+1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G9WX-D5W. Spouse(s): Mary Ellen Griffin Stovall. Born December 20, 1927 in Greenville, Mississippi; eldest
+2 CONC  brother of William Fletcher Stovall Sr., son of Sheriff John Askew Stovall Sr. and Willie O. Fletcher. Served in the U.S. Marine Corps; graduated from the University of Mississipp
+2 CONC i and University of Southern Mississippi. Ordained Southern Baptist minister in the 1950s; taught at Auburn University and Arkansas Polytechnic College (1956–1969) and at Wright an
+2 CONC d Longwood Elementary schools (1970–1989). Died unexpectedly of heart failure on February 13, 1999 in Destin, Florida shortly after his daily swim at Henderson Beach State Park. Su
+2 CONC rvived by wife Mary Ellen Griffin Stovall and children Millie Johnecheck, Olivia Boggs, Esther Crumpton, and Roy Stovall.
+1 SOUR @S111@
 2 NOTE Verified on FamilySearch (PID G9WX-D5W).
+1 SOUR @S5@
+2 NOTE John A. Stovall Jr. of Destin, Fla., died unexpectedly Feb. 13, 1999; born 1927 in Greenville, Miss.; survived by wife Mary Ellen Griffin Stovall, four children, mother Willie Flet
+3 CONC cher Stovall, and siblings Fletcher, Peter, and Christine Green.
+1 SOUR @S4@
+2 NOTE Preceded in death by her husband, John A. Stovall, Sr.; daughter, Nancey Anne Catledge and a son, John A. Stovall, Jr.
 0 @I115@ INDI
 1 NAME Peter Simpson /Stovall/
 1 REFN gen3-peter-simpson-stovall-1938
 1 _FSFTID G6Q7-RWT
 1 BIRT
-2 DATE 1938
-2 PLAC Mississippi
+2 DATE 24 JAN 1938
+2 PLAC Greenville, Washington County, Mississippi
 1 DEAT
-2 DATE 2008
+2 DATE 21 NOV 2008
+2 PLAC Springfield, Missouri (resident of Mountain Home, Arkansas; buried Mulberry Cemetery)
+1 OCCU Pharmacist & Owner, Stovall Pharmacy (Mountain Home, AR)
+1 OCCU U.S. Army Veteran
 1 FAMC @F3@
-1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G6Q7-RWT. Brother of William Fletcher Stovall Sr.; named for his grandfather, Mississippi State Treasurer 
-2 CONC Peter Simpson Stovall.
-1 SOUR @S111@
+1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G6Q7-RWT. Spouse(s): Merle Ann Cole (m. Oct 23, 1964, Opelika, AL; 1943–2026). Born January 24, 1938 in Gr
+2 CONC eenville, Mississippi; brother of William Fletcher Stovall Sr. and named for his grandfather, Mississippi State Treasurer Peter Simpson Stovall. Graduated from Auburn University wi
+2 CONC th a degree in pharmacy; U.S. Army veteran. Married Merle Ann Cole on October 23, 1964 in Opelika, Alabama. Owned Stovall Pharmacy in Mountain Home, Arkansas and later worked at Wa
+2 CONC l-Mart Pharmacy in Flippin. Died November 21, 2008 at St. John's Regional Health Center in Springfield, Missouri (buried Mulberry Cemetery, Mulberry, AR). Survived by wife Merle An
+2 CONC n Stovall and children Peter, CW4 Cole, Lee, and Dallas Stovall.
+1 SOUR @S112@
 2 NOTE Verified on FamilySearch (PID G6Q7-RWT).
+1 SOUR @S110@
+2 NOTE Born Jan 24, 1938 in Greenville, MS to John A. and Willie O. Fletcher Stovall; married Merle Ann Cole Oct 23, 1964 in Opelika, AL; died Nov 21, 2008 in Springfield, MO; survived by
+3 CONC  wife, four children, brother Fletcher (Corinne) Stovall, and sister Christine Green.
+1 SOUR @S4@
+2 NOTE Survivors include two sons and their wives, Fletcher and Corinne Stovall of St. Louis, Missouri and Peter and Merle Anne Stovall of Mt. Home, Arkansas.
 0 @I116@ INDI
 1 NAME Christine Stovall /Green/
 1 REFN gen3-christine-green
 1 _FSFTID G89S-BW3
 1 BIRT
-2 DATE 1940
-2 PLAC Mississippi
+2 DATE 11 FEB 1940
+2 PLAC Greenville, Washington County, Mississippi
+1 DEAT
+2 DATE 17 JAN 2011
+2 PLAC Troy, Pike County, Alabama (buried Old Lebanon Cemetery)
+1 OCCU Founder & Director, Troy Save-A-Life (25 years)
 1 FAMC @F3@
-1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G89S-BW3. Sister of William Fletcher Stovall Sr.; daughter of Sheriff John Askew Stovall Sr. and Willie Fl
-2 CONC etcher.
-1 SOUR @S112@
+1 NOTE Generation 3 | Branch: paternal | Confidence: verified. FamilySearch PID: G89S-BW3. Spouse(s): Bob Green. Born February 11, 1940 in Greenville, Mississippi; youngest sibling of Wil
+2 CONC liam Fletcher Stovall Sr., daughter of Sheriff John Askew Stovall Sr. and Willie O. Fletcher. Attended Auburn University. Married Bob Green (who preceded her in death). Founder and
+2 CONC  guiding force for 25 years of Troy Save-A-Life and pianist/Sunday School teacher at Old Lebanon Church in Troy, Alabama. Died January 17, 2011 in Troy, Alabama at age 70 (buried O
+2 CONC ld Lebanon Cemetery). Survived by sons Mark and Michael Green and brother Fletcher (Corinne) Stovall.
+1 SOUR @S113@
 2 NOTE Verified on FamilySearch (PID G89S-BW3).
+1 SOUR @S114@
+2 NOTE Christine Stovall Green, February 11, 1940 – January 17, 2011.
+1 SOUR @S115@
+2 NOTE Mrs. Christine Stovall Green, age 70 of Troy, died Jan 17, 2011; born in Greenville, MS; attended Auburn University; preceded in death by husband Bob Green and parents John Stovall
+3 CONC  Sr. and Willie Stovall; survived by sons Mark and Michael Green and brother Fletcher and Corrine Stovall.
 0 @I117@ INDI
 1 NAME Lee /Stovall/
 1 REFN gen4-lee-stovall
@@ -2003,7 +2042,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: LHL7-TY6. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S113@
+1 SOUR @S116@
 2 NOTE Verified on FamilySearch (PID LHL7-TY6).
 0 @I118@ INDI
 1 NAME Bess /Stovall/
@@ -2017,7 +2056,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: KD34-XLJ. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S114@
+1 SOUR @S117@
 2 NOTE Verified on FamilySearch (PID KD34-XLJ).
 0 @I119@ INDI
 1 NAME Annie Christine /Stovall/
@@ -2031,7 +2070,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: KC4S-CSG. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S115@
+1 SOUR @S118@
 2 NOTE Verified on FamilySearch (PID KC4S-CSG).
 0 @I120@ INDI
 1 NAME Lillian /Stovall/
@@ -2043,7 +2082,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: 96CQ-WSM. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S116@
+1 SOUR @S119@
 2 NOTE Verified on FamilySearch (PID 96CQ-WSM).
 0 @I121@ INDI
 1 NAME Ernest /Stovall/
@@ -2055,7 +2094,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: LHL7-YSR. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S117@
+1 SOUR @S120@
 2 NOTE Verified on FamilySearch (PID LHL7-YSR).
 0 @I122@ INDI
 1 NAME Russell Harris /Stovall/
@@ -2069,7 +2108,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: G4XN-TGR. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S118@
+1 SOUR @S121@
 2 NOTE Verified on FamilySearch (PID G4XN-TGR).
 0 @I123@ INDI
 1 NAME Louise Askew /Stovall/
@@ -2083,7 +2122,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: KCV3-7KJ. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S119@
+1 SOUR @S122@
 2 NOTE Verified on FamilySearch (PID KCV3-7KJ).
 0 @I124@ INDI
 1 NAME Peter Simpson /Stovall/
@@ -2095,7 +2134,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: 96CQ-WSQ. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S120@
+1 SOUR @S123@
 2 NOTE Verified on FamilySearch (PID 96CQ-WSQ).
 0 @I125@ INDI
 1 NAME Mabel /Stovall/
@@ -2107,7 +2146,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: 96CQ-WS7. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S121@
+1 SOUR @S124@
 2 NOTE Verified on FamilySearch (PID 96CQ-WS7).
 0 @I126@ INDI
 1 NAME William Tatum /Stovall/
@@ -2121,7 +2160,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: G6FY-HJS. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S122@
+1 SOUR @S125@
 2 NOTE Verified on FamilySearch (PID G6FY-HJS).
 0 @I127@ INDI
 1 NAME Mary Read /Stovall/
@@ -2135,7 +2174,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: G9T8-D3C. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S123@
+1 SOUR @S126@
 2 NOTE Verified on FamilySearch (PID G9T8-D3C).
 0 @I128@ INDI
 1 NAME Joseph Pendleton /Stovall/
@@ -2149,7 +2188,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: KZCX-S5V. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S124@
+1 SOUR @S127@
 2 NOTE Verified on FamilySearch (PID KZCX-S5V).
 0 @I129@ INDI
 1 NAME Clement Ewing /Stovall/
@@ -2163,7 +2202,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: LHL7-Y7S. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S125@
+1 SOUR @S128@
 2 NOTE Verified on FamilySearch (PID LHL7-Y7S).
 0 @I130@ INDI
 1 NAME Annie Louise /Stovall/
@@ -2177,7 +2216,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. FamilySearch PID: G2LB-W4M. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna
 2 CONC  Read Askew (1871–1958); sibling of Sheriff John Askew Stovall Sr.
-1 SOUR @S126@
+1 SOUR @S129@
 2 NOTE Verified on FamilySearch (PID G2LB-W4M).
 0 @I131@ INDI
 1 NAME Gladys Lurlyne /Stovall/
@@ -2187,7 +2226,7 @@
 1 FAMC @F4@
 1 NOTE Generation 4 | Branch: paternal | Confidence: verified. One of the 16 children of Mississippi State Treasurer Peter Simpson Stovall (1863–1922) and Anna Read Askew (1871–1958); sib
 2 CONC ling of Sheriff John Askew Stovall Sr.
-1 SOUR @S127@
+1 SOUR @S130@
 2 NOTE Listed among the 16 children of Peter Simpson Stovall and Anna Read Askew.
 0 @I132@ INDI
 1 NAME Lucella /Stovall/
@@ -2200,7 +2239,7 @@
 1 FAMC @F6@
 1 NOTE Generation 5 | Branch: paternal | Confidence: verified. FamilySearch PID: LHL7-TQT. Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling o
 2 CONC f Peter Simpson Stovall.
-1 SOUR @S128@
+1 SOUR @S131@
 2 NOTE Verified on FamilySearch (PID LHL7-TQT).
 0 @I133@ INDI
 1 NAME Virginia 'Jennie' /Stovall/
@@ -2213,7 +2252,7 @@
 1 FAMC @F6@
 1 NOTE Generation 5 | Branch: paternal | Confidence: verified. FamilySearch PID: KZW9-YKY. Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling o
 2 CONC f Peter Simpson Stovall.
-1 SOUR @S129@
+1 SOUR @S132@
 2 NOTE Verified on FamilySearch (PID KZW9-YKY).
 0 @I134@ INDI
 1 NAME Joseph Pendleton /Stovall/
@@ -2226,7 +2265,7 @@
 1 FAMC @F6@
 1 NOTE Generation 5 | Branch: paternal | Confidence: verified. FamilySearch PID: LHL7-YMH. Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling o
 2 CONC f Peter Simpson Stovall.
-1 SOUR @S130@
+1 SOUR @S133@
 2 NOTE Verified on FamilySearch (PID LHL7-YMH).
 0 @I135@ INDI
 1 NAME Cynthia Rebecca /Stovall/
@@ -2239,7 +2278,7 @@
 1 FAMC @F6@
 1 NOTE Generation 5 | Branch: paternal | Confidence: verified. FamilySearch PID: M3DM-3HB. Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling o
 2 CONC f Peter Simpson Stovall.
-1 SOUR @S131@
+1 SOUR @S134@
 2 NOTE Verified on FamilySearch (PID M3DM-3HB).
 0 @I136@ INDI
 1 NAME Mary Adeline /Stovall/
@@ -2252,7 +2291,7 @@
 1 FAMC @F6@
 1 NOTE Generation 5 | Branch: paternal | Confidence: verified. FamilySearch PID: LHLW-WHV. Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling o
 2 CONC f Peter Simpson Stovall.
-1 SOUR @S132@
+1 SOUR @S135@
 2 NOTE Verified on FamilySearch (PID LHLW-WHV).
 0 @I137@ INDI
 1 NAME Sara Clementine 'Sallie' /Stovall/
@@ -2265,7 +2304,7 @@
 1 FAMC @F6@
 1 NOTE Generation 5 | Branch: paternal | Confidence: verified. FamilySearch PID: LLWD-LJ2. Child of Dr. William Tatum Stovall (1828–1906) and Sarah Clementine Ewing (1832–1873); sibling o
 2 CONC f Peter Simpson Stovall.
-1 SOUR @S133@
+1 SOUR @S136@
 2 NOTE Verified on FamilySearch (PID LLWD-LJ2).
 0 @I138@ INDI
 1 NAME Amanda E. /Stovall/
@@ -2274,7 +2313,7 @@
 1 FAMC @F8@
 1 NOTE Generation 6 | Branch: paternal | Confidence: verified. FamilySearch PID: KFYS-C8B. Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William T
 2 CONC atum Stovall.
-1 SOUR @S134@
+1 SOUR @S137@
 2 NOTE Verified on FamilySearch (PID KFYS-C8B).
 0 @I139@ INDI
 1 NAME Rev. Absolem Lewis /Stovall/
@@ -2284,7 +2323,7 @@
 1 FAMC @F8@
 1 NOTE Generation 6 | Branch: paternal | Confidence: verified. FamilySearch PID: LQ5D-TZX. Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William T
 2 CONC atum Stovall.
-1 SOUR @S135@
+1 SOUR @S138@
 2 NOTE Verified on FamilySearch (PID LQ5D-TZX).
 0 @I140@ INDI
 1 NAME Mary Ann /Stovall/
@@ -2293,7 +2332,7 @@
 1 FAMC @F8@
 1 NOTE Generation 6 | Branch: paternal | Confidence: verified. FamilySearch PID: LH8N-BPB. Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William T
 2 CONC atum Stovall.
-1 SOUR @S136@
+1 SOUR @S139@
 2 NOTE Verified on FamilySearch (PID LH8N-BPB).
 0 @I141@ INDI
 1 NAME Nancy Louise /Stovall/
@@ -2302,7 +2341,7 @@
 1 FAMC @F8@
 1 NOTE Generation 6 | Branch: paternal | Confidence: verified. FamilySearch PID: LZ6Q-8PQ. Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William T
 2 CONC atum Stovall.
-1 SOUR @S137@
+1 SOUR @S140@
 2 NOTE Verified on FamilySearch (PID LZ6Q-8PQ).
 0 @I142@ INDI
 1 NAME Emily Menville /Stovall/
@@ -2311,7 +2350,7 @@
 1 FAMC @F8@
 1 NOTE Generation 6 | Branch: paternal | Confidence: verified. FamilySearch PID: LDRL-S6N. Child of William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831); sibling of Dr. William T
 2 CONC atum Stovall.
-1 SOUR @S138@
+1 SOUR @S141@
 2 NOTE Verified on FamilySearch (PID LDRL-S6N).
 0 @I143@ INDI
 1 NAME Nancy /Fletcher/
@@ -2324,7 +2363,7 @@
 2 DATE 1982
 1 FAMC @F5@
 1 NOTE Generation 4 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G95M-SZZ. Sister of Willie Fletcher Stovall; daughter of William Fletcher and Nancy E. Floyd.
-1 SOUR @S139@
+1 SOUR @S142@
 2 NOTE Verified on FamilySearch (PID G95M-SZZ).
 0 @I144@ INDI
 1 NAME John Floyd /Fletcher/
@@ -2337,7 +2376,7 @@
 2 DATE 1965
 1 FAMC @F5@
 1 NOTE Generation 4 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LD6Q-8SB. Brother of Willie Fletcher Stovall; son of William Fletcher and Nancy E. Floyd.
-1 SOUR @S140@
+1 SOUR @S143@
 2 NOTE Verified on FamilySearch (PID LD6Q-8SB).
 0 @I145@ INDI
 1 NAME William /Fletcher/
@@ -2353,7 +2392,7 @@
 1 FAMS @F5@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LD6S-QH2. Spouse(s): Nancy E. Floyd (1886–1966). Father of Willie Fletcher Stovall and origin
 2 CONC  of the 'Fletcher' family name. Verified via FamilySearch (LD6S-QH2, 4 sources); buried in Old Cleveland Cemetery, Cleveland, Bolivar County, Mississippi.
-1 SOUR @S141@
+1 SOUR @S144@
 2 NOTE FamilySearch record (4 sources) for William Fletcher (1867–1933), buried Old Cleveland Cemetery, Cleveland, Bolivar Co., MS; husband of Nancy E. Floyd.
 0 @I146@ INDI
 1 NAME Charles Henry /Fletcher/
@@ -2367,7 +2406,7 @@
 1 FAMC @F67@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KVL5-JLX. Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of W
 2 CONC illiam Fletcher.
-1 SOUR @S142@
+1 SOUR @S145@
 2 NOTE Verified on FamilySearch (PID KVL5-JLX).
 0 @I147@ INDI
 1 NAME Oliver /Fletcher/
@@ -2381,7 +2420,7 @@
 1 FAMC @F67@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: GWB8-PWZ. Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of W
 2 CONC illiam Fletcher.
-1 SOUR @S143@
+1 SOUR @S146@
 2 NOTE Verified on FamilySearch (PID GWB8-PWZ).
 0 @I148@ INDI
 1 NAME Olivia /Fletcher/
@@ -2393,7 +2432,7 @@
 1 FAMC @F67@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L25S-YH9. Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of W
 2 CONC illiam Fletcher.
-1 SOUR @S144@
+1 SOUR @S147@
 2 NOTE Verified on FamilySearch (PID L25S-YH9).
 0 @I149@ INDI
 1 NAME John /Fletcher/
@@ -2405,7 +2444,7 @@
 1 FAMC @F67@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L25S-YCV. Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of W
 2 CONC illiam Fletcher.
-1 SOUR @S145@
+1 SOUR @S148@
 2 NOTE Verified on FamilySearch (PID L25S-YCV).
 0 @I150@ INDI
 1 NAME Wille /Fletcher/
@@ -2417,7 +2456,7 @@
 1 FAMC @F67@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L25S-Y8J. Child of John Fletcher (1828–aft. 1880) and Mary Ann French (b. 1840); sibling of W
 2 CONC illiam Fletcher.
-1 SOUR @S146@
+1 SOUR @S149@
 2 NOTE Verified on FamilySearch (PID L25S-Y8J).
 0 @I151@ INDI
 1 NAME John /Fletcher/
@@ -2427,13 +2466,13 @@
 2 DATE 15 MAR 1828
 2 PLAC Good Hope, Leake County, Mississippi
 1 DEAT
-2 DATE AFT 1880
+2 DATE ABT 1880
 2 PLAC Mississippi
 1 FAMC @F68@
 1 FAMS @F67@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 946T-7LJ. Spouse(s): Mary Ann French (m. 7 Feb 1857, Rankin Co., MS). Born 15 Mar 1828 in Goo
 2 CONC d Hope, Leake County, Mississippi; married Mary Ann French on 7 Feb 1857 in Rankin County, MS. Verified on FamilySearch (946T-7LJ, 5 sources).
-1 SOUR @S147@
+1 SOUR @S150@
 2 NOTE FamilySearch record (5 sources) for John Fletcher, b. 15 Mar 1828 Good Hope, Leake Co., MS, d. aft. 1880 MS; m. Mary Ann French 7 Feb 1857 Rankin Co., MS.
 0 @I152@ INDI
 1 NAME Mary Ann /French/
@@ -2445,7 +2484,7 @@
 1 FAMS @F67@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 946T-7LP. Spouse(s): John Fletcher (m. 7 Feb 1857, Rankin Co., MS). Born 1840 in Mississippi;
 2 CONC  married John Fletcher on 7 Feb 1857 in Rankin County, MS. Verified on FamilySearch (946T-7LP, 7 sources).
-1 SOUR @S148@
+1 SOUR @S151@
 2 NOTE FamilySearch record (7 sources) for Mary Ann French, b. 1840 MS; m. John Fletcher 7 Feb 1857 Rankin Co., MS.
 0 @I153@ INDI
 1 NAME Asa /Fletcher/ Sr.
@@ -2458,7 +2497,7 @@
 1 FAMS @F68@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L7FS-1JW. Spouse(s): Rebecca Elizabeth Ratliff (m. 20 Mar 1822, Alabama). Pioneer Fletcher an
 2 CONC cestor; married Rebecca Elizabeth Ratliff on 20 Mar 1822 in Alabama before settling in Mississippi.
-1 SOUR @S149@
+1 SOUR @S152@
 2 NOTE Verified on FamilySearch (PID L7FS-1JW).
 0 @I154@ INDI
 1 NAME Rebecca Elizabeth /Ratliff/
@@ -2471,7 +2510,7 @@
 1 FAMS @F68@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LZZ9-FRL. Spouse(s): Asa Fletcher Sr. (m. 20 Mar 1822, Alabama). Married Asa Fletcher Sr. on 
 2 CONC 20 Mar 1822 in Alabama; mother of John Fletcher and six siblings.
-1 SOUR @S150@
+1 SOUR @S153@
 2 NOTE Verified on FamilySearch (PID LZZ9-FRL).
 0 @I155@ INDI
 1 NAME Robert Leanders /Fletcher/
@@ -2482,7 +2521,7 @@
 1 FAMC @F68@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: MW9S-7JN. Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); si
 2 CONC bling of John Fletcher.
-1 SOUR @S151@
+1 SOUR @S154@
 2 NOTE Verified on FamilySearch (PID MW9S-7JN).
 0 @I156@ INDI
 1 NAME James Newton /Fletcher/
@@ -2493,7 +2532,7 @@
 1 FAMC @F68@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 2BLY-ZGP. Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); si
 2 CONC bling of John Fletcher.
-1 SOUR @S152@
+1 SOUR @S155@
 2 NOTE Verified on FamilySearch (PID 2BLY-ZGP).
 0 @I157@ INDI
 1 NAME Mary /Fletcher/
@@ -2506,7 +2545,7 @@
 1 FAMC @F68@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LKHG-9WT. Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); si
 2 CONC bling of John Fletcher.
-1 SOUR @S153@
+1 SOUR @S156@
 2 NOTE Verified on FamilySearch (PID LKHG-9WT).
 0 @I158@ INDI
 1 NAME Harriot /Fletcher/
@@ -2519,7 +2558,7 @@
 1 FAMC @F68@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: K46V-33P. Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); si
 2 CONC bling of John Fletcher.
-1 SOUR @S154@
+1 SOUR @S157@
 2 NOTE Verified on FamilySearch (PID K46V-33P).
 0 @I159@ INDI
 1 NAME Susan /Fletcher/
@@ -2532,7 +2571,7 @@
 1 FAMC @F68@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LJ2M-N3G. Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); si
 2 CONC bling of John Fletcher.
-1 SOUR @S155@
+1 SOUR @S158@
 2 NOTE Verified on FamilySearch (PID LJ2M-N3G).
 0 @I160@ INDI
 1 NAME Elizabeth Ann /Fletcher/
@@ -2543,7 +2582,7 @@
 2 DATE 1870
 1 FAMC @F68@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. Child of Asa Fletcher Sr. (1795–1878) and Rebecca Elizabeth Ratliff (1797–1870); sibling of John Fletcher.
-1 SOUR @S156@
+1 SOUR @S159@
 2 NOTE Listed among children of Asa Fletcher Sr. and Rebecca Elizabeth Ratliff (1832–1870).
 0 @I161@ INDI
 1 NAME Exer L. /Floyd/
@@ -2557,7 +2596,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 9M4B-BSC. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S157@
+1 SOUR @S160@
 2 NOTE Verified on FamilySearch (PID 9M4B-BSC).
 0 @I162@ INDI
 1 NAME Byron Buford /Floyd/
@@ -2571,7 +2610,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: M912-WFJ. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S158@
+1 SOUR @S161@
 2 NOTE Verified on FamilySearch (PID M912-WFJ).
 0 @I163@ INDI
 1 NAME Lawson L. /Floyd/
@@ -2585,7 +2624,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 94L6-M3Y. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S159@
+1 SOUR @S162@
 2 NOTE Verified on FamilySearch (PID 94L6-M3Y).
 0 @I164@ INDI
 1 NAME Beulah Elizabeth /Floyd/
@@ -2599,7 +2638,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 9M4B-B3F. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S160@
+1 SOUR @S163@
 2 NOTE Verified on FamilySearch (PID 9M4B-B3F).
 0 @I165@ INDI
 1 NAME Dr. John Bunyan /Floyd/ Sr.
@@ -2614,7 +2653,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KZYD-P1X. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S161@
+1 SOUR @S164@
 2 NOTE Verified on FamilySearch (PID KZYD-P1X).
 0 @I166@ INDI
 1 NAME Myrtle /Floyd/
@@ -2628,7 +2667,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: GS9P-PKL. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S162@
+1 SOUR @S165@
 2 NOTE Verified on FamilySearch (PID GS9P-PKL).
 0 @I167@ INDI
 1 NAME James Reece /Floyd/
@@ -2642,7 +2681,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 97K9-RG3. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S163@
+1 SOUR @S166@
 2 NOTE Verified on FamilySearch (PID 97K9-RG3).
 0 @I168@ INDI
 1 NAME Kracy J. /Floyd/
@@ -2654,7 +2693,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LR79-7KD. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S164@
+1 SOUR @S167@
 2 NOTE Verified on FamilySearch (PID LR79-7KD).
 0 @I169@ INDI
 1 NAME Ruby M. /Floyd/
@@ -2666,7 +2705,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 9M4B-BQF. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S165@
+1 SOUR @S168@
 2 NOTE Verified on FamilySearch (PID 9M4B-BQF).
 0 @I170@ INDI
 1 NAME Nelson Lee Harris /Floyd/
@@ -2680,7 +2719,7 @@
 1 FAMC @F46@
 1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 94LD-X1Z. Child of John Frederick Floyd (1854–1898) and Sarah Seletha Nelson (1860–1929); sib
 2 CONC ling of Nancy E. Floyd Fletcher.
-1 SOUR @S166@
+1 SOUR @S169@
 2 NOTE Verified on FamilySearch (PID 94LD-X1Z).
 0 @I171@ INDI
 1 NAME John Frederick /Floyd/
@@ -2696,7 +2735,7 @@
 1 FAMS @F46@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KC75-PV9. Spouse(s): Sarah Seletha Nelson (m. 30 Sep 1877, Lawrence Co., MS). Born 14 Apr 185
 2 CONC 4 in Simpson County, MS; married Sarah Seletha Nelson on 30 Sep 1877 in Lawrence County, MS; buried in Cleveland, MS. Verified on FamilySearch (KC75-PV9, 12 sources).
-1 SOUR @S167@
+1 SOUR @S170@
 2 NOTE FamilySearch record (12 sources) for John Frederick Floyd (14 Apr 1854 – 28 Aug 1898), buried Cleveland, MS.
 0 @I172@ INDI
 1 NAME Sarah Seletha /Nelson/
@@ -2713,7 +2752,7 @@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KD16-GZ2. Spouse(s): John Frederick Floyd (m. 30 Sep 1877, Lawrence Co., MS). Born 1860 in La
 2 CONC wrence County, MS; married John Frederick Floyd on 30 Sep 1877 in Lawrence County, MS; mother of 11 children including Nancy E. Floyd Fletcher. Verified on FamilySearch (KD16-GZ2, 
 2 CONC 13 sources).
-1 SOUR @S168@
+1 SOUR @S171@
 2 NOTE FamilySearch record (13 sources) for Sarah Seletha Nelson (1860 – 30 Oct 1929), m. John Frederick Floyd 30 Sep 1877 Lawrence Co., MS.
 0 @I173@ INDI
 1 NAME James Harris /Floyd/
@@ -2726,7 +2765,7 @@
 1 FAMS @F69@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 27DY-N6P. Spouse(s): Exer Love Womack (m. 1847, MS). Father of John Frederick Floyd; married 
 2 CONC Exer Love Womack in 1847 in Mississippi.
-1 SOUR @S169@
+1 SOUR @S172@
 2 NOTE Verified on FamilySearch (PID 27DY-N6P).
 0 @I174@ INDI
 1 NAME Exer Love /Womack/
@@ -2739,7 +2778,7 @@
 1 FAMS @F69@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L1LL-8RL. Spouse(s): James Harris Floyd (m. 1847, MS). Mother of John Frederick Floyd; marrie
 2 CONC d James Harris Floyd in 1847 in Mississippi.
-1 SOUR @S170@
+1 SOUR @S173@
 2 NOTE Verified on FamilySearch (PID L1LL-8RL).
 0 @I175@ INDI
 1 NAME Zachariah /Nelson/
@@ -2752,7 +2791,7 @@
 1 FAMS @F70@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 9KD9-XN7. Spouse(s): Elizabeth Jane Miller (m. 1858, Wilkinson Co., MS). Father of Sarah Sele
 2 CONC tha Nelson; married Elizabeth Jane Miller in 1858 in Wilkinson County, Mississippi.
-1 SOUR @S171@
+1 SOUR @S174@
 2 NOTE Verified on FamilySearch (PID 9KD9-XN7).
 0 @I176@ INDI
 1 NAME Elizabeth Jane /Miller/
@@ -2765,7 +2804,7 @@
 1 FAMS @F70@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KGCQ-S4V. Spouse(s): Zachariah Nelson (m. 1858, Wilkinson Co., MS). Mother of Sarah Seletha N
 2 CONC elson; married Zachariah Nelson in 1858 in Wilkinson County, Mississippi.
-1 SOUR @S172@
+1 SOUR @S175@
 2 NOTE Verified on FamilySearch (PID KGCQ-S4V).
 0 @I177@ INDI
 1 NAME William /Ewing/
@@ -2776,7 +2815,7 @@
 1 FAMC @F9@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G2GG-9FD. Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sar
 2 CONC ah Clementine Ewing Stovall.
-1 SOUR @S173@
+1 SOUR @S176@
 2 NOTE Verified on FamilySearch (PID G2GG-9FD).
 0 @I178@ INDI
 1 NAME James Sims /Ewing/
@@ -2789,7 +2828,7 @@
 1 FAMC @F9@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: K8LK-1K9. Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sar
 2 CONC ah Clementine Ewing Stovall.
-1 SOUR @S174@
+1 SOUR @S177@
 2 NOTE Verified on FamilySearch (PID K8LK-1K9).
 0 @I179@ INDI
 1 NAME Susan Jane /Ewing/
@@ -2802,7 +2841,7 @@
 1 FAMC @F9@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KV24-D4Q. Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sar
 2 CONC ah Clementine Ewing Stovall.
-1 SOUR @S175@
+1 SOUR @S178@
 2 NOTE Verified on FamilySearch (PID KV24-D4Q).
 0 @I180@ INDI
 1 NAME Violet Druscilla /Ewing/
@@ -2815,7 +2854,7 @@
 1 FAMC @F9@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: K4YD-7BX. Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sar
 2 CONC ah Clementine Ewing Stovall.
-1 SOUR @S176@
+1 SOUR @S179@
 2 NOTE Verified on FamilySearch (PID K4YD-7BX).
 0 @I181@ INDI
 1 NAME Rebecca Caroline /Ewing/
@@ -2828,7 +2867,7 @@
 1 FAMC @F9@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G91P-Q42. Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sar
 2 CONC ah Clementine Ewing Stovall.
-1 SOUR @S177@
+1 SOUR @S180@
 2 NOTE Verified on FamilySearch (PID G91P-Q42).
 0 @I182@ INDI
 1 NAME John /Ewing/
@@ -2839,7 +2878,7 @@
 1 FAMC @F9@
 1 NOTE Generation 6 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G2GG-VY4. Child of Joseph Ewing (1793–1841) and Rebecca McWhorter (1800–1875); sibling of Sar
 2 CONC ah Clementine Ewing Stovall.
-1 SOUR @S178@
+1 SOUR @S181@
 2 NOTE Verified on FamilySearch (PID G2GG-VY4).
 0 @I183@ INDI
 1 NAME Joseph /Ewing/
@@ -2856,7 +2895,7 @@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8QB-Y5Y. Spouse(s): Rebecca McWhorter (m. 5 Dec 1820, Madison Co., AL). Born 16 Dec 1793 in 
 2 CONC Kentucky; married Rebecca McWhorter on 5 Dec 1820 in Madison County, Alabama; died 26 Sep 1841 in Lawrence County, AL. Verified on FamilySearch (L8QB-Y5Y, 4 sources); paternal link
 2 CONC  to Charles Ewing (GKDG-23J) is probable.
-1 SOUR @S179@
+1 SOUR @S182@
 2 NOTE FamilySearch record (4 sources) for Joseph Ewing (16 Dec 1793 KY – 26 Sep 1841 Lawrence Co., AL).
 0 @I184@ INDI
 1 NAME Rebecca /McWhorter/
@@ -2873,7 +2912,7 @@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8QB-YXY. Spouse(s): Joseph Ewing (m. 5 Dec 1820, Madison Co., AL). Born 4 Aug 1800 in Tennes
 2 CONC see, daughter of Revolutionary War Patriot Pvt. John McWhorter and Rhoda Simril; married Joseph Ewing on 5 Dec 1820 in Madison County, AL; died 14 Mar 1875 in Tupelo, Lee County, M
 2 CONC S and buried in Glenwood Cemetery.
-1 SOUR @S180@
+1 SOUR @S183@
 2 NOTE Verified on FamilySearch (PID L8QB-YXY).
 0 @I185@ INDI
 1 NAME Charles /Ewing/
@@ -2886,7 +2925,7 @@
 1 FAMS @F71@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: probable. FamilySearch PID: GKDG-23J. Listed on FamilySearch (GKDG-23J) as father of Joseph Ewing (1793–1841) and Elizabe
 2 CONC th 'Betsy' Ewing (b. 1796); marked probable because FamilySearch currently attaches 0 primary sources to this profile.
-1 SOUR @S181@
+1 SOUR @S184@
 2 NOTE FamilySearch profile GKDG-23J (0 attached sources; marked probable pending primary-record confirmation).
 0 @I186@ INDI
 1 NAME Elizabeth 'Betsy' /Ewing/
@@ -2896,7 +2935,7 @@
 2 DATE 1796
 1 FAMC @F71@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: probable. FamilySearch PID: 97GX-CX1. Daughter of Charles Ewing (GKDG-23J); probable sister of Joseph Ewing.
-1 SOUR @S182@
+1 SOUR @S185@
 2 NOTE Verified on FamilySearch (PID 97GX-CX1).
 0 @I187@ INDI
 1 NAME Pvt. John /McWhorter/
@@ -2914,7 +2953,7 @@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KG12-F64. Spouse(s): Rhoda Simril (1765–1834). Third verified Revolutionary War Patriot in Fl
 2 CONC etcher Stovall's direct ancestry! Born 1758 in Rowan County, NC; served as a Private in the South Carolina Militia during the American Revolution; migrated via Tennessee to Mount H
 2 CONC ope, Lawrence County, Alabama where he died 4 Mar 1840. Verified on FamilySearch (KG12-F64, 13 sources).
-1 SOUR @S183@
+1 SOUR @S186@
 2 NOTE FamilySearch record (13 sources) for Pvt. John McWhorter (1758 Rowan Co., NC – 4 Mar 1840 Mount Hope, Lawrence Co., AL), Revolutionary War Patriot, SC Militia.
 0 @I188@ INDI
 1 NAME Rhoda /Simril/
@@ -2930,7 +2969,7 @@
 1 FAMS @F72@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8ST-68Z. Spouse(s): Pvt. John McWhorter (1758–1840). Born 1765 in Rowan County, NC, daughter
 2 CONC  of James Simril and Violet Barry; married Revolutionary War Patriot Pvt. John McWhorter; died 1834 in Mount Hope, Lawrence County, AL and buried at Rock Springs Cemetery.
-1 SOUR @S184@
+1 SOUR @S187@
 2 NOTE Verified on FamilySearch (PID L8ST-68Z).
 0 @I189@ INDI
 1 NAME Hance Campbell /McWhorter/
@@ -2943,7 +2982,7 @@
 1 FAMC @F72@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8QB-YHS. Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of R
 2 CONC ebecca McWhorter Ewing.
-1 SOUR @S185@
+1 SOUR @S188@
 2 NOTE Verified on FamilySearch (PID L8QB-YHS).
 0 @I190@ INDI
 1 NAME Rhoda /McWhorter/
@@ -2956,7 +2995,7 @@
 1 FAMC @F72@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8QB-YC7. Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of R
 2 CONC ebecca McWhorter Ewing.
-1 SOUR @S186@
+1 SOUR @S189@
 2 NOTE Verified on FamilySearch (PID L8QB-YC7).
 0 @I191@ INDI
 1 NAME Sarah /McWhorter/
@@ -2967,7 +3006,7 @@
 1 FAMC @F72@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8QB-YJD. Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of R
 2 CONC ebecca McWhorter Ewing.
-1 SOUR @S187@
+1 SOUR @S190@
 2 NOTE Verified on FamilySearch (PID L8QB-YJD).
 0 @I192@ INDI
 1 NAME Jane /McWhorter/
@@ -2980,7 +3019,7 @@
 1 FAMC @F72@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KHQR-TQS. Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of R
 2 CONC ebecca McWhorter Ewing.
-1 SOUR @S188@
+1 SOUR @S191@
 2 NOTE Verified on FamilySearch (PID KHQR-TQS).
 0 @I193@ INDI
 1 NAME Violet Barry /McWhorter/
@@ -2991,7 +3030,7 @@
 1 FAMC @F72@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8QB-YNR. Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of R
 2 CONC ebecca McWhorter Ewing.
-1 SOUR @S189@
+1 SOUR @S192@
 2 NOTE Verified on FamilySearch (PID L8QB-YNR).
 0 @I194@ INDI
 1 NAME James Simrall /McWhorter/
@@ -3004,7 +3043,7 @@
 1 FAMC @F72@
 1 NOTE Generation 7 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LC2Q-BX9. Child of Pvt. John McWhorter (1758–1840) and Rhoda Simril (1765–1834); sibling of R
 2 CONC ebecca McWhorter Ewing.
-1 SOUR @S190@
+1 SOUR @S193@
 2 NOTE Verified on FamilySearch (PID LC2Q-BX9).
 0 @I195@ INDI
 1 NAME McWhorter /Sibling/
@@ -3013,7 +3052,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KG12-FB6. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (KG12-FB6).
-1 SOUR @S191@
+1 SOUR @S194@
 2 NOTE Verified on FamilySearch (PID KG12-FB6).
 0 @I196@ INDI
 1 NAME McWhorter /Sibling/
@@ -3022,7 +3061,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L6KH-4SG. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (L6KH-4SG).
-1 SOUR @S192@
+1 SOUR @S195@
 2 NOTE Verified on FamilySearch (PID L6KH-4SG).
 0 @I197@ INDI
 1 NAME McWhorter /Sibling/
@@ -3031,7 +3070,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: P668-7ZP. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (P668-7ZP).
-1 SOUR @S193@
+1 SOUR @S196@
 2 NOTE Verified on FamilySearch (PID P668-7ZP).
 0 @I198@ INDI
 1 NAME McWhorter /Sibling/
@@ -3040,7 +3079,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 9JNJ-BLK. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (9JNJ-BLK).
-1 SOUR @S194@
+1 SOUR @S197@
 2 NOTE Verified on FamilySearch (PID 9JNJ-BLK).
 0 @I199@ INDI
 1 NAME McWhorter /Sibling/
@@ -3049,7 +3088,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LZQP-Y9Z. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (LZQP-Y9Z).
-1 SOUR @S195@
+1 SOUR @S198@
 2 NOTE Verified on FamilySearch (PID LZQP-Y9Z).
 0 @I200@ INDI
 1 NAME McWhorter /Sibling/
@@ -3058,7 +3097,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: PF2C-DKH. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (PF2C-DKH).
-1 SOUR @S196@
+1 SOUR @S199@
 2 NOTE Verified on FamilySearch (PID PF2C-DKH).
 0 @I201@ INDI
 1 NAME McWhorter /Sibling/
@@ -3067,7 +3106,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8H1-7VW. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (L8H1-7VW).
-1 SOUR @S197@
+1 SOUR @S200@
 2 NOTE Verified on FamilySearch (PID L8H1-7VW).
 0 @I202@ INDI
 1 NAME McWhorter /Sibling/
@@ -3076,7 +3115,7 @@
 1 FAMC @F73@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8ST-6HC. Sibling of Pvt. John McWhorter; child of Lt. Hance Campbell McWhorter Sr. (1735–177
 2 CONC 3) and Sarah Winslow (1737–1783), documented on FamilySearch (L8ST-6HC).
-1 SOUR @S198@
+1 SOUR @S201@
 2 NOTE Verified on FamilySearch (PID L8ST-6HC).
 0 @I203@ INDI
 1 NAME Lt. Hance Campbell /McWhorter/ Sr.
@@ -3094,7 +3133,7 @@
 1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L4BQ-CPZ. Spouse(s): Sarah Winslow (m. 3 Mar 1759, Rowan Co., NC). Born 1735 in Pencader, New
 2 CONC  Castle County, Delaware; married Sarah Winslow on 3 Mar 1759 in Rowan County, NC; died 29 Apr 1773 in York County, South Carolina and buried at historic Bethesda Presbyterian Chur
 2 CONC ch Cemetery. Father of Pvt. John McWhorter and 8 siblings.
-1 SOUR @S199@
+1 SOUR @S202@
 2 NOTE Verified on FamilySearch (PID L4BQ-CPZ).
 0 @I204@ INDI
 1 NAME Sarah /Winslow/
@@ -3111,7 +3150,7 @@
 1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: GDYG-6RC. Spouse(s): Lt. Hance Campbell McWhorter Sr. (m. 3 Mar 1759, Rowan Co., NC). Born 2 
 2 CONC Jul 1737 in Virginia, daughter of Benjamin Winslow and Mary White; married Lt. Hance Campbell McWhorter Sr. on 3 Mar 1759 in Rowan County, NC; died 22 Dec 1783 in York County, Sout
 2 CONC h Carolina.
-1 SOUR @S200@
+1 SOUR @S203@
 2 NOTE Verified on FamilySearch (PID GDYG-6RC).
 0 @I205@ INDI
 1 NAME Major John J. /McWhorter/
@@ -3125,7 +3164,7 @@
 1 FAMS @F75@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: KN8K-Q63. Spouse(s): Mary Ann Hamilton (1716–1770). Father of Lt. Hance Campbell McWhorter S
 2 CONC r.; Scots-Irish colonial ancestor in Delaware/Carolinas.
-1 SOUR @S201@
+1 SOUR @S204@
 2 NOTE Verified on FamilySearch (PID KN8K-Q63).
 0 @I206@ INDI
 1 NAME Mary Ann /Hamilton/
@@ -3138,7 +3177,7 @@
 1 FAMS @F75@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 9V5H-LPG. Spouse(s): Major John J. McWhorter (1714–1769). Wife of Major John J. McWhorter an
 2 CONC d mother of Lt. Hance Campbell McWhorter Sr.
-1 SOUR @S202@
+1 SOUR @S205@
 2 NOTE Verified on FamilySearch (PID 9V5H-LPG).
 0 @I207@ INDI
 1 NAME Benjamin /Winslow/
@@ -3151,7 +3190,7 @@
 1 FAMS @F76@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G7XF-KXK. Spouse(s): Mary White (m. ca. 1720, NC). Father of Sarah Winslow McWhorter; marrie
 2 CONC d Mary White ca. 1720 in North Carolina.
-1 SOUR @S203@
+1 SOUR @S206@
 2 NOTE Verified on FamilySearch (PID G7XF-KXK).
 0 @I208@ INDI
 1 NAME Mary /White/
@@ -3164,7 +3203,7 @@
 1 FAMS @F76@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: PN6V-CQC. Spouse(s): Benjamin Winslow (m. ca. 1720, NC). Wife of Benjamin Winslow (m. ca. 17
 2 CONC 20 NC) and mother of Sarah Winslow McWhorter.
-1 SOUR @S204@
+1 SOUR @S207@
 2 NOTE Verified on FamilySearch (PID PN6V-CQC).
 0 @I209@ INDI
 1 NAME Simril /Sibling/
@@ -3173,7 +3212,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 9CM7-898. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (9CM7-898).
-1 SOUR @S205@
+1 SOUR @S208@
 2 NOTE Verified on FamilySearch (PID 9CM7-898).
 0 @I210@ INDI
 1 NAME Simril /Sibling/
@@ -3182,7 +3221,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LDRB-CWY. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (LDRB-CWY).
-1 SOUR @S206@
+1 SOUR @S209@
 2 NOTE Verified on FamilySearch (PID LDRB-CWY).
 0 @I211@ INDI
 1 NAME Simril /Sibling/
@@ -3191,7 +3230,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G66K-MXY. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (G66K-MXY).
-1 SOUR @S207@
+1 SOUR @S210@
 2 NOTE Verified on FamilySearch (PID G66K-MXY).
 0 @I212@ INDI
 1 NAME Simril /Sibling/
@@ -3200,7 +3239,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G66V-HCB. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (G66V-HCB).
-1 SOUR @S208@
+1 SOUR @S211@
 2 NOTE Verified on FamilySearch (PID G66V-HCB).
 0 @I213@ INDI
 1 NAME Simril /Sibling/
@@ -3209,7 +3248,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L6GC-FCB. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (L6GC-FCB).
-1 SOUR @S209@
+1 SOUR @S212@
 2 NOTE Verified on FamilySearch (PID L6GC-FCB).
 0 @I214@ INDI
 1 NAME Simril /Sibling/
@@ -3218,7 +3257,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: LZLC-VCW. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (LZLC-VCW).
-1 SOUR @S210@
+1 SOUR @S213@
 2 NOTE Verified on FamilySearch (PID LZLC-VCW).
 0 @I215@ INDI
 1 NAME Simril /Sibling/
@@ -3227,7 +3266,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: 27NT-D8S. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (27NT-D8S).
-1 SOUR @S211@
+1 SOUR @S214@
 2 NOTE Verified on FamilySearch (PID 27NT-D8S).
 0 @I216@ INDI
 1 NAME Simril /Sibling/
@@ -3236,7 +3275,7 @@
 1 FAMC @F74@
 1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8ST-DK5. Sibling of Rhoda Simril McWhorter; child of James Simril (1735–aft. 1792) and Viole
 2 CONC t Barry (1738–bef. 1803), documented on FamilySearch (L8ST-DK5).
-1 SOUR @S212@
+1 SOUR @S215@
 2 NOTE Verified on FamilySearch (PID L8ST-DK5).
 0 @I217@ INDI
 1 NAME James /Simril/
@@ -3246,14 +3285,14 @@
 2 DATE 1735
 2 PLAC Chestnut Level, Drumore Township, Lancaster County, Pennsylvania
 1 DEAT
-2 DATE AFT 18 FEB 1792
+2 DATE ABT 1792
 2 PLAC York County, South Carolina
 1 FAMC @F77@
 1 FAMS @F74@
 1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8ST-DDD. Spouse(s): Violet Barry (m. 11 Feb 1762, Rowan Co., NC). Born 1735 in Chestnut Leve
 2 CONC l, Drumore Township, Lancaster County, Pennsylvania; migrated south along the Great Wagon Road to Rowan County, NC (m. Violet Barry 11 Feb 1762) and York County, South Carolina. Ve
 2 CONC rified on FamilySearch (L8ST-DDD, 14 sources).
-1 SOUR @S213@
+1 SOUR @S216@
 2 NOTE FamilySearch record (14 sources) for James Simril (1735 Lancaster Co., PA – aft. 18 Feb 1792 York Co., SC).
 0 @I218@ INDI
 1 NAME Violet /Barry/
@@ -3263,14 +3302,14 @@
 2 DATE 1738
 2 PLAC Cecil County, Maryland
 1 DEAT
-2 DATE BEF 10 NOV 1803
+2 DATE ABT 1803
 2 PLAC York County, South Carolina (buried Ebenezer Presbyterian Cemetery, Rock Hill, SC)
 1 FAMC @F78@
 1 FAMS @F74@
 1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: L8SR-LH1. Spouse(s): James Simril (m. 11 Feb 1762, Rowan Co., NC). Born 1738 in Cecil County,
 2 CONC  Maryland, daughter of Rev. John Henry Barry and Catherine Porter; married James Simril on 11 Feb 1762 in Rowan County, NC; buried at Ebenezer Presbyterian Cemetery in Rock Hill, Y
 2 CONC ork County, South Carolina.
-1 SOUR @S214@
+1 SOUR @S217@
 2 NOTE Verified on FamilySearch (PID L8SR-LH1).
 0 @I219@ INDI
 1 NAME James /Simril/ Sr.
@@ -3283,7 +3322,7 @@
 1 FAMS @F77@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G8R8-NBT. Spouse(s): Margaret Ware (1712–1765). Father of James Simril of Lancaster County, 
 2 CONC PA and York County, SC.
-1 SOUR @S215@
+1 SOUR @S218@
 2 NOTE Verified on FamilySearch (PID G8R8-NBT).
 0 @I220@ INDI
 1 NAME Margaret /Ware/
@@ -3296,7 +3335,7 @@
 1 FAMS @F77@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: G46J-XVY. Spouse(s): James Simril Sr. (1710–1735). Wife of James Simril Sr. and mother of Ja
 2 CONC mes Simril.
-1 SOUR @S216@
+1 SOUR @S219@
 2 NOTE Verified on FamilySearch (PID G46J-XVY).
 0 @I221@ INDI
 1 NAME Rev. John Henry /Barry/
@@ -3310,7 +3349,7 @@
 1 FAMS @F78@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: GS3G-X4B. Spouse(s): Catherine Porter (m. ca. 1733, Cecil Co., MD). Presbyterian/colonial mi
 2 CONC nister in Cecil County, Maryland; married Catherine Porter ca. 1733; father of Violet Barry Simril.
-1 SOUR @S217@
+1 SOUR @S220@
 2 NOTE Verified on FamilySearch (PID GS3G-X4B).
 0 @I222@ INDI
 1 NAME Catherine /Porter/
@@ -3323,7 +3362,7 @@
 1 FAMS @F78@
 1 NOTE Generation 10 | Branch: paternal-allied-south | Confidence: verified. FamilySearch PID: GSHL-VWN. Spouse(s): Rev. John Henry Barry (m. ca. 1733, Cecil Co., MD). Wife of Rev. John H
 2 CONC enry Barry (m. ca. 1733, Cecil Co., MD) and mother of Violet Barry Simril.
-1 SOUR @S218@
+1 SOUR @S221@
 2 NOTE Verified on FamilySearch (PID GSHL-VWN).
 0 @I223@ INDI
 1 NAME William Barrow /Collett/ III
@@ -3338,7 +3377,7 @@
 1 FAMC @F22@
 1 NOTE Generation 4 | Branch: maternal-collett | Confidence: verified. FamilySearch PID: L8SW-QNN. Older brother of Groff Collett; born 7 Aug 1921 in Atchison, KS and died 13 Jan 1952 in 
 2 CONC Detroit, MI at age 30.
-1 SOUR @S219@
+1 SOUR @S222@
 2 NOTE Verified on FamilySearch (PID L8SW-QNN).
 0 @I224@ INDI
 1 NAME Mary Elizabeth /Collett/
@@ -3351,7 +3390,7 @@
 1 FAMC @F24@
 1 NOTE Generation 5 | Branch: maternal-collett | Confidence: verified. FamilySearch PID: LWJ5-15H. Sister of Lt. Col. William Barrow Collett Jr.; daughter of William Barrow Collett Sr. an
 2 CONC d Annie Heermance.
-1 SOUR @S220@
+1 SOUR @S223@
 2 NOTE Verified on FamilySearch (PID LWJ5-15H).
 0 @I225@ INDI
 1 NAME Hazel Catherine /Groff/
@@ -3365,7 +3404,7 @@
 1 FAMC @F25@
 1 NOTE Generation 5 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: M7G6-9VM. Sister of Vera Francis Groff Collett; daughter of Dr. William Downing Groff and Flo
 2 CONC rence Lacy Webb.
-1 SOUR @S221@
+1 SOUR @S224@
 2 NOTE Verified on FamilySearch (PID M7G6-9VM).
 0 @I226@ INDI
 1 NAME John Ralph /Groff/
@@ -3379,7 +3418,7 @@
 1 FAMC @F25@
 1 NOTE Generation 5 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: 9KBD-RKS. Brother of Vera Francis Groff Collett; son of Dr. William Downing Groff and Florenc
 2 CONC e Lacy Webb.
-1 SOUR @S222@
+1 SOUR @S225@
 2 NOTE Verified on FamilySearch (PID 9KBD-RKS).
 0 @I227@ INDI
 1 NAME Webb William /Groff/
@@ -3394,7 +3433,7 @@
 1 FAMC @F25@
 1 NOTE Generation 5 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: LH6T-RYG. Brother of Vera Francis Groff Collett; Nortonville druggist who flew by airplane fr
 2 CONC om the Topeka fair to Williamsport, PA in September 1936 to reach his father Dr. William Downing Groff's bedside.
-1 SOUR @S223@
+1 SOUR @S226@
 2 NOTE Verified on FamilySearch (PID LH6T-RYG).
 0 @I228@ INDI
 1 NAME Groff /Sibling/
@@ -3403,7 +3442,7 @@
 1 FAMC @F63@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: LRSC-7Y3. Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine
 2 CONC  A. Moore (1829–1898), documented on FamilySearch (LRSC-7Y3).
-1 SOUR @S224@
+1 SOUR @S227@
 2 NOTE Verified on FamilySearch (PID LRSC-7Y3).
 0 @I229@ INDI
 1 NAME Groff /Sibling/
@@ -3412,7 +3451,7 @@
 1 FAMC @F63@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: 9KBD-RVV. Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine
 2 CONC  A. Moore (1829–1898), documented on FamilySearch (9KBD-RVV).
-1 SOUR @S225@
+1 SOUR @S228@
 2 NOTE Verified on FamilySearch (PID 9KBD-RVV).
 0 @I230@ INDI
 1 NAME Groff /Sibling/
@@ -3421,7 +3460,7 @@
 1 FAMC @F63@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: M7G6-S33. Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine
 2 CONC  A. Moore (1829–1898), documented on FamilySearch (M7G6-S33).
-1 SOUR @S226@
+1 SOUR @S229@
 2 NOTE Verified on FamilySearch (PID M7G6-S33).
 0 @I231@ INDI
 1 NAME Groff /Sibling/
@@ -3430,7 +3469,7 @@
 1 FAMC @F63@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: 9KBD-RV2. Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine
 2 CONC  A. Moore (1829–1898), documented on FamilySearch (9KBD-RV2).
-1 SOUR @S227@
+1 SOUR @S230@
 2 NOTE Verified on FamilySearch (PID 9KBD-RV2).
 0 @I232@ INDI
 1 NAME Groff /Sibling/
@@ -3439,7 +3478,7 @@
 1 FAMC @F63@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: 9KBD-RVL. Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine
 2 CONC  A. Moore (1829–1898), documented on FamilySearch (9KBD-RVL).
-1 SOUR @S228@
+1 SOUR @S231@
 2 NOTE Verified on FamilySearch (PID 9KBD-RVL).
 0 @I233@ INDI
 1 NAME Groff /Sibling/
@@ -3448,7 +3487,7 @@
 1 FAMC @F63@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: M7G6-S32. Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine
 2 CONC  A. Moore (1829–1898), documented on FamilySearch (M7G6-S32).
-1 SOUR @S229@
+1 SOUR @S232@
 2 NOTE Verified on FamilySearch (PID M7G6-S32).
 0 @I234@ INDI
 1 NAME Groff /Sibling/
@@ -3457,7 +3496,7 @@
 1 FAMC @F63@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: 9KBD-RV5. Sibling of Dr. William Downing Groff; child of John Groff (1827–1901) and Catharine
 2 CONC  A. Moore (1829–1898), documented on FamilySearch (9KBD-RV5).
-1 SOUR @S230@
+1 SOUR @S233@
 2 NOTE Verified on FamilySearch (PID 9KBD-RV5).
 0 @I235@ INDI
 1 NAME John /Groff/
@@ -3472,7 +3511,7 @@
 1 FAMS @F63@
 1 NOTE Generation 7 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: 9KBD-RVR. Spouse(s): Catharine A. Moore (m. 1852, Lycoming Co., PA). Father of Dr. William Do
 2 CONC wning Groff and seven siblings; married Catharine A. Moore in 1852 in Lycoming County, Pennsylvania.
-1 SOUR @S231@
+1 SOUR @S234@
 2 NOTE Verified on FamilySearch (PID 9KBD-RVR).
 0 @I236@ INDI
 1 NAME Catharine A. /Moore/
@@ -3487,7 +3526,7 @@
 1 FAMS @F63@
 1 NOTE Generation 7 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: 9KBD-RVT. Spouse(s): John Groff (m. 1852, Lycoming Co., PA). Mother of Dr. William Downing Gr
 2 CONC off and seven siblings; married John Groff in 1852 in Lycoming County, Pennsylvania.
-1 SOUR @S232@
+1 SOUR @S235@
 2 NOTE Verified on FamilySearch (PID 9KBD-RVT).
 0 @I237@ INDI
 1 NAME Dr. Ralph DeWit /Webb/ MD
@@ -3504,7 +3543,7 @@
 1 NOTE Generation 7 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: M7G6-SMY. Spouse(s): Frances Amelia Gage (m. 1 Jan 1867, Hocking Co., OH). Physician and drug
 2 CONC gist in Nortonville, Jefferson County, Kansas; married Frances Amelia Gage on 1 Jan 1867 in Hocking County, Ohio. Hired young William Downing Groff as a clerk in 1887 and formed th
 2 CONC e renowned Webb & Groff medical/drugstore partnership—before Groff married his daughter Florence Lacy Webb.
-1 SOUR @S233@
+1 SOUR @S236@
 2 NOTE Verified on FamilySearch (PID M7G6-SMY).
 0 @I238@ INDI
 1 NAME Frances Amelia /Gage/
@@ -3517,7 +3556,7 @@
 1 FAMS @F64@
 1 NOTE Generation 7 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: M7G6-S9C. Spouse(s): Dr. Ralph DeWit Webb MD (m. 1 Jan 1867, Hocking Co., OH). Married Dr. Ra
 2 CONC lph DeWit Webb MD on 1 Jan 1867 in Hocking County, Ohio; mother of Florence Lacy Webb and Mabel Webb.
-1 SOUR @S234@
+1 SOUR @S237@
 2 NOTE Verified on FamilySearch (PID M7G6-S9C).
 0 @I239@ INDI
 1 NAME Mabel /Webb/
@@ -3530,16 +3569,161 @@
 1 FAMC @F64@
 1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. FamilySearch PID: M7G6-S9J. Sister of Florence Lacy Webb Groff; daughter of Dr. Ralph DeWit Webb MD and Frances
 2 CONC  Amelia Gage; died at age 20.
-1 SOUR @S235@
+1 SOUR @S238@
 2 NOTE Verified on FamilySearch (PID M7G6-S9J).
+0 @I240@ INDI
+1 NAME Dylan Thomas /Stovall/
+1 REFN gen1-dylan-thomas-stovall
+1 BIRT
+2 DATE 2001
+2 PLAC United States
+1 FAMC @F1@
+1 NOTE Generation 1 | Branch: paternal | Confidence: verified. Brother of William Fletcher Stovall III (Fletcher Stovall); son of William Fletcher Stovall Jr. and Jamie Marie Collett (Sto
+2 CONC vall). Born in 2001 (living).
+1 SOUR @S239@
+2 NOTE Confirmed brother Dylan Thomas Stovall, born in 2001.
+0 @I241@ INDI
+1 NAME Marilyn Stovall /FitzGerald/
+1 REFN gen2-marilyn-stovall-fitzgerald
+1 BIRT
+2 PLAC United States
+1 OCCU Majority Owner, TransChemical, Inc. (since 2016)
+1 OCCU Director & Secretary, Transit Terminal, Inc.
+1 FAMC @F2@
+1 NOTE Generation 2 | Branch: paternal | Confidence: verified. Sister of William Fletcher Stovall Jr. and daughter of William Fletcher Stovall Sr. and Corinne Maxwell Stovall (confirmed b
+2 CONC y nephew Fletcher Stovall, Dec 22, 2026). Purchased majority interest in TransChemical, Inc. in 2016, leading to WBENC women-owned business certification in 2017; also listed as Di
+2 CONC rector & Secretary of Transit Terminal, Inc. alongside William Fletcher Stovall Sr. and Jr.
+1 SOUR @S239@
+2 NOTE Confirmed aunt Marilyn Stovall (father William Fletcher Stovall Jr.'s sister).
+1 SOUR @S2@
+2 NOTE Officers: William Fletcher Stovall, Sr (president, director); William Fletcher Stovall, Jr (director, treasurer); Marilyn Stovall-Fitzgerald (director, secretary).
+1 SOUR @S6@
+2 NOTE 2016: Marilyn Stovall FitzGerald purchase majority interest. 2017: WBENC certification is achieved.
+0 @I242@ INDI
+1 NAME Roberta Ann /Collett/
+1 REFN gen2-roberta-ann-collett
+1 BIRT
+2 DATE 19 MAY 1977
+2 PLAC Wisconsin Rapids, Wood County, Wisconsin
+1 FAMC @F20@
+1 NOTE Generation 2 | Branch: maternal-collett | Confidence: verified. Spouse(s): Matthew Neuwirth (m. Jan 11, 2003, St. Louis, MO). Born May 19, 1977 in Wisconsin Rapids, Wisconsin; seco
+2 CONC nd of four children of Kent Groff Collett and Constance 'Connie' Hagen and sister of Jamie Marie Collett (Stovall). Married Matthew Neuwirth on January 11, 2003 in St. Louis, Misso
+2 CONC uri (son Nicolas David Neuwirth, b. Feb 12, 2008). Named 'Roberta (Matthew) Neuwirth' in grandfather Groff Collett's December 2021 obituary. Collett Family History Archive Ref. 43T
+2 CONC 25.
+1 SOUR @S40@
+2 NOTE Grandchildren include 'Jamie (Fletcher, Jr.) Stovall, Roberta (Matthew) Neuwirth, Jefferey (Chrissy) Collett, Gregory (Laura) Collett'.
+1 SOUR @S240@
+2 NOTE 43T25 Roberta Ann Collett was born at Wisconsin Rapids on 19th May 1977. On 11th January 2003 she married Matthew Neuwirth at St Louis in Missouri.
+0 @I243@ INDI
+1 NAME Jefferey Charles /Collett/
+1 REFN gen2-jefferey-charles-collett
+1 BIRT
+2 DATE 3 DEC 1978
+2 PLAC Fond du Lac, Fond du Lac County, Wisconsin
+1 OCCU Account Manager, Von Hoffmann Corp.
+1 FAMC @F20@
+1 NOTE Generation 2 | Branch: maternal-collett | Confidence: verified. Spouse(s): Christina 'Chrissy' Brianne DeVenney (m. July 29, 2006, Columbia, MO). Born December 3, 1978 in Fond du L
+2 CONC ac, Fond du Lac County, Wisconsin; twin brother of Gregory Groff Collett and brother of Jamie Marie Collett (Stovall), son of Kent Groff Collett and Constance 'Connie' Hagen. Marri
+2 CONC ed Christina ('Chrissy') Brianne DeVenney on July 29, 2006 at First Christian Church in Columbia, Missouri. Named 'Jefferey (Chrissy) Collett' in grandfather Groff Collett's Decemb
+2 CONC er 2021 obituary. Collett Family History Archive Ref. 43T26.
+1 SOUR @S40@
+2 NOTE Grandchildren include 'Jefferey (Chrissy) Collett'.
+1 SOUR @S241@
+2 NOTE 43T26 Jefferey Charles Collett was the twin brother of Gregory, born at Fond du Lac in Fond du Lac County on 3rd December 1978. Married Christina (Chrissy) Brianne de Venney on 29t
+3 CONC h July 2006 at First Christian Church in Columbia, Missouri.
+1 SOUR @S43@
+2 NOTE Jefferey Collett, son of Kent Collett and Connie and Bob Worden of Oakville and Custer, Wis., and Christina DeVenney plan a July 29 wedding at First Christian Church in Columbia.
+0 @I244@ INDI
+1 NAME Gregory Groff /Collett/
+1 REFN gen2-gregory-groff-collett
+1 BIRT
+2 DATE 3 DEC 1978
+2 PLAC Fond du Lac County, Wisconsin
+1 FAMC @F20@
+1 NOTE Generation 2 | Branch: maternal-collett | Confidence: verified. Spouse(s): Laura. Born December 3, 1978 in Fond du Lac County, Wisconsin; twin brother of Jefferey Charles Collett a
+2 CONC nd youngest of four children of Kent Groff Collett and Constance 'Connie' Hagen (brother of Jamie Marie Collett Stovall). Married Laura. Named 'Gregory (Laura) Collett' in grandfat
+2 CONC her Groff Collett's December 2021 obituary. Collett Family History Archive Ref. 43T27.
+1 SOUR @S40@
+2 NOTE Grandchildren include 'Gregory (Laura) Collett'.
+1 SOUR @S242@
+2 NOTE 43T27 Gregory Groff Collett was born at Fond du Lac County on 3rd December 1978, twin brother of Jefferey and youngest child of Kent Groff Collett and Constance Hagen; married Laur
+3 CONC a.
+0 @I245@ INDI
+1 NAME Tama Louise /Collett/
+1 REFN gen3-tama-louise-collett
+1 BIRT
+2 DATE 14 OCT 1948
+2 PLAC Boston, Suffolk County, Massachusetts
+1 OCCU Staff Accountant, Pilgrim Healthcare
+1 FAMC @F21@
+1 NOTE Generation 3 | Branch: maternal-collett | Confidence: verified. Spouse(s): Prof. Oliver Udemmadu Ogbonnia Mobisson (m. Oct 4, 1969, Cambridge, MA; d. before Dec 2021). Born October
+2 CONC  14, 1948 in Boston, Massachusetts; eldest child of Groff Collett and Lila Grace Wiggin and sister of Kent Groff Collett. Attended Rockford College in Illinois. Married MIT graduat
+2 CONC e student and computer scientist Prof. Oliver Udemmadu Ogbonnia Mobisson (b. Apr 23, 1943, Awo-Idemili, Orlu, Nigeria) on October 4, 1969 in Cambridge, MA. Lived in Nigeria from 19
+2 CONC 85 to 1991 before returning to Wisconsin Rapids and Boston. Mother of Geoffrey, Kathrine, Laura, and Grammy-nominated recording artist Jidenna Theodore Mobisson (b. May 4, 1985). C
+2 CONC ollett Family History Archive Ref. 43S119.
+1 SOUR @S40@
+2 NOTE Children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss. Preceded in death by son-in-law Oliver Mobission.
+1 SOUR @S243@
+2 NOTE 43S119 Tama Louise Collett was born in Boston, Massachusetts on 14th October 1948; married Oliver Udemmadu Ogbonnia Mobisson on 4th October 1969 at Cambridge; mother of Geoffrey, K
+3 CONC athrine, Laura, and Jidenna Theodore Mobisson.
+0 @I246@ INDI
+1 NAME Chrisanne /Collett/
+1 REFN gen3-chrisanne-collett
+1 BIRT
+2 DATE 24 DEC 1949
+2 PLAC Appleton, Outagamie County, Wisconsin
+1 FAMC @F21@
+1 NOTE Generation 3 | Branch: maternal-collett | Confidence: verified. Spouse(s): Douglas Harold Freund (m. June 30, 1979, div.); Jeffrey Mark Waldo (m. July 24, 1997). Born December 24, 
+2 CONC 1949 in Appleton, Outagamie County, Wisconsin; second child of Groff Collett and Lila Grace Wiggin and sister of Kent Groff Collett. Married (1) Douglas Harold Freund on June 30, 1
+2 CONC 979 in Wisconsin Rapids, WI (daughters Kori Elise and Kristin Ashley Freund; later divorced), and (2) Jeffrey Mark Waldo on July 24, 1997 (stepchildren Michael Lee and Elizabeth An
+2 CONC n Waldo). Named 'Chrisanne (Jeffrey) Waldo' in Groff Collett's December 2021 obituary. Collett Family History Archive Ref. 43S120.
+1 SOUR @S40@
+2 NOTE Children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss.
+1 SOUR @S244@
+2 NOTE 43S120 Chrisanne Collett was born at Appleton, Wisconsin on 24th December 1949; married (1) Douglas Harold Freund (1979, div.) and (2) Jeffrey Mark Waldo on 24th July 1997.
+0 @I247@ INDI
+1 NAME Leslie Wiggin /Collett/
+1 REFN gen3-leslie-wiggin-collett
+1 BIRT
+2 DATE 17 AUG 1961
+2 PLAC Wisconsin Rapids, Wood County, Wisconsin
+1 FAMC @F21@
+1 NOTE Generation 3 | Branch: maternal-collett | Confidence: verified. Spouse(s): Stephen John Moss (m. Oct 1, 1988, Wisconsin Rapids, WI). Born August 17, 1961 in Wisconsin Rapids, Wood 
+2 CONC County, Wisconsin; youngest child of Groff Collett and Lila Grace Wiggin and sister of Kent Groff Collett. Earned a degree in mathematics from the University of Wisconsin–Plattevil
+2 CONC le. Married Stephen John Moss (b. Mar 23, 1961, WI) on October 1, 1988 in Wisconsin Rapids, WI; resided in De Pere, Wisconsin as of 2021. Children: Alexander Stephen, Laura Kathrin
+2 CONC e, and Samuel Patrick Moss. Collett Family History Archive Ref. 43S122.
+1 SOUR @S40@
+2 NOTE Children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss.
+1 SOUR @S245@
+2 NOTE 43S122 Leslie Wiggin Collett was born at Wisconsin Rapids on 17th August 1961; earned mathematics degree from UW-Platteville; married Stephen John Moss on 1st October 1988; resided
+3 CONC  in De Pere, Wisconsin.
+0 @I248@ INDI
+1 NAME Catherine Ann 'Kate' /Collett/
+1 REFN gen4-catherine-ann-collett
+1 BIRT
+2 DATE 15 NOV 1924
+2 PLAC Atchison, Atchison County, Kansas
+1 OCCU Nursery School Educator
+1 FAMC @F22@
+1 NOTE Generation 4 | Branch: maternal-collett | Confidence: verified. Spouse(s): Robert 'Bob' Louis Buck (m. May 10, 1952, Chicago, IL; 1921–2009). Born November 15, 1924 in Atchison, Ka
+2 CONC nsas; sister of Groff Collett and William Barrow Collett III, daughter of Lt. Col. William Barrow Collett Jr. and Vera Frances Groff. Graduated from Central High School in St. Jose
+2 CONC ph, MO (1942) and earned a degree in Nursery School Education from Boston University (1950); taught in Oak Park, Chicago (Girls' Latin School), and Elgin, IL. Married Robert ('Bob'
+2 CONC ) Louis Buck (1921–2009) on May 10, 1952 in Chicago; moved to Barrington, IL in 1965. Survived brother Groff Collett in December 2021. Collett Family History Archive Ref. 43R205.
+1 SOUR @S40@
+2 NOTE Siblings: Sister, Catherine Buck. Preceded in death by brother William Barrow Collett III and in-law Robert L. Buck.
+1 SOUR @S246@
+2 NOTE 43R205 Catherine Ann Collett was born at Atchison on 15th November 1924; graduated Boston University (1950); married Robert (Bob) Louis Buck on 10th May 1952 in Chicago; moved to B
+3 CONC arrington, Illinois.
 0 @F1@ FAM
-1 HUSB @I23@
-1 WIFE @I2@
+1 HUSB @I2@
+1 WIFE @I23@
 1 CHIL @I1@
+1 CHIL @I240@
 0 @F2@ FAM
-1 HUSB @I4@
-1 WIFE @I3@
+1 HUSB @I3@
+1 WIFE @I4@
 1 CHIL @I2@
+1 CHIL @I241@
 0 @F3@ FAM
 1 HUSB @I5@
 1 WIFE @I6@
@@ -3549,8 +3733,8 @@
 1 CHIL @I115@
 1 CHIL @I116@
 0 @F4@ FAM
-1 HUSB @I8@
-1 WIFE @I7@
+1 HUSB @I7@
+1 WIFE @I8@
 1 CHIL @I5@
 1 CHIL @I117@
 1 CHIL @I118@
@@ -3568,14 +3752,14 @@
 1 CHIL @I130@
 1 CHIL @I131@
 0 @F5@ FAM
-1 HUSB @I74@
-1 WIFE @I145@
+1 HUSB @I145@
+1 WIFE @I74@
 1 CHIL @I6@
 1 CHIL @I143@
 1 CHIL @I144@
 0 @F6@ FAM
-1 HUSB @I10@
-1 WIFE @I9@
+1 HUSB @I9@
+1 WIFE @I10@
 1 CHIL @I7@
 1 CHIL @I132@
 1 CHIL @I133@
@@ -3588,8 +3772,8 @@
 1 WIFE @I60@
 1 CHIL @I8@
 0 @F8@ FAM
-1 HUSB @I12@
-1 WIFE @I11@
+1 HUSB @I11@
+1 WIFE @I12@
 1 CHIL @I9@
 1 CHIL @I138@
 1 CHIL @I139@
@@ -3615,24 +3799,24 @@
 1 WIFE @I56@
 1 CHIL @I12@
 0 @F12@ FAM
-1 HUSB @I16@
-1 WIFE @I15@
+1 HUSB @I15@
+1 WIFE @I16@
 1 CHIL @I13@
 0 @F13@ FAM
-1 HUSB @I54@
-1 WIFE @I53@
+1 HUSB @I53@
+1 WIFE @I54@
 1 CHIL @I14@
 0 @F14@ FAM
-1 HUSB @I18@
-1 WIFE @I17@
+1 HUSB @I17@
+1 WIFE @I18@
 1 CHIL @I15@
 0 @F15@ FAM
 1 HUSB @I19@
 1 WIFE @I41@
 1 CHIL @I17@
 0 @F16@ FAM
-1 HUSB @I50@
-1 WIFE @I49@
+1 HUSB @I49@
+1 WIFE @I50@
 1 CHIL @I18@
 0 @F17@ FAM
 1 HUSB @I20@
@@ -3646,30 +3830,37 @@
 1 HUSB @I22@
 1 CHIL @I21@
 0 @F20@ FAM
-1 HUSB @I25@
-1 WIFE @I24@
+1 HUSB @I24@
+1 WIFE @I25@
 1 CHIL @I23@
+1 CHIL @I242@
+1 CHIL @I243@
+1 CHIL @I244@
 0 @F21@ FAM
 1 HUSB @I26@
 1 WIFE @I27@
 1 CHIL @I24@
+1 CHIL @I245@
+1 CHIL @I246@
+1 CHIL @I247@
 0 @F22@ FAM
-1 HUSB @I29@
-1 WIFE @I28@
+1 HUSB @I28@
+1 WIFE @I29@
 1 CHIL @I26@
 1 CHIL @I223@
+1 CHIL @I248@
 0 @F23@ FAM
-1 HUSB @I108@
-1 WIFE @I107@
+1 HUSB @I107@
+1 WIFE @I108@
 1 CHIL @I27@
 0 @F24@ FAM
-1 HUSB @I31@
-1 WIFE @I30@
+1 HUSB @I30@
+1 WIFE @I31@
 1 CHIL @I28@
 1 CHIL @I224@
 0 @F25@ FAM
-1 HUSB @I106@
-1 WIFE @I105@
+1 HUSB @I105@
+1 WIFE @I106@
 1 CHIL @I29@
 1 CHIL @I225@
 1 CHIL @I226@
@@ -3679,8 +3870,8 @@
 1 WIFE @I33@
 1 CHIL @I30@
 0 @F27@ FAM
-1 HUSB @I85@
-1 WIFE @I75@
+1 HUSB @I75@
+1 WIFE @I85@
 1 CHIL @I31@
 0 @F28@ FAM
 1 HUSB @I34@
@@ -3706,8 +3897,8 @@
 1 WIFE @I43@
 1 CHIL @I41@
 0 @F35@ FAM
-1 HUSB @I45@
-1 WIFE @I44@
+1 HUSB @I44@
+1 WIFE @I45@
 1 CHIL @I42@
 0 @F36@ FAM
 1 HUSB @I46@
@@ -3724,8 +3915,8 @@
 1 WIFE @I64@
 1 CHIL @I59@
 0 @F40@ FAM
-1 HUSB @I62@
-1 WIFE @I61@
+1 HUSB @I61@
+1 WIFE @I62@
 1 CHIL @I60@
 0 @F41@ FAM
 1 HUSB @I65@
@@ -3739,8 +3930,8 @@
 1 HUSB @I69@
 1 CHIL @I68@
 0 @F44@ FAM
-1 HUSB @I71@
-1 WIFE @I70@
+1 HUSB @I70@
+1 WIFE @I71@
 1 CHIL @I69@
 0 @F45@ FAM
 1 HUSB @I72@
@@ -3767,12 +3958,12 @@
 1 HUSB @I77@
 1 CHIL @I76@
 0 @F49@ FAM
-1 HUSB @I79@
-1 WIFE @I78@
+1 HUSB @I78@
+1 WIFE @I79@
 1 CHIL @I77@
 0 @F50@ FAM
-1 HUSB @I81@
-1 WIFE @I80@
+1 HUSB @I80@
+1 WIFE @I81@
 1 CHIL @I78@
 0 @F51@ FAM
 1 HUSB @I82@
@@ -3782,12 +3973,12 @@
 1 HUSB @I84@
 1 CHIL @I82@
 0 @F53@ FAM
-1 HUSB @I87@
-1 WIFE @I86@
+1 HUSB @I86@
+1 WIFE @I87@
 1 CHIL @I85@
 0 @F54@ FAM
-1 HUSB @I89@
-1 WIFE @I88@
+1 HUSB @I88@
+1 WIFE @I89@
 1 CHIL @I86@
 0 @F55@ FAM
 1 HUSB @I90@
@@ -3802,8 +3993,8 @@
 1 WIFE @I95@
 1 CHIL @I92@
 0 @F58@ FAM
-1 HUSB @I97@
-1 WIFE @I96@
+1 HUSB @I96@
+1 WIFE @I97@
 1 CHIL @I94@
 0 @F59@ FAM
 1 HUSB @I98@
@@ -3813,16 +4004,16 @@
 1 HUSB @I100@
 1 CHIL @I98@
 0 @F61@ FAM
-1 HUSB @I102@
-1 WIFE @I101@
+1 HUSB @I101@
+1 WIFE @I102@
 1 CHIL @I100@
 0 @F62@ FAM
-1 HUSB @I104@
-1 WIFE @I103@
+1 HUSB @I103@
+1 WIFE @I104@
 1 CHIL @I101@
 0 @F63@ FAM
-1 HUSB @I236@
-1 WIFE @I235@
+1 HUSB @I235@
+1 WIFE @I236@
 1 CHIL @I105@
 1 CHIL @I228@
 1 CHIL @I229@
@@ -3832,13 +4023,13 @@
 1 CHIL @I233@
 1 CHIL @I234@
 0 @F64@ FAM
-1 HUSB @I238@
-1 WIFE @I237@
+1 HUSB @I237@
+1 WIFE @I238@
 1 CHIL @I106@
 1 CHIL @I239@
 0 @F65@ FAM
-1 HUSB @I110@
-1 WIFE @I109@
+1 HUSB @I109@
+1 WIFE @I110@
 1 CHIL @I107@
 0 @F66@ FAM
 1 HUSB @I111@
@@ -3864,12 +4055,12 @@
 1 CHIL @I159@
 1 CHIL @I160@
 0 @F69@ FAM
-1 HUSB @I174@
-1 WIFE @I173@
+1 HUSB @I173@
+1 WIFE @I174@
 1 CHIL @I171@
 0 @F70@ FAM
-1 HUSB @I176@
-1 WIFE @I175@
+1 HUSB @I175@
+1 WIFE @I176@
 1 CHIL @I172@
 0 @F71@ FAM
 1 HUSB @I185@
@@ -3922,8 +4113,8 @@
 1 WIFE @I220@
 1 CHIL @I217@
 0 @F78@ FAM
-1 HUSB @I222@
-1 WIFE @I221@
+1 HUSB @I221@
+1 WIFE @I222@
 1 CHIL @I218@
 0 @S1@ SOUR
 1 TITL User-provided anchor (Fletcher Stovall, Dec 22, 2026)
@@ -4253,381 +4444,414 @@
 1 TITL FamilySearch Person Record — Nancy Ann Stovall (Catledge) (G9T8-DLR)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G9T8-DLR
 0 @S110@ SOUR
+1 TITL Peter Stovall Obituary (Jan 24, 1938 – Nov 21, 2008) — Roller Funeral Homes, Mountain Home, AR
+1 NOTE URL: https://www.rollerfuneralhomes.com/obituaries/Peter-Stovall?obId=47850418
+0 @S111@ SOUR
 1 TITL FamilySearch Person Record — John Askew Stovall Jr. (G9WX-D5W)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G9WX-D5W
-0 @S111@ SOUR
+0 @S112@ SOUR
 1 TITL FamilySearch Person Record — Peter Simpson Stovall (G6Q7-RWT)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G6Q7-RWT
-0 @S112@ SOUR
+0 @S113@ SOUR
 1 TITL FamilySearch Person Record — Christine Stovall Green (G89S-BW3)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G89S-BW3
-0 @S113@ SOUR
+0 @S114@ SOUR
+1 TITL Christine Stovall Green Obituary (Feb 11, 1940 – Jan 17, 2011) — Dillard Funeral Home, Troy, AL
+1 NOTE URL: https://www.dillardfh.com/obituaries/Christine-Stovall-Green?obId=23955300
+0 @S115@ SOUR
+1 TITL Christine Stovall Green Obituary — The Troy Messenger (Jan 18, 2011)
+1 NOTE URL: https://www.troymessenger.com/obituaries/christine-stovall-green-16426
+0 @S116@ SOUR
 1 TITL FamilySearch Person Record — Lee Stovall (LHL7-TY6)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LHL7-TY6
-0 @S114@ SOUR
+0 @S117@ SOUR
 1 TITL FamilySearch Person Record — Bess Stovall (KD34-XLJ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KD34-XLJ
-0 @S115@ SOUR
+0 @S118@ SOUR
 1 TITL FamilySearch Person Record — Annie Christine Stovall (KC4S-CSG)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KC4S-CSG
-0 @S116@ SOUR
+0 @S119@ SOUR
 1 TITL FamilySearch Person Record — Lillian Stovall (96CQ-WSM)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/96CQ-WSM
-0 @S117@ SOUR
+0 @S120@ SOUR
 1 TITL FamilySearch Person Record — Ernest Stovall (LHL7-YSR)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LHL7-YSR
-0 @S118@ SOUR
+0 @S121@ SOUR
 1 TITL FamilySearch Person Record — Russell Harris Stovall (G4XN-TGR)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G4XN-TGR
-0 @S119@ SOUR
+0 @S122@ SOUR
 1 TITL FamilySearch Person Record — Louise Askew Stovall (KCV3-7KJ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KCV3-7KJ
-0 @S120@ SOUR
+0 @S123@ SOUR
 1 TITL FamilySearch Person Record — Peter Simpson Stovall (96CQ-WSQ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/96CQ-WSQ
-0 @S121@ SOUR
+0 @S124@ SOUR
 1 TITL FamilySearch Person Record — Mabel Stovall (96CQ-WS7)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/96CQ-WS7
-0 @S122@ SOUR
+0 @S125@ SOUR
 1 TITL FamilySearch Person Record — William Tatum Stovall (G6FY-HJS)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G6FY-HJS
-0 @S123@ SOUR
+0 @S126@ SOUR
 1 TITL FamilySearch Person Record — Mary Read Stovall (G9T8-D3C)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G9T8-D3C
-0 @S124@ SOUR
+0 @S127@ SOUR
 1 TITL FamilySearch Person Record — Joseph Pendleton Stovall (KZCX-S5V)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KZCX-S5V
-0 @S125@ SOUR
+0 @S128@ SOUR
 1 TITL FamilySearch Person Record — Clement Ewing Stovall (LHL7-Y7S)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LHL7-Y7S
-0 @S126@ SOUR
+0 @S129@ SOUR
 1 TITL FamilySearch Person Record — Annie Louise Stovall (G2LB-W4M)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G2LB-W4M
-0 @S127@ SOUR
+0 @S130@ SOUR
 1 TITL FamilySearch & Mississippi Census Family Group — Peter Simpson Stovall (LHL7-TSY)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LHL7-TSY
-0 @S128@ SOUR
+0 @S131@ SOUR
 1 TITL FamilySearch Person Record — Lucella Stovall (LHL7-TQT)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LHL7-TQT
-0 @S129@ SOUR
+0 @S132@ SOUR
 1 TITL FamilySearch Person Record — Virginia 'Jennie' Stovall (KZW9-YKY)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KZW9-YKY
-0 @S130@ SOUR
+0 @S133@ SOUR
 1 TITL FamilySearch Person Record — Joseph Pendleton Stovall (LHL7-YMH)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LHL7-YMH
-0 @S131@ SOUR
+0 @S134@ SOUR
 1 TITL FamilySearch Person Record — Cynthia Rebecca Stovall (M3DM-3HB)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M3DM-3HB
-0 @S132@ SOUR
+0 @S135@ SOUR
 1 TITL FamilySearch Person Record — Mary Adeline Stovall (LHLW-WHV)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LHLW-WHV
-0 @S133@ SOUR
+0 @S136@ SOUR
 1 TITL FamilySearch Person Record — Sara Clementine 'Sallie' Stovall (LLWD-LJ2)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LLWD-LJ2
-0 @S134@ SOUR
+0 @S137@ SOUR
 1 TITL FamilySearch Person Record — Amanda E. Stovall (KFYS-C8B)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KFYS-C8B
-0 @S135@ SOUR
+0 @S138@ SOUR
 1 TITL FamilySearch Person Record — Rev. Absolem Lewis Stovall (LQ5D-TZX)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LQ5D-TZX
-0 @S136@ SOUR
+0 @S139@ SOUR
 1 TITL FamilySearch Person Record — Mary Ann Stovall (LH8N-BPB)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LH8N-BPB
-0 @S137@ SOUR
+0 @S140@ SOUR
 1 TITL FamilySearch Person Record — Nancy Louise Stovall (LZ6Q-8PQ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LZ6Q-8PQ
-0 @S138@ SOUR
+0 @S141@ SOUR
 1 TITL FamilySearch Person Record — Emily Menville Stovall (LDRL-S6N)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LDRL-S6N
-0 @S139@ SOUR
+0 @S142@ SOUR
 1 TITL FamilySearch Person Record — Nancy Fletcher (G95M-SZZ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G95M-SZZ
-0 @S140@ SOUR
+0 @S143@ SOUR
 1 TITL FamilySearch Person Record — John Floyd Fletcher (LD6Q-8SB)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LD6Q-8SB
-0 @S141@ SOUR
+0 @S144@ SOUR
 1 TITL FamilySearch Person Record — William Fletcher (LD6S-QH2)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LD6S-QH2
-0 @S142@ SOUR
+0 @S145@ SOUR
 1 TITL FamilySearch Person Record — Charles Henry Fletcher (KVL5-JLX)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KVL5-JLX
-0 @S143@ SOUR
+0 @S146@ SOUR
 1 TITL FamilySearch Person Record — Oliver Fletcher (GWB8-PWZ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/GWB8-PWZ
-0 @S144@ SOUR
+0 @S147@ SOUR
 1 TITL FamilySearch Person Record — Olivia Fletcher (L25S-YH9)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L25S-YH9
-0 @S145@ SOUR
+0 @S148@ SOUR
 1 TITL FamilySearch Person Record — John Fletcher (L25S-YCV)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L25S-YCV
-0 @S146@ SOUR
+0 @S149@ SOUR
 1 TITL FamilySearch Person Record — Wille Fletcher (L25S-Y8J)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L25S-Y8J
-0 @S147@ SOUR
+0 @S150@ SOUR
 1 TITL FamilySearch Person Record — John Fletcher (946T-7LJ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/946T-7LJ
-0 @S148@ SOUR
+0 @S151@ SOUR
 1 TITL FamilySearch Person Record — Mary Ann French (Fletcher) (946T-7LP)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/946T-7LP
-0 @S149@ SOUR
+0 @S152@ SOUR
 1 TITL FamilySearch Person Record — Asa Fletcher Sr. (L7FS-1JW)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L7FS-1JW
-0 @S150@ SOUR
+0 @S153@ SOUR
 1 TITL FamilySearch Person Record — Rebecca Elizabeth Ratliff (Fletcher) (LZZ9-FRL)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LZZ9-FRL
-0 @S151@ SOUR
+0 @S154@ SOUR
 1 TITL FamilySearch Person Record — Robert Leanders Fletcher (MW9S-7JN)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/MW9S-7JN
-0 @S152@ SOUR
+0 @S155@ SOUR
 1 TITL FamilySearch Person Record — James Newton Fletcher (2BLY-ZGP)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/2BLY-ZGP
-0 @S153@ SOUR
+0 @S156@ SOUR
 1 TITL FamilySearch Person Record — Mary Fletcher (LKHG-9WT)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LKHG-9WT
-0 @S154@ SOUR
+0 @S157@ SOUR
 1 TITL FamilySearch Person Record — Harriot Fletcher (K46V-33P)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/K46V-33P
-0 @S155@ SOUR
+0 @S158@ SOUR
 1 TITL FamilySearch Person Record — Susan Fletcher (LJ2M-N3G)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LJ2M-N3G
-0 @S156@ SOUR
+0 @S159@ SOUR
 1 TITL FamilySearch Family Group — Asa Fletcher Sr. (L7FS-1JW)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L7FS-1JW
-0 @S157@ SOUR
+0 @S160@ SOUR
 1 TITL FamilySearch Person Record — Exer L. Floyd (9M4B-BSC)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9M4B-BSC
-0 @S158@ SOUR
+0 @S161@ SOUR
 1 TITL FamilySearch Person Record — Byron Buford Floyd (M912-WFJ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M912-WFJ
-0 @S159@ SOUR
+0 @S162@ SOUR
 1 TITL FamilySearch Person Record — Lawson L. Floyd (94L6-M3Y)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/94L6-M3Y
-0 @S160@ SOUR
+0 @S163@ SOUR
 1 TITL FamilySearch Person Record — Beulah Elizabeth Floyd (9M4B-B3F)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9M4B-B3F
-0 @S161@ SOUR
+0 @S164@ SOUR
 1 TITL FamilySearch Person Record — Dr. John Bunyan Floyd Sr. (KZYD-P1X)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KZYD-P1X
-0 @S162@ SOUR
+0 @S165@ SOUR
 1 TITL FamilySearch Person Record — Myrtle Floyd (GS9P-PKL)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/GS9P-PKL
-0 @S163@ SOUR
+0 @S166@ SOUR
 1 TITL FamilySearch Person Record — James Reece Floyd (97K9-RG3)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/97K9-RG3
-0 @S164@ SOUR
+0 @S167@ SOUR
 1 TITL FamilySearch Person Record — Kracy J. Floyd (LR79-7KD)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LR79-7KD
-0 @S165@ SOUR
+0 @S168@ SOUR
 1 TITL FamilySearch Person Record — Ruby M. Floyd (9M4B-BQF)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9M4B-BQF
-0 @S166@ SOUR
+0 @S169@ SOUR
 1 TITL FamilySearch Person Record — Nelson Lee Harris Floyd (94LD-X1Z)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/94LD-X1Z
-0 @S167@ SOUR
+0 @S170@ SOUR
 1 TITL FamilySearch Person Record — John Frederick Floyd (KC75-PV9)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KC75-PV9
-0 @S168@ SOUR
+0 @S171@ SOUR
 1 TITL FamilySearch Person Record — Sarah Seletha Nelson (Floyd) (KD16-GZ2)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KD16-GZ2
-0 @S169@ SOUR
+0 @S172@ SOUR
 1 TITL FamilySearch Person Record — James Harris Floyd (27DY-N6P)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/27DY-N6P
-0 @S170@ SOUR
+0 @S173@ SOUR
 1 TITL FamilySearch Person Record — Exer Love Womack (Floyd) (L1LL-8RL)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L1LL-8RL
-0 @S171@ SOUR
+0 @S174@ SOUR
 1 TITL FamilySearch Person Record — Zachariah Nelson (9KD9-XN7)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KD9-XN7
-0 @S172@ SOUR
+0 @S175@ SOUR
 1 TITL FamilySearch Person Record — Elizabeth Jane Miller (Nelson) (KGCQ-S4V)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KGCQ-S4V
-0 @S173@ SOUR
+0 @S176@ SOUR
 1 TITL FamilySearch Person Record — William Ewing (G2GG-9FD)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G2GG-9FD
-0 @S174@ SOUR
+0 @S177@ SOUR
 1 TITL FamilySearch Person Record — James Sims Ewing (K8LK-1K9)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/K8LK-1K9
-0 @S175@ SOUR
+0 @S178@ SOUR
 1 TITL FamilySearch Person Record — Susan Jane Ewing (KV24-D4Q)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KV24-D4Q
-0 @S176@ SOUR
+0 @S179@ SOUR
 1 TITL FamilySearch Person Record — Violet Druscilla Ewing (K4YD-7BX)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/K4YD-7BX
-0 @S177@ SOUR
+0 @S180@ SOUR
 1 TITL FamilySearch Person Record — Rebecca Caroline Ewing (G91P-Q42)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G91P-Q42
-0 @S178@ SOUR
+0 @S181@ SOUR
 1 TITL FamilySearch Person Record — John Ewing (G2GG-VY4)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G2GG-VY4
-0 @S179@ SOUR
+0 @S182@ SOUR
 1 TITL FamilySearch Person Record — Joseph Ewing (L8QB-Y5Y)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8QB-Y5Y
-0 @S180@ SOUR
+0 @S183@ SOUR
 1 TITL FamilySearch Person Record — Rebecca McWhorter (Ewing) (L8QB-YXY)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8QB-YXY
-0 @S181@ SOUR
+0 @S184@ SOUR
 1 TITL FamilySearch Person Record — Charles Ewing (GKDG-23J)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/GKDG-23J
-0 @S182@ SOUR
+0 @S185@ SOUR
 1 TITL FamilySearch Person Record — Elizabeth 'Betsy' Ewing (97GX-CX1)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/97GX-CX1
-0 @S183@ SOUR
+0 @S186@ SOUR
 1 TITL FamilySearch Person Record — Pvt. John McWhorter (KG12-F64)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KG12-F64
-0 @S184@ SOUR
+0 @S187@ SOUR
 1 TITL FamilySearch Person Record — Rhoda Simril (McWhorter) (L8ST-68Z)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8ST-68Z
-0 @S185@ SOUR
+0 @S188@ SOUR
 1 TITL FamilySearch Person Record — Hance Campbell McWhorter (L8QB-YHS)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8QB-YHS
-0 @S186@ SOUR
+0 @S189@ SOUR
 1 TITL FamilySearch Person Record — Rhoda McWhorter (L8QB-YC7)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8QB-YC7
-0 @S187@ SOUR
+0 @S190@ SOUR
 1 TITL FamilySearch Person Record — Sarah McWhorter (L8QB-YJD)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8QB-YJD
-0 @S188@ SOUR
+0 @S191@ SOUR
 1 TITL FamilySearch Person Record — Jane McWhorter (KHQR-TQS)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KHQR-TQS
-0 @S189@ SOUR
+0 @S192@ SOUR
 1 TITL FamilySearch Person Record — Violet Barry McWhorter (L8QB-YNR)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8QB-YNR
-0 @S190@ SOUR
+0 @S193@ SOUR
 1 TITL FamilySearch Person Record — James Simrall McWhorter (LC2Q-BX9)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LC2Q-BX9
-0 @S191@ SOUR
+0 @S194@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (KG12-FB6) (KG12-FB6)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KG12-FB6
-0 @S192@ SOUR
+0 @S195@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (L6KH-4SG) (L6KH-4SG)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L6KH-4SG
-0 @S193@ SOUR
+0 @S196@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (P668-7ZP) (P668-7ZP)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/P668-7ZP
-0 @S194@ SOUR
+0 @S197@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (9JNJ-BLK) (9JNJ-BLK)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9JNJ-BLK
-0 @S195@ SOUR
+0 @S198@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (LZQP-Y9Z) (LZQP-Y9Z)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LZQP-Y9Z
-0 @S196@ SOUR
+0 @S199@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (PF2C-DKH) (PF2C-DKH)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/PF2C-DKH
-0 @S197@ SOUR
+0 @S200@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (L8H1-7VW) (L8H1-7VW)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8H1-7VW
-0 @S198@ SOUR
+0 @S201@ SOUR
 1 TITL FamilySearch Person Record — McWhorter Sibling (L8ST-6HC) (L8ST-6HC)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8ST-6HC
-0 @S199@ SOUR
+0 @S202@ SOUR
 1 TITL FamilySearch Person Record — Lt. Hance Campbell McWhorter Sr. (L4BQ-CPZ)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L4BQ-CPZ
-0 @S200@ SOUR
+0 @S203@ SOUR
 1 TITL FamilySearch Person Record — Sarah Winslow (McWhorter) (GDYG-6RC)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/GDYG-6RC
-0 @S201@ SOUR
+0 @S204@ SOUR
 1 TITL FamilySearch Person Record — Major John J. McWhorter (KN8K-Q63)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/KN8K-Q63
-0 @S202@ SOUR
+0 @S205@ SOUR
 1 TITL FamilySearch Person Record — Mary Ann Hamilton (McWhorter) (9V5H-LPG)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9V5H-LPG
-0 @S203@ SOUR
+0 @S206@ SOUR
 1 TITL FamilySearch Person Record — Benjamin Winslow (G7XF-KXK)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G7XF-KXK
-0 @S204@ SOUR
+0 @S207@ SOUR
 1 TITL FamilySearch Person Record — Mary White (Winslow) (PN6V-CQC)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/PN6V-CQC
-0 @S205@ SOUR
+0 @S208@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (9CM7-898) (9CM7-898)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9CM7-898
-0 @S206@ SOUR
+0 @S209@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (LDRB-CWY) (LDRB-CWY)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LDRB-CWY
-0 @S207@ SOUR
+0 @S210@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (G66K-MXY) (G66K-MXY)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G66K-MXY
-0 @S208@ SOUR
+0 @S211@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (G66V-HCB) (G66V-HCB)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G66V-HCB
-0 @S209@ SOUR
+0 @S212@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (L6GC-FCB) (L6GC-FCB)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L6GC-FCB
-0 @S210@ SOUR
+0 @S213@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (LZLC-VCW) (LZLC-VCW)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LZLC-VCW
-0 @S211@ SOUR
+0 @S214@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (27NT-D8S) (27NT-D8S)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/27NT-D8S
-0 @S212@ SOUR
+0 @S215@ SOUR
 1 TITL FamilySearch Person Record — Simril Sibling (L8ST-DK5) (L8ST-DK5)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8ST-DK5
-0 @S213@ SOUR
+0 @S216@ SOUR
 1 TITL FamilySearch Person Record — James Simril (L8ST-DDD)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8ST-DDD
-0 @S214@ SOUR
+0 @S217@ SOUR
 1 TITL FamilySearch Person Record — Violet Barry (Simril) (L8SR-LH1)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8SR-LH1
-0 @S215@ SOUR
+0 @S218@ SOUR
 1 TITL FamilySearch Person Record — James Simril Sr. (G8R8-NBT)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G8R8-NBT
-0 @S216@ SOUR
+0 @S219@ SOUR
 1 TITL FamilySearch Person Record — Margaret Ware (Simril) (G46J-XVY)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/G46J-XVY
-0 @S217@ SOUR
+0 @S220@ SOUR
 1 TITL FamilySearch Person Record — Rev. John Henry Barry (GS3G-X4B)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/GS3G-X4B
-0 @S218@ SOUR
+0 @S221@ SOUR
 1 TITL FamilySearch Person Record — Catherine Porter (Barry) (GSHL-VWN)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/GSHL-VWN
-0 @S219@ SOUR
+0 @S222@ SOUR
 1 TITL FamilySearch Person Record — William Barrow Collett III (L8SW-QNN)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/L8SW-QNN
-0 @S220@ SOUR
+0 @S223@ SOUR
 1 TITL FamilySearch Person Record — Mary Elizabeth Collett (LWJ5-15H)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LWJ5-15H
-0 @S221@ SOUR
+0 @S224@ SOUR
 1 TITL FamilySearch Person Record — Hazel Catherine Groff (M7G6-9VM)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M7G6-9VM
-0 @S222@ SOUR
+0 @S225@ SOUR
 1 TITL FamilySearch Person Record — John Ralph Groff (9KBD-RKS)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KBD-RKS
-0 @S223@ SOUR
+0 @S226@ SOUR
 1 TITL FamilySearch Person Record — Webb William Groff (LH6T-RYG)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LH6T-RYG
-0 @S224@ SOUR
+0 @S227@ SOUR
 1 TITL FamilySearch Person Record — Groff Sibling (LRSC-7Y3) (LRSC-7Y3)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/LRSC-7Y3
-0 @S225@ SOUR
+0 @S228@ SOUR
 1 TITL FamilySearch Person Record — Groff Sibling (9KBD-RVV) (9KBD-RVV)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KBD-RVV
-0 @S226@ SOUR
+0 @S229@ SOUR
 1 TITL FamilySearch Person Record — Groff Sibling (M7G6-S33) (M7G6-S33)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M7G6-S33
-0 @S227@ SOUR
+0 @S230@ SOUR
 1 TITL FamilySearch Person Record — Groff Sibling (9KBD-RV2) (9KBD-RV2)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KBD-RV2
-0 @S228@ SOUR
+0 @S231@ SOUR
 1 TITL FamilySearch Person Record — Groff Sibling (9KBD-RVL) (9KBD-RVL)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KBD-RVL
-0 @S229@ SOUR
+0 @S232@ SOUR
 1 TITL FamilySearch Person Record — Groff Sibling (M7G6-S32) (M7G6-S32)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M7G6-S32
-0 @S230@ SOUR
+0 @S233@ SOUR
 1 TITL FamilySearch Person Record — Groff Sibling (9KBD-RV5) (9KBD-RV5)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KBD-RV5
-0 @S231@ SOUR
+0 @S234@ SOUR
 1 TITL FamilySearch Person Record — John Groff (9KBD-RVR)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KBD-RVR
-0 @S232@ SOUR
+0 @S235@ SOUR
 1 TITL FamilySearch Person Record — Catharine A. Moore (Groff) (9KBD-RVT)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/9KBD-RVT
-0 @S233@ SOUR
+0 @S236@ SOUR
 1 TITL FamilySearch Person Record — Dr. Ralph DeWit Webb MD (M7G6-SMY)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M7G6-SMY
-0 @S234@ SOUR
+0 @S237@ SOUR
 1 TITL FamilySearch Person Record — Frances Amelia Gage (Webb) (M7G6-S9C)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M7G6-S9C
-0 @S235@ SOUR
+0 @S238@ SOUR
 1 TITL FamilySearch Person Record — Mabel Webb (M7G6-S9J)
 1 NOTE URL: https://www.familysearch.org/en/tree/person/details/M7G6-S9J
+0 @S239@ SOUR
+1 TITL User confirmation (Fletcher Stovall, Dec 22, 2026)
+1 NOTE URL: user-anchor://2026-12-22
+0 @S240@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T25
+1 NOTE URL: https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S241@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T26
+1 NOTE URL: https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S242@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T27
+1 NOTE URL: https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S243@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43S119
+1 NOTE URL: https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S244@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43S120
+1 NOTE URL: https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S245@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43S122
+1 NOTE URL: https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S246@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43R205
+1 NOTE URL: https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
 0 TRLR

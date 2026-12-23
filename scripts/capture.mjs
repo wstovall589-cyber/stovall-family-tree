@@ -23,15 +23,37 @@ async function shot(name) {
 
 await page.goto(`${base}/#tree`, { waitUntil: 'networkidle' })
 await page.getByText('Fletcher Stovall III').waitFor()
-await page.getByText('17 Generations · 1500–2026 · 239 People', { exact: true }).waitFor()
-await page.getByText('198 verified').waitFor()
+await page.getByText('17 Generations · 1500–2026 · 248 People', { exact: true }).waitFor()
+await page.getByText('207 verified').waitFor()
+await page.getByRole('button', { name: 'Dylan Thomas Stovall' }).waitFor()
 await page.waitForTimeout(400)
 await shot('01-tree-desktop')
 
 await page.getByRole('button', { name: 'Two sides' }).click()
 await page.getByText('Dad’s side').waitFor()
+for (const name of [
+  'Dylan Thomas Stovall',
+  'Marilyn Stovall FitzGerald',
+  'Roberta Ann Collett',
+  'Jefferey Charles Collett',
+  'Gregory Groff Collett',
+  'John Askew Stovall Jr.',
+  'Peter Simpson Stovall',
+  'Christine Stovall Green',
+  'Nancy Ann Stovall',
+  'Tama Louise Collett',
+  'Chrisanne Collett',
+  'Leslie Wiggin Collett',
+]) {
+  await page.getByRole('button', { name: new RegExp(name) }).waitFor()
+}
 await page.waitForTimeout(300)
 await shot('01b-two-sides')
+await page.locator('[data-person-id="gen1-dylan-thomas-stovall"]').click()
+await page.getByRole('heading', { name: 'Dylan Thomas Stovall' }).waitFor()
+await page.waitForTimeout(250)
+await shot('01b-dylan')
+await page.keyboard.press('Escape')
 await page.locator('[data-person-id="gen2-william-fletcher-stovall-jr"]').click()
 await page.getByRole('heading', { name: 'William Fletcher Stovall Jr.' }).waitFor()
 await page.waitForTimeout(300)
@@ -176,8 +198,9 @@ await mobile.screenshot({ path: `${out}/18-mobile-summary.png` })
 
 await writeFile(`${out}/console.json`, JSON.stringify({ errors }, null, 2))
 const { copyFile } = await import('node:fs/promises')
-await copyFile(`${out}/01-tree-desktop.png`, '/opt/cursor/artifacts/stovall-fan-239.png')
-await copyFile(`${out}/01b-two-sides.png`, '/opt/cursor/artifacts/stovall-two-sides.png')
+await copyFile(`${out}/01-tree-desktop.png`, '/opt/cursor/artifacts/stovall-fan-248.png')
+await copyFile(`${out}/01b-two-sides.png`, '/opt/cursor/artifacts/stovall-two-sides-close-family.png')
+await copyFile(`${out}/01b-dylan.png`, '/opt/cursor/artifacts/stovall-dylan-drawer.png')
 await copyFile(`${out}/02b-mcwhorter.png`, '/opt/cursor/artifacts/stovall-mcwhorter-familysearch.png')
 await copyFile(`${out}/10-places.png`, '/opt/cursor/artifacts/stovall-places-34.png')
 await copyFile(`${out}/07-artifacts.png`, '/opt/cursor/artifacts/stovall-stories.png')
