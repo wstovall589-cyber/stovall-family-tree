@@ -34,7 +34,12 @@ export function PlacesView() {
           <Marker
             key={place.index}
             position={[place.stop.lat, place.stop.lng]}
-            icon={pinIcon(place.index + 1, branchMeta(place.branch).color, app.placeIndex === place.index)}
+            icon={pinIcon(
+              place.index + 1,
+              branchMeta(place.branch).color,
+              app.placeIndex === place.index,
+              clusterShift(place.index, place.stop.lat, place.stop.lng),
+            )}
             eventHandlers={{ click: () => app.openPlace(place.index) }}
           />
         ))}
@@ -43,7 +48,20 @@ export function PlacesView() {
         <button className="rounded-full border border-line bg-white/95 px-3 py-1.5 text-sm shadow-sm" onClick={() => setRoutes((value) => !value)}>
           {routes ? 'Hide routes' : 'Show routes'}
         </button>
-        <div className="max-h-[40vh] overflow-y-auto rounded-2xl border border-line bg-white/95 px-3 py-2 text-xs text-muted shadow-sm">
+        <div className="max-h-[28vh] w-72 overflow-y-auto rounded-2xl border border-line bg-white/95 px-2 py-2 text-xs shadow-sm">
+          {visible.map((place) => (
+            <button
+              key={place.index}
+              data-stop={place.index + 1}
+              className={`flex w-full items-baseline gap-2 rounded-lg px-1 py-1 text-left hover:bg-[#F4F1EA] ${app.placeIndex === place.index ? 'bg-[#F4F1EA] text-ink' : 'text-muted'}`}
+              onClick={() => app.openPlace(place.index)}
+            >
+              <span className="w-5 shrink-0 text-right tabular-nums">{place.index + 1}</span>
+              <span className="min-w-0 truncate">{place.stop.place}</span>
+            </button>
+          ))}
+        </div>
+        <div className="max-h-[24vh] overflow-y-auto rounded-2xl border border-line bg-white/95 px-3 py-2 text-xs text-muted shadow-sm">
           {routeLines.map((route) => {
             const off = hiddenRoutes.includes(route.line)
             return (
@@ -146,11 +164,20 @@ function FlyTo({ lat, lng }: { lat: number; lng: number }) {
   return null
 }
 
-function pinIcon(number: number, color: string, active: boolean) {
+function clusterShift(index: number, lat: number, lng: number): [number, number] {
+  let overlap = 0
+  for (const place of places) {
+    if (place.index >= index) break
+    if (Math.hypot(place.stop.lat - lat, place.stop.lng - lng) < 0.25) overlap += 1
+  }
+  return [18 * overlap, -12 * overlap]
+}
+
+function pinIcon(number: number, color: string, active: boolean, shift: [number, number]) {
   return L.divIcon({
     className: 'stop-pin',
     html: `<div class="pin${active ? ' active' : ''}" style="background:${color}">${number}</div>`,
     iconSize: [28, 28],
-    iconAnchor: [14, 14],
+    iconAnchor: [14 - shift[0], 14 - shift[1]],
   })
 }

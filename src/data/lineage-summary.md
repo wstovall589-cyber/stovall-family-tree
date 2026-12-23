@@ -1,14 +1,22 @@
-# Stovall & Collett Family Tree — Expanded Lineage Summary (FamilySearch Verified)
+# Stovall & Collett Family Tree — Expanded Lineage Summary (Pre-1500 & Archival Edition)
 
 **Subject:** William Fletcher Stovall III (Fletcher Stovall)  
-**Compiled:** December 23, 2026 (Updated with Fitzgerald family & Corinne Maxwell Stovall parents/siblings)
-**Total People Documented:** **254** (**213 verified**, **40 probable**, **1 needs confirmation**)
-**Maximum Generation Depth:** **17 generations** (back to **ca. 1500** in Lutkewierum, Friesland, Netherlands via the maternal Fonda line; **15 generations / ca. 1510** in Albury, Surrey, England via the paternal Stovall–Tickner–Frauncis line)  
-**Geographic Migration Stops:** **34** (across the Netherlands, England, Ireland, Germany, Colonial Virginia, Delaware, Maryland, New Netherland / New York, Pennsylvania, Ohio, North Carolina, South Carolina, Georgia, Kentucky, Tennessee, Alabama, Illinois, Kansas, Mississippi, Missouri, Texas, and Wisconsin)  
-**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**254 individuals**, **80 families**, **250 sources** — validated with zero broken references)
-**Historical Archive:** `archive/stories.md` (15 primary-sourced stories), `archive/articles/` (7 primary-sourced historical articles), `archive/media/` (2 verified open-access historical photos + `manifest.json`)
+**Compiled:** December 23, 2026 (Pre-1500 Archival & Historical Artifacts Expansion)  
+**Total People Documented:** **274** (**226 verified**, **47 probable**, **1 needs confirmation**)  
+**Maximum Generation Depth:** **18 generations** — breaking the **1500 barrier** back to **ca. 1475** in **Lutkewierum, Friesland, Netherlands** (maternal Fonda line: **Henne Jeltesz** & **Sybbel**); **medieval Surrey *de Stofolde* primary tax records back to 1269 & 1332** (Blackheath Hundred) and **14 generations / ca. 1510** in Albury, Surrey, England (paternal Stovall–Tickner–Frauncis–Farley line)  
+**Geographic Migration Stops:** **38** (across Friesland/Netherlands, Surrey/Staffordshire/Norfolk England, Duchy of Pomerania, Schleswig-Holstein, Brabant/Belgium, Ulster/Ireland, Scotland, Colonial Virginia, Delaware, Maryland, New Netherland / New York, Pennsylvania, Ohio, North Carolina, South Carolina, Georgia, Kentucky, Tennessee, Alabama, Illinois, Kansas, Mississippi, Missouri, Texas, and Wisconsin)  
+**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**274 individuals**, **91 families**, **274 sources**, **144 `_FSFTID` tags** — validated with zero broken references)  
+**Historical Archive:** `archive/stories.md` (**19** primary-sourced stories), `archive/articles/` (**11** primary-sourced historical articles), `archive/media/` (**12** verified historical maps, churches, monuments & capitol photographs)
 
 ---
+
+## Pre-1500 & Deep Archival Highlights (Added December 23, 2026)
+
+1. **Pre-1500 Friesland — Generation 18 (ca. 1475):** Added **Henne Jeltesz** (abt. 1475 – abt. 1557, Lutkewierum, Friesland) and **Sybbel** (abt. 1477 – abt. 1557), parents of Both Hennedr (b. 1500), plus **Eernst** (b. ca. 1520), sourced from Fryske Akademy's *Genealogysk Jierboekje 1986* (nr. 662, p. 66), Pieter Nieuwland's Tresoar database, and the WikiTree Netherlands Project. Documented **Benedictus Jacobs** as **1580 manager of the "Foyngha" estate near Kollum** (the strongest documented origin of the **Fonda** surname) and **Douwe Everts**'s primary **14 June 1612** Leeuwarden marriage and seven terms as *doarpsfolmacht* of Eagum (1623–1664).
+2. **Medieval Surrey *de Stofolde* Records (1269–1332) & Albury Farley Line:** Documented **John de Stofolde (1269)**, **Ralph de Stofold (1284)**, and the verbatim **1332 Surrey Lay Subsidy Roll** entry (*"De Willelmo de Stofolde ij.s.iiij d"*, Bramley, Blackheath Hundred — Exchequer E 179/184/4, Surrey Record Society) alongside Victoria County History (Albury/*Eldeberie* 1086 & Cranleigh). Verified **Richard Farley** (1558–1621) and **Elizabeth Aldridge** (1568–bur. 23 Nov 1595, Albury) via the Albury parish registers as parents of Margaret Farley Stovold.
+3. **New Netherland Double-Ancestor Convergence (Pels, Van Wagenen, Breestede & Loockermans):** Added **Schepen Evert Evertsen Pels** (abt. 1616 Stettin, Pomerania – aft. 1686 Kingston, NY) & **Evert Pels Sr.** (b. abt. 1585) — revealing that the very Evert Pels whose Greenbush house Jellis Douw Fonda petitioned to distill liquor in on Oct 15/19, 1651 is *also* Fletcher's direct Gen 12 ancestor via **Clara Pels** & **Gerret Aertse Van Wagenen** → **Aert Jacobsen Van Wagenen** & **Annetje Gerrits** (Wageningen, Gelderland). Also added **Jan Janszen van Breestede Jr. & Sr.** (Bredstedt, Schleswig-Holstein → New Amsterdam, 1654 baptism) and **Pieter Jansz Loockermans d'jongh** (b. 22 Apr 1634, Turnhout, Brabant → Albany) & **Maritje Lambertse**.
+4. **Evidence-First Corrections & Ulster-Scots White–Winslow Extension:** Enriched **Burgess William Hatcher** (Jamestowne Society Qualifying Ancestor; Big Y-700 Haplogroup R-Y34484) while explicitly documenting why the popular **Careby, Lincolnshire** gentry parentage claim is **rejected** per Emory Hatcher's 10-year British archival study. Extended **Mary White Winslow** (1706 PA – 1776 Rowan Co., NC) to Ulster-Scots parents **Moses White Sr.** (Drumboden, Co. Donegal, Ireland – 1757 Lancaster Co., PA) and **Mary Campbell**.
+5. **10 New Verified Historical Media Artifacts (12 Total):** Added John Speed's 1610 Map of Surrey, Willem Blaeu's 1630 Map of Friesland, Nicolaes Visscher's Map of New Netherland, Captain John Smith's 1624 Map of Virginia, medieval Lutkewierum Church (RCE), 15th-century Sint Maartenskerk (Kollum), St Nicolas's Church (Cranleigh), First Reformed Church (Albany), St Nicholas Church (Mavesyn Ridware), and the Old Mississippi State Capitol (Jackson, HABS/Library of Congress).
 
 ## Branch Breakdown
 

@@ -25,14 +25,24 @@ export interface TimelineEntry {
 
 const stories: TimelineEntry[] = [
   {
+    id: 'friesland-1475',
+    year: 1475,
+    yearLabel: 'abt. 1475',
+    title: 'Henne Jeltesz of Lutkewierum',
+    text: 'The maternal Fonda line, carried as probable, reaches Henne Jeltesz and Sybbel of Lutkewierum, Friesland, about 1475 — eighteen generations back. Their child Both Hennedr was born in 1500. Benedictus Jacobs, manager of the Foyngha estate near Kollum in 1580, is on the same line.',
+    branch: 'maternal-heermance-fonda',
+    kind: 'story',
+    personIds: ['gen18-henne-jeltesz', 'gen18-sybbel-unknown', 'gen17-both-hennedr', 'gen16-benedictus-jacobs'],
+  },
+  {
     id: 'friesland-1500',
     year: 1500,
     yearLabel: '1500',
     title: 'Both Hennedr of Lutkewierum',
-    text: 'The maternal Fonda line, carried as probable, begins with Both Hennedr, born in 1500 at Lutkewierum, Friesland, and Jacob Harmens. Their descendants reach Jellis Douw Fonda of Eagum.',
+    text: 'Both Hennedr, born in 1500 at Lutkewierum, and Jacob Harmens continue the Frisian line from Henne Jeltesz and Sybbel. Their descendants reach Jellis Douw Fonda of Eagum.',
     branch: 'maternal-heermance-fonda',
     kind: 'story',
-    personIds: ['gen17-both-hennedr', 'gen17-jacob-harmens'],
+    personIds: ['gen17-both-hennedr', 'gen17-jacob-harmens', 'gen18-henne-jeltesz'],
   },
   {
     id: 'frauncis-1510',
@@ -49,10 +59,10 @@ const stories: TimelineEntry[] = [
     year: 1651,
     yearLabel: '1651',
     title: 'A distillery petition in Greenbush',
-    text: 'On 19 October 1651 Jellis Douw Fonda, born in Eagum, Friesland, asked the Rensselaerswyck court for permission to distill liquor in Greenbush, in Evert Pels’s house next to the brewery. In 1664 his son Douw helped sell the distiller’s kettles.',
+    text: 'On 19 October 1651 Jellis Douw Fonda, born in Eagum, Friesland, asked the Rensselaerswyck court for permission to distill liquor in Greenbush, in Evert Pels’s house next to the brewery. Schepen Evert Evertsen Pels is also a direct ancestor, through Clara Pels. In 1664 Douw Jellis Fonda helped sell the distiller’s kettles.',
     branch: 'maternal-heermance-fonda',
     kind: 'story',
-    personIds: ['gen13-jellis-douw-fonda', 'gen12-douw-jellis-fonda'],
+    personIds: ['gen13-jellis-douw-fonda', 'gen12-douw-jellis-fonda', 'gen12-evert-evertsen-pels', 'gen11-clara-pels'],
   },
   {
     id: 'hatcher-1676',

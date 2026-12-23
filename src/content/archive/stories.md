@@ -139,3 +139,30 @@ Not only did **Peter Simpson Stovall** serve as the **31st State Treasurer of Mi
 When young **William Downing Groff** arrived in **Nortonville, Jefferson County, Kansas** from Pennsylvania in 1887, he went to work clerking in the drugstore of seasoned pioneer physician **Dr. Ralph DeWit Webb MD** (1839–1906), who had married **Frances Amelia Gage** in Hocking County, Ohio on New Year's Day 1867 before moving west to Leavenworth and Nortonville. The mentorship quickly became both a business and a family dynasty: Groff became junior partner in the well-known **Webb & Groff** drugstore and medical practice, married Dr. Webb's daughter **Florence Lacy Webb** (1868–1903), and went on to practice medicine across Northeast Kansas for more than forty years — passing the apothecary tradition to his son **Webb William Groff** (1899–1945), who was named directly for his physician grandfather.
 
 *Source: FamilySearch Records M7G6-SMY, M7G6-S9C, LW5S-FPM (5 sources), LH6T-TX4 (11 sources); The Nortonville News (23 Aug 1895).*
+---
+
+## 16. Breaking the 1500 Barrier: Henne Jeltesz (c. 1475) & the Medieval Terp Village of Lutkewierum
+**Ancestors:** Henne Jeltesz (abt 1475–abt 1557), Sybbel (abt 1477–abt 1557), & Both Hennedr (b. 1500) — *Maternal Collett → Heermance → Fonda line (Gen 18 & 17)*
+
+In the terp village of **Lutkewierum** in Friesland — built atop an ancient man-made mound to survive North Sea floods — **Henne Jeltesz** was born around **1475**, nearly two decades before Columbus crossed the Atlantic and during the final years of medieval "Frisian Freedom" (*Friese Vrijheid*). Documented by the Fryske Akademy (*Genealogysk Jierboekje* 1986) and Tresoar archivist Pieter Nieuwland, Henne and his wife **Sybbel** push Fletcher Stovall's documented family tree to **Generation 18 (pre-1500)**.
+
+---
+
+## 17. "Foyngha" (1580): How a Frisian Estate Near Kollum Likely Named the Fonda Family
+**Ancestor:** Benedictus Jacobs (abt 1538–1582) — *Maternal Collett → Heermance → Fonda line (Gen 16)*
+
+Sixteenth-century Frisians used patronymics rather than fixed surnames, which long puzzled historians trying to trace the origin of the **Fonda** name in colonial New York. Archival research by Frisian scholar Douwe J. van der Meer (published in the *New York Genealogical and Biographical Record*) uncovered that in **1580**, **Benedictus Jacobs** was **manager of an estate near Kollum called "Foyngha"** — the strongest documented source of the surname that his great-grandson Jellis Douw Fonda carried to New Netherland.
+
+---
+
+## 18. The 1332 Surrey Lay Subsidy Roll: "De Willelmo de Stofolde ij.s.iiij d"
+**Context:** Medieval Surrey Origins of the Stovold / Stovall Surname (1269–1332) — *Paternal Stovall line*
+
+Long before English parish registers began in 1538, medieval royal tax rolls place the **de Stofolde** family in the exact Blackheath Hundred neighborhood of Surrey (Bramley, Cranleigh, Wonersh, and Albury) where Bartholomew Stovall was born in 1665. Following **John de Stofolde (1269)** and **Ralph de Stofold (1284)**, the **1332 Surrey Lay Subsidy Roll** (Exchequer K.R. Subsidies E 179/184/4) records verbatim: *"De Willelmo de Stofolde ij.s.iiij d"* in Bramley — proving over four centuries of deep Surrey roots prior to the 1684 voyage to Virginia.
+
+---
+
+## 19. The Double-Ancestor Brewer: Schepen Evert Pels & the 1651 Greenbush Distilling Petition
+**Ancestors:** Schepen Evert Evertsen Pels (abt 1616–aft 1686) & Jellis Douw Fonda (1615–1659) — *Maternal Heermance → Van Wagenen → Pels (Gen 12) & Fonda (Gen 13)*
+
+When **Jellis Douw Fonda** petitioned the Rensselaerswyck court in October 1651 to distill liquor in Greenbush *"in the house belonging to Evert Pels, next to the brewery,"* he wasn't just renting from a neighbor — he was doing business with **another of Fletcher Stovall's direct ancestors**! Master brewer and Kingston magistrate **Schepen Evert Evertsen Pels** (born ca. 1616 in Stettin, Pomerania) is Fletcher's Gen 12 ancestor through his daughter **Clara Pels** (born 10 Sept 1651, just five weeks before Jellis's petition!), who married **Gerret Aertse Van Wagenen**.

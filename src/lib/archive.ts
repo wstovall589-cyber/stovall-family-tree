@@ -1,11 +1,4 @@
 import storiesMd from '../content/archive/stories.md?raw'
-import article1 from '../content/archive/articles/01-jellis-douw-fonda-1651-distiller-and-patriot-line.md?raw'
-import article2 from '../content/archive/articles/02-william-hatcher-henrico-burgess-and-bacons-rebellion.md?raw'
-import article3 from '../content/archive/articles/03-bartholomew-stovall-1684-indenture-and-deep-creek-patent.md?raw'
-import article4 from '../content/archive/articles/04-mary-polly-hicks-stovall-the-iron-lady.md?raw'
-import article5 from '../content/archive/articles/05-peter-simpson-stovall-mississippi-state-treasurer.md?raw'
-import article6 from '../content/archive/articles/06-wb-collett-history-of-atchison-county-kansas-1916.md?raw'
-import article7 from '../content/archive/articles/07-dr-william-d-groff-nortonville-kansas-and-groff-collett-2021.md?raw'
 import manifest from '../content/archive/manifest.json'
 import { branchOf, extractYear, people, shortName } from './genealogy'
 import type { BranchId } from '../types'
@@ -50,7 +43,15 @@ export function photosForPerson(id: string): ArchivePhoto[] {
   return archivePhotos.filter((photo) => photo.person_ids.includes(id))
 }
 
-const articles = [article1, article2, article3, article4, article5, article6, article7]
+const articleFiles = import.meta.glob('../content/archive/articles/*.md', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>
+
+const articles = Object.entries(articleFiles)
+  .sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }))
+  .map(([, markdown]) => markdown)
 
 function mentioned(text: string): string[] {
   const hay = text.toLowerCase()
@@ -73,8 +74,9 @@ function mentioned(text: string): string[] {
 }
 
 function firstYear(text: string): number {
-  const match = text.match(/\b(1[5-9]\d{2}|20[0-2]\d)\b/)
-  return match ? Number(match[1]) : 1500
+  const years = [...text.matchAll(/\b(1[0-9]\d{2}|20[0-2]\d)\b/g)].map((match) => Number(match[1]))
+  if (!years.length) return 1475
+  return Math.min(...years)
 }
 
 function storyArtifacts(): ArchiveCard[] {
@@ -142,7 +144,7 @@ function photoArtifacts(): ArchiveCard[] {
       id: `photo-${photo.filename.replace(/\.jpg$/, '')}`,
       title: photo.title,
       dateLabel: 'Open-access photograph',
-      year: 1500,
+      year: firstYear(`${photo.title} ${photo.caption}`),
       kind: 'Photograph',
       branch: lead ? branchOf(lead) : 'paternal-stovall',
       summary: photo.caption,

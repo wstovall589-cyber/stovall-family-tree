@@ -24,6 +24,7 @@ import type { TreeMode } from '../../types'
 export function TreeView() {
   const app = useApp()
   const stats = lineageStats()
+  const depth = stats.generations
   const [maxGen, setMaxGen] = useState(app.treeMode === 'sides' ? 4 : 13)
 
   return (
@@ -48,7 +49,7 @@ export function TreeView() {
               onClick={() => {
                 app.setTreeMode(mode)
                 if (mode === 'sides') setMaxGen((value) => (value > 6 ? 4 : value))
-                if (mode === 'fan') setMaxGen((value) => (value === 8 || value === 17 ? value : 13))
+                if (mode === 'fan') setMaxGen((value) => (value === 8 || value === depth ? value : 13))
               }}
               className={`rounded-full px-3 py-1 ${app.treeMode === mode ? 'bg-ink text-[#F7F6F2]' : 'text-muted'}`}
             >
@@ -62,11 +63,11 @@ export function TreeView() {
             <button aria-label="Fewer generations" className="grid h-7 w-7 place-items-center rounded-full hover:bg-[#F4F1EA]" onClick={() => setMaxGen((value) => Math.max(2, value - 1))}>
               −
             </button>
-            <span className="w-6 text-center tabular-nums">{maxGen >= 17 ? 'All' : maxGen}</span>
-            <button aria-label="More generations" className="grid h-7 w-7 place-items-center rounded-full hover:bg-[#F4F1EA]" onClick={() => setMaxGen((value) => Math.min(17, value + 1))}>
+            <span className="w-6 text-center tabular-nums">{maxGen >= depth ? 'All' : maxGen}</span>
+            <button aria-label="More generations" className="grid h-7 w-7 place-items-center rounded-full hover:bg-[#F4F1EA]" onClick={() => setMaxGen((value) => Math.min(depth, value + 1))}>
               +
             </button>
-            <button aria-label="All generations" className={`rounded-full px-2 py-1 text-xs ${maxGen >= 17 ? 'bg-ink text-[#F7F6F2]' : ''}`} onClick={() => setMaxGen(17)}>
+            <button aria-label="All generations" className={`rounded-full px-2 py-1 text-xs ${maxGen >= depth ? 'bg-ink text-[#F7F6F2]' : ''}`} onClick={() => setMaxGen(depth)}>
               All
             </button>
           </div>
@@ -74,13 +75,13 @@ export function TreeView() {
           <label className="flex items-center rounded-full border border-line bg-white/95 px-3 py-1.5 text-sm shadow-sm">
             <select
               aria-label="Generations shown"
-              value={maxGen > 17 ? 17 : maxGen}
+              value={maxGen > depth ? depth : maxGen}
               onChange={(event) => setMaxGen(Number(event.target.value))}
               className="bg-transparent outline-none"
             >
               <option value={8}>8 generations</option>
               <option value={13}>13 generations</option>
-              <option value={17}>17 generations</option>
+              <option value={depth}>{depth} generations</option>
             </select>
           </label>
         )}

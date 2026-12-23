@@ -1,10 +1,10 @@
 {
   "subject": "William Fletcher Stovall III (Fletcher Stovall)",
   "compiled_date": "2026-12-23",
-  "generations_traced_verified_or_probable": 17,
-  "generations_including_unverified_tradition": 17,
-  "earliest_documented_year": 1500,
-  "earliest_documented_place": "Lutkewierum, Friesland, Netherlands (1500, Fonda line) & Albury, Surrey, England (1510, Tickner/Frauncis line)",
+  "generations_traced_verified_or_probable": 18,
+  "generations_including_unverified_tradition": 18,
+  "earliest_documented_year": 1475,
+  "earliest_documented_place": "Lutkewierum, Friesland, Netherlands (abt. 1475, Fonda line — Gen 18) & Blackheath Hundred / Albury, Surrey, England (medieval de Stofolde 1269–1332; Frauncis ca. 1510)",
   "people": [
     {
       "id": "gen1-william-fletcher-stovall-iii",
@@ -894,13 +894,21 @@
         "gen12-george-stovold-jr"
       ],
       "occupations": [],
-      "notes": "Earliest generation with specific Surrey parish dates in Neil D. Thompson's and WikiTree's Albury/Cranleigh Stovold pedigree. Married Lettice Stone (1558–1646).",
+      "notes": "Earliest generation with specific Surrey parish dates in Neil D. Thompson's and WikiTree's Albury/Cranleigh Stovold pedigree. Married Lettice Stone (1558–1646). Medieval Surrey records prove the surname de Stofolde in the exact same Blackheath Hundred neighborhood centuries earlier: John de Stofolde (1269), Ralph de Stofold (1284), and the 1332 Surrey Lay Subsidy Roll (Exchequer E 179/184/4, Surrey Record Society) entry 'De Willelmo de Stofolde ij.s.iiij d' in Bramley, Blackheath Hundred — though pre-1538 parish gaps prevent linking 1332 directly father-to-son to 1555.",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)",
           "url": "https://www.wikitree.com/wiki/Stoffold-8",
           "excerpt": "Great-grandparents: George Stovold (1555 – 16 Feb 1609, Cranleigh, Surrey) and Lettice Stone (1558 – 26 Apr 1646, Farley Green, Albury, Surrey)."
+        },
+        {
+          "title": "Surrey Record Society — Surrey Taxation Returns: Fifteenths and Tenths (1332 Lay Subsidy Roll)",
+          "url": "https://archive.org/stream/surreytaxationre00surruoft/surreytaxationre00surruoft_djvu.txt"
+        },
+        {
+          "title": "Victoria County History: A History of the County of Surrey, Vol. 3 — Parishes: Albury & Cranleigh (1911)",
+          "url": "https://www.british-history.ac.uk/vch/surrey/vol3/pp72-77"
         }
       ]
     },
@@ -1744,15 +1752,18 @@
       "name": "Margaret Farley (Stovold)",
       "birth_date": "abt 1592",
       "birth_place": "Surrey, England",
-      "death_date": "Unknown",
-      "death_place": "Albury, Surrey, England",
+      "death_date": "1657-02-26",
+      "death_place": "Farley Green, Albury, Surrey, England",
       "spouse": "George Stovold Jr. (1588–1657)",
-      "parents": [],
+      "parents": [
+        "gen13-richard-farley",
+        "gen13-elizabeth-aldridge"
+      ],
       "children": [
         "gen11-george-stovold"
       ],
       "occupations": [],
-      "notes": "Wife of George Stovold Jr. and mother of George Stovold (bapt. 1623, Albury, Surrey).",
+      "notes": "Daughter of Richard Farley (1558–1621) and Elizabeth Aldridge (1568–1595) of Farley Green, Albury, Surrey; wife of George Stovold Jr. (1588–1657) and grandmother of Virginia immigrant Bartholomew Stovall Sr.",
       "confidence": "probable",
       "sources": [
         {
@@ -1885,7 +1896,7 @@
         "Virginia Planter (1,000+ acres)",
         "Member, Virginia House of Burgesses"
       ],
-      "notes": "Emigrated from England to Virginia around 1634–1635 and acquired over 1,000 acres along the James River through the headright system, including 200 acres at Varina and 100 acres at Turkey Island. Elected multiple terms to the Virginia House of Burgesses representing the western frontier. During Bacon's Rebellion (1676), though too old to fight, his vocal public support for the uprising led Royal Governor William Berkeley to publicly censure and fine him. Honored by Henrico County Historical Marker HC-46 (3300 New Market Road, Henrico, VA).",
+      "notes": "Emigrated from England to Virginia around 1634–1635 and acquired over 1,000 acres along the James River through the headright system, including 200 acres at Varina and 100 acres at Turkey Island. Elected multiple terms to the Virginia House of Burgesses representing the western frontier. During Bacon's Rebellion (1676), though too old to fight, his vocal public support for the uprising led Royal Governor William Berkeley to publicly censure and fine him. Honored by Henrico County Historical Marker HC-46 (3300 New Market Road, Henrico, VA). Qualifying Ancestor of the Jamestowne Society and Earliest Known Ancestor of Big Y-700 Y-DNA Haplogroup R-Y34484. Evidence-first note: popular online trees linking him to the gentry Hatcher family of Careby, Lincolnshire have been systematically disproven by Emory Hatcher's 10-year British archival study (Hatcher Families Genealogy Association / WikiTree Virginia Project); his English parentage remains honestly unknown.",
       "confidence": "probable",
       "sources": [
         {
@@ -2459,7 +2470,7 @@
       "occupations": [
         "Colonial Virginia Immigrant & Planter"
       ],
-      "notes": "English immigrant from Norfolk, England (probable son of Robert Outlaw of Little Witchingham, Norfolk, bef. 1630, and grandson of Ralph Outlaw, c. 1595–1670) who settled in Norfolk County, Virginia and founded the Southern Outlaw family.",
+      "notes": "English immigrant from Norfolk, England (probable son of Robert Outlaw of Little Witchingham, Norfolk, bef. 1630, and grandson of Ralph Outlaw, c. 1595–1670) who settled in Norfolk County, Virginia and founded the Southern Outlaw family. Evidence-first note: WikiTree (Outlaw-8) notes Edward and his brother Capt. John Outlaw (emigrated 1668) were almost certainly from County Norfolk, England — suspected (but not yet proven by primary record) to be sons of Robert Outlaw of Little Witchingham, Norfolk.",
       "confidence": "probable",
       "sources": [
         {
@@ -2660,7 +2671,10 @@
       "death_date": "Unknown",
       "death_place": "Dutchess County, Province of New York",
       "spouse": "Hendrick (Henricus) Heermans",
-      "parents": [],
+      "parents": [
+        "gen11-gerret-aertse-van-wagenen",
+        "gen11-clara-pels"
+      ],
       "children": [
         "gen9-wilhelmus-heermans"
       ],
@@ -2710,23 +2724,30 @@
       "generation": 11,
       "line": "maternal-heermance-fonda",
       "name": "Engel Breestede (Heermans)",
-      "birth_date": "abt 1654",
+      "birth_date": "1654-11-29 (baptized)",
       "birth_place": "New Amsterdam, New Netherland",
       "death_date": "Unknown",
       "death_place": "Province of New York",
       "spouse": "Jan Focken Heermans",
-      "parents": [],
+      "parents": [
+        "gen12-jan-janszen-van-breestede-jr",
+        "gen12-marritje-andries"
+      ],
       "children": [
         "gen10-hendrick-heermans"
       ],
       "occupations": [],
-      "notes": "Member of the colonial Dutch Breestede family of New Amsterdam; married Jan Focken Heermans.",
+      "notes": "Baptized 29 November 1654 at the Reformed Dutch Church of New Amsterdam (witnesses: Volckert Janszen, Jan Andrieszen, Engeltje Jans), daughter of Jan Janszen van Breestede Jr. (1624–1675, from Bredstedt, Schleswig-Holstein) and Marritje Andries. Married Jan Focken Heermans.",
       "confidence": "verified",
       "sources": [
         {
           "title": "WikiTree — Hendrick (Heremans) Heermans (Heremans-16)",
           "url": "https://www.wikitree.com/wiki/Heremans-16",
           "excerpt": "Lists Engel Breestede as wife of Jan (Focken) Heermans and mother of Hendrick Heermans."
+        },
+        {
+          "title": "WikiTree New Netherland Project — Marritje Andries (Andries-3)",
+          "url": "https://www.wikitree.com/wiki/Andries-3"
         }
       ]
     },
@@ -3045,7 +3066,10 @@
       "death_date": "1746-11-02",
       "death_place": "Albany, Province of New York (buried Dutch Reformed Church Cemetery)",
       "spouse": "Jan Douw Fonda (m. 5 Dec 1694, First Dutch Reformed Church, Albany)",
-      "parents": [],
+      "parents": [
+        "gen12-pieter-jansz-loockermans-jr",
+        "gen12-maritje-lambertse"
+      ],
       "children": [
         "gen10-abraham-janse-fonda"
       ],
@@ -3136,7 +3160,7 @@
         "Colonial Liquor Distiller (1651 Rensselaerswyck)",
         "New Netherland Colonist"
       ],
-      "notes": "Founding American ancestor of the Fonda family (making actors Henry, Jane, and Peter Fonda distant cousins!). Born in Eagum, Friesland in 1615; married Hester Douw Jans in Diemen near Amsterdam in 1641; arrived in Rensselaerswyck (modern Albany, NY) by 1651. In an extraordinary 375-year echo of Fletcher Stovall's own spirits/beverage career at TransChemical, Jellis's VERY FIRST appearance in American records — dated October 19, 1651 — is his formal petition to the Rensselaerswyck court for permission to DISTILL LIQUOR in Greenbush, in the house of Evert Pels next to the brewery!",
+      "notes": "Founding American ancestor of the Fonda family (making actors Henry, Jane, and Peter Fonda distant cousins!). Born in Eagum, Friesland in 1615; married Hester Douw Jans in Diemen near Amsterdam in 1641; arrived in Rensselaerswyck (modern Albany, NY) by 1651. In an extraordinary 375-year echo of Fletcher Stovall's own spirits/beverage career at TransChemical, Jellis's VERY FIRST appearance in American records — dated October 19, 1651 — is his formal petition to the Rensselaerswyck court for permission to DISTILL LIQUOR in Greenbush, in the house of Evert Pels next to the brewery! Amsterdam marriage banns published 19 January 1641 (recorded as age 25 from Aegum, parents deceased; Hester Douwes age 24, assisted by stepmother Elsgen Douwes); married 10 February 1641 at Diemen. Remarkably, Evert Pels — whose Greenbush house Jellis petitioned to distill liquor in on Oct 15/19, 1651 — is ALSO Fletcher Stovall's direct ancestor (Gen 12, via Clara Pels -> Van Wagenen -> Heermance)!",
       "confidence": "verified",
       "sources": [
         {
@@ -3148,6 +3172,10 @@
           "title": "WikiTree — Jelle Douwes (Douwes-132)",
           "url": "https://www.wikitree.com/wiki/Douwes-132",
           "excerpt": "Born abt 1616 Aegum, Friesland; died bef 1659 Beverwyck; son of Douwe Everts & Wytz Dircxdr; m. Hester Douwessen 10 Feb 1641 Diemen."
+        },
+        {
+          "title": "Fonda Blog / NYGBR — Amsterdam Records of the Fonda Family",
+          "url": "https://blog.fonda.org/archives/716"
         }
       ]
     },
@@ -3197,7 +3225,7 @@
       "occupations": [
         "Frisian Landholder"
       ],
-      "notes": "Father of New Netherland immigrant Jellis Douw Fonda; married Wytz Dircxdr in Leeuwarden, Friesland on 14 June 1615 and died in Aegum before 27 July 1670.",
+      "notes": "Married Wytz Dircxdr of Wirdum on 14 June 1612 in the Reformed Church of Leeuwarden (AlleFriezen primary record). Leased one of the largest farms in Eagum (~18 bunder / ~45 acres) from Frisian nobility (Luts Iges Siccama, Abraham van Roorda, Aelcke van Ockinga). Between 1623 and 1664 he represented Eagum seven times as doarpsfolmacht (village deputy) in Idaarderadeel, always signing 'Douwe Eewerts.' Died summer 1669; his seven children divided his estate on 27 June/July 1670.",
       "confidence": "probable",
       "sources": [
         {
@@ -3278,13 +3306,17 @@
         "gen15-euert-benedictus"
       ],
       "occupations": [],
-      "notes": "Sixteenth-century Frisian ancestor from Nijland, Friesland, living through the opening decades of the Dutch Revolt (Eighty Years' War).",
+      "notes": "Sixteenth-century Frisian ancestor from Nijland, Friesland, living through the opening decades of the Dutch Revolt. In 1580, Frisian archival research by Douwe J. van der Meer (NYGBR & Genealogysk Jierboekje 1986) documents Benedictus as manager of an estate near Kollum called 'Foyngha' — the strongest documented origin of the surname 'Fonda' adopted in New Netherland. One of his sons, Jelle Benedictus, adopted the Latinized scholarly surname Acronius.",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Douwe Everts (Everts-811)",
           "url": "https://www.wikitree.com/wiki/Everts-811",
           "excerpt": "Benedictus Jacobs (abt 1538–Mar 1582, Nijland, Friesland), son of Jacob Harmens & Both Hennedr."
+        },
+        {
+          "title": "Fonda Blog / NYGBR — Amsterdam Records of the Fonda Family (1580 Foyngha estate)",
+          "url": "https://blog.fonda.org/archives/716"
         }
       ]
     },
@@ -3298,7 +3330,9 @@
       "death_date": "abt 1585",
       "death_place": "Friesland, Netherlands",
       "spouse": "Benedictus Jacobs (abt 1538–1582)",
-      "parents": [],
+      "parents": [
+        "gen17-eernst-unknown"
+      ],
       "children": [
         "gen15-euert-benedictus"
       ],
@@ -3328,13 +3362,17 @@
         "gen16-benedictus-jacobs"
       ],
       "occupations": [],
-      "notes": "Generation 17 ancestor in Friesland, Netherlands (born 1515, documented alive after 17 May 1556 in Frisian archival records) — alongside his wife Both Hennedr (b. 1500), the deepest documented generation in Fletcher Stovall's entire family tree!",
+      "notes": "Generation 17 Frisian farmer on the Leeuwarder Nieuwland in Friesland (born ca. 1515, documented alive after 17 May 1556 in Frisian archival records); married Both Hennedr of Lutkewierum (b. ca. 1500).",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Douwe Everts (Everts-811)",
           "url": "https://www.wikitree.com/wiki/Everts-811",
           "excerpt": "Jacob Harmens (1515–aft 17 May 1556, Friesland, Netherlands), father of Benedictus Jacobs."
+        },
+        {
+          "title": "WikiTree Netherlands Project — Tyed Benedictusdr (Benedictusdr-1)",
+          "url": "https://www.wikitree.com/wiki/Benedictusdr-1"
         }
       ]
     },
@@ -3348,18 +3386,25 @@
       "death_date": "Unknown",
       "death_place": "Friesland, Netherlands",
       "spouse": "Jacob Harmens (1515–aft 1556)",
-      "parents": [],
+      "parents": [
+        "gen18-henne-jeltesz",
+        "gen18-sybbel-unknown"
+      ],
       "children": [
         "gen16-benedictus-jacobs"
       ],
       "occupations": [],
-      "notes": "Born ca. 1500 in Lutkewierum, Friesland — the earliest documented birth year (1500) in Fletcher Stovall's entire family tree (Generation 17, maternal Collett → Heermance → Fonda Frisian line).",
+      "notes": "Born ca. 1500 in Lutkewierum, Friesland — daughter of pre-1500 Frisian ancestors Henne Jeltesz (abt 1475–abt 1557) and Sybbel (abt 1477–abt 1557). Wife of Leeuwarder Nieuwland farmer Jacob Harmens and mother of Benedictus Jacobs (manager of the Foyngha estate near Kollum).",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Douwe Everts (Everts-811)",
           "url": "https://www.wikitree.com/wiki/Everts-811",
           "excerpt": "Both Hennedr (b. 1500, Lutkewierum, Friesland, Netherlands)."
+        },
+        {
+          "title": "WikiTree Netherlands Project — Tyed Benedictusdr (Benedictusdr-1)",
+          "url": "https://www.wikitree.com/wiki/Benedictusdr-1"
         }
       ]
     },
@@ -6314,7 +6359,7 @@
       "birth_date": "1689",
       "birth_place": null,
       "death_date": "1759",
-      "death_place": null,
+      "death_place": "Rowan County, North Carolina",
       "spouse": "Mary White (m. ca. 1720, NC)",
       "parents": [],
       "children": [
@@ -6328,6 +6373,10 @@
           "title": "FamilySearch Person Record — Benjamin Winslow (G7XF-KXK)",
           "url": "https://www.familysearch.org/en/tree/person/details/G7XF-KXK",
           "excerpt": "Verified on FamilySearch (PID G7XF-KXK)."
+        },
+        {
+          "title": "WikiTree — Mary White Winslow (White-44355)",
+          "url": "https://www.wikitree.com/wiki/White-44355"
         }
       ],
       "spouse_id": "gen10-mary-white",
@@ -6339,22 +6388,29 @@
       "line": "paternal-allied-south",
       "name": "Mary White (Winslow)",
       "birth_date": "1706",
-      "birth_place": null,
+      "birth_place": "Lancaster County, Province of Pennsylvania",
       "death_date": "1776",
-      "death_place": null,
+      "death_place": "Rowan County, North Carolina",
       "spouse": "Benjamin Winslow (m. ca. 1720, NC)",
-      "parents": [],
+      "parents": [
+        "gen11-moses-white-sr",
+        "gen11-mary-campbell"
+      ],
       "children": [
         "gen9-sarah-winslow"
       ],
       "occupations": [],
-      "notes": "Wife of Benjamin Winslow (m. ca. 1720 NC) and mother of Sarah Winslow McWhorter.",
+      "notes": "Born 1706 in Lancaster County, Pennsylvania, daughter of Ulster-Scots immigrants Moses White Sr. (Drumboden, Co. Donegal, Ireland – 1757 Lancaster Co., PA) and Mary Campbell; married Benjamin Winslow ca. 1720–1723 and died 1776 in Rowan County, North Carolina. Mother of Sarah Winslow McWhorter.",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — Mary White (Winslow) (PN6V-CQC)",
           "url": "https://www.familysearch.org/en/tree/person/details/PN6V-CQC",
           "excerpt": "Verified on FamilySearch (PID PN6V-CQC)."
+        },
+        {
+          "title": "WikiTree — Mary White Winslow (White-44355)",
+          "url": "https://www.wikitree.com/wiki/White-44355"
         }
       ],
       "spouse_id": "gen10-benjamin-winslow",
@@ -7717,6 +7773,546 @@
           "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
         }
       ]
+    },
+    {
+      "id": "gen18-henne-jeltesz",
+      "generation": 18,
+      "line": "maternal-heermance-fonda",
+      "name": "Henne Jeltesz",
+      "birth_date": "abt 1475",
+      "birth_place": "Lutkewierum, Friesland, Holy Roman Empire (Netherlands)",
+      "death_date": "abt 1557",
+      "death_place": "Lutkewierum, Friesland, Habsburg Netherlands",
+      "spouse": "Sybbel (abt 1477–abt 1557)",
+      "parents": [],
+      "children": [
+        "gen17-both-hennedr"
+      ],
+      "occupations": [
+        "Frisian yeoman / landholder"
+      ],
+      "notes": "Pre-1500 Generation 18 ancestor in the terp village of Lutkewierum (Hennaarderadeel, Friesland), born ca. 1475 during the era of Frisian Freedom (Friese Vrijheid) — now the earliest documented individual in Fletcher Stovall's entire family tree! Father of Both Hennedr (b. ca. 1500). Documented in Fryske Akademy's Genealogysk Jierboekje 1986 (nr. 662, p. 66), Pieter Nieuwland's Tresoar archival database, and the WikiTree Netherlands Project.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree Netherlands Project — Tyed Benedictusdr (Benedictusdr-1, citing Henne Jeltesz abt. 1475–abt. 1557)",
+          "url": "https://www.wikitree.com/wiki/Benedictusdr-1"
+        },
+        {
+          "title": "Genealogysk Jierboekje 1986, nr. 662 (Fryske Akademy, Leeuwarden) — De Fryske ôfstamming fan myn fiere efternicht Jane Fonda, p. 66",
+          "url": "https://www.wikitree.com/wiki/Everts-811"
+        }
+      ]
+    },
+    {
+      "id": "gen18-sybbel-unknown",
+      "generation": 18,
+      "line": "maternal-heermance-fonda",
+      "name": "Sybbel (Unknown)",
+      "birth_date": "abt 1477",
+      "birth_place": "Friesland, Holy Roman Empire (Netherlands)",
+      "death_date": "abt 1557",
+      "death_place": "Lutkewierum, Friesland, Habsburg Netherlands",
+      "spouse": "Henne Jeltesz (abt 1475–abt 1557)",
+      "parents": [],
+      "children": [
+        "gen17-both-hennedr"
+      ],
+      "occupations": [],
+      "notes": "Pre-1500 Generation 18 ancestor in Friesland; wife of Henne Jeltesz of Lutkewierum and mother of Both Hennedr (b. ca. 1500). Documented in Genealogysk Jierboekje 1986 and the WikiTree Netherlands Project.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree Netherlands Project — Tyed Benedictusdr (Benedictusdr-1, citing Sybbel abt. 1477–abt. 1557)",
+          "url": "https://www.wikitree.com/wiki/Benedictusdr-1"
+        }
+      ]
+    },
+    {
+      "id": "gen17-eernst-unknown",
+      "generation": 17,
+      "line": "maternal-heermance-fonda",
+      "name": "Eernst (Unknown)",
+      "birth_date": "abt 1520",
+      "birth_place": "Friesland, Habsburg Netherlands",
+      "death_date": "Unknown",
+      "death_place": "Friesland, Netherlands",
+      "spouse": "Unknown",
+      "parents": [],
+      "children": [
+        "gen16-aecht-eernstdr"
+      ],
+      "occupations": [],
+      "notes": "Sixteenth-century Frisian ancestor; father of Aecht Eernstdr (1542–abt 1585), wife of Benedictus Jacobs of Kollum.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Douwe Everts (Everts-811) & Tyed Benedictusdr (Benedictusdr-1)",
+          "url": "https://www.wikitree.com/wiki/Everts-811"
+        }
+      ]
+    },
+    {
+      "id": "gen13-richard-farley",
+      "generation": 13,
+      "line": "paternal-stovall-surrey",
+      "name": "Richard Farley",
+      "birth_date": "1558",
+      "birth_place": "Farley Green, Albury, Surrey, England",
+      "death_date": "1621-04-15",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Elizabeth Aldridge (m. 8 Nov 1590, Albury, Surrey)",
+      "parents": [],
+      "children": [
+        "gen12-margaret-farley"
+      ],
+      "occupations": [
+        "Surrey yeoman / husbandman"
+      ],
+      "notes": "Resident of Farley Green in Albury Parish, Surrey. Recorded in the Albury parish marriage register marrying Elizabetha Aldridge on 8 November 1590; father of Margaret Farley (1593–1657), who married George Stovold Jr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Albury Parish Register Marriages Index (St Peter & St Paul, Albury, Surrey) — 8 Nov 1590",
+          "url": "https://www.alburychurches.org/wp-content/uploads/2022/11/alburymarriagesbysurname1.pdf"
+        },
+        {
+          "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8) & Mary Cecily Farley (Farley-63)",
+          "url": "https://www.wikitree.com/wiki/Stoffold-8"
+        }
+      ]
+    },
+    {
+      "id": "gen13-elizabeth-aldridge",
+      "generation": 13,
+      "line": "paternal-stovall-surrey",
+      "name": "Elizabeth Aldridge (Farley)",
+      "birth_date": "1568",
+      "birth_place": "Surrey, England",
+      "death_date": "1595-11-23 (buried)",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Richard Farley (m. 8 Nov 1590, Albury, Surrey)",
+      "parents": [],
+      "children": [
+        "gen12-margaret-farley"
+      ],
+      "occupations": [],
+      "notes": "Married Richard Farley on 8 November 1590 at Albury, Surrey; buried at Old St Peter & St Paul's Church, Albury on 23 November 1595 as 'wife of Richard Farley'. Mother of Margaret Farley Stovold.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Albury Parish Register Marriages & Burials (St Peter & St Paul, Albury, Surrey)",
+          "url": "https://www.alburychurches.org/wp-content/uploads/2022/11/alburymarriagesbysurname1.pdf"
+        },
+        {
+          "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)",
+          "url": "https://www.wikitree.com/wiki/Stoffold-8"
+        }
+      ]
+    },
+    {
+      "id": "gen11-gerret-aertse-van-wagenen",
+      "generation": 11,
+      "line": "maternal-heermance-fonda",
+      "name": "Gerret Aertse Van Wagenen",
+      "birth_date": "abt 1651",
+      "birth_place": "New Netherland (Province of New York)",
+      "death_date": "1723-03-09",
+      "death_place": "Kingston, Ulster County, Province of New York",
+      "spouse": "Clara Pels (1651–aft 1721)",
+      "parents": [
+        "gen12-aert-jacobsen-van-wagenen",
+        "gen12-annetje-gerrits"
+      ],
+      "children": [
+        "gen10-annetie-van-wagenen"
+      ],
+      "occupations": [
+        "Hudson Valley planter / landowner"
+      ],
+      "notes": "Son of Wageningen immigrants Aert Jacobsen Van Wagenen and Annetje Gerrits; married Clara Pels (daughter of Schepen Evert Evertsen Pels) and settled in Ulster County, New York. Father of Annetie van Wagenen Heermans.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Clara Pels (Pels-5)",
+          "url": "https://www.wikitree.com/wiki/Pels-5"
+        },
+        {
+          "title": "WikiTree — Annetie van Wagenen (Van_Wagenen-177)",
+          "url": "https://www.wikitree.com/wiki/Van_Wagenen-177"
+        }
+      ]
+    },
+    {
+      "id": "gen11-clara-pels",
+      "generation": 11,
+      "line": "maternal-heermance-fonda",
+      "name": "Clara Pels (Van Wagenen)",
+      "birth_date": "1651-09-10",
+      "birth_place": "Albany (Beverwyck), New Netherland",
+      "death_date": "aft 1721-05-14",
+      "death_place": "Kingston, Ulster County, Province of New York",
+      "spouse": "Gerret Aertse Van Wagenen (abt 1651–1723)",
+      "parents": [
+        "gen12-evert-evertsen-pels",
+        "gen12-jannetje-symens"
+      ],
+      "children": [
+        "gen10-annetie-van-wagenen"
+      ],
+      "occupations": [],
+      "notes": "Born 10 September 1651 in Beverwyck (Albany) — just five weeks before Jellis Douw Fonda petitioned to distill liquor in her father Evert Pels's house in Greenbush! Married Gerret Aertse Van Wagenen; mother of Annetie van Wagenen Heermans.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Clara Pels (Pels-5)",
+          "url": "https://www.wikitree.com/wiki/Pels-5"
+        }
+      ]
+    },
+    {
+      "id": "gen12-aert-jacobsen-van-wagenen",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Aert Jacobsen Van Wagenen",
+      "birth_date": "abt 1620",
+      "birth_place": "Wageningen, Gelderland, Dutch Republic (Netherlands)",
+      "death_date": "bef 1666",
+      "death_place": "Kingston (Wiltwyck), Ulster County, Province of New York",
+      "spouse": "Annetje Gerrits (m. 1645, Wageningen, Gelderland)",
+      "parents": [],
+      "children": [
+        "gen11-gerret-aertse-van-wagenen"
+      ],
+      "occupations": [
+        "New Netherland settler / farmer"
+      ],
+      "notes": "Progenitor of the colonial Hudson Valley Van Wagenen family, taking his surname from his hometown of Wageningen in Gelderland, Netherlands. Married Annetje Gerrits in Wageningen in 1645 and emigrated to Rensselaerswyck / Wiltwyck (Kingston), New Netherland.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Annetje Gerrits (Gerrits-458)",
+          "url": "https://www.wikitree.com/wiki/Gerrits-458"
+        }
+      ]
+    },
+    {
+      "id": "gen12-annetje-gerrits",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Annetje Gerrits (Van Wagenen)",
+      "birth_date": "abt 1627",
+      "birth_place": "Wageningen, Gelderland, Dutch Republic (Netherlands)",
+      "death_date": "1666",
+      "death_place": "Province of New York",
+      "spouse": "Aert Jacobsen Van Wagenen (m. 1645, Wageningen)",
+      "parents": [],
+      "children": [
+        "gen11-gerret-aertse-van-wagenen"
+      ],
+      "occupations": [],
+      "notes": "Born in Wageningen, Gelderland; married Aert Jacobsen Van Wagenen in 1645 and emigrated to New Netherland. Mother of Gerret Aertse Van Wagenen.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Annetje Gerrits (Gerrits-458)",
+          "url": "https://www.wikitree.com/wiki/Gerrits-458"
+        }
+      ]
+    },
+    {
+      "id": "gen12-evert-evertsen-pels",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Schepen Evert Evertsen Pels",
+      "birth_date": "abt 1616",
+      "birth_place": "Stettin, Duchy of Pomerania, Holy Roman Empire (now Szczecin, Poland)",
+      "death_date": "aft 1686-03-25",
+      "death_place": "Kingston, Ulster County, Province of New York",
+      "spouse": "Jannetje Symens (m. 15 Dec 1641, Amsterdam)",
+      "parents": [
+        "gen13-evert-pels-sr"
+      ],
+      "children": [
+        "gen11-clara-pels"
+      ],
+      "occupations": [
+        "Master Brewer (Rensselaerswyck)",
+        "Schepen (Magistrate) of Wiltwyck / Kingston"
+      ],
+      "notes": "Extraordinary double-branch convergence: Evert Evertsen Pels sailed from Amsterdam to Rensselaerswyck in 1642 as master brewer for Patroon Kiliaen van Rensselaer and owned the Greenbush house next to the brewery where Fletcher's Gen 13 ancestor Jellis Douw Fonda petitioned to distill liquor in October 1651! Later served as Schepen (magistrate) at Kingston, NY.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Evert Evertsen Pels (Pels-2)",
+          "url": "https://www.wikitree.com/wiki/Pels-2"
+        },
+        {
+          "title": "Fonda Blog / NYGBR — Amsterdam Records of the Fonda Family (1651 Greenbush petition)",
+          "url": "https://blog.fonda.org/archives/716"
+        }
+      ]
+    },
+    {
+      "id": "gen12-jannetje-symens",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Jannetje Symens (Pels)",
+      "birth_date": "abt 1620",
+      "birth_place": "Dutch Republic (Netherlands)",
+      "death_date": "aft 1665",
+      "death_place": "Kingston, Ulster County, Province of New York",
+      "spouse": "Schepen Evert Evertsen Pels (m. 15 Dec 1641, Amsterdam)",
+      "parents": [],
+      "children": [
+        "gen11-clara-pels"
+      ],
+      "occupations": [],
+      "notes": "Married Evert Evertsen Pels on 15 December 1641 in Amsterdam and emigrated to Rensselaerswyck (Albany) and Kingston, New Netherland. Mother of Clara Pels Van Wagenen.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Evert Evertsen Pels (Pels-2)",
+          "url": "https://www.wikitree.com/wiki/Pels-2"
+        }
+      ]
+    },
+    {
+      "id": "gen13-evert-pels-sr",
+      "generation": 13,
+      "line": "maternal-heermance-fonda",
+      "name": "Evert Pels Sr.",
+      "birth_date": "abt 1585",
+      "birth_place": "Duchy of Pomerania, Holy Roman Empire (now Poland)",
+      "death_date": "Unknown",
+      "death_place": "Duchy of Pomerania",
+      "spouse": "Unknown",
+      "parents": [],
+      "children": [
+        "gen12-evert-evertsen-pels"
+      ],
+      "occupations": [],
+      "notes": "Father of New Netherland brewer and magistrate Schepen Evert Evertsen Pels (abt 1616–aft 1686) of Stettin, Pomerania.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Evert Evertsen Pels (Pels-2)",
+          "url": "https://www.wikitree.com/wiki/Pels-2"
+        }
+      ]
+    },
+    {
+      "id": "gen12-jan-janszen-van-breestede-jr",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Jan Janszen van Breestede Jr.",
+      "birth_date": "1624",
+      "birth_place": "Bredstedt, Duchy of Schleswig (Schleswig-Holstein)",
+      "death_date": "1675",
+      "death_place": "New York, Province of New York",
+      "spouse": "Marritje Andries (abt 1632–abt 1671)",
+      "parents": [
+        "gen13-jan-janszen-van-breestede-sr",
+        "gen13-engeltje-jans"
+      ],
+      "children": [
+        "gen11-engel-breestede"
+      ],
+      "occupations": [
+        "Cooper / New Amsterdam burgher"
+      ],
+      "notes": "Born in the Bredstedt area of Schleswig-Holstein; emigrated to New Amsterdam with his family and married Marritje Andries. Father of Engel Breestede (bapt. 29 Nov 1654, Reformed Dutch Church of New Amsterdam).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Marritje Andries (Andries-3)",
+          "url": "https://www.wikitree.com/wiki/Andries-3"
+        },
+        {
+          "title": "WikiTree — Hendrick Heermans (Heremans-16)",
+          "url": "https://www.wikitree.com/wiki/Heremans-16"
+        }
+      ]
+    },
+    {
+      "id": "gen12-marritje-andries",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Marritje Andries (van Breestede)",
+      "birth_date": "abt 1632",
+      "birth_place": "Dutch Republic / New Netherland",
+      "death_date": "abt 1671",
+      "death_place": "New York, Province of New York",
+      "spouse": "Jan Janszen van Breestede Jr. (1624–1675)",
+      "parents": [],
+      "children": [
+        "gen11-engel-breestede"
+      ],
+      "occupations": [],
+      "notes": "Wife of Jan Janszen van Breestede Jr. and mother of Engel Breestede (bapt. 29 Nov 1654 at the Reformed Dutch Church of New Amsterdam).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Marritje Andries (Andries-3)",
+          "url": "https://www.wikitree.com/wiki/Andries-3"
+        }
+      ]
+    },
+    {
+      "id": "gen13-jan-janszen-van-breestede-sr",
+      "generation": 13,
+      "line": "maternal-heermance-fonda",
+      "name": "Jan Janszen van Breestede Sr.",
+      "birth_date": "abt 1596",
+      "birth_place": "Bredstedt, Duchy of Schleswig (Schleswig-Holstein)",
+      "death_date": "bef 1641",
+      "death_place": "Bredstedt / New Netherland",
+      "spouse": "Engeltje Jans (1600–1647)",
+      "parents": [],
+      "children": [
+        "gen12-jan-janszen-van-breestede-jr"
+      ],
+      "occupations": [],
+      "notes": "Patriarch of the van Breestede family from Bredstedt in Schleswig-Holstein (then under the Danish crown); husband of Engeltje Jans and father of Jan Janszen van Breestede Jr.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Engeltje Jans (Jans-302)",
+          "url": "https://www.wikitree.com/wiki/Jans-302"
+        }
+      ]
+    },
+    {
+      "id": "gen13-engeltje-jans",
+      "generation": 13,
+      "line": "maternal-heermance-fonda",
+      "name": "Engeltje Jans (van Breestede)",
+      "birth_date": "1600",
+      "birth_place": "Bredstedt, Duchy of Schleswig (Schleswig-Holstein)",
+      "death_date": "1647",
+      "death_place": "New Amsterdam, New Netherland",
+      "spouse": "Jan Janszen van Breestede Sr. (abt 1596–bef 1641)",
+      "parents": [],
+      "children": [
+        "gen12-jan-janszen-van-breestede-jr"
+      ],
+      "occupations": [],
+      "notes": "Early New Amsterdam matriarch from Bredstedt, Schleswig-Holstein; mother of Jan Janszen van Breestede Jr. and namesake of her granddaughter Engel Breestede (1654).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Engeltje Jans (Jans-302)",
+          "url": "https://www.wikitree.com/wiki/Jans-302"
+        }
+      ]
+    },
+    {
+      "id": "gen12-pieter-jansz-loockermans-jr",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Pieter Jansz Loockermans d'jongh (the Younger)",
+      "birth_date": "1634-04-22",
+      "birth_place": "Turnhout, Duchy of Brabant (Belgium)",
+      "death_date": "aft 1674",
+      "death_place": "Albany, Province of New York",
+      "spouse": "Maritje Lambertse (m. abt 1665, Albany, NY)",
+      "parents": [],
+      "children": [
+        "gen11-maritje-loockermans"
+      ],
+      "occupations": [
+        "Albany burgher / trader"
+      ],
+      "notes": "Born 22 April 1634 in Turnhout, Brabant (modern Belgium), member of the prominent merchant Loockermans clan of Turnhout (related to New Amsterdam merchant Govert Loockermans). Known in Albany records as Pieter Loockermans d'jongh (the Younger) to distinguish him from his older kinsman. Father of Maritje Lambertse Loockermans Fonda.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Willem Frijhoff — Govert Loockermans (1617?–1671?) and His Relatives (New Netherland Institute, rev. 2016)",
+          "url": "https://newnetherlandinstitute.org/wp-content/uploads/2025/07/Loockermans_narrative_and_genealogy_revised_version_January_7_2016.pdf"
+        },
+        {
+          "title": "WikiTree New Netherland Project — Marietje Lambertse (Loockermans-28)",
+          "url": "https://www.wikitree.com/wiki/Loockermans-28"
+        }
+      ]
+    },
+    {
+      "id": "gen12-maritje-lambertse",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Maritje Lambertse (Loockermans)",
+      "birth_date": "abt 1645",
+      "birth_place": "New Netherland / Dutch Republic",
+      "death_date": "Unknown",
+      "death_place": "Albany, Province of New York",
+      "spouse": "Pieter Jansz Loockermans d'jongh (m. abt 1665, Albany, NY)",
+      "parents": [],
+      "children": [
+        "gen11-maritje-loockermans"
+      ],
+      "occupations": [],
+      "notes": "Married Pieter Jansz Loockermans d'jongh (the Younger) around 1665 in Albany, NY; mother of Maritje Loockermans (who married Jan Douw Fonda in 1694) and Lambertje Loockermans Oothout.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree New Netherland Project — Marietje Lambertse (Loockermans-28, citing Frijhoff p. 35)",
+          "url": "https://www.wikitree.com/wiki/Loockermans-28"
+        }
+      ]
+    },
+    {
+      "id": "gen11-moses-white-sr",
+      "generation": 11,
+      "line": "paternal-allied-south",
+      "name": "Moses White Sr.",
+      "birth_date": "bef 1696",
+      "birth_place": "Drumboden, County Donegal, Province of Ulster, Ireland",
+      "death_date": "aft 1757-10-05",
+      "death_place": "Rapho Township, Lancaster County, Province of Pennsylvania",
+      "spouse": "Mary Campbell (abt 1686–abt 1718)",
+      "parents": [],
+      "children": [
+        "gen10-mary-white"
+      ],
+      "occupations": [
+        "Ulster-Scots colonial settler / planter"
+      ],
+      "notes": "Ulster-Scots immigrant from Drumboden, County Donegal, Ireland to Rapho Township, Lancaster County, Pennsylvania; father of Mary White Winslow (1706–1776), who settled in Rowan County, North Carolina.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Moses White Sr. (White-2565)",
+          "url": "https://www.wikitree.com/wiki/White-2565"
+        },
+        {
+          "title": "WikiTree — Mary White Winslow (White-44355)",
+          "url": "https://www.wikitree.com/wiki/White-44355"
+        }
+      ]
+    },
+    {
+      "id": "gen11-mary-campbell",
+      "generation": 11,
+      "line": "paternal-allied-south",
+      "name": "Mary Campbell (White)",
+      "birth_date": "abt 1686",
+      "birth_place": "Scotland / Province of Ulster, Ireland",
+      "death_date": "abt 1718",
+      "death_place": "Province of Pennsylvania",
+      "spouse": "Moses White Sr. (bef 1696–aft 1757)",
+      "parents": [],
+      "children": [
+        "gen10-mary-white"
+      ],
+      "occupations": [],
+      "notes": "First wife of Moses White Sr. and mother of Mary White Winslow (1706–1776).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Mary White Winslow (White-44355)",
+          "url": "https://www.wikitree.com/wiki/White-44355"
+        }
+      ]
     }
   ],
   "migration_stops": [
@@ -8025,6 +8621,42 @@
       "lng": -82.4794,
       "generation": "Gen 7–6",
       "summary": "Marriage of Dr. Ralph DeWit Webb MD and Frances Amelia Gage (1 Jan 1867, Hocking Co., OH) before moving west to Leavenworth and Nortonville, Kansas."
+    },
+    {
+      "line": "maternal-heermance-fonda",
+      "year_range": "abt 1475–1585",
+      "place": "Lutkewierum, Nijland & Kollum, Friesland, Netherlands",
+      "lat": 53.0806,
+      "lng": 5.6572,
+      "generation": "Gen 18–16",
+      "summary": "Pre-1500 Frisian roots of the Fonda line: Henne Jeltesz (b. abt 1475) and Sybbel in Lutkewierum, Jacob Harmens on the Leeuwarder Nieuwland, and Benedictus Jacobs managing the 'Foyngha' estate near Kollum (1580)."
+    },
+    {
+      "line": "paternal-stovall",
+      "year_range": "1269–1555",
+      "place": "Bramley, Cranleigh & Albury (Blackheath Hundred), Surrey, England",
+      "lat": 51.1939,
+      "lng": -0.5567,
+      "generation": "Medieval Surname & Gen 14–13",
+      "summary": "Earliest primary Surrey records of the Stovold/Stofolde name (John de Stofolde 1269, Ralph de Stofold 1284, William de Stofolde in the 1332 Lay Subsidy Roll at Bramley), followed by Bartholomew Frauncis (ca. 1510), Thomas Tickner (ca. 1530), and Richard Farley (1558) at Albury."
+    },
+    {
+      "line": "maternal-heermance-fonda",
+      "year_range": "1585–1642",
+      "place": "Stettin, Pomerania & Bredstedt, Schleswig-Holstein",
+      "lat": 53.4285,
+      "lng": 14.5528,
+      "generation": "Gen 13–12",
+      "summary": "Northern European origins of Schepen Evert Evertsen Pels (b. abt 1616, Stettin, Pomerania) and Jan Janszen van Breestede (Bredstedt, Schleswig-Holstein) before sailing via Amsterdam to New Netherland."
+    },
+    {
+      "line": "maternal-heermance-fonda",
+      "year_range": "1634–1665",
+      "place": "Turnhout, Duchy of Brabant (Belgium) → Albany, NY",
+      "lat": 51.3225,
+      "lng": 4.9447,
+      "generation": "Gen 12–11",
+      "summary": "Pieter Jansz Loockermans d'jongh (b. 22 Apr 1634, Turnhout) emigrated from Brabant to Beverwyck/Albany, where his daughter Maritje married Jan Douw Fonda in 1694."
     }
   ],
   "gaps_and_questions": [
@@ -8220,6 +8852,68 @@
           "gen4-lila-grace-wiggin"
         ],
         "source_url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html"
+      },
+      {
+        "filename": "08-pre-1500-friesland-henne-jeltesz-foyngha-and-fonda-origins.md",
+        "path": "archive/articles/08-pre-1500-friesland-henne-jeltesz-foyngha-and-fonda-origins.md",
+        "title": "Before 1500 in Friesland: Henne Jeltesz (c. 1475), Lutkewierum, the Foyngha Estate & the Birth of the Fonda Line",
+        "person_ids": [
+          "gen18-henne-jeltesz",
+          "gen18-sybbel-unknown",
+          "gen17-both-hennedr",
+          "gen17-jacob-harmens",
+          "gen16-benedictus-jacobs",
+          "gen15-euert-benedictus",
+          "gen14-douwe-everts",
+          "gen13-jellis-douw-fonda"
+        ],
+        "source_url": "https://www.wikitree.com/wiki/Everts-811"
+      },
+      {
+        "filename": "09-medieval-surrey-de-stofolde-1269-1332-and-albury-parish.md",
+        "path": "archive/articles/09-medieval-surrey-de-stofolde-1269-1332-and-albury-parish.md",
+        "title": "Medieval Surrey Before 1500: John de Stofolde (1269), the 1332 Lay Subsidy Roll & the Albury Parish",
+        "person_ids": [
+          "gen14-bartholomew-frauncis",
+          "gen13-thomas-tickner",
+          "gen13-george-stovold-sr",
+          "gen13-richard-farley",
+          "gen13-elizabeth-aldridge",
+          "gen12-george-stovold-jr",
+          "gen12-margaret-farley",
+          "gen10-bartholomew-stovall"
+        ],
+        "source_url": "https://www.british-history.ac.uk/vch/surrey/vol3/pp72-77"
+      },
+      {
+        "filename": "10-new-netherland-network-evert-pels-van-wagenen-breestede-and-loockermans.md",
+        "path": "archive/articles/10-new-netherland-network-evert-pels-van-wagenen-breestede-and-loockermans.md",
+        "title": "The New Netherland Network: Schepen Evert Pels, Van Wagenen, Breestede & Loockermans of Turnhout",
+        "person_ids": [
+          "gen13-evert-pels-sr",
+          "gen12-evert-evertsen-pels",
+          "gen11-clara-pels",
+          "gen11-gerret-aertse-van-wagenen",
+          "gen12-aert-jacobsen-van-wagenen",
+          "gen12-jan-janszen-van-breestede-jr",
+          "gen11-engel-breestede",
+          "gen12-pieter-jansz-loockermans-jr",
+          "gen11-maritje-loockermans"
+        ],
+        "source_url": "https://www.wikitree.com/wiki/Pels-2"
+      },
+      {
+        "filename": "11-burgess-william-hatcher-english-origins-and-scots-irish-white-winslow-line.md",
+        "path": "archive/articles/11-burgess-william-hatcher-english-origins-and-scots-irish-white-winslow-line.md",
+        "title": "Evidence-First Genealogy: Disproving the Careby Hatcher Myth & Tracing the Ulster-Scots White–Winslow Line",
+        "person_ids": [
+          "gen12-william-hatcher-sr",
+          "gen10-benjamin-winslow",
+          "gen10-mary-white",
+          "gen11-moses-white-sr",
+          "gen11-mary-campbell"
+        ],
+        "source_url": "https://www.wikitree.com/wiki/Hatcher-46"
       }
     ],
     "media": [
@@ -8256,6 +8950,165 @@
         "source_url": "https://henrico.gov/locations/william-hatcher/",
         "license": "Public government historical marker (Henrico County, Virginia)",
         "attribution": "Henrico County, Virginia (henrico.gov)"
+      },
+      {
+        "filename": "john-speed-surrey-map-1610.jpg",
+        "path": "archive/media/john-speed-surrey-map-1610.jpg",
+        "person_id": "gen13-george-stovold-sr",
+        "person_ids": [
+          "gen13-george-stovold-sr",
+          "gen14-bartholomew-frauncis",
+          "gen13-thomas-tickner",
+          "gen13-richard-farley",
+          "gen12-george-stovold-jr",
+          "gen10-bartholomew-stovall"
+        ],
+        "title": "John Speed's Hand-Colored Map of Surrey (1610)",
+        "caption": "Historic 1610 county map of Surrey engraved by Jodocus Hondius for John Speed's Theatre of the Empire of Great Britaine, depicting Blackheath Hundred — Albury, Cranleigh, Bramley, Shere, and Guildford — the ancestral homeland of the Stovold/Stovall, Tickner, Frauncis, and Farley families from 1269 through 1684.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Speed%27s_Map_of_Surrey_1610_colour_full.jpg",
+        "license": "Public domain",
+        "attribution": "John Speed (1610), via Wikimedia Commons"
+      },
+      {
+        "filename": "st-nicolas-church-cranleigh-surrey.jpg",
+        "path": "archive/media/st-nicolas-church-cranleigh-surrey.jpg",
+        "person_id": "gen13-george-stovold-sr",
+        "person_ids": [
+          "gen13-george-stovold-sr",
+          "gen14-john-stovold"
+        ],
+        "title": "St Nicolas's Church, Cranleigh, Surrey, England",
+        "caption": "Grade I listed 12th–14th century parish church of Cranleigh in Blackheath Hundred, Surrey — birthplace of George Stovold Sr. (1555–1609) and heart of the medieval Surrey Stovold/Stofolde neighborhood documented since 1269–1332.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:St_Nicolas%27s_Church,_Cranleigh,_Surrey_-_September_2017_-_01.jpg",
+        "license": "CC BY 2.0",
+        "attribution": "grassrootsgroundswell (Wikimedia Commons)"
+      },
+      {
+        "filename": "blaeu-friesland-map-1630.jpg",
+        "path": "archive/media/blaeu-friesland-map-1630.jpg",
+        "person_id": "gen18-henne-jeltesz",
+        "person_ids": [
+          "gen18-henne-jeltesz",
+          "gen18-sybbel-unknown",
+          "gen17-both-hennedr",
+          "gen17-jacob-harmens",
+          "gen16-benedictus-jacobs",
+          "gen15-euert-benedictus",
+          "gen14-douwe-everts",
+          "gen13-jellis-douw-fonda"
+        ],
+        "title": "Willem Jansz. Blaeu's Map of Friesland (Frisia Occidentalis, 1630)",
+        "caption": "1630 Dutch Golden Age map of Friesland by Willem Jansz. Blaeu, mapping the exact villages of Fletcher's 18-generation Frisian Fonda line: Lutkewierum (Henne Jeltesz c. 1475 & Both Hennedr 1500), Nijland, Kollum (Foyngha estate, 1580), Wirdum, and Eagum.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Frisia_Occidentalis_Blaeu_1630.jpg",
+        "license": "Public domain",
+        "attribution": "Willem Jansz. Blaeu (1630), via Wikimedia Commons"
+      },
+      {
+        "filename": "lutkewierum-church-friesland-rce.jpg",
+        "path": "archive/media/lutkewierum-church-friesland-rce.jpg",
+        "person_id": "gen18-henne-jeltesz",
+        "person_ids": [
+          "gen18-henne-jeltesz",
+          "gen18-sybbel-unknown",
+          "gen17-both-hennedr"
+        ],
+        "title": "Medieval Gertrudiskerk & Parsonage, Lutkewierum, Friesland",
+        "caption": "Official Netherlands Cultural Heritage Agency (RCE) photograph of the medieval village church in Lutkewierum, Friesland — the exact terp village where Generation 18 ancestors Henne Jeltesz (b. ca. 1475) and Sybbel (b. ca. 1477) and their daughter Both Hennedr (b. 1500) lived.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Buorren,_kerk_en_voormalige_pastorie_-_Lutkewierum_-_20143192_-_RCE.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "A. J. van der Wal / Rijksdienst voor het Cultureel Erfgoed (RCE)"
+      },
+      {
+        "filename": "maartenskerk-kollum-friesland.jpg",
+        "path": "archive/media/maartenskerk-kollum-friesland.jpg",
+        "person_id": "gen16-benedictus-jacobs",
+        "person_ids": [
+          "gen16-benedictus-jacobs",
+          "gen16-aecht-eernstdr",
+          "gen15-euert-benedictus"
+        ],
+        "title": "Sint Maartenskerk (15th-Century Gothic Church), Kollum, Friesland",
+        "caption": "The 15th-century Gothic Sint Maartenskerk in Kollum, northeast Friesland, where Benedictus Jacobs (ca. 1538–1582) managed the 'Foyngha' estate in 1580 — the likely origin of the Fonda surname — and where his son Euert Benedictus was born.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20210803_Kollum1_met_Sint_Maartenskerk.jpg",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Gouwenaar (Wikimedia Commons)"
+      },
+      {
+        "filename": "visscher-new-netherland-map.jpg",
+        "path": "archive/media/visscher-new-netherland-map.jpg",
+        "person_id": "gen13-jellis-douw-fonda",
+        "person_ids": [
+          "gen13-jellis-douw-fonda",
+          "gen12-evert-evertsen-pels",
+          "gen12-aert-jacobsen-van-wagenen",
+          "gen12-jan-janszen-van-breestede-jr",
+          "gen12-pieter-jansz-loockermans-jr"
+        ],
+        "title": "Nicolaes Visscher's Map of New Netherland (Novi Belgii Novaeque Angliae)",
+        "caption": "Iconic 17th-century Dutch map of New Netherland (Hudson River valley from New Amsterdam to Fort Orange / Beverwijck / Rensselaerswyck), illustrating the exact colonial world of Jellis Douw Fonda, Schepen Evert Pels, Van Wagenen, Breestede, Heermans, and Loockermans.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jansson-Visscher_map.jpg",
+        "license": "Public domain",
+        "attribution": "Nicolaes Visscher, via Wikimedia Commons"
+      },
+      {
+        "filename": "first-reformed-church-albany.jpg",
+        "path": "archive/media/first-reformed-church-albany.jpg",
+        "person_id": "gen11-jan-douw-fonda",
+        "person_ids": [
+          "gen11-jan-douw-fonda",
+          "gen11-maritje-loockermans",
+          "gen12-douw-jellis-fonda",
+          "gen12-pieter-jansz-loockermans-jr"
+        ],
+        "title": "First Church in Albany (Dutch Reformed Church, est. 1642)",
+        "caption": "Historic First Dutch Reformed Church in Albany, New York (congregation founded 1642 in Beverwyck), where Jan Douw Fonda and Maritje Lambertse Loockermans married on 5 December 1694 and where generations of the Fonda and Loockermans families worshipped.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:First_Reformed_Church,_Albany.jpg",
+        "license": "CC BY-SA 3.0",
+        "attribution": "Wknight94 (Wikimedia Commons)"
+      },
+      {
+        "filename": "john-smith-virginia-map-1624.jpg",
+        "path": "archive/media/john-smith-virginia-map-1624.jpg",
+        "person_id": "gen12-william-hatcher-sr",
+        "person_ids": [
+          "gen12-william-hatcher-sr",
+          "gen11-thomas-burton-of-cobbs",
+          "gen10-bartholomew-stovall",
+          "gen10-anne-burton"
+        ],
+        "title": "Captain John Smith's Map of Virginia (1612 / 1624)",
+        "caption": "Engraved by William Hole, Captain John Smith's landmark map of the James River and Chesapeake Bay depicts Henrico, Varina, and Jamestown just before Burgess William Hatcher (c. 1634) and Thomas Burton of Cobbs settled the frontier.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Capt_John_Smith%27s_map_of_Virginia_1624.jpg",
+        "license": "Public domain",
+        "attribution": "Capt. John Smith / William Hole (1624), via Wikimedia Commons"
+      },
+      {
+        "filename": "st-nicholas-church-mavesyn-ridware.jpg",
+        "path": "archive/media/st-nicholas-church-mavesyn-ridware.jpg",
+        "person_id": "gen13-thomas-collett-1646",
+        "person_ids": [
+          "gen13-thomas-collett-1646",
+          "gen12-william-collett-1682"
+        ],
+        "title": "Church of St Nicholas, Mavesyn Ridware, Staffordshire, England",
+        "caption": "Historic parish church of Mavesyn Ridware, Staffordshire, where Thomas Collett (b. 1646) and William Collett (bapt. 3 Dec 1682) lived at the root of the maternal Collett lineage.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_St_Nicholas,_Mavesyn_Ridware_-_geograph.org.uk_-_3604187.jpg",
+        "license": "CC BY-SA 2.0",
+        "attribution": "Tim Heaton (Geograph / Wikimedia Commons)"
+      },
+      {
+        "filename": "old-mississippi-state-capitol-jackson.jpg",
+        "path": "archive/media/old-mississippi-state-capitol-jackson.jpg",
+        "person_id": "gen5-peter-simpson-stovall",
+        "person_ids": [
+          "gen5-peter-simpson-stovall",
+          "gen5-anna-read-askew"
+        ],
+        "title": "Old Mississippi State Capitol, Jackson, Mississippi (HABS / Library of Congress)",
+        "caption": "Historic American Buildings Survey (Library of Congress) photograph of the Old Mississippi State Capitol in Jackson, where Fletcher's great-great-grandfather Peter Simpson Stovall (1863–1922) served as Mississippi's 31st State Treasurer (1912–1916).",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Old_State_Capitol,_100_North_State_Street,_Jackson_(Hinds_County,_Mississippi).jpg",
+        "license": "Public domain",
+        "attribution": "Jack Boucher / Historic American Buildings Survey (Library of Congress)"
       }
     ]
   }

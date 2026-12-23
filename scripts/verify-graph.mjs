@@ -4,13 +4,13 @@ const data = JSON.parse(readFileSync(new URL('../src/data/lineage.json', import.
 const ids = new Set(data.people.map((person) => person.id))
 const errors = []
 
-if (data.people.length !== 254) errors.push(`people ${data.people.length}`)
-if (data.migration_stops.length !== 34) errors.push(`stops ${data.migration_stops.length}`)
+if (data.people.length !== 274) errors.push(`people ${data.people.length}`)
+if (data.migration_stops.length !== 38) errors.push(`stops ${data.migration_stops.length}`)
 const counts = { verified: 0, probable: 0, needs_confirmation: 0 }
 for (const person of data.people) counts[person.confidence] = (counts[person.confidence] ?? 0) + 1
-if (counts.verified !== 213 || counts.probable !== 40 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
-if (data.generations_traced_verified_or_probable !== 17) errors.push('generations')
-if (data.earliest_documented_year !== 1500) errors.push('year')
+if (counts.verified !== 226 || counts.probable !== 47 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
+if (data.generations_traced_verified_or_probable !== 18) errors.push('generations')
+if (data.earliest_documented_year !== 1475) errors.push('year')
 
 const allowed = new Set(['verified', 'probable', 'needs_confirmation'])
 for (const person of data.people) {
@@ -43,6 +43,12 @@ const required = [
   'gen4-margaret-mary-maxwell',
   'gen3-marilyn-maxwell-klein',
   'gen3-robert-maxwell',
+  'gen18-henne-jeltesz',
+  'gen18-sybbel-unknown',
+  'gen17-eernst-unknown',
+  'gen13-richard-farley',
+  'gen13-elizabeth-aldridge',
+  'gen12-evert-evertsen-pels',
 ]
 const byIdEarly = new Map(data.people.map((person) => [person.id, person]))
 for (const id of required) {

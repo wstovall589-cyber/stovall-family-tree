@@ -52,6 +52,10 @@ const KEYWORDS = [
   ['mount hope', 'rowan county', 'kentucky', 'tennessee'],
   ['lycoming', 'williamsport'],
   ['hocking', 'leavenworth'],
+  ['lutkewierum', 'nijland', 'kollum'],
+  ['bramley', 'cranleigh', 'albury', 'blackheath', 'farley'],
+  ['stettin', 'pomerania', 'bredstedt', 'schleswig'],
+  ['turnhout', 'brabant'],
 ]
 
 function stopBranch(line: string): BranchId {

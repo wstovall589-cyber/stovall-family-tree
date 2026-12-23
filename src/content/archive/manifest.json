@@ -1,5 +1,5 @@
 {
-  "compiled_date": "2026-12-22",
+  "compiled_date": "2026-12-23",
   "media": [
     {
       "filename": "albury-old-parish-church-surrey.jpg",
@@ -34,6 +34,165 @@
       "source_url": "https://henrico.gov/locations/william-hatcher/",
       "license": "Public government historical marker (Henrico County, Virginia)",
       "attribution": "Henrico County, Virginia (henrico.gov)"
+    },
+    {
+      "filename": "john-speed-surrey-map-1610.jpg",
+      "path": "archive/media/john-speed-surrey-map-1610.jpg",
+      "person_id": "gen13-george-stovold-sr",
+      "person_ids": [
+        "gen13-george-stovold-sr",
+        "gen14-bartholomew-frauncis",
+        "gen13-thomas-tickner",
+        "gen13-richard-farley",
+        "gen12-george-stovold-jr",
+        "gen10-bartholomew-stovall"
+      ],
+      "title": "John Speed's Hand-Colored Map of Surrey (1610)",
+      "caption": "Historic 1610 county map of Surrey engraved by Jodocus Hondius for John Speed's Theatre of the Empire of Great Britaine, depicting Blackheath Hundred — Albury, Cranleigh, Bramley, Shere, and Guildford — the ancestral homeland of the Stovold/Stovall, Tickner, Frauncis, and Farley families from 1269 through 1684.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Speed%27s_Map_of_Surrey_1610_colour_full.jpg",
+      "license": "Public domain",
+      "attribution": "John Speed (1610), via Wikimedia Commons"
+    },
+    {
+      "filename": "st-nicolas-church-cranleigh-surrey.jpg",
+      "path": "archive/media/st-nicolas-church-cranleigh-surrey.jpg",
+      "person_id": "gen13-george-stovold-sr",
+      "person_ids": [
+        "gen13-george-stovold-sr",
+        "gen14-john-stovold"
+      ],
+      "title": "St Nicolas's Church, Cranleigh, Surrey, England",
+      "caption": "Grade I listed 12th–14th century parish church of Cranleigh in Blackheath Hundred, Surrey — birthplace of George Stovold Sr. (1555–1609) and heart of the medieval Surrey Stovold/Stofolde neighborhood documented since 1269–1332.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Nicolas%27s_Church,_Cranleigh,_Surrey_-_September_2017_-_01.jpg",
+      "license": "CC BY 2.0",
+      "attribution": "grassrootsgroundswell (Wikimedia Commons)"
+    },
+    {
+      "filename": "blaeu-friesland-map-1630.jpg",
+      "path": "archive/media/blaeu-friesland-map-1630.jpg",
+      "person_id": "gen18-henne-jeltesz",
+      "person_ids": [
+        "gen18-henne-jeltesz",
+        "gen18-sybbel-unknown",
+        "gen17-both-hennedr",
+        "gen17-jacob-harmens",
+        "gen16-benedictus-jacobs",
+        "gen15-euert-benedictus",
+        "gen14-douwe-everts",
+        "gen13-jellis-douw-fonda"
+      ],
+      "title": "Willem Jansz. Blaeu's Map of Friesland (Frisia Occidentalis, 1630)",
+      "caption": "1630 Dutch Golden Age map of Friesland by Willem Jansz. Blaeu, mapping the exact villages of Fletcher's 18-generation Frisian Fonda line: Lutkewierum (Henne Jeltesz c. 1475 & Both Hennedr 1500), Nijland, Kollum (Foyngha estate, 1580), Wirdum, and Eagum.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frisia_Occidentalis_Blaeu_1630.jpg",
+      "license": "Public domain",
+      "attribution": "Willem Jansz. Blaeu (1630), via Wikimedia Commons"
+    },
+    {
+      "filename": "lutkewierum-church-friesland-rce.jpg",
+      "path": "archive/media/lutkewierum-church-friesland-rce.jpg",
+      "person_id": "gen18-henne-jeltesz",
+      "person_ids": [
+        "gen18-henne-jeltesz",
+        "gen18-sybbel-unknown",
+        "gen17-both-hennedr"
+      ],
+      "title": "Medieval Gertrudiskerk & Parsonage, Lutkewierum, Friesland",
+      "caption": "Official Netherlands Cultural Heritage Agency (RCE) photograph of the medieval village church in Lutkewierum, Friesland — the exact terp village where Generation 18 ancestors Henne Jeltesz (b. ca. 1475) and Sybbel (b. ca. 1477) and their daughter Both Hennedr (b. 1500) lived.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buorren,_kerk_en_voormalige_pastorie_-_Lutkewierum_-_20143192_-_RCE.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "A. J. van der Wal / Rijksdienst voor het Cultureel Erfgoed (RCE)"
+    },
+    {
+      "filename": "maartenskerk-kollum-friesland.jpg",
+      "path": "archive/media/maartenskerk-kollum-friesland.jpg",
+      "person_id": "gen16-benedictus-jacobs",
+      "person_ids": [
+        "gen16-benedictus-jacobs",
+        "gen16-aecht-eernstdr",
+        "gen15-euert-benedictus"
+      ],
+      "title": "Sint Maartenskerk (15th-Century Gothic Church), Kollum, Friesland",
+      "caption": "The 15th-century Gothic Sint Maartenskerk in Kollum, northeast Friesland, where Benedictus Jacobs (ca. 1538–1582) managed the 'Foyngha' estate in 1580 — the likely origin of the Fonda surname — and where his son Euert Benedictus was born.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20210803_Kollum1_met_Sint_Maartenskerk.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Gouwenaar (Wikimedia Commons)"
+    },
+    {
+      "filename": "visscher-new-netherland-map.jpg",
+      "path": "archive/media/visscher-new-netherland-map.jpg",
+      "person_id": "gen13-jellis-douw-fonda",
+      "person_ids": [
+        "gen13-jellis-douw-fonda",
+        "gen12-evert-evertsen-pels",
+        "gen12-aert-jacobsen-van-wagenen",
+        "gen12-jan-janszen-van-breestede-jr",
+        "gen12-pieter-jansz-loockermans-jr"
+      ],
+      "title": "Nicolaes Visscher's Map of New Netherland (Novi Belgii Novaeque Angliae)",
+      "caption": "Iconic 17th-century Dutch map of New Netherland (Hudson River valley from New Amsterdam to Fort Orange / Beverwijck / Rensselaerswyck), illustrating the exact colonial world of Jellis Douw Fonda, Schepen Evert Pels, Van Wagenen, Breestede, Heermans, and Loockermans.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jansson-Visscher_map.jpg",
+      "license": "Public domain",
+      "attribution": "Nicolaes Visscher, via Wikimedia Commons"
+    },
+    {
+      "filename": "first-reformed-church-albany.jpg",
+      "path": "archive/media/first-reformed-church-albany.jpg",
+      "person_id": "gen11-jan-douw-fonda",
+      "person_ids": [
+        "gen11-jan-douw-fonda",
+        "gen11-maritje-loockermans",
+        "gen12-douw-jellis-fonda",
+        "gen12-pieter-jansz-loockermans-jr"
+      ],
+      "title": "First Church in Albany (Dutch Reformed Church, est. 1642)",
+      "caption": "Historic First Dutch Reformed Church in Albany, New York (congregation founded 1642 in Beverwyck), where Jan Douw Fonda and Maritje Lambertse Loockermans married on 5 December 1694 and where generations of the Fonda and Loockermans families worshipped.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:First_Reformed_Church,_Albany.jpg",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Wknight94 (Wikimedia Commons)"
+    },
+    {
+      "filename": "john-smith-virginia-map-1624.jpg",
+      "path": "archive/media/john-smith-virginia-map-1624.jpg",
+      "person_id": "gen12-william-hatcher-sr",
+      "person_ids": [
+        "gen12-william-hatcher-sr",
+        "gen11-thomas-burton-of-cobbs",
+        "gen10-bartholomew-stovall",
+        "gen10-anne-burton"
+      ],
+      "title": "Captain John Smith's Map of Virginia (1612 / 1624)",
+      "caption": "Engraved by William Hole, Captain John Smith's landmark map of the James River and Chesapeake Bay depicts Henrico, Varina, and Jamestown just before Burgess William Hatcher (c. 1634) and Thomas Burton of Cobbs settled the frontier.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capt_John_Smith%27s_map_of_Virginia_1624.jpg",
+      "license": "Public domain",
+      "attribution": "Capt. John Smith / William Hole (1624), via Wikimedia Commons"
+    },
+    {
+      "filename": "st-nicholas-church-mavesyn-ridware.jpg",
+      "path": "archive/media/st-nicholas-church-mavesyn-ridware.jpg",
+      "person_id": "gen13-thomas-collett-1646",
+      "person_ids": [
+        "gen13-thomas-collett-1646",
+        "gen12-william-collett-1682"
+      ],
+      "title": "Church of St Nicholas, Mavesyn Ridware, Staffordshire, England",
+      "caption": "Historic parish church of Mavesyn Ridware, Staffordshire, where Thomas Collett (b. 1646) and William Collett (bapt. 3 Dec 1682) lived at the root of the maternal Collett lineage.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_St_Nicholas,_Mavesyn_Ridware_-_geograph.org.uk_-_3604187.jpg",
+      "license": "CC BY-SA 2.0",
+      "attribution": "Tim Heaton (Geograph / Wikimedia Commons)"
+    },
+    {
+      "filename": "old-mississippi-state-capitol-jackson.jpg",
+      "path": "archive/media/old-mississippi-state-capitol-jackson.jpg",
+      "person_id": "gen5-peter-simpson-stovall",
+      "person_ids": [
+        "gen5-peter-simpson-stovall",
+        "gen5-anna-read-askew"
+      ],
+      "title": "Old Mississippi State Capitol, Jackson, Mississippi (HABS / Library of Congress)",
+      "caption": "Historic American Buildings Survey (Library of Congress) photograph of the Old Mississippi State Capitol in Jackson, where Fletcher's great-great-grandfather Peter Simpson Stovall (1863–1922) served as Mississippi's 31st State Treasurer (1912–1916).",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_State_Capitol,_100_North_State_Street,_Jackson_(Hinds_County,_Mississippi).jpg",
+      "license": "Public domain",
+      "attribution": "Jack Boucher / Historic American Buildings Survey (Library of Congress)"
     }
   ]
 }
