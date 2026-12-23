@@ -204,6 +204,31 @@ export interface CloseGroup {
   people: Person[]
 }
 
+export interface CloseKin {
+  person: Person
+  kin: 'spouse' | 'child'
+}
+
+/** Spouse and children who sit beside a close-generation person, not on the ancestor path. */
+export function closeHousehold(person: Person): CloseKin[] {
+  const out: CloseKin[] = []
+  const seen = new Set<string>()
+  const onAncestorPath = (id: string) => pathToRoot(id).at(-1)?.id === ROOT_ID
+  const spouse = spousePerson(person)
+  if (spouse && spouse.id !== ROOT_ID && !onAncestorPath(spouse.id)) {
+    out.push({ person: spouse, kin: 'spouse' })
+    seen.add(spouse.id)
+  }
+  const root = byId.get(ROOT_ID)
+  const rootSiblingIds = new Set(root ? closeSiblings(root).map((sibling) => sibling.id) : [])
+  for (const child of profileChildren(person)) {
+    if (seen.has(child.id) || child.id === ROOT_ID || rootSiblingIds.has(child.id) || onAncestorPath(child.id)) continue
+    out.push({ person: child, kin: 'child' })
+    seen.add(child.id)
+  }
+  return out
+}
+
 export function closeFamilyGroups(): CloseGroup[] {
   const root = byId.get(ROOT_ID)
   if (!root) return []
@@ -222,7 +247,14 @@ export function closeFamilyGroups(): CloseGroup[] {
   }
   add(father, 'Dad’s siblings')
   add(mother, 'Mom’s siblings')
-  return groups
+  const households: CloseGroup[] = []
+  for (const group of groups) {
+    for (const person of group.people) {
+      const house = closeHousehold(person)
+      if (house.length) households.push({ label: `${shortName(person.name)}’s family`, people: house.map((item) => item.person) })
+    }
+  }
+  return [...groups, ...households]
 }
 
 export function siblingRecords(person: Person): { profiles: Person[]; named: string[] } {
@@ -241,12 +273,23 @@ export function siblingRecords(person: Person): { profiles: Person[]; named: str
 }
 
 const childrenOf = new Map<string, string[]>()
+const spousesOf = new Map<string, string[]>()
 for (const person of people) {
   for (const parentId of person.parents) {
     if (!byId.has(parentId)) continue
     const list = childrenOf.get(parentId) ?? []
     list.push(person.id)
     childrenOf.set(parentId, list)
+  }
+  if (person.spouse_id && byId.has(person.spouse_id)) {
+    for (const [from, to] of [
+      [person.id, person.spouse_id],
+      [person.spouse_id, person.id],
+    ] as const) {
+      const list = spousesOf.get(from) ?? []
+      if (!list.includes(to)) list.push(to)
+      spousesOf.set(from, list)
+    }
   }
 }
 
@@ -432,6 +475,7 @@ export function reachesHome(id: string): boolean {
     for (const parentId of person.parents) {
       if (byId.has(parentId)) stack.push(parentId)
     }
+    for (const spouseId of spousesOf.get(current) ?? []) stack.push(spouseId)
   }
   return false
 }

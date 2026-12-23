@@ -1,11 +1,11 @@
 # Stovall & Collett Family Tree — Expanded Lineage Summary (FamilySearch Verified)
 
 **Subject:** William Fletcher Stovall III (Fletcher Stovall)  
-**Compiled:** December 22, 2026 (Updated with signed-in FamilySearch.org verification)  
-**Total People Documented:** **248** (**207 verified**, **40 probable**, **1 needs confirmation**)  
+**Compiled:** December 23, 2026 (Updated with Fitzgerald family & Corinne Maxwell Stovall parents/siblings)
+**Total People Documented:** **254** (**213 verified**, **40 probable**, **1 needs confirmation**)
 **Maximum Generation Depth:** **17 generations** (back to **ca. 1500** in Lutkewierum, Friesland, Netherlands via the maternal Fonda line; **15 generations / ca. 1510** in Albury, Surrey, England via the paternal Stovall–Tickner–Frauncis line)  
 **Geographic Migration Stops:** **34** (across the Netherlands, England, Ireland, Germany, Colonial Virginia, Delaware, Maryland, New Netherland / New York, Pennsylvania, Ohio, North Carolina, South Carolina, Georgia, Kentucky, Tennessee, Alabama, Illinois, Kansas, Mississippi, Missouri, Texas, and Wisconsin)  
-**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**248 individuals**, **78 families**, **246 sources** — validated with zero broken references)  
+**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**254 individuals**, **80 families**, **250 sources** — validated with zero broken references)
 **Historical Archive:** `archive/stories.md` (15 primary-sourced stories), `archive/articles/` (7 primary-sourced historical articles), `archive/media/` (2 verified open-access historical photos + `manifest.json`)
 
 ---
@@ -65,6 +65,6 @@
 - **RESOLVED (Dec 22, 2026 via FamilySearch):** **Sarah Clementine Ewing's parents** confirmed as **Joseph Ewing** (`L8QB-Y5Y`, 1793–1841) and **Rebecca McWhorter** (`L8QB-YXY`, 1800–1875), unlocking the Ewing, McWhorter, Simril, Winslow, and Barry lines back to 1689–1715.
 - **RESOLVED (Dec 22, 2026):** Close-generation siblings added for Gen 1 (Dylan Thomas Stovall), Gen 2 (Marilyn Stovall FitzGerald; Roberta, Jefferey & Gregory Collett), Gen 3 (Tama, Chrisanne & Leslie Collett; enriched obituary dates/spouses for John Jr., Peter, Christine & Nancy Stovall), and Gen 4 (Catherine Ann Collett Buck).
 - **Still Open:**
-  - **Corinne Maxwell Stovall** (b. June 29, 1938): parents & birthplace awaiting family confirmation.
+  - **PARTIALLY RESOLVED (Dec 23, 2026 via Schrader Funeral Home obituary):** **Corinne M. Stovall (née Maxwell)** (Jun 29, 1938, Detroit, MI – Sep 22, 2023, Chesterfield/Ballwin, MO; Lamar HS Houston '56, Texas Tech, Tenneco Oil) verified as daughter of **Joseph Vincent Maxwell** and **Margaret Mary Maxwell**, with siblings **Marilyn (Jim) Klein** and late brother **Robert Maxwell**. Also added **James ('Jim') Fitzgerald** and **Teagan Fitzgerald** to Marilyn Stovall FitzGerald's branch. Still open: exact vital dates for Joseph Vincent & Margaret Mary Maxwell (and Margaret's maiden name) and Robert Maxwell.
   - **Constance "Connie" Hagen** (m. Kent Groff Collett, 1972, Wisconsin Rapids, WI): parents not yet confirmed in open records.
   - **Charles Ewing** (`GKDG-23J`, 1775–1846): kept flagged `probable` pending primary source attachment.

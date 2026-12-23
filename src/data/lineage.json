@@ -1,6 +1,6 @@
 {
   "subject": "William Fletcher Stovall III (Fletcher Stovall)",
-  "compiled_date": "2026-12-22",
+  "compiled_date": "2026-12-23",
   "generations_traced_verified_or_probable": 17,
   "generations_including_unverified_tradition": 17,
   "earliest_documented_year": 1500,
@@ -137,17 +137,20 @@
       "line": "paternal-grandmother-maxwell",
       "name": "Corinne Maxwell Stovall",
       "birth_date": "1938-06-29",
-      "birth_place": "United States (birthplace needs confirmation)",
-      "death_date": null,
-      "death_place": null,
+      "birth_place": "Detroit, Wayne County, Michigan",
+      "death_date": "2023-09-22",
+      "death_place": "Chesterfield / Ballwin, St. Louis County, Missouri",
       "spouse": "William Fletcher Stovall Sr.",
-      "parents": [],
+      "parents": [
+        "gen4-joseph-vincent-maxwell",
+        "gen4-margaret-mary-maxwell"
+      ],
       "children": [
         "gen2-william-fletcher-stovall-jr",
         "gen2-marilyn-stovall-fitzgerald"
       ],
       "occupations": [],
-      "notes": "Maiden name Maxwell, confirmed by grandson Fletcher Stovall (Dec 22, 2026). Born June 29, 1938 (living; resides in Chesterfield, Missouri and Fort Myers, Lee County, Florida). Confirmed as wife of Fletcher Stovall Sr. in the obituaries of her mother-in-law Willie Fletcher Stovall (2002) and brother-in-law Peter Stovall (2008). Her parents and earlier Maxwell ancestors are not yet linked in open public records and await confirmation of her parents' names or hometown.",
+      "notes": "Born June 29, 1938 in Detroit, Michigan, daughter of Joseph Vincent Maxwell and Margaret Mary Maxwell; maiden name Maxwell confirmed by grandson Fletcher Stovall (Dec 22, 2026) and her official obituary. Graduated from Lamar High School in Houston, Texas (Class of 1956) and attended Texas Tech. Worked at Tenneco Oil in Houston, where she met William Fletcher Stovall Sr.; they married in 1962. Resided in Chesterfield, Missouri and spent winters in Fort Myers, Lee County, Florida starting in 2008. Passed away Friday, September 22, 2023 at age 85 (memorial service held September 30, 2023 at Pathfinder Church, Ellisville, MO). Survived by husband William Fletcher Stovall Sr., children Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall Jr., grandchildren W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald, and sister Marilyn (Jim) Klein; predeceased by parents and brother Robert Maxwell.",
       "confidence": "verified",
       "sources": [
         {
@@ -164,6 +167,21 @@
           "title": "Florida Voter Directory — Lee County Public Voter Record (Corinne M Stovall)",
           "url": "https://www.floridavoterdirectory.com/person/118592378/corinne-m-stovall",
           "excerpt": "Corinne M Stovall, born June 29, 1938, Fort Myers, Lee County, FL; associated with William F Stovall Sr."
+        },
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        },
+        {
+          "title": "Corinne Stovall (nee Maxwell) Obituary — Legacy.com (Ballwin, MO, Sep 2023)",
+          "url": "https://www.legacy.com/funeral-homes/obituaries/name/corinne-stovall-nee-maxwell-obituary?pid=205363296&v=batesville",
+          "excerpt": "Corinne M. Stovall (nee Maxwell), Jun 29, 1938 - Sep 22, 2023; funeral services provided by Schrader Funeral Home and Crematory - Ballwin."
+        },
+        {
+          "title": "Lamar High School Alumni Directory — Corinne Maxwell Stovall (Class of 1956, Houston, TX)",
+          "url": "https://lamarhighschoolalumni.org/houston-tx/alumni/12716537/corinne-stovall.html",
+          "excerpt": "Corinne Maxwell Stovall, Lamar High School in Houston, TX, Class of 1956."
         }
       ],
       "spouse_id": "gen3-william-fletcher-stovall-sr"
@@ -7259,17 +7277,19 @@
       "birth_place": "United States",
       "death_date": null,
       "death_place": null,
-      "spouse": null,
+      "spouse": "James Fitzgerald (Jim FitzGerald)",
       "parents": [
         "gen3-william-fletcher-stovall-sr",
         "gen3-corinne-stovall"
       ],
-      "children": [],
+      "children": [
+        "gen1-teagan-fitzgerald"
+      ],
       "occupations": [
         "Majority Owner, TransChemical, Inc. (since 2016)",
         "Director & Secretary, Transit Terminal, Inc."
       ],
-      "notes": "Sister of William Fletcher Stovall Jr. and daughter of William Fletcher Stovall Sr. and Corinne Maxwell Stovall (confirmed by nephew Fletcher Stovall, Dec 22, 2026). Purchased majority interest in TransChemical, Inc. in 2016, leading to WBENC women-owned business certification in 2017; also listed as Director & Secretary of Transit Terminal, Inc. alongside William Fletcher Stovall Sr. and Jr.",
+      "notes": "Sister of William Fletcher Stovall Jr. and daughter of William Fletcher Stovall Sr. and Corinne Maxwell Stovall (confirmed by nephew Fletcher Stovall, Dec 22, 2026). Married to James ('Jim') Fitzgerald; mother of Teagan Fitzgerald (confirmed by Fletcher Stovall, Dec 23, 2026, and Corinne M. Stovall's Sep 2023 obituary). Purchased majority interest in TransChemical, Inc. in 2016, leading to WBENC women-owned business certification in 2017; also listed as Director & Secretary of Transit Terminal, Inc. alongside William Fletcher Stovall Sr. and Jr.",
       "confidence": "verified",
       "sources": [
         {
@@ -7286,8 +7306,19 @@
           "title": "Avantis (TransChemical) — Our History",
           "url": "https://avantisusa.com/our-company/",
           "excerpt": "2016: Marilyn Stovall FitzGerald purchase majority interest. 2017: WBENC certification is achieved."
+        },
+        {
+          "title": "User confirmation (Fletcher Stovall, Dec 23, 2026)",
+          "url": "user-anchor://2026-12-23",
+          "excerpt": "Confirmed Marilyn Stovall FitzGerald's husband James Fitzgerald and their daughter Teagan Fitzgerald."
+        },
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
         }
-      ]
+      ],
+      "spouse_id": "gen2-james-fitzgerald"
     },
     {
       "id": "gen2-roberta-ann-collett",
@@ -7514,6 +7545,176 @@
           "title": "Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43R205",
           "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
           "excerpt": "43R205 Catherine Ann Collett was born at Atchison on 15th November 1924; graduated Boston University (1950); married Robert (Bob) Louis Buck on 10th May 1952 in Chicago; moved to Barrington, Illinois."
+        }
+      ]
+    },
+    {
+      "id": "gen2-james-fitzgerald",
+      "generation": 2,
+      "line": "paternal",
+      "name": "James Fitzgerald (Jim FitzGerald)",
+      "birth_date": null,
+      "birth_place": "United States",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Marilyn Stovall FitzGerald (Marilyn Stovall)",
+      "spouse_id": "gen2-marilyn-stovall-fitzgerald",
+      "parents": [],
+      "children": [
+        "gen1-teagan-fitzgerald"
+      ],
+      "occupations": [],
+      "notes": "Husband of Marilyn Stovall FitzGerald and father of Teagan Fitzgerald (confirmed by Fletcher Stovall, Dec 23, 2026). Named as 'Jim FitzGerald' in mother-in-law Corinne M. Stovall's September 2023 obituary; also father of Wilson Frederick FitzGerald (listed among Corinne's grandchildren in her obituary).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "User confirmation (Fletcher Stovall, Dec 23, 2026)",
+          "url": "user-anchor://2026-12-23",
+          "excerpt": "Confirmed Marilyn Stovall FitzGerald's husband James Fitzgerald and their daughter Teagan Fitzgerald."
+        },
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        }
+      ]
+    },
+    {
+      "id": "gen1-teagan-fitzgerald",
+      "generation": 1,
+      "line": "paternal",
+      "name": "Teagan Fitzgerald",
+      "birth_date": null,
+      "birth_place": "United States",
+      "death_date": null,
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen2-marilyn-stovall-fitzgerald",
+        "gen2-james-fitzgerald"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Daughter of Marilyn Stovall FitzGerald and James ('Jim') Fitzgerald; first cousin of William Fletcher Stovall III (Fletcher Stovall) and Dylan Thomas Stovall. Confirmed by Fletcher Stovall (Dec 23, 2026) and named among the grandchildren in grandmother Corinne M. Stovall's September 2023 obituary.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "User confirmation (Fletcher Stovall, Dec 23, 2026)",
+          "url": "user-anchor://2026-12-23",
+          "excerpt": "Confirmed Marilyn Stovall FitzGerald's husband James Fitzgerald and their daughter Teagan Fitzgerald."
+        },
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        }
+      ]
+    },
+    {
+      "id": "gen4-joseph-vincent-maxwell",
+      "generation": 4,
+      "line": "paternal-grandmother-maxwell",
+      "name": "Joseph Vincent Maxwell",
+      "birth_date": null,
+      "birth_place": "United States",
+      "death_date": "before 2023-09-22",
+      "death_place": null,
+      "spouse": "Margaret Mary Maxwell",
+      "spouse_id": "gen4-margaret-mary-maxwell",
+      "parents": [],
+      "children": [
+        "gen3-corinne-stovall",
+        "gen3-marilyn-maxwell-klein",
+        "gen3-robert-maxwell"
+      ],
+      "occupations": [],
+      "notes": "Father of Corinne M. Stovall (née Maxwell), Marilyn Maxwell Klein, and Robert Maxwell; husband of Margaret Mary Maxwell. Confirmed in Corinne M. Stovall's September 22, 2023 obituary ('She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She was preceded in death by her brother, Robert Maxwell and her parents'). Family lived in Detroit, Michigan in 1938 and moved to Houston, Texas by the mid-1950s (Corinne graduated from Lamar High School in Houston in 1956). Research lead (not yet linked): contemporary 1948–1959 Houston records show a Joseph V. Maxwell who transferred from St. Louis to Houston as Assistant Freight Traffic Manager for the Chicago, Burlington & Quincy Railroad, and FamilySearch lists a Joseph Vincent Maxwell (1903–1997) pending census/vital corroboration.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        }
+      ]
+    },
+    {
+      "id": "gen4-margaret-mary-maxwell",
+      "generation": 4,
+      "line": "paternal-grandmother-maxwell",
+      "name": "Margaret Mary Maxwell",
+      "birth_date": null,
+      "birth_place": "United States",
+      "death_date": "before 2023-09-22",
+      "death_place": null,
+      "spouse": "Joseph Vincent Maxwell",
+      "spouse_id": "gen4-joseph-vincent-maxwell",
+      "parents": [],
+      "children": [
+        "gen3-corinne-stovall",
+        "gen3-marilyn-maxwell-klein",
+        "gen3-robert-maxwell"
+      ],
+      "occupations": [],
+      "notes": "Mother of Corinne M. Stovall (née Maxwell), Marilyn Maxwell Klein, and Robert Maxwell; wife of Joseph Vincent Maxwell. Confirmed in Corinne M. Stovall's September 22, 2023 obituary ('She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She was preceded in death by her brother, Robert Maxwell and her parents'). Maiden name and exact birth/death dates await further census or vital-record verification.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        }
+      ]
+    },
+    {
+      "id": "gen3-marilyn-maxwell-klein",
+      "generation": 3,
+      "line": "paternal-grandmother-maxwell",
+      "name": "Marilyn Maxwell Klein",
+      "birth_date": null,
+      "birth_place": "United States",
+      "death_date": null,
+      "death_place": null,
+      "spouse": "Jim Klein",
+      "parents": [
+        "gen4-joseph-vincent-maxwell",
+        "gen4-margaret-mary-maxwell"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Sister of Corinne M. Stovall (née Maxwell) and Robert Maxwell; daughter of Joseph Vincent Maxwell and Margaret Mary Maxwell; great-aunt of Fletcher Stovall. Married to Jim Klein; survived her sister Corinne in September 2023 ('her dear sister, Marilyn (Jim) Klein').",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        }
+      ]
+    },
+    {
+      "id": "gen3-robert-maxwell",
+      "generation": 3,
+      "line": "paternal-grandmother-maxwell",
+      "name": "Robert Maxwell",
+      "birth_date": null,
+      "birth_place": "United States",
+      "death_date": "before 2023-09-22",
+      "death_place": null,
+      "spouse": null,
+      "parents": [
+        "gen4-joseph-vincent-maxwell",
+        "gen4-margaret-mary-maxwell"
+      ],
+      "children": [],
+      "occupations": [],
+      "notes": "Brother of Corinne M. Stovall (née Maxwell) and Marilyn Maxwell Klein; son of Joseph Vincent Maxwell and Margaret Mary Maxwell; great-uncle of Fletcher Stovall. Predeceased his sister Corinne ('She was preceded in death by her brother, Robert Maxwell and her parents', Sep 22, 2023). Exact birth and death dates await further vital-record verification.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
+          "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
+          "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
         }
       ]
     }
@@ -7839,9 +8040,10 @@
       "why_it_matters": "Kept flagged as 'needs_confirmation' so the tree distinguishes proven Surrey parish records from unverified tradition."
     },
     {
-      "area": "Paternal Grandmother Line (Corinne Maxwell Stovall)",
-      "question": "Who are Corinne Maxwell Stovall's parents, and where was she born (June 29, 1938)?",
-      "why_it_matters": "Corinne Maxwell Stovall (b. June 29, 1938, living; Chesterfield, MO & Fort Myers, FL) is verified as wife of William Fletcher Stovall Sr., but her parents' names and birthplace are not yet indexed in open online obituaries or census transcriptions. Sharing her parents' names or hometown will unlock the Maxwell branch."
+      "area": "PARTIALLY RESOLVED — Paternal Grandmother Line (Corinne Maxwell Stovall, Dec 23, 2026)",
+      "question": "RESOLVED: Corinne M. Stovall (née Maxwell, Jun 29, 1938 – Sep 22, 2023) was born in Detroit, MI to Joseph Vincent Maxwell and Margaret Mary Maxwell, and had siblings Marilyn (Jim) Klein and Robert Maxwell (verified via Schrader Funeral Home obituary). STILL OPEN: Exact birth/death dates for Joseph Vincent Maxwell, Margaret Mary Maxwell (maiden name), and Robert Maxwell, and verifying whether the 1948–1959 Houston CB&Q Railroad executive Joseph V. Maxwell / FamilySearch Joseph Vincent Maxwell (1903–1997) is the same man.",
+      "why_it_matters": "Corinne Maxwell Stovall (b. June 29, 1938, living; Chesterfield, MO & Fort Myers, FL) is verified as wife of William Fletcher Stovall Sr., but her parents' names and birthplace are not yet indexed in open online obituaries or census transcriptions. Sharing her parents' names or hometown will unlock the Maxwell branch.",
+      "status": "partially_resolved"
     },
     {
       "area": "Maternal Collett Branch — Pre-1764 Staffordshire Link (Gen 10–13)",
@@ -7927,7 +8129,7 @@
   "archive": {
     "stories_path": "archive/stories.md",
     "gedcom_path": "stovall-family.ged",
-    "media_manifest_path": "archive/media",
+    "media_manifest_path": "archive/media/manifest.json",
     "articles": [
       {
         "filename": "01-jellis-douw-fonda-1651-distiller-and-patriot-line.md",
@@ -8038,8 +8240,7 @@
         "caption": "The medieval Grade I listed parish church of Albury, Surrey, where generations of the Stovold/Stovall, Tickner, and Frauncis families were baptized, married, and buried from the 1500s through the 1680s, including Bartholomew Stovall (b. 1665).",
         "source_url": "https://commons.wikimedia.org/wiki/File:Old_St_Peter_and_Paul_Albury_view_from_south-east.jpg",
         "license": "CC BY-SA (Wikimedia Commons)",
-        "attribution": "Wikimedia Commons contributor (Old St Peter and Paul Albury view from south-east)",
-        "public_path": "/archive/media/albury-old-parish-church-surrey.jpg"
+        "attribution": "Wikimedia Commons contributor (Old St Peter and Paul Albury view from south-east)"
       },
       {
         "filename": "william-hatcher-henrico-marker.jpg",
@@ -8054,8 +8255,7 @@
         "caption": "Official Henrico County historical marker (3300 New Market Road, Henrico, VA) commemorating English merchant, planter, and Virginia House of Burgesses member William Hatcher (c. 1613–c. 1680), who patented over 1,000 acres along the James River and was publicly censured and fined by Governor Berkeley for supporting Bacon's Rebellion in 1676.",
         "source_url": "https://henrico.gov/locations/william-hatcher/",
         "license": "Public government historical marker (Henrico County, Virginia)",
-        "attribution": "Henrico County, Virginia (henrico.gov)",
-        "public_path": "/archive/media/william-hatcher-henrico-marker.jpg"
+        "attribution": "Henrico County, Virginia (henrico.gov)"
       }
     ]
   }

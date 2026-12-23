@@ -7,6 +7,7 @@ import {
   branchMeta,
   byId,
   closeFamilyGroups,
+  closeHousehold,
   closeSiblings,
   lifespan,
   matchesBranch,
@@ -169,15 +170,18 @@ function Pedigree({ id, maxGen, depth = 0 }: { id: string; maxGen: number; depth
       </button>
       {person.generation <= 3 && closeSiblings(person).length > 0 && (
         <div className="mb-2 ml-12 flex flex-wrap gap-1.5">
-          {closeSiblings(person).map((sibling) => (
+          {closeSiblings(person).flatMap((sibling) => [
+            { person: sibling, kin: 'Sibling' as const },
+            ...closeHousehold(sibling).map((item) => ({ person: item.person, kin: item.kin === 'spouse' ? 'Spouse' as const : 'Child' as const })),
+          ]).map((item) => (
             <button
-              key={sibling.id}
-              data-person-id={sibling.id}
-              onClick={() => app.openPerson(sibling.id)}
+              key={item.person.id}
+              data-person-id={item.person.id}
+              onClick={() => app.openPerson(item.person.id)}
               className="rounded-full border border-dashed border-line bg-[#FBF9F6] px-2.5 py-1 text-left text-xs"
             >
-              <span className="font-serif">{shortName(sibling.name)}</span>
-              <span className="ml-1 text-muted">Sibling</span>
+              <span className="font-serif">{shortName(item.person.name)}</span>
+              <span className="ml-1 text-muted">{item.kin}</span>
             </button>
           ))}
         </div>

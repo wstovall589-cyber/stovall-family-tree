@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useApp } from '../app-state'
-import { byId, closeSiblings, extractYear, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName } from '../lib/genealogy'
+import { byId, closeHousehold, closeSiblings, extractYear, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName } from '../lib/genealogy'
 import type { Person } from '../types'
 
 const NODE_W = 156
@@ -14,6 +14,7 @@ interface LocalNode {
   y: number
   parentIds: string[]
   sibling?: boolean
+  kin?: 'sibling' | 'spouse' | 'child'
 }
 
 export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
@@ -73,11 +74,13 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
             const colors = paletteFor(person)
             const dim = !matchesBranch(person, app.branch)
             const sibling = Boolean(node.sibling)
+            const kinLabel = node.kin === 'spouse' ? 'Spouse' : node.kin === 'child' ? 'Child' : sibling ? 'Sibling' : null
             return (
               <button
                 key={node.id}
                 data-person-id={node.id}
                 data-sibling={sibling ? 'true' : undefined}
+                data-kin={node.kin}
                 onClick={() => app.openPerson(node.id)}
                 className={`absolute overflow-hidden rounded-lg border px-2 py-1 text-left ${sibling ? 'border-dashed shadow-none' : 'shadow-sm'}`}
                 style={{
@@ -93,7 +96,7 @@ export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
                 <span className="block truncate font-serif text-[13px] leading-tight" style={{ color: colors.ink }}>
                   {shortName(person.name)}
                 </span>
-                <span className="block truncate text-[10px] text-[#6F675E]">{sibling ? `Sibling · ${lifespan(person)}` : lifespan(person)}</span>
+                <span className="block truncate text-[10px] text-[#6F675E]">{kinLabel ? `${kinLabel} · ${lifespan(person)}` : lifespan(person)}</span>
               </button>
             )
           })}
@@ -136,7 +139,7 @@ function buildLayout(maxGeneration: number) {
   const motherId = root?.parents[1]
   const left = fatherId ? layoutBranch(fatherId, maxGeneration) : null
   const right = motherId ? layoutBranch(motherId, maxGeneration) : null
-  const nodes: { id: string; x: number; y: number; sibling?: boolean }[] = []
+  const nodes: { id: string; x: number; y: number; sibling?: boolean; kin?: LocalNode['kin'] }[] = []
   const edges: { key: string; d: string }[] = []
 
   const placeSide = (tree: ReturnType<typeof layoutBranch> | null, direction: -1 | 1) => {
@@ -145,7 +148,7 @@ function buildLayout(maxGeneration: number) {
     for (const node of tree.nodes) {
       const x = direction * (node.depth + 1) * COL + (direction < 0 ? -NODE_W : 0)
       const y = node.y + shift
-      nodes.push({ id: node.id, x, y, sibling: node.sibling })
+      nodes.push({ id: node.id, x, y, sibling: node.sibling, kin: node.kin })
     }
   }
   placeSide(left, -1)
@@ -156,22 +159,13 @@ function buildLayout(maxGeneration: number) {
   nodes.push({ id: ROOT_ID, x: rootX, y: rootY })
   if (root) {
     const { above, below } = splitByBirth(root, closeSiblings(root).filter((sibling) => sibling.generation <= maxGeneration))
-    above.forEach((sibling, index) => {
-      nodes.push({
-        id: sibling.id,
-        x: rootX + (176 - NODE_W) / 2,
-        y: rootY - (index + 1) * (NODE_H + ROW),
-        sibling: true,
-      })
-    })
-    below.forEach((sibling, index) => {
-      nodes.push({
-        id: sibling.id,
-        x: rootX + (176 - NODE_W) / 2,
-        y: rootY + 58 + ROW + index * (NODE_H + ROW),
-        sibling: true,
-      })
-    })
+    const rootXForSibling = rootX + (176 - NODE_W) / 2
+    for (const node of stackBeside(rootY, 58, 0, above, 'above', maxGeneration, [])) {
+      nodes.push({ id: node.id, x: rootXForSibling, y: node.y, sibling: true, kin: node.kin })
+    }
+    for (const node of stackBeside(rootY, 58, 0, below, 'below', maxGeneration, [])) {
+      nodes.push({ id: node.id, x: rootXForSibling, y: node.y, sibling: true, kin: node.kin })
+    }
   }
 
   const at = new Map(nodes.map((node) => [node.id, node]))
@@ -228,6 +222,43 @@ function shiftPath(path: string, dx: number, dy: number): string {
   })
 }
 
+function stackBeside(
+  hostY: number,
+  hostHeight: number,
+  depth: number,
+  siblings: Person[],
+  side: 'above' | 'below',
+  maxGeneration: number,
+  siblingParentIds: string[],
+  seen = new Set<string>(),
+): LocalNode[] {
+  const nodes: LocalNode[] = []
+  let cursor = side === 'above' ? hostY : hostY + hostHeight + ROW
+  for (const sibling of siblings) {
+    if (seen.has(sibling.id) || sibling.generation > maxGeneration) continue
+    const pack: { person: Person; kin: 'sibling' | 'spouse' | 'child' }[] = [
+      { person: sibling, kin: 'sibling' },
+      ...closeHousehold(sibling).filter((item) => !seen.has(item.person.id) && item.person.generation <= maxGeneration),
+    ]
+    for (const item of pack) {
+      if (seen.has(item.person.id)) continue
+      seen.add(item.person.id)
+      const y = side === 'above' ? cursor - NODE_H - ROW : cursor
+      if (side === 'above') cursor = y
+      nodes.push({
+        id: item.person.id,
+        depth,
+        y,
+        parentIds: item.kin === 'sibling' ? siblingParentIds : [],
+        sibling: true,
+        kin: item.kin,
+      })
+      if (side === 'below') cursor += NODE_H + ROW
+    }
+  }
+  return nodes
+}
+
 function layoutBranch(rootId: string, maxGeneration: number) {
   const seen = new Set<string>()
   function walk(id: string, depth: number): { nodes: LocalNode[]; height: number; anchor: number } {
@@ -255,14 +286,8 @@ function layoutBranch(rootId: string, maxGeneration: number) {
       person,
       closeSiblings(person).filter((sibling) => !seen.has(sibling.id) && sibling.generation <= maxGeneration),
     )
-    above.forEach((sibling, index) => {
-      seen.add(sibling.id)
-      nodes.push({ id: sibling.id, depth, y: y - (index + 1) * (NODE_H + ROW), parentIds, sibling: true })
-    })
-    below.forEach((sibling, index) => {
-      seen.add(sibling.id)
-      nodes.push({ id: sibling.id, depth, y: y + NODE_H + ROW + index * (NODE_H + ROW), parentIds, sibling: true })
-    })
+    nodes.push(...stackBeside(y, NODE_H, depth, above, 'above', maxGeneration, parentIds, seen))
+    nodes.push(...stackBeside(y, NODE_H, depth, below, 'below', maxGeneration, parentIds, seen))
     let minY = 0
     let maxY = NODE_H
     for (const node of nodes) {

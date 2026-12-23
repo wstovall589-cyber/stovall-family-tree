@@ -23,8 +23,8 @@ async function shot(name) {
 
 await page.goto(`${base}/#tree`, { waitUntil: 'networkidle' })
 await page.getByText('Fletcher Stovall III').waitFor()
-await page.getByText('17 Generations · 1500–2026 · 248 People', { exact: true }).waitFor()
-await page.getByText('207 verified').waitFor()
+await page.getByText('17 Generations · 1500–2026 · 254 People', { exact: true }).waitFor()
+await page.getByText('213 verified').waitFor()
 await page.getByRole('button', { name: 'Dylan Thomas Stovall' }).waitFor()
 await page.waitForTimeout(400)
 await shot('01-tree-desktop')
@@ -34,6 +34,12 @@ await page.getByText('Dad’s side').waitFor()
 for (const name of [
   'Dylan Thomas Stovall',
   'Marilyn Stovall FitzGerald',
+  'James Fitzgerald',
+  'Teagan Fitzgerald',
+  'Joseph Vincent Maxwell',
+  'Margaret Mary Maxwell',
+  'Marilyn Maxwell Klein',
+  'Robert Maxwell',
   'Roberta Ann Collett',
   'Jefferey Charles Collett',
   'Gregory Groff Collett',
@@ -198,7 +204,7 @@ await mobile.screenshot({ path: `${out}/18-mobile-summary.png` })
 
 await writeFile(`${out}/console.json`, JSON.stringify({ errors }, null, 2))
 const { copyFile } = await import('node:fs/promises')
-await copyFile(`${out}/01-tree-desktop.png`, '/opt/cursor/artifacts/stovall-fan-248.png')
+await copyFile(`${out}/01-tree-desktop.png`, '/opt/cursor/artifacts/stovall-fan-254.png')
 await copyFile(`${out}/01b-two-sides.png`, '/opt/cursor/artifacts/stovall-two-sides-close-family.png')
 await copyFile(`${out}/01b-dylan.png`, '/opt/cursor/artifacts/stovall-dylan-drawer.png')
 await copyFile(`${out}/02b-mcwhorter.png`, '/opt/cursor/artifacts/stovall-mcwhorter-familysearch.png')
