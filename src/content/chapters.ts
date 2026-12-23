@@ -54,7 +54,7 @@ export const chapters: Chapter[] = [
         id: '2',
         label: 'George Stovold (1623–1665) and Joan Tickner',
         url: 'https://www.wikitree.com/wiki/Stoffold-8',
-        detail: 'Baptism 9 April 1623, marriage 15 October 1653, burial November 1665. Joan is named in his record and has no separate profile here.',
+        detail: 'Baptism 9 April 1623, marriage 15 October 1653, burial November 1665. Joan Tickner now has her own profile, with the Tickner and Frauncis line back to about 1510.',
       },
       {
         id: '3',
@@ -81,7 +81,7 @@ export const chapters: Chapter[] = [
       },
       {
         type: 'p',
-        text: 'On 8 August 1693 he married Anne Burton at St. John’s Church in Henrico County. Anne was an orphan of Thomas Burton. On 1 December 1699 the Henrico court recorded that Bartholomew, “who marryed one of the orphan’s of Thos. Burton, dec’d,” acknowledged receipt of his wife’s portion. Thomas Burton is named in her record. He does not have a profile of his own here.{{2}}',
+        text: 'On 8 August 1693 he married Anne Burton at St. John’s Church in Henrico County. Anne was an orphan of Thomas Burton of Cobbs. On 1 December 1699 the Henrico court recorded that Bartholomew, “who marryed one of the orphan’s of Thos. Burton, dec’d,” acknowledged receipt of his wife’s portion. Thomas Burton and Susannah have their own profiles. Burgess William Hatcher, Susannah’s father-in-law by her first marriage, is recorded beside them and was fined for supporting Bacon’s Rebellion.{{2}}',
       },
       {
         type: 'p',

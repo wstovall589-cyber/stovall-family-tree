@@ -17,6 +17,7 @@ import {
   spousePerson,
   unresolvedParents,
 } from '../lib/genealogy'
+import { photosForPerson } from '../lib/archive'
 import { timelineEntries } from '../lib/timeline'
 import { ConfidenceBadge, SourceLink } from './ui'
 
@@ -117,8 +118,17 @@ function Portrait({ id, name }: { id: string; name: string }) {
 
 function Story({ personId, notes, occupations }: { personId: string; notes: string; occupations: string[] }) {
   const stories = timelineEntries('all', 'story').filter((entry) => entry.personIds.includes(personId)).slice(0, 5)
+  const archives = photosForPerson(personId)
   return (
     <div className="space-y-5">
+      {archives.map((photo) => (
+        <figure key={photo.filename}>
+          <img src={photo.src} alt={photo.title} className="w-full rounded-2xl object-cover" />
+          <figcaption className="mt-2 text-xs leading-5 text-muted">
+            {photo.caption} {photo.attribution}. {photo.license}.
+          </figcaption>
+        </figure>
+      ))}
       <p className="font-narrative text-[17px] leading-8 text-[#2A2622]">{notes}</p>
       {occupations.length > 0 && (
         <div>

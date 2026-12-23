@@ -1,0 +1,39 @@
+{
+  "compiled_date": "2026-12-22",
+  "media": [
+    {
+      "filename": "albury-old-parish-church-surrey.jpg",
+      "path": "archive/media/albury-old-parish-church-surrey.jpg",
+      "person_id": "gen10-bartholomew-stovall",
+      "person_ids": [
+        "gen10-bartholomew-stovall",
+        "gen11-george-stovold",
+        "gen11-joan-tickner",
+        "gen12-bartholomew-tickner",
+        "gen13-thomas-tickner",
+        "gen13-alice-frauncis",
+        "gen14-bartholomew-frauncis"
+      ],
+      "title": "Old St Peter and St Paul's Church, Albury, Surrey, England",
+      "caption": "The medieval Grade I listed parish church of Albury, Surrey, where generations of the Stovold/Stovall, Tickner, and Frauncis families were baptized, married, and buried from the 1500s through the 1680s, including Bartholomew Stovall (b. 1665).",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_St_Peter_and_Paul_Albury_view_from_south-east.jpg",
+      "license": "CC BY-SA (Wikimedia Commons)",
+      "attribution": "Wikimedia Commons contributor (Old St Peter and Paul Albury view from south-east)"
+    },
+    {
+      "filename": "william-hatcher-henrico-marker.jpg",
+      "path": "archive/media/william-hatcher-henrico-marker.jpg",
+      "person_id": "gen12-william-hatcher-sr",
+      "person_ids": [
+        "gen12-william-hatcher-sr",
+        "gen11-william-hatcher-jr",
+        "gen10-anne-burton"
+      ],
+      "title": "William Hatcher Historical Marker (HC-46), Henrico County, Virginia",
+      "caption": "Official Henrico County historical marker (3300 New Market Road, Henrico, VA) commemorating English merchant, planter, and Virginia House of Burgesses member William Hatcher (c. 1613–c. 1680), who patented over 1,000 acres along the James River and was publicly censured and fined by Governor Berkeley for supporting Bacon's Rebellion in 1676.",
+      "source_url": "https://henrico.gov/locations/william-hatcher/",
+      "license": "Public government historical marker (Henrico County, Virginia)",
+      "attribution": "Henrico County, Virginia (henrico.gov)"
+    }
+  ]
+}

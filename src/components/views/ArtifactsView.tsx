@@ -9,6 +9,10 @@ export function ArtifactsView() {
   const records = artifactsFor(app.branch)
   const open = app.artifactId ? artifactById(app.artifactId) : undefined
   const photos = app.photos
+  const photographs = records.filter((record) => record.kind === 'Photograph')
+  const stories = records.filter((record) => record.kind === 'Story')
+  const articles = records.filter((record) => record.kind === 'Article')
+  const documents = records.filter((record) => record.kind !== 'Photograph' && record.kind !== 'Story' && record.kind !== 'Article')
 
   return (
     <div className="relative h-full">
@@ -17,10 +21,25 @@ export function ArtifactsView() {
           <p className="font-serif text-sm italic text-collett">Reading cards</p>
           <h1 className="mt-1 font-serif text-4xl md:text-5xl">The archive</h1>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-muted">
-            Each card quotes a source already in the compilation. It is not a scan or a photograph of the original. Family pictures you add stay on this device.
+            Reading cards quote a source already in the compilation. Photographs below are the open-access pictures in the archive, with their captions and attributions. Family pictures you add stay on this device.
           </p>
+          {photographs.length > 0 && (
+            <div className="mt-8 grid gap-4 md:grid-cols-2">
+              {photographs.map((record) => (
+                <button key={record.id} onClick={() => app.openArtifact(record.id)} className="overflow-hidden rounded-2xl border border-line bg-white text-left shadow-sm">
+                  {record.image && <img src={record.image} alt={record.title} className="h-52 w-full object-cover" />}
+                  <span className="block px-4 py-3">
+                    <span className="block font-serif text-2xl leading-tight">{record.title}</span>
+                    <span className="mt-1 block text-sm leading-6 text-muted">{record.summary}</span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          )}
+          <ArchiveList title="Stories" items={stories} onOpen={app.openArtifact} />
+          <ArchiveList title="Saved articles" items={articles} onOpen={app.openArtifact} />
           <div className="mt-8 grid gap-3 md:grid-cols-3">
-            {records.slice(0, 3).map((record) => (
+            {documents.slice(0, 3).map((record) => (
               <button key={record.id} onClick={() => app.openArtifact(record.id)} className="rounded-2xl border border-line bg-[#F3EAD7] p-4 text-left shadow-sm">
                 <p className="text-[11px] uppercase tracking-[0.14em] text-[#7A6246]">{record.dateLabel}</p>
                 <p className="mt-2 font-serif text-2xl leading-tight">{record.title}</p>
@@ -29,7 +48,7 @@ export function ArtifactsView() {
             ))}
           </div>
           <ul className="mt-8 divide-y divide-line border-y border-line">
-            {records.map((record) => (
+            {documents.map((record) => (
               <li key={record.id}>
                 <button onClick={() => app.openArtifact(record.id)} className="flex w-full items-baseline gap-4 py-3 text-left">
                   <span className="w-16 shrink-0 text-xs text-muted">{record.year < 0 ? '' : record.year}</span>
@@ -93,6 +112,19 @@ function Viewer({ record, pool }: { record: Artifact; pool: Artifact[] }) {
           </div>
         </div>
         <div className="flex flex-1 items-center justify-center overflow-auto px-6 pb-16">
+          {record.image ? (
+            <figure className="max-w-3xl">
+              <img src={record.image} alt={record.title} className="max-h-[70vh] w-full object-contain" style={{ transform: `scale(${scale})` }} />
+              {record.attribution && <figcaption className="mt-3 text-center text-xs text-[#C8BEB0]">{record.attribution}</figcaption>}
+            </figure>
+          ) : record.body ? (
+            <article className="reading-card h-full w-full max-w-2xl overflow-y-auto px-8 py-10">
+              <p className="text-[11px] uppercase tracking-[0.18em] text-[#8A7052]">{record.kind}</p>
+              <h2 className="mt-4 font-serif text-3xl leading-tight text-[#2A241C]">{record.title}</h2>
+              <div className="my-5 h-px bg-[#D9C7A8]" />
+              <div className="whitespace-pre-wrap font-narrative text-[17px] leading-8 text-[#2C261E]">{plain(record.body)}</div>
+            </article>
+          ) : (
           <article className="reading-card w-full max-w-md px-8 py-10" style={{ transform: `scale(${scale})` }}>
             <p className="text-[11px] uppercase tracking-[0.18em] text-[#8A7052]">Archival reading card</p>
             <h2 className="mt-4 font-serif text-3xl leading-tight text-[#2A241C]">{record.title}</h2>
@@ -102,6 +134,7 @@ function Viewer({ record, pool }: { record: Artifact; pool: Artifact[] }) {
             <p className="mt-6 text-xs leading-5 text-[#7C6850]">{record.sourceTitle}</p>
             <p className="mt-4 text-[11px] leading-5 text-[#8A7052]">Excerpt from the cited source. Not a scan of the original document.</p>
           </article>
+          )}
         </div>
         <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-3 rounded-full bg-white/10 px-3 py-1 text-sm">
           <button aria-label="Smaller" onClick={() => setScale((value) => Math.max(0.7, value - 0.1))}>
@@ -165,9 +198,11 @@ function Viewer({ record, pool }: { record: Artifact; pool: Artifact[] }) {
             </ul>
           </div>
         )}
-        <a href={record.sourceUrl} target="_blank" rel="noreferrer" className="mt-6 inline-block text-sm underline decoration-white/30 underline-offset-4">
-          Open the source
-        </a>
+        {record.sourceUrl && (
+          <a href={record.sourceUrl} target="_blank" rel="noreferrer" className="mt-6 inline-block text-sm underline decoration-white/30 underline-offset-4">
+            Open the source
+          </a>
+        )}
         <div className="mt-8 rounded-2xl bg-white/5 p-4">
           <p className="text-[11px] uppercase tracking-[0.16em] text-[#B7B0A4]">Parsed text</p>
           <p className="mt-2 font-narrative text-[15px] leading-7 text-[#E7E0D4]">{record.excerpt}</p>
@@ -178,4 +213,30 @@ function Viewer({ record, pool }: { record: Artifact; pool: Artifact[] }) {
       </aside>
     </div>
   )
+}
+
+function ArchiveList({ title, items, onOpen }: { title: string; items: Artifact[]; onOpen: (id: string) => void }) {
+  if (!items.length) return null
+  return (
+    <section className="mt-10">
+      <h2 className="font-serif text-2xl">{title}</h2>
+      <ul className="mt-3 divide-y divide-line border-y border-line">
+        {items.map((item) => (
+          <li key={item.id}>
+            <button onClick={() => onOpen(item.id)} className="flex w-full items-baseline gap-4 py-3 text-left">
+              <span className="w-14 shrink-0 text-xs text-muted">{item.year}</span>
+              <span className="min-w-0">
+                <span className="block font-serif text-xl leading-tight">{item.title}</span>
+                <span className="line-clamp-2 text-sm text-muted">{item.summary}</span>
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+function plain(value: string): string {
+  return value.replace(/\*\*/g, '').replace(/^>\s?/gm, '')
 }

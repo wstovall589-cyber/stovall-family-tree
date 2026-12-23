@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useApp } from '../../app-state'
 import { chapters, type Block, type Chapter } from '../../content/chapters'
+import { artifacts } from '../../lib/artifacts'
 import { byId, lineage, people, shortName } from '../../lib/genealogy'
 import { compiledLabel } from '../../lib/timeline'
 
@@ -51,7 +52,7 @@ export function SummaryView() {
             <h1 className="mx-auto mt-3 max-w-[12ch] text-balance font-serif text-4xl leading-[1.02] sm:max-w-none sm:text-5xl md:text-6xl">
               The Stovall & Collett Family
             </h1>
-            <p className="mt-4 font-serif text-xl italic text-[#5C5348]">1555–2026</p>
+            <p className="mt-4 font-serif text-xl italic text-[#5C5348]">{lineage.earliest_documented_year}–2026</p>
             <p className="mx-auto mt-6 max-w-md font-narrative text-lg leading-8 text-[#3A342C]">
               Compiled {compiledLabel} for William Fletcher Stovall III. {lineage.generations_traced_verified_or_probable} generations,{' '}
               {people.length} people, from {lineage.earliest_documented_place}.
@@ -80,6 +81,9 @@ export function SummaryView() {
                   >
                     Print
                   </button>
+                  <a href="/stovall-family.ged" download="stovall-family.ged" className="block rounded-xl px-3 py-2 text-sm hover:bg-[#F4F1EA]">
+                    Download GEDCOM
+                  </a>
                 </div>
               )}
             </div>
@@ -94,6 +98,31 @@ export function SummaryView() {
           {chapters.map((chapter) => (
             <ChapterView key={chapter.id} chapter={chapter} />
           ))}
+          <section id="chapter-archive" className="scroll-mt-6 border-t border-line py-12">
+            <p className="text-[11px] uppercase tracking-[0.16em] text-faint">Saved in full</p>
+            <h2 className="mt-2 font-serif text-4xl">The historical archive</h2>
+            <p className="mt-4 font-narrative text-lg leading-8">
+              Twelve stories and seven articles from the compilation, plus the two open-access photographs. Each one opens in the archive.
+            </p>
+            <ul className="mt-6 divide-y divide-line border-y border-line">
+              {artifacts
+                .filter((item) => item.kind === 'Photograph' || item.kind === 'Story' || item.kind === 'Article')
+                .map((item) => (
+                  <li key={item.id}>
+                    <button
+                      className="flex w-full items-baseline gap-4 py-3 text-left"
+                      onClick={() => {
+                        app.setView('artifacts')
+                        app.openArtifact(item.id)
+                      }}
+                    >
+                      <span className="w-24 shrink-0 text-xs uppercase tracking-[0.12em] text-faint">{item.kind}</span>
+                      <span className="font-serif text-xl leading-tight">{item.title}</span>
+                    </button>
+                  </li>
+                ))}
+            </ul>
+          </section>
           <section id="chapter-frontiers" className="scroll-mt-6 border-t border-line py-12">
             <p className="text-[11px] uppercase tracking-[0.16em] text-[#8C3A32]">Still open</p>
             <h2 className="mt-2 font-serif text-4xl">Open research frontiers</h2>
@@ -194,7 +223,7 @@ function BlockView({ block, chapter }: { block: Block; chapter: Chapter }) {
 
 function chronicleText() {
   const lines: string[] = [
-    'The Stovall & Collett Family Chronicles, 1555–2026',
+    `The Stovall & Collett Family Chronicles, ${lineage.earliest_documented_year}–2026`,
     `Compiled ${compiledLabel} for William Fletcher Stovall III`,
     '',
   ]

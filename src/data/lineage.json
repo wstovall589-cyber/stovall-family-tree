@@ -1,10 +1,10 @@
 {
   "subject": "William Fletcher Stovall III (Fletcher Stovall)",
   "compiled_date": "2026-12-22",
-  "generations_traced_verified_or_probable": 13,
-  "generations_including_unverified_tradition": 14,
-  "earliest_documented_year": 1555,
-  "earliest_documented_place": "Cranleigh / Albury, Surrey, England",
+  "generations_traced_verified_or_probable": 17,
+  "generations_including_unverified_tradition": 17,
+  "earliest_documented_year": 1500,
+  "earliest_documented_place": "Lutkewierum, Friesland, Netherlands (1500, Fonda line) & Albury, Surrey, England (1510, Tickner/Frauncis line)",
   "people": [
     {
       "id": "gen1-william-fletcher-stovall-iii",
@@ -219,7 +219,7 @@
       "death_place": "Troy, Pike County, Alabama",
       "spouse": "John Askew Stovall Sr.",
       "parents": [
-        "Mrs. N. E. Fletcher of Cleveland, Mississippi"
+        "gen5-mrs-n-e-fletcher"
       ],
       "children": [
         "John Askew Stovall Jr. (1927-1999)",
@@ -320,14 +320,14 @@
       "death_place": "Greenville, Washington County, Mississippi",
       "spouse": "Peter Simpson Stovall",
       "parents": [
-        "John Outlaw Askew (1839-1921)",
-        "Mary Sophronia Read (1841-1918)"
+        "gen6-john-outlaw-askew",
+        "gen6-mary-sophronia-read"
       ],
       "children": [
         "gen4-john-askew-stovall-sr"
       ],
       "occupations": [],
-      "notes": "Daughter of Confederate veteran John Outlaw Askew (1839–1921) and Mary Sophronia Read (1841–1918) of Askew, Panola County, Mississippi — the community named for the Askew family. Granddaughter of Aaron Outlaw Askew (1804 NC–1881 MS) and Lenora Hewlett (1812–1841). Identified as 'Mrs. P. S. Stovall of Greenville, Miss.' in her father's Nov 22, 1921 Commercial Appeal obituary.",
+      "notes": "Daughter of Confederate veteran John Outlaw Askew (1839–1921) and Mary Sophronia Read (1841–1918) of Askew, Panola County, Mississippi — the community named for the Askew family. Granddaughter of Aaron Outlaw Askew (1804 NC–1881 MS) and Lenora Hewlett (1812–1841). Identified as 'Mrs. P. S. Stovall of Greenville, Miss.' in her father's Nov 22, 1921 Commercial Appeal obituary. Daughter of Confederate veteran John Outlaw Askew (for whose family Askew, Panola County, MS was named) and Mary Sophronia Read (born in Decatur, IL, daughter of Macon County Probate Judge Dr. Thomas Hill Read).",
       "confidence": "verified",
       "sources": [
         {
@@ -454,8 +454,8 @@
       "death_place": "Lawrence County, Alabama (likely)",
       "spouse": "William Stovall",
       "parents": [
-        "Abner Tatom (abt 1755-1819)",
-        "Mary Curren (abt 1753-aft 1819)"
+        "gen8-abner-tatom",
+        "gen8-mary-curren"
       ],
       "children": [
         "gen6-william-tatum-stovall"
@@ -535,8 +535,8 @@
       "death_place": "Hinds County, Mississippi",
       "spouse": "Pvt. Josiah Stovall Sr.",
       "parents": [
-        "William Hicks (abt 1730-abt 1800)",
-        "Sarah Reeves (1726-1792)"
+        "gen9-william-hicks",
+        "gen9-sarah-reeves"
       ],
       "children": [
         "gen7-william-stovall"
@@ -544,7 +544,7 @@
       "occupations": [
         "Frontier Matriarch"
       ],
-      "notes": "Known in Mississippi family lore as 'The Iron Lady.' After her husband Josiah died in Georgia in 1798, she led her minor and adult children west to the Mississippi Territory (~1814), settling in Pike/Walthall County and later Hinds County, MS. Lived to age 94 and is buried in the Ralph Stovall Family Cemetery near Byram, Hinds County, MS.",
+      "notes": "Known in Mississippi family lore as 'The Iron Lady.' After her husband Josiah died in Georgia in 1798, she led her minor and adult children west to the Mississippi Territory (~1814), settling in Pike/Walthall County and later Hinds County, MS. Lived to age 94 and is buried in the Ralph Stovall Family Cemetery near Byram, Hinds County, MS. Buried in the Ralph Stovall Family Cemetery near Byram, Hinds County, MS (Find a Grave Memorial #16268115; GPS 32.15918, -90.29104), ten miles south of Jackson. Remembered in Mississippi family lore as 'The Iron Lady' after leading her children westward from Georgia to the Mississippi Territory around 1814 and living to age 94.",
       "confidence": "verified",
       "sources": [
         {
@@ -556,6 +556,11 @@
           "title": "Ralph Stovall Family Cemetery Transcription — Hinds County, MS",
           "url": "http://msgw.org/hinds/cem_ralph_stovall_fam.html",
           "excerpt": "Stovall, Mary Hicks, wf of Josiah b. VA 20 Nov 1751 d. 12 Dec 1845."
+        },
+        {
+          "title": "Find a Grave — Mary 'Polly' Hicks Stovall (Memorial #16268115)",
+          "url": "https://www.findagrave.com/memorial/16268115/mary-stovall",
+          "excerpt": "Born 20 Nov 1751 VA, died 12 Dec 1845 Hinds County, MS (aged 94); buried Ralph Stovall Family Cemetery, Byram, MS."
         }
       ]
     },
@@ -684,19 +689,25 @@
       "death_place": "Henrico County, Colony of Virginia",
       "spouse": "Bartholomew Stovall Sr.",
       "parents": [
-        "Thomas Burton (dec'd by 1699)"
+        "gen11-thomas-burton-of-cobbs",
+        "gen11-susannah-hatcher-burton"
       ],
       "children": [
         "gen9-john-stovall-sr"
       ],
       "occupations": [],
-      "notes": "Married Bartholomew Stovall on Aug 8, 1693 in Henrico County, VA. On Dec 1, 1699, Henrico County Court records note Bartholomew Stovall 'who marryed one of the orphan's of Thos. Burton, dec'd' acknowledged receipt of his wife's portion.",
+      "notes": "Married Bartholomew Stovall on Aug 8, 1693 in Henrico County, VA. On Dec 1, 1699, Henrico County Court records note Bartholomew Stovall 'who marryed one of the orphan's of Thos. Burton, dec'd' acknowledged receipt of his wife's portion. Genealogical/Y-DNA note: On 1 Dec 1699, Henrico County Court recorded Bartholomew Stovall receiving his wife's portion as 'one of the orphans of Thos. Burton, dec'd,' discharging her guardian John Stewart. Modern Y-DNA testing of direct male descendants of Anne's brothers (Abraham & John Burton) matches Hatcher Y-DNA, proving their mother Susannah married (1) William Hatcher Jr. (c. 1638–1670, son of Burgess William Hatcher) before marrying (2) Thomas Burton of Cobbs (bef. 1628–1685). Thus Anne's biological father was William Hatcher Jr. if born before 1670, or Thomas Burton of Cobbs if born after 1670; both lineages are documented in this tree. After Bartholomew Stovall's 1721 death, Anne married (2) John Saunders Sr. before 6 Aug 1722.",
       "confidence": "verified",
       "sources": [
         {
           "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)",
           "url": "https://www.wikitree.com/wiki/Stoffold-8",
           "excerpt": "Cites Aug 8, 1693 Henrico County marriage license and Dec 1, 1699 Henrico County Court record naming her orphan of Thomas Burton, dec'd."
+        },
+        {
+          "title": "WikiTree — Anne (Burton) Saunders (Burton-681)",
+          "url": "https://www.wikitree.com/wiki/Burton-681",
+          "excerpt": "Documents 8 Aug 1693 marriage to Bartholomew Stovall, 1 Dec 1699 Henrico court order naming Thomas Burton, and Hatcher Y-DNA findings for her brothers."
         }
       ]
     },
@@ -970,12 +981,15 @@
       "death_place": null,
       "spouse": "Groff Collett (m. June 29, 1946, Oak Park, IL)",
       "spouse_id": "gen4-groff-collett",
-      "parents": [],
+      "parents": [
+        "gen5-parker-elliot-wiggin",
+        "gen5-gladys-florence-wegele"
+      ],
       "children": [
         "gen3-kent-groff-collett"
       ],
       "occupations": [],
-      "notes": "Born April 6, 1923 in Pittsburgh, Pennsylvania, daughter of Parker Elloit Wiggin (b. Ellsworth, KS) and Gladys Florence Wegele (b. Pittsburgh, PA). Attended Denison University in Granville, Ohio, where she met Groff Collett in 1942. Married Groff on June 29, 1946 in Oak Park, Illinois; they shared 75 years of marriage. Survived Groff in December 2021.",
+      "notes": "Born April 6, 1923 in Pittsburgh, Pennsylvania, daughter of Parker Elloit Wiggin (b. Ellsworth, KS) and Gladys Florence Wegele (b. Pittsburgh, PA). Attended Denison University in Granville, Ohio, where she met Groff Collett in 1942. Married Groff on June 29, 1946 in Oak Park, Illinois; they shared 75 years of marriage. Survived Groff in December 2021. Daughter of Parker Elliot Wiggin (born Ellsworth, KS) and Gladys Florence Wegele (born Pittsburgh, Allegheny Co., PA).",
       "confidence": "verified",
       "sources": [
         {
@@ -1039,18 +1053,26 @@
       "death_place": "Wisconsin Rapids, Wood County, Wisconsin",
       "spouse": "Lt. Col. William Barrow Collett Jr. (m. Sept 3, 1919)",
       "spouse_id": "gen5-william-barrow-collett-jr",
-      "parents": [],
+      "parents": [
+        "gen6-william-d-groff",
+        "gen6-florence-webb"
+      ],
       "children": [
         "gen4-groff-collett"
       ],
       "occupations": [],
-      "notes": "Born July 13, 1890 in Nortonville, Jefferson County, Kansas, daughter of William Downing Groff and Florence Lacy Webb. Met William Barrow Collett Jr. in 1916 while he worked at the First National Bank of Nortonville; married September 3, 1919. Survived her husband by nearly 30 years and is buried beside him at Arlington National Cemetery.",
+      "notes": "Born July 13, 1890 in Nortonville, Jefferson County, Kansas, daughter of William Downing Groff and Florence Lacy Webb. Met William Barrow Collett Jr. in 1916 while he worked at the First National Bank of Nortonville; married September 3, 1919. Survived her husband by nearly 30 years and is buried beside him at Arlington National Cemetery. Daughter of pioneer northeast Kansas physician Dr. William D. Groff (1865–1936, originally of Allenwood, Union County, PA) and Florence Webb of Nortonville, KS; listed as 'Mrs. William Collett of St. Joseph, Mo.' in her father's 1936 obituary.",
       "confidence": "verified",
       "sources": [
         {
           "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43Q102",
           "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
           "excerpt": "Vera Frances Groff born 13 July 1890; married William Barrow Collett II on 3 Sept 1919 at Nortonville, KS; died 22 Oct 1985 at Wisconsin Rapids, WI; buried at Arlington National Cemetery."
+        },
+        {
+          "title": "The Winchester Star (Winchester, KS), 25 Sep 1936 — Dr. W. D. Groff Obituary",
+          "url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html",
+          "excerpt": "Surviving daughters include Mrs. William Collett of St. Joseph, Mo. (Vera Frances Groff)."
         }
       ]
     },
@@ -1076,13 +1098,18 @@
         "Clerk (1880 Census)",
         "Life Insurance Executive"
       ],
-      "notes": "Born July 31, 1860 in Liverpool, England. As a young boy, crossed the Atlantic from Liverpool to New York aboard the sailing ship 'City of Baltimore' (arriving April 24, 1867) with his mother Mary and younger sister Eliza, joining his father John Collett in Atchison, Kansas. Upon becoming a naturalized US citizen on January 11, 1916 (age 55), dropped his first name 'Robert' to become William Barrow Collett. Buried at Mount Vernon Cemetery in Atchison, Kansas. Collett Family History Archive Ref. 43P66.",
+      "notes": "Born July 31, 1860 in Liverpool, England. As a young boy, crossed the Atlantic from Liverpool to New York aboard the sailing ship 'City of Baltimore' (arriving April 24, 1867) with his mother Mary and younger sister Eliza, joining his father John Collett in Atchison, Kansas. Upon becoming a naturalized US citizen on January 11, 1916 (age 55), dropped his first name 'Robert' to become William Barrow Collett. Buried at Mount Vernon Cemetery in Atchison, Kansas. Collett Family History Archive Ref. 43P66. As a young man he worked at the Elgin Watch Works in Elgin, IL before moving to Atchison, KS in 1879 with Fowler Brothers Packing Co., then Bowman & Kellogg millers, entering insurance in 1887/88 and becoming the fourth district agent appointed in Kansas for Northwestern Mutual Life Insurance Co. (1893, part of the Kansas 'Old Guard'). Episcopalian, York Rite Mason, and YMCA leader. Naturalized US citizen on 11 Jan 1916, when he dropped 'Robert' from his name.",
       "confidence": "verified",
       "sources": [
         {
           "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43P66",
           "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
           "excerpt": "43P66 Robert William Barrow Collett born Liverpool 31 July 1860; sailed aboard 'City of Baltimore' arriving New York 24 April 1867; naturalized 11 Jan 1916; died Cleveland, OH 1 Sept 1930; buried Mount Vernon Cemetery, Atchison, KS."
+        },
+        {
+          "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264: W. B. Collett",
+          "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
+          "excerpt": "Detailed biography of W. B. Collett, his father John Collett, and his Dec 1886 marriage to Annie Heermance of Hudson, NY."
         }
       ]
     },
@@ -1093,22 +1120,37 @@
       "name": "Annie Heermance (Collett)",
       "birth_date": "1855-02-26",
       "birth_place": "Glenco, New York",
-      "death_date": "After 1930 (buried Mount Vernon Cemetery, Atchison, KS)",
-      "death_place": "United States",
+      "death_date": "1937-02-02",
+      "death_place": "Atchison, Kansas (buried Mount Vernon Cemetery)",
       "spouse": "Robert William Barrow Collett",
       "spouse_id": "gen6-robert-william-barrow-collett",
-      "parents": [],
+      "parents": [
+        "gen7-henry-philip-heermance",
+        "gen7-elizabeth-melius-fonda"
+      ],
       "children": [
         "gen5-william-barrow-collett-jr"
       ],
-      "occupations": [],
-      "notes": "Born February 26, 1855 in Glenco, New York (baptised July 31, 1855), daughter of Henry Philip Heermance and Elizabeth Fonda. Married William Barrow Collett Sr. and raised their family in Atchison, Kansas; buried at Mount Vernon Cemetery, Atchison, Kansas.",
+      "occupations": [
+        "High School Teacher (Atchison High School)"
+      ],
+      "notes": "Born February 26, 1855 in Glenco, New York (baptised July 31, 1855), daughter of Henry Philip Heermance and Elizabeth Fonda. Married William Barrow Collett Sr. and raised their family in Atchison, Kansas; buried at Mount Vernon Cemetery, Atchison, Kansas. Baptized at Glenco, Columbia County, NY on 31 July 1855; daughter of Henry Philip Heermance (1805–1872) and Elizabeth Melius Fonda (1811–1897), uniting two of New Netherland's oldest colonial Dutch families (Focke Jansz Heermans & Jellis Douw Fonda). Came to Atchison, KS with her mother in 1883 from Hudson, NY and taught at Atchison High School prior to marrying William Barrow Collett Sr. in December 1886.",
       "confidence": "verified",
       "sources": [
         {
           "title": "Collett Family History Archive — Part 43 (1870–2014), Ref. 43P66",
           "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
           "excerpt": "Annie Heermance, daughter of Henry Philip Heermance and Elizabeth Fonda; born Glenco, NY 26 Feb 1855; buried Mount Vernon Cemetery, Atchison, KS."
+        },
+        {
+          "title": "Collett Family History — Part 43 (Staffordshire Line)",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "Annie Heermance, daughter of Henry Philip Heermance and Elizabeth Fonda; born Glenco, NY 26 Feb 1855, bapt. 31 Jul 1855, died 2 Feb 1937, buried Mount Vernon Cemetery, Atchison, KS."
+        },
+        {
+          "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264",
+          "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
+          "excerpt": "Came to Atchison with her mother in 1883 from Hudson, NY; 'one of the old Holland families of New York' and taught in Atchison High School."
         }
       ]
     },
@@ -1134,13 +1176,18 @@
         "Merchant, Broker & Commercial Traveller (Liverpool)",
         "Property Speculator & Broker (Kansas / Missouri)"
       ],
-      "notes": "Born December 9, 1832 at Great Haywood, Staffordshire (baptised May 11, 1834 at Colwich). Worked as a merchant and broker in Liverpool before emigrating to America around 1865 with his two eldest daughters, settling in Atchison, Kansas (where his wife Mary and son Robert William Barrow joined him in 1867). Sold his Atchison house at 915 North 5th Street to his son in 1886 and later lived in Woodbine, KS and Richards, Vernon County, Missouri. Buried at White Cemetery near Richards, Missouri. Collett Family History Archive Ref. 43O11.",
+      "notes": "Born December 9, 1832 at Great Haywood, Staffordshire (baptised May 11, 1834 at Colwich). Worked as a merchant and broker in Liverpool before emigrating to America around 1865 with his two eldest daughters, settling in Atchison, Kansas (where his wife Mary and son Robert William Barrow joined him in 1867). Sold his Atchison house at 915 North 5th Street to his son in 1886 and later lived in Woodbine, KS and Richards, Vernon County, Missouri. Buried at White Cemetery near Richards, Missouri. Collett Family History Archive Ref. 43O11. Native of Wolverhampton, Staffordshire, England who served a seven-year apprenticeship in the provision trade and became a prosperous Liverpool importing provision merchant until the American Civil War disrupted European port trade. Emigrated to the US, becoming head salesman for Fowler Brothers Packing Co. in Atchison (1879–1883), Armour Packing Co. in Kansas City (14 years) and branch manager in St. Paul, MN, and later European representative for Jacob Dold Packing Co. of Buffalo, NY. Retired in 1908 to a farm near Richards, MO. Remembered in the 1916 Atchison County history as 'a master salesman... a money maker rather than a hoarder of dimes.'",
       "confidence": "verified",
       "sources": [
         {
           "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43O11",
           "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
           "excerpt": "43O11 John Collett born Great Haywood, Staffordshire 9 Dec 1832; baptised Colwich 11 May 1834; emigrated to Atchison, KS; died Richland Township, Vernon County, MO 17 Nov 1911; buried White Cemetery near Richards, MO."
+        },
+        {
+          "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264",
+          "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
+          "excerpt": "Detailed career sketch of John Collett of Wolverhampton, Liverpool, Atchison, Kansas City, St. Paul, and Richards, MO."
         }
       ]
     },
@@ -1150,7 +1197,7 @@
       "line": "maternal-collett",
       "name": "Mary Elizabeth Heuston (Collett)",
       "birth_date": "1837-11-19",
-      "birth_place": "Ireland / England",
+      "birth_place": "County Tipperary, Ireland",
       "death_date": "1927-12-15",
       "death_place": "Kansas City, Missouri",
       "spouse": "John Collett (m. ca. 1857)",
@@ -1160,13 +1207,18 @@
         "gen6-robert-william-barrow-collett"
       ],
       "occupations": [],
-      "notes": "Born November 19, 1837, daughter of Robert Heuston of Tipperary, Ireland and Elizabeth Tydd of England. Sailed from Liverpool to New York aboard the 'City of Baltimore' (arriving April 24, 1867) with her young children William and Eliza to reunite with her husband in Atchison, Kansas. Later lived at Edgewood Farm near Richards, MO and died in Kansas City on December 15, 1927 at age 90.",
+      "notes": "Born November 19, 1837, daughter of Robert Heuston of Tipperary, Ireland and Elizabeth Tydd of England. Sailed from Liverpool to New York aboard the 'City of Baltimore' (arriving April 24, 1867) with her young children William and Eliza to reunite with her husband in Atchison, Kansas. Later lived at Edgewood Farm near Richards, MO and died in Kansas City on December 15, 1927 at age 90. Identified as a native of Tipperary, Ireland in the 1916 History of Atchison County, Kansas; survived her husband John Collett on their retirement farm near Richards, Missouri.",
       "confidence": "verified",
       "sources": [
         {
           "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43O11",
           "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
           "excerpt": "Mary Elizabeth Heuston born 19 Nov 1837, daughter of Robert Heuston of Tipperary and Elizabeth Tydd of England; sailed aboard 'City of Baltimore' 1867; died Kansas City 15 Dec 1927."
+        },
+        {
+          "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264",
+          "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
+          "excerpt": "Identifies Mary (Heuston) Collett as a native of Tipperary, Ireland."
         }
       ]
     },
@@ -1362,6 +1414,1988 @@
           "excerpt": "43I2 Thomas Collett born at Mavesyn Ridware in 1646; married Maria in 1671."
         }
       ]
+    },
+    {
+      "id": "gen11-joan-tickner",
+      "generation": 11,
+      "line": "paternal-stovall-surrey",
+      "name": "Joan (Jane) Tickner (Stovold / Stoffold)",
+      "birth_date": "1623-04-09",
+      "birth_place": "Albury, Surrey, England",
+      "death_date": "1675-05-04",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "George Stovold (m. 15 Oct 1653, Albury, Surrey)",
+      "parents": [
+        "gen12-bartholomew-tickner",
+        "gen12-millicent-tickner"
+      ],
+      "children": [
+        "gen10-bartholomew-stovall"
+      ],
+      "occupations": [],
+      "notes": "Mother of Virginia immigrant Bartholomew Stovall Sr. Born and buried in Albury Parish, Surrey, England; married George Stovold on 15 October 1653 at Old St Peter and St Paul's Church, Albury. Her father Bartholomew Tickner died on the very day of her wedding (or within the same week in Oct 1653).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Joan (Tickner) Stoffold (Tickner-5)",
+          "url": "https://www.wikitree.com/wiki/Tickner-5",
+          "excerpt": "Born 9 Apr 1623 Albury, Surrey; died 4 May 1675 Albury, Surrey; daughter of Bartholomew Tickner & Millicent; married George Stovold 15 Oct 1653."
+        }
+      ]
+    },
+    {
+      "id": "gen12-bartholomew-tickner",
+      "generation": 12,
+      "line": "paternal-stovall-surrey",
+      "name": "Bartholomew Tickner",
+      "birth_date": "1570-03-19 (christened 1570/71)",
+      "birth_place": "Albury, Surrey, England",
+      "death_date": "1653-10-15",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Millicent (1581–1654); earlier Emlin Ameas Ikhurst (m. 28 Sep 1617)",
+      "parents": [
+        "gen13-thomas-tickner",
+        "gen13-alice-frauncis"
+      ],
+      "children": [
+        "gen11-joan-tickner"
+      ],
+      "occupations": [],
+      "notes": "Christened 19 Mar 1570/71 at Albury, Surrey, England as 'Bartholomeus Ticner', son of Thomas Ticner (FHL microfilm 97,133). Namesake of his grandson Bartholomew Stovall Sr., the 1684 Jamestown immigrant.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew Tickner (Tickner-50)",
+          "url": "https://www.wikitree.com/wiki/Tickner-50",
+          "excerpt": "Christened 19 Mar 1570/1 Albury, Surrey, son of Thomas Ticner (FamilySearch FHL microfilm 97,133); died 15 Oct 1653 Albury, Surrey."
+        }
+      ]
+    },
+    {
+      "id": "gen12-millicent-tickner",
+      "generation": 12,
+      "line": "paternal-stovall-surrey",
+      "name": "Millicent (Unknown) Tickner",
+      "birth_date": "abt 1581",
+      "birth_place": "Surrey, England",
+      "death_date": "1654",
+      "death_place": "Guildford / Albury, Surrey, England",
+      "spouse": "Bartholomew Tickner",
+      "parents": [],
+      "children": [
+        "gen11-joan-tickner"
+      ],
+      "occupations": [],
+      "notes": "Mother of Joan Tickner (1623–1675) in Albury/Guildford, Surrey, England.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Joan (Tickner) Stoffold (Tickner-5)",
+          "url": "https://www.wikitree.com/wiki/Tickner-5",
+          "excerpt": "Lists Millicent (1581–1654, Guildford, Surrey) as mother of Joan Tickner."
+        }
+      ]
+    },
+    {
+      "id": "gen13-thomas-tickner",
+      "generation": 13,
+      "line": "paternal-stovall-surrey",
+      "name": "Thomas Tickner (Ticner)",
+      "birth_date": "abt 1530",
+      "birth_place": "Albury, Surrey, England",
+      "death_date": "1580-01-07",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Alice Frauncis (m. 17 Jul 1564, Albury, Surrey)",
+      "parents": [],
+      "children": [
+        "gen12-bartholomew-tickner"
+      ],
+      "occupations": [],
+      "notes": "Recorded in Surrey parish registers marrying 'Alica Fraunis' on 17 July 1564 at Albury, Surrey, and as father of 'Bartholomeus Ticner' on 19 March 1571 (FHL microfilm 97,133). Lived during the Tudor reigns of Henry VIII, Edward VI, Mary I, and Elizabeth I.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Thomas Tickner (Tickner-49)",
+          "url": "https://www.wikitree.com/wiki/Tickner-49",
+          "excerpt": "Surrey Baptisms, Marriages & Burials 1538–1812; married Alice Frauncis 17 Jul 1564 Albury, Surrey; father of Bartholomew Ticner (1571)."
+        }
+      ]
+    },
+    {
+      "id": "gen13-alice-frauncis",
+      "generation": 13,
+      "line": "paternal-stovall-surrey",
+      "name": "Alice Frauncis (Tickner)",
+      "birth_date": "abt 1540",
+      "birth_place": "Albury, Surrey, England",
+      "death_date": "1597-12-22",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Thomas Tickner (m. 17 Jul 1564, Albury, Surrey)",
+      "parents": [
+        "gen14-bartholomew-frauncis"
+      ],
+      "children": [
+        "gen12-bartholomew-tickner"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Bartholomew Frauncis of Albury, Surrey; married Thomas Tickner on 17 July 1564 in Albury Parish, Surrey.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew Tickner (Tickner-50) & Thomas Tickner (Tickner-49)",
+          "url": "https://www.wikitree.com/wiki/Tickner-50",
+          "excerpt": "Alice Frauncis (1540–22 Dec 1597, Albury, Surrey), daughter of Bartholomew Frauncis."
+        }
+      ]
+    },
+    {
+      "id": "gen14-bartholomew-frauncis",
+      "generation": 14,
+      "line": "paternal-stovall-surrey",
+      "name": "Bartholomew Frauncis",
+      "birth_date": "abt 1510",
+      "birth_place": "Albury, Surrey, England",
+      "death_date": "1571-11-15",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "Unknown (abt 1510)",
+      "parents": [],
+      "children": [
+        "gen13-alice-frauncis"
+      ],
+      "occupations": [],
+      "notes": "Earliest documented Surrey, England ancestor in the Stovall–Tickner–Frauncis line (born ca. 1510 during the early reign of King Henry VIII; buried 15 Nov 1571 at Albury, Surrey). His given name 'Bartholomew' passed through his grandson Bartholomew Tickner to his great-great-grandson Bartholomew Stovall Sr. (1665–1721).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Bartholomew Tickner (Tickner-50)",
+          "url": "https://www.wikitree.com/wiki/Tickner-50",
+          "excerpt": "Lists maternal grandfather Bartholomew Frauncis (1510–15 Nov 1571, Albury, Surrey, England)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-margaret-farley",
+      "generation": 12,
+      "line": "paternal",
+      "name": "Margaret Farley (Stovold)",
+      "birth_date": "abt 1592",
+      "birth_place": "Surrey, England",
+      "death_date": "Unknown",
+      "death_place": "Albury, Surrey, England",
+      "spouse": "George Stovold Jr. (1588–1657)",
+      "parents": [],
+      "children": [
+        "gen11-george-stovold"
+      ],
+      "occupations": [],
+      "notes": "Wife of George Stovold Jr. and mother of George Stovold (bapt. 1623, Albury, Surrey).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Stovall Surrey Parish Research (existing tree anchor)",
+          "url": "https://www.wikitree.com/wiki/Stovall-12",
+          "excerpt": "Recorded as wife of George Stovold Jr. in Albury, Surrey Stovold reconstructions."
+        }
+      ]
+    },
+    {
+      "id": "gen13-lettice-stone",
+      "generation": 13,
+      "line": "paternal",
+      "name": "Lettice Stone (Stovold)",
+      "birth_date": "abt 1559",
+      "birth_place": "Surrey, England",
+      "death_date": "Unknown",
+      "death_place": "Cranleigh / Albury, Surrey, England",
+      "spouse": "George Stovold Sr. (1555–1609)",
+      "parents": [],
+      "children": [
+        "gen12-george-stovold-jr"
+      ],
+      "occupations": [],
+      "notes": "Wife of George Stovold Sr. (1555–1609) of Cranleigh and Albury, Surrey, England.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Stovall Surrey Parish Research (existing tree anchor)",
+          "url": "https://www.wikitree.com/wiki/Stovall-12",
+          "excerpt": "Recorded as wife of George Stovold Sr. (1555–1609) in Surrey Stovold reconstructions."
+        }
+      ]
+    },
+    {
+      "id": "gen11-thomas-burton-of-cobbs",
+      "generation": 11,
+      "line": "paternal-burton-hatcher",
+      "name": "Thomas Burton of Cobbs",
+      "birth_date": "bef 1628",
+      "birth_place": "England (uncertain)",
+      "death_date": "abt 1685-01 (will/probate 1685/86)",
+      "death_place": "Bristol Parish, Henrico County, Colony of Virginia",
+      "spouse": "Susannah (Unknown) Hatcher Burton Stewart (m. abt 1670, Henrico Co., VA)",
+      "parents": [],
+      "children": [
+        "gen10-anne-burton"
+      ],
+      "occupations": [
+        "Colonial Virginia Planter (Cobbs Estate, Henrico County)"
+      ],
+      "notes": "Prominent Henrico County planter associated with the historic 'Cobbs' plantation on the Appomattox/James River (records recorded 1 Feb 1683/84). On 1 Dec 1699, Henrico Court named Anne Burton (wife of Bartholomew Stovall) 'one of the orphans of Thos. Burton, dec'd.' Modern Y-DNA of Anne's brothers Abraham and John Burton shows Hatcher Y-DNA from Susannah's prior marriage to William Hatcher Jr. (d. 1670), making Thomas Burton either Anne's stepfather/legal father or biological father depending on her exact birth year.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Thomas Burton (Burton-2424)",
+          "url": "https://www.wikitree.com/wiki/Burton-2424",
+          "excerpt": "Born before 1628; died abt Jan 1685/86 Bristol Parish, Henrico Co., VA; Cobbs records 1 Feb 1683/84; married Susannah ca. 1670."
+        }
+      ]
+    },
+    {
+      "id": "gen11-susannah-hatcher-burton",
+      "generation": 11,
+      "line": "paternal-burton-hatcher",
+      "name": "Susannah (Unknown) Hatcher Burton Stewart",
+      "birth_date": "abt 1640",
+      "birth_place": "Colony of Virginia",
+      "death_date": "aft 1699-12",
+      "death_place": "Henrico County, Colony of Virginia",
+      "spouse": "1st William Hatcher Jr. (d. 1670); 2nd Thomas Burton of Cobbs (m. 1670, d. 1685); 3rd John Stewart",
+      "parents": [],
+      "children": [
+        "gen10-anne-burton"
+      ],
+      "occupations": [],
+      "notes": "Mother of Anne Burton (wife of Bartholomew Stovall Sr.) and her brothers Thomas, John, Isaac, and Abraham Burton. Earlier secondary literature misidentified her as 'Susannah Allen,' a claim disproven by modern Virginia scholarship; her maiden name remains unproven.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Anne (Burton) Saunders (Burton-681)",
+          "url": "https://www.wikitree.com/wiki/Burton-681",
+          "excerpt": "Susannah (abt 1640–aft Dec 1699, Henrico Co., VA), married William Hatcher Jr., Thomas Burton, and John Stewart."
+        }
+      ]
+    },
+    {
+      "id": "gen11-william-hatcher-jr",
+      "generation": 11,
+      "line": "paternal-burton-hatcher",
+      "name": "William Hatcher Jr.",
+      "birth_date": "abt 1638",
+      "birth_place": "Henrico County, Colony of Virginia",
+      "death_date": "1670",
+      "death_place": "Henrico County, Colony of Virginia",
+      "spouse": "Susannah (Unknown) Hatcher Burton Stewart",
+      "parents": [
+        "gen12-william-hatcher-sr"
+      ],
+      "children": [],
+      "occupations": [
+        "Colonial Virginia Planter"
+      ],
+      "notes": "Son of Virginia House of Burgesses member William Hatcher (1613–1680) and first husband of Susannah (mother of Anne Burton). Y-DNA testing of descendants of Anne Burton's brothers Abraham and John Burton proved William Hatcher Jr. was their biological father; if Anne was born before his 1670 death (as WikiTree's ca. 1663 estimate suggests), William Hatcher Jr. is also Anne Burton's biological father.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Anne (Burton) Saunders (Burton-681)",
+          "url": "https://www.wikitree.com/wiki/Burton-681",
+          "excerpt": "Documents Hatcher Y-DNA proof for Susannah's sons by William Hatcher Jr. (1638–1670) and the biological-father question for Anne Burton."
+        }
+      ]
+    },
+    {
+      "id": "gen12-william-hatcher-sr",
+      "generation": 12,
+      "line": "paternal-burton-hatcher",
+      "name": "Burgess William Hatcher",
+      "birth_date": "abt 1613",
+      "birth_place": "England",
+      "death_date": "bef 1680-04-01",
+      "death_place": "Henrico County, Colony of Virginia",
+      "spouse": "Unknown",
+      "parents": [],
+      "children": [
+        "gen11-william-hatcher-jr"
+      ],
+      "occupations": [
+        "English Merchant",
+        "Virginia Planter (1,000+ acres)",
+        "Member, Virginia House of Burgesses"
+      ],
+      "notes": "Emigrated from England to Virginia around 1634–1635 and acquired over 1,000 acres along the James River through the headright system, including 200 acres at Varina and 100 acres at Turkey Island. Elected multiple terms to the Virginia House of Burgesses representing the western frontier. During Bacon's Rebellion (1676), though too old to fight, his vocal public support for the uprising led Royal Governor William Berkeley to publicly censure and fine him. Honored by Henrico County Historical Marker HC-46 (3300 New Market Road, Henrico, VA).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Henrico County, Virginia — Official Historical Marker HC-46 (William Hatcher)",
+          "url": "https://henrico.gov/locations/william-hatcher/",
+          "excerpt": "English merchant and politician (c. 1613–c. 1680), immigrated c. 1634, 1,000+ acres (Varina, Turkey Island), Burgess, censured & fined for supporting Bacon's Rebellion."
+        },
+        {
+          "title": "WikiTree — William Hatcher (Hatcher-46)",
+          "url": "https://www.wikitree.com/wiki/Hatcher-46",
+          "excerpt": "Born 1613 England; died before 1 Apr 1680 Henrico Co., VA; father of William Hatcher Jr."
+        }
+      ]
+    },
+    {
+      "id": "gen9-william-hicks",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "William Hicks",
+      "birth_date": "abt 1730",
+      "birth_place": "Brunswick / Hanover County, Colony of Virginia",
+      "death_date": "abt 1800",
+      "death_place": "Virginia / North Carolina",
+      "spouse": "Sarah Reeves (1726–1792)",
+      "parents": [],
+      "children": [
+        "gen8-mary-polly-hicks"
+      ],
+      "occupations": [
+        "Planter"
+      ],
+      "notes": "Father of Mary 'Polly' Hicks ('The Iron Lady', 1751–1845), wife of Revolutionary War Patriot Pvt. Josiah Stovall Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Mary Polly (Hicks) Stovall (Hicks-973)",
+          "url": "https://www.wikitree.com/wiki/Hicks-973",
+          "excerpt": "Lists parents William Hicks (abt 1730–abt 1800, Brunswick, VA) and Sarah Reeves (1726–1792, Granville, NC)."
+        }
+      ]
+    },
+    {
+      "id": "gen9-sarah-reeves",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "Sarah Reeves (Hicks)",
+      "birth_date": "1726",
+      "birth_place": "Colony of Virginia / Granville, North Carolina",
+      "death_date": "1792",
+      "death_place": "Granville County, North Carolina",
+      "spouse": "William Hicks (abt 1730–abt 1800)",
+      "parents": [],
+      "children": [
+        "gen8-mary-polly-hicks"
+      ],
+      "occupations": [],
+      "notes": "Mother of Mary 'Polly' Hicks Stovall (1751–1845); died in Granville County, North Carolina in 1792. Her own parents remain unproven per WikiTree Reeves-1431.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Sarah (Reeves) Hicks (Reeves-1431)",
+          "url": "https://www.wikitree.com/wiki/Reeves-1431",
+          "excerpt": "Born 1726, died 1792 Granville, NC; wife of William Hicks and mother of Mary Polly (Hicks) Stovall."
+        }
+      ]
+    },
+    {
+      "id": "gen8-abner-tatom",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Abner Tatom (Tatum)",
+      "birth_date": "abt 1755",
+      "birth_place": "Granville County, Province of North Carolina",
+      "death_date": "1819 (will proven Sep 1819)",
+      "death_place": "Madison County, Alabama",
+      "spouse": "Mary Curren (m. abt 3 May 1780, Granville County, NC)",
+      "parents": [
+        "gen9-john-tatom-sr",
+        "gen9-sarah-ann-wright"
+      ],
+      "children": [
+        "gen7-cynthia-ann-tatom"
+      ],
+      "occupations": [
+        "Planter"
+      ],
+      "notes": "Born in Granville County, NC, son of John Tatom Sr. and Sarah Ann Wright; married Mary Curren in Granville County in May 1780 and migrated via Georgia to Madison County, Alabama, where his will was recorded in the Madison County Orphans Court on 15 July 1819 and proven in September 1819. Father of Cynthia Ann Tatom (wife of William Stovall) and Elizabeth Ann Tatom (who also married into the Stovall family).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Mary (Curren) Tatom (Curren-223)",
+          "url": "https://www.wikitree.com/wiki/Curren-223",
+          "excerpt": "Married Abner Tatom abt 3 May 1780 Granville, NC; Abner Tatom's will dated 15 Jul 1819, proven Sep 1819 Madison Co., AL Orphans Court p. 204."
+        },
+        {
+          "title": "PlanetMurphy — Tatoms from Virginia (Part-A, A-8)",
+          "url": "https://www.planetmurphy.org/pagebuild.php?pagebody1=TatomsfromVirginia.htm",
+          "excerpt": "Abner Tatom (1755–1819, Madison Co., AL) + Mary Currin, son of John Tatom Sr. (ca. 1715/20–1794)."
+        }
+      ]
+    },
+    {
+      "id": "gen8-mary-curren",
+      "generation": 8,
+      "line": "paternal-allied-south",
+      "name": "Mary Curren (Tatom)",
+      "birth_date": "abt 1753",
+      "birth_place": "Granville County, Province of North Carolina",
+      "death_date": "aft 1819",
+      "death_place": "Madison County, Alabama",
+      "spouse": "Abner Tatom (m. abt 3 May 1780, Granville County, NC)",
+      "parents": [],
+      "children": [
+        "gen7-cynthia-ann-tatom"
+      ],
+      "occupations": [],
+      "notes": "Named in the 15 July 1819 Madison County, Alabama will of her husband Abner Tatom; mother of Cynthia Ann Tatom Stovall.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Mary (Curren) Tatom (Curren-223)",
+          "url": "https://www.wikitree.com/wiki/Curren-223",
+          "excerpt": "Born abt 1753 Granville, NC; died after 1819 Madison Co., AL; Alabama Probate Records 1809–1985."
+        }
+      ]
+    },
+    {
+      "id": "gen9-john-tatom-sr",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "John Tatom (Tatum) Sr.",
+      "birth_date": "abt 1715–1720",
+      "birth_place": "King William County, Colony of Virginia",
+      "death_date": "1794-10-10",
+      "death_place": "Granville County, North Carolina / Wilkes County, Georgia",
+      "spouse": "Sarah Ann Wright",
+      "parents": [],
+      "children": [
+        "gen8-abner-tatom"
+      ],
+      "occupations": [
+        "Colonial Virginia & North Carolina Planter"
+      ],
+      "notes": "Patriarch of the Granville County, NC and Wilkes County, GA Tatom family; father of nine children including Abner Tatom (1755–1819) and Absalom Tatum (1742–1802, Raleigh, NC). Probable son of John Tatom of King William & Spotsylvania Counties, VA (ca. 1680/90).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Absalom Tatum (Tatum-624)",
+          "url": "https://www.wikitree.com/wiki/Tatum-624",
+          "excerpt": "Lists parents John Tatum Sr. (abt 1720–10 Oct 1794, King William, VA) and Sarah Ann Wright, and sibling Abner Tatom."
+        },
+        {
+          "title": "PlanetMurphy — Tatoms from Virginia (Part-A)",
+          "url": "https://www.planetmurphy.org/pagebuild.php?pagebody1=TatomsfromVirginia.htm",
+          "excerpt": "John Tatom Sr. (ca. 1715/20–1794), Granville Co., NC and Wilkes Co., GA; nine children including A-8 Abner Tatom."
+        }
+      ]
+    },
+    {
+      "id": "gen9-sarah-ann-wright",
+      "generation": 9,
+      "line": "paternal-allied-south",
+      "name": "Sarah Ann Wright (Tatom)",
+      "birth_date": "abt 1725",
+      "birth_place": "Colony of Virginia",
+      "death_date": "Unknown",
+      "death_place": "North Carolina / Georgia",
+      "spouse": "John Tatom Sr. (abt 1720–1794)",
+      "parents": [],
+      "children": [
+        "gen8-abner-tatom"
+      ],
+      "occupations": [],
+      "notes": "Wife of John Tatom Sr. and mother of Abner Tatom (1755–1819).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Absalom Tatum (Tatum-624)",
+          "url": "https://www.wikitree.com/wiki/Tatum-624",
+          "excerpt": "Lists Sarah Ann Wright (b. abt 1725) as wife of John Tatum Sr."
+        }
+      ]
+    },
+    {
+      "id": "gen6-john-outlaw-askew",
+      "generation": 6,
+      "line": "paternal-askew-outlaw-read",
+      "name": "John Outlaw Askew",
+      "birth_date": "1839-09-07",
+      "birth_place": "Longtown, Panola County, Mississippi",
+      "death_date": "1921-11-21",
+      "death_place": "Askew, Panola County, Mississippi (buried Longtown Cemetery)",
+      "spouse": "Mary Sophronia Read (m. 11 Dec 1867)",
+      "parents": [
+        "gen7-aaron-outlaw-askew",
+        "gen7-lenora-hewlett"
+      ],
+      "children": [
+        "gen5-anna-read-askew"
+      ],
+      "occupations": [
+        "Planter",
+        "Confederate Veteran"
+      ],
+      "notes": "Born in Longtown, Panola County, MS; married Mary Sophronia Read for over 50 years (m. 11 Dec 1867) and raised six children including Anna Read Askew (wife of MS State Treasurer Peter Simpson Stovall). The Panola County community of Askew, Mississippi was named in honor of his family. Buried at Longtown Cemetery, Panola County, MS (Find a Grave Memorial #21599334).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Find a Grave — John Outlaw Askew (Memorial #21599334)",
+          "url": "https://www.findagrave.com/memorial/21599334/john_outlaw-askew",
+          "excerpt": "Born 7 Sep 1839 Longtown, MS; died 21 Nov 1921 Askew, MS; Veteran; son of Aaron Outlaw Askew & Lenora Hewlett; married Mary Sophronia Read 11 Dec 1867; father of Anna Read Askew (b. 17 Jan 1871)."
+        }
+      ]
+    },
+    {
+      "id": "gen6-mary-sophronia-read",
+      "generation": 6,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Mary Sophronia Read (Askew)",
+      "birth_date": "1841-03-22",
+      "birth_place": "Decatur, Macon County, Illinois",
+      "death_date": "1918-11-16",
+      "death_place": "Askew, Panola County, Mississippi",
+      "spouse": "John Outlaw Askew (m. 11 Dec 1867)",
+      "parents": [
+        "gen7-thomas-hill-read",
+        "gen7-elizabeth-allen"
+      ],
+      "children": [
+        "gen5-anna-read-askew"
+      ],
+      "occupations": [],
+      "notes": "Born in Decatur, Macon County, Illinois, daughter of pioneer physician and Macon County Probate Judge Dr. Thomas Hill Read and Elizabeth Allen (both natives of Virginia); married John Outlaw Askew on 11 December 1867 and lived over 50 years in Askew, Panola County, Mississippi.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Allen Genealogy — John Outlaw Askew & Mary Sophronia Read",
+          "url": "http://allengenealogy.x10.mx/genealogy/wc22/wc22_429.html",
+          "excerpt": "Born 22 Mar 1841 Decatur, Macon Co., IL; died 16 Nov 1918 Askew, MS; daughter of Dr. Thomas H. Read (1798–1874) and Elizabeth Allen (1812–1897)."
+        }
+      ]
+    },
+    {
+      "id": "gen7-thomas-hill-read",
+      "generation": 7,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Dr. Thomas Hill Read",
+      "birth_date": "1798-02-24",
+      "birth_place": "Virginia",
+      "death_date": "1874-08-30",
+      "death_place": "Decatur, Macon County, Illinois (buried Greenwood Cemetery)",
+      "spouse": "Elizabeth Allen (m. 1836, Decatur, IL)",
+      "parents": [],
+      "children": [
+        "gen6-mary-sophronia-read"
+      ],
+      "occupations": [
+        "Physician",
+        "Macon County Probate Judge (1846–1849)",
+        "Macon County Treasurer (1845)",
+        "Decatur Town Trustee (1839, 1846)"
+      ],
+      "notes": "Migrated from Virginia to Decatur, Macon County, Illinois in 1831; married Elizabeth Allen (sister of prominent pioneer Capt. David L. Allen) in 1836. Widely respected physician known for treating children's ailments, and famed for such scrupulous honesty that he was named administrator of more estates than anyone else in Macon County. Served as Decatur town trustee, County Treasurer (1845), and Probate Judge (1846–1849). Buried at Greenwood Cemetery, Decatur, IL (Find a Grave #46903870).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Find a Grave — Dr. Thomas Hill Read (Memorial #46903870)",
+          "url": "https://www.findagrave.com/memorial/46903870/thomas-hill-read",
+          "excerpt": "Born 24 Feb 1798, died 30 Aug 1874; came from Virginia to Decatur, IL in 1831; married Elizabeth Allen 1836; Probate Judge 1846–1849."
+        }
+      ]
+    },
+    {
+      "id": "gen7-elizabeth-allen",
+      "generation": 7,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Elizabeth Allen (Read)",
+      "birth_date": "1812-08-04",
+      "birth_place": "Virginia",
+      "death_date": "1897-01-30",
+      "death_place": "Decatur, Macon County, Illinois (buried Greenwood Cemetery)",
+      "spouse": "Dr. Thomas Hill Read (m. 1836)",
+      "parents": [],
+      "children": [
+        "gen6-mary-sophronia-read"
+      ],
+      "occupations": [],
+      "notes": "Native of Virginia and sister of early Decatur, Illinois civic leader Capt. David L. Allen; married Dr. Thomas Hill Read in 1836. Buried at Greenwood Cemetery, Decatur, IL (Find a Grave #46903886).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Allen Genealogy — John Outlaw Askew & Mary Sophronia Read",
+          "url": "http://allengenealogy.x10.mx/genealogy/wc22/wc22_429.html",
+          "excerpt": "Elizabeth Allen (4 Aug 1812–30 Jan 1897), wife of Dr. Thomas H. Read."
+        }
+      ]
+    },
+    {
+      "id": "gen7-aaron-outlaw-askew",
+      "generation": 7,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Aaron Outlaw Askew",
+      "birth_date": "1804-01-30",
+      "birth_place": "Bertie County, North Carolina",
+      "death_date": "1881-01-27 (some records cite 1885-01-27)",
+      "death_place": "Panola County, Mississippi",
+      "spouse": "Lenora Hewlett (1812–1841)",
+      "parents": [
+        "gen8-josiah-askew",
+        "gen8-mary-outlaw"
+      ],
+      "children": [
+        "gen6-john-outlaw-askew"
+      ],
+      "occupations": [
+        "Planter"
+      ],
+      "notes": "Born in Bertie County, North Carolina to Josiah Askew and Mary Outlaw; migrated west to Panola County, Mississippi, where his son John Outlaw Askew was born at Longtown in 1839.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Carolina Cousins — Aaron Outlaw Askew (#102646)",
+          "url": "https://carolinacousins.org/g102/p102646.htm",
+          "excerpt": "Born 30 Jan 1804, son of Josiah Askew (1760–1834) and Mary Outlaw (1765–1837)."
+        },
+        {
+          "title": "Find a Grave — John Outlaw Askew (Memorial #21599334)",
+          "url": "https://www.findagrave.com/memorial/21599334/john_outlaw-askew",
+          "excerpt": "Names parents Aaron Outlaw Askew (30 Jan 1804 NC–27 Jan 1881 MS) and Lenora Hewlett (21 Nov 1812–29 Dec 1841)."
+        }
+      ]
+    },
+    {
+      "id": "gen7-lenora-hewlett",
+      "generation": 7,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Lenora Hewlett (Askew)",
+      "birth_date": "1812-11-21",
+      "birth_place": "North Carolina / Mississippi",
+      "death_date": "1841-12-29",
+      "death_place": "Panola County, Mississippi",
+      "spouse": "Aaron Outlaw Askew",
+      "parents": [],
+      "children": [
+        "gen6-john-outlaw-askew"
+      ],
+      "occupations": [],
+      "notes": "Wife of Aaron Outlaw Askew and mother of John Outlaw Askew (1839–1921); died at age 29 shortly after the birth of her youngest son Thomas H. Askew in 1841.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Find a Grave — John Outlaw Askew (Memorial #21599334)",
+          "url": "https://www.findagrave.com/memorial/21599334/john_outlaw-askew",
+          "excerpt": "Lenora (Hewlett) Askew, born 21 Nov 1812, died 29 Dec 1841."
+        }
+      ]
+    },
+    {
+      "id": "gen8-josiah-askew",
+      "generation": 8,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Josiah Askew",
+      "birth_date": "1760",
+      "birth_place": "Bertie County, Province of North Carolina",
+      "death_date": "1834-12-07",
+      "death_place": "Bertie County, North Carolina",
+      "spouse": "Mary Outlaw (m. 12 Feb 1796, Bertie County, NC)",
+      "parents": [
+        "gen9-david-askew",
+        "gen9-millicent-outlaw"
+      ],
+      "children": [
+        "gen7-aaron-outlaw-askew"
+      ],
+      "occupations": [
+        "Planter"
+      ],
+      "notes": "Born in Bertie County, North Carolina, son of David Askew and Millicent Outlaw; married Mary Outlaw on 12 February 1796 in Bertie County, NC.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Carolina Cousins — Josiah Askew (#102507)",
+          "url": "https://www.carolinacousins.org/g102/p102507.htm",
+          "excerpt": "Born 1760, died 7 Dec 1834; son of David Askew (c. 1745–bef Nov 1815) and Millicent Outlaw."
+        }
+      ]
+    },
+    {
+      "id": "gen8-mary-outlaw",
+      "generation": 8,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Mary Outlaw (Askew)",
+      "birth_date": "1765",
+      "birth_place": "Bertie County, Province of North Carolina",
+      "death_date": "1837",
+      "death_place": "Bertie County, North Carolina",
+      "spouse": "Josiah Askew (m. 12 Feb 1796, Bertie County, NC)",
+      "parents": [],
+      "children": [
+        "gen7-aaron-outlaw-askew"
+      ],
+      "occupations": [],
+      "notes": "Born in Bertie County, NC; married Josiah Askew on 12 February 1796 in Bertie County, NC; mother of Aaron Outlaw Askew (1804–1881).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Carolina Cousins — Mary Outlaw (#102644)",
+          "url": "https://carolinacousins.org/g102/p102644.htm",
+          "excerpt": "Born 1765 Bertie Co., NC, died 1837; married Josiah Askew 12 Feb 1796 Bertie Co., NC."
+        }
+      ]
+    },
+    {
+      "id": "gen9-david-askew",
+      "generation": 9,
+      "line": "paternal-askew-outlaw-read",
+      "name": "David Askew",
+      "birth_date": "abt 1745",
+      "birth_place": "Isle of Wight County, Colony of Virginia",
+      "death_date": "1815-11 (bef Nov 1815)",
+      "death_place": "Bertie County, North Carolina",
+      "spouse": "Millicent 'Milly' Outlaw (1749–1824)",
+      "parents": [],
+      "children": [
+        "gen8-josiah-askew"
+      ],
+      "occupations": [
+        "Planter"
+      ],
+      "notes": "Born in Isle of Wight County, Virginia (probable son of Thomas Askew of Isle of Wight Co., VA); migrated to Bertie County, North Carolina, where he appears in the 1790, 1800, and 1810 US Federal Censuses and died in November 1815.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "SteveEskew.com Genealogy — Millicent Outlaw & David Askew (I20189/F6752)",
+          "url": "https://steveeskew.com/tng/getperson.php?personID=I20189&tree=tree1",
+          "excerpt": "David Askew (b. 1745 Isle of Wight Co., VA, d. Nov 1815 Bertie Co., NC) & Millicent Outlaw (1749–1824); father of Josiah Askew."
+        },
+        {
+          "title": "Sally's Family Place — David Askew & Millicent Outlaw",
+          "url": "https://sallysfamilyplace.com/david-askew-millicent-outlaw/",
+          "excerpt": "Documents 1790–1810 Bertie Co., NC census records and Isle of Wight VA origin."
+        }
+      ]
+    },
+    {
+      "id": "gen9-millicent-outlaw",
+      "generation": 9,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Millicent 'Milly' Outlaw (Askew)",
+      "birth_date": "1749",
+      "birth_place": "Bertie County, Province of North Carolina",
+      "death_date": "1824-07-21",
+      "death_place": "Bertie County, North Carolina",
+      "spouse": "David Askew (abt 1745–1815)",
+      "parents": [
+        "gen10-edward-outlaw-1727"
+      ],
+      "children": [
+        "gen8-josiah-askew"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Edward Outlaw of Chowan and Bertie Counties, NC; married David Askew and bore twelve children in Bertie County, NC, including Josiah Askew.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Sally's Family Place — Edward Outlaw & Mary",
+          "url": "https://sallysfamilyplace.com/edward-outlaw-mary/",
+          "excerpt": "Lists Milly Outlaw (m. David Askew of Bertie Co., NC) as daughter of Edward Outlaw (ca. 1727–1808)."
+        }
+      ]
+    },
+    {
+      "id": "gen10-edward-outlaw-1727",
+      "generation": 10,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Edward Outlaw",
+      "birth_date": "abt 1727",
+      "birth_place": "Chowan County, Province of North Carolina",
+      "death_date": "1808",
+      "death_place": "Bertie County, North Carolina",
+      "spouse": "Mary (Unknown)",
+      "parents": [
+        "gen11-ralph-outlaw-sr",
+        "gen11-ann-rice"
+      ],
+      "children": [
+        "gen9-millicent-outlaw"
+      ],
+      "occupations": [
+        "Colonial North Carolina Planter"
+      ],
+      "notes": "Son of Ralph Outlaw Sr. and Ann Rice; lived in Chowan and Bertie Counties, North Carolina. Father of Revolutionary War soldier Lewis Outlaw and Millicent Outlaw Askew.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Sally's Family Place — Edward Outlaw & Mary",
+          "url": "https://sallysfamilyplace.com/edward-outlaw-mary/",
+          "excerpt": "Edward Outlaw (ca. 1727 Chowan Co., NC–1808 Bertie Co., NC), son of Ralph Outlaw Sr."
+        }
+      ]
+    },
+    {
+      "id": "gen11-ralph-outlaw-sr",
+      "generation": 11,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Ralph Outlaw Sr.",
+      "birth_date": "abt 1687",
+      "birth_place": "Norfolk County, Colony of Virginia",
+      "death_date": "abt 1760",
+      "death_place": "Chowan County, Province of North Carolina",
+      "spouse": "Ann Rice (m. 1714, Norfolk County, VA)",
+      "parents": [
+        "gen12-edward-outlaw-i",
+        "gen12-elizabeth-dafnell"
+      ],
+      "children": [
+        "gen10-edward-outlaw-1727"
+      ],
+      "occupations": [
+        "Colonial Planter"
+      ],
+      "notes": "Born in Norfolk County, Virginia, son of English immigrant Edward Outlaw I; married Ann Rice in 1714 and moved south to Chowan County, North Carolina around 1717.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Ralph Outlaw Sr. (Outlaw-10)",
+          "url": "https://www.wikitree.com/wiki/Outlaw-10",
+          "excerpt": "Born abt 1687 Norfolk Co., VA; died abt 1760 Chowan Co., NC; son of Edward Outlaw I & Elizabeth Dafnell; married Ann Rice 1714."
+        }
+      ]
+    },
+    {
+      "id": "gen11-ann-rice",
+      "generation": 11,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Ann Rice (Outlaw)",
+      "birth_date": "abt 1692",
+      "birth_place": "Norfolk County, Colony of Virginia",
+      "death_date": "Unknown",
+      "death_place": "Chowan County, Province of North Carolina",
+      "spouse": "Ralph Outlaw Sr. (m. 1714, Norfolk County, VA)",
+      "parents": [],
+      "children": [
+        "gen10-edward-outlaw-1727"
+      ],
+      "occupations": [],
+      "notes": "Married Ralph Outlaw Sr. in Norfolk County, Virginia in 1714 and moved to Chowan County, North Carolina about 1717.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Ralph Outlaw Sr. (Outlaw-10)",
+          "url": "https://www.wikitree.com/wiki/Outlaw-10",
+          "excerpt": "Lists wife Ann (Rice) Outlaw, married 1714 Norfolk County, VA."
+        }
+      ]
+    },
+    {
+      "id": "gen12-edward-outlaw-i",
+      "generation": 12,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Edward Outlaw I",
+      "birth_date": "abt 1652",
+      "birth_place": "Norfolk, England",
+      "death_date": "abt 1714-12",
+      "death_place": "Norfolk County, Colony of Virginia",
+      "spouse": "Elizabeth Dafnell",
+      "parents": [],
+      "children": [
+        "gen11-ralph-outlaw-sr"
+      ],
+      "occupations": [
+        "Colonial Virginia Immigrant & Planter"
+      ],
+      "notes": "English immigrant from Norfolk, England (probable son of Robert Outlaw of Little Witchingham, Norfolk, bef. 1630, and grandson of Ralph Outlaw, c. 1595–1670) who settled in Norfolk County, Virginia and founded the Southern Outlaw family.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Edward Outlaw I (Outlaw-8)",
+          "url": "https://www.wikitree.com/wiki/Outlaw-8",
+          "excerpt": "Born abt 1652 Norfolk, England; died abt Dec 1714 Norfolk Co., VA; married Elizabeth Dafnell; father of Ralph Outlaw Sr."
+        }
+      ]
+    },
+    {
+      "id": "gen12-elizabeth-dafnell",
+      "generation": 12,
+      "line": "paternal-askew-outlaw-read",
+      "name": "Elizabeth Dafnell (Outlaw)",
+      "birth_date": "abt 1655",
+      "birth_place": "Colony of Virginia / England",
+      "death_date": "Unknown",
+      "death_place": "Norfolk County, Colony of Virginia",
+      "spouse": "Edward Outlaw I (abt 1652–1714)",
+      "parents": [],
+      "children": [
+        "gen11-ralph-outlaw-sr"
+      ],
+      "occupations": [],
+      "notes": "Wife of colonial Virginia immigrant Edward Outlaw I and mother of Ralph Outlaw Sr.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Edward Outlaw I (Outlaw-8)",
+          "url": "https://www.wikitree.com/wiki/Outlaw-8",
+          "excerpt": "Lists Elizabeth (Dafnell) Outlaw as wife of Edward Outlaw I."
+        }
+      ]
+    },
+    {
+      "id": "gen5-mrs-n-e-fletcher",
+      "generation": 5,
+      "line": "paternal-allied-south",
+      "name": "Mrs. N. E. Fletcher",
+      "birth_date": "Unknown",
+      "birth_place": "Mississippi (likely)",
+      "death_date": "Unknown",
+      "death_place": "Cleveland, Bolivar County, Mississippi (likely)",
+      "spouse": "N. E. Fletcher (given name needs confirmation)",
+      "parents": [],
+      "children": [
+        "gen4-willie-o-fletcher"
+      ],
+      "occupations": [],
+      "notes": "Mother of Willie O. Fletcher (ca. 1907–2002), who married Sheriff John Askew Stovall Sr. in 1927; documented as 'Mrs. N. E. Fletcher of Cleveland, Mississippi' in Mississippi marriage/society records. Her husband's full name and earlier Fletcher origins remain open for confirmation.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Mississippi Wedding/Society Record (1927, existing tree anchor)",
+          "url": "https://www.genlookups.com/ms/webbbs_config.pl/noframes/read/73",
+          "excerpt": "Identifies Willie O. Fletcher as daughter of Mrs. N. E. Fletcher of Cleveland, Bolivar County, Mississippi."
+        }
+      ]
+    },
+    {
+      "id": "gen7-henry-philip-heermance",
+      "generation": 7,
+      "line": "maternal-heermance-fonda",
+      "name": "Henry Philip Heermance",
+      "birth_date": "1805-03-24",
+      "birth_place": "Hudson, Columbia County, New York",
+      "death_date": "1872",
+      "death_place": "Columbia County, New York",
+      "spouse": "Elizabeth Melius Fonda (m. 27 Feb 1830, Livingston, Columbia County, NY)",
+      "parents": [
+        "gen8-israel-heermans"
+      ],
+      "children": [
+        "gen6-annie-heermance"
+      ],
+      "occupations": [
+        "Hudson Valley Resident"
+      ],
+      "notes": "Born in Hudson, Columbia County, New York; married Elizabeth Melius Fonda on 27 February 1830 in Livingston, NY, uniting two prominent Dutch New Netherland families (Heermans and Fonda). Father of Annie Heermance (1855–1937), who moved to Atchison, KS and married William Barrow Collett Sr.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Collett Family History — Part 43 (Staffordshire Line)",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm",
+          "excerpt": "Names Henry Philip Heermance and Elizabeth Fonda as parents of Annie Heermance (b. 26 Feb 1855, Glenco, NY)."
+        },
+        {
+          "title": "Descendants of Focke Jansz (Genealogy.com — Barbara Cope Svetlick, #137)",
+          "url": "https://www.genealogy.com/ftm/s/v/e/Barbara-Cope-Svetlick/GENE12-0022.html",
+          "excerpt": "Henry Philip Heermance (Israel5, Wilhelmus4, Hendricus3, Jan2 Fockens, Focke1 Jansz), b. 24 Mar 1805 Hudson, NY, d. 1872 Columbia Co., NY; m. Elizabeth Fonda 27 Feb 1830 Livingston, NY."
+        }
+      ]
+    },
+    {
+      "id": "gen8-israel-heermans",
+      "generation": 8,
+      "line": "maternal-heermance-fonda",
+      "name": "Israel Heermans (Heermance)",
+      "birth_date": "abt 1775–1785",
+      "birth_place": "Dutchess / Columbia County, New York",
+      "death_date": "Unknown",
+      "death_place": "Columbia County, New York",
+      "spouse": "Unknown",
+      "parents": [
+        "gen9-wilhelmus-heermans"
+      ],
+      "children": [
+        "gen7-henry-philip-heermance"
+      ],
+      "occupations": [],
+      "notes": "Fifth-generation descendant of New Netherland pioneer Focke Jansz; father of Henry Philip Heermance (b. 24 Mar 1805, Hudson, NY).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "Descendants of Focke Jansz (Genealogy.com — Barbara Cope Svetlick, #137)",
+          "url": "https://www.genealogy.com/ftm/s/v/e/Barbara-Cope-Svetlick/GENE12-0022.html",
+          "excerpt": "Traces Henry Philip6 Heermance to Israel5 Heermans, Wilhelmus4, Hendricus3, Jan2 Fockens, Focke1 Jansz."
+        }
+      ]
+    },
+    {
+      "id": "gen9-wilhelmus-heermans",
+      "generation": 9,
+      "line": "maternal-heermance-fonda",
+      "name": "Wilhelmus Heermans",
+      "birth_date": "abt 1715–1730",
+      "birth_place": "Rhinebeck, Dutchess County, Province of New York",
+      "death_date": "Unknown",
+      "death_place": "Dutchess / Columbia County, New York",
+      "spouse": "Unknown",
+      "parents": [
+        "gen10-hendrick-heermans",
+        "gen10-annetie-van-wagenen"
+      ],
+      "children": [
+        "gen8-israel-heermans"
+      ],
+      "occupations": [],
+      "notes": "Son of Hendrick (Henricus) Heermans and Annetie van Wagenen of Rhinebeck, Dutchess County, New York.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Hendrick (Heremans) Heermans (Heremans-16)",
+          "url": "https://www.wikitree.com/wiki/Heremans-16",
+          "excerpt": "Lists Wilhelmus Heermans among the children of Hendrick Heermans and Annetie van Wagenen."
+        }
+      ]
+    },
+    {
+      "id": "gen10-hendrick-heermans",
+      "generation": 10,
+      "line": "maternal-heermance-fonda",
+      "name": "Hendrick (Henricus) Heermans",
+      "birth_date": "bef 1681-09-03",
+      "birth_place": "Province of New York",
+      "death_date": "1750",
+      "death_place": "Rhinebeck, Dutchess County, Province of New York",
+      "spouse": "Annetie van Wagenen",
+      "parents": [
+        "gen11-jan-focken-heermans",
+        "gen11-engel-breestede"
+      ],
+      "children": [
+        "gen9-wilhelmus-heermans"
+      ],
+      "occupations": [
+        "Hudson Valley Settler & Farmer"
+      ],
+      "notes": "Son of Jan Focken Heermans and Engel Breestede; settled in Rhinebeck, Dutchess County, New York, where he died in 1750. Married Annetie van Wagenen (daughter of Gerret Aertse Van Wagenen and Clara Pels).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Hendrick (Heremans) Heermans (Heremans-16)",
+          "url": "https://www.wikitree.com/wiki/Heremans-16",
+          "excerpt": "Born before 3 Sep 1681 Province of NY; died 1750 Rhinebeck, Dutchess Co., NY; son of Jan Focken Heermans & Engel Breestede; husband of Annetie van Wagenen."
+        }
+      ]
+    },
+    {
+      "id": "gen10-annetie-van-wagenen",
+      "generation": 10,
+      "line": "maternal-heermance-fonda",
+      "name": "Annetie van Wagenen (Heermans)",
+      "birth_date": "bef 1684-09-07",
+      "birth_place": "Province of New York",
+      "death_date": "Unknown",
+      "death_place": "Dutchess County, Province of New York",
+      "spouse": "Hendrick (Henricus) Heermans",
+      "parents": [],
+      "children": [
+        "gen9-wilhelmus-heermans"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Dutch Hudson Valley settlers Gerret Aertse Van Wagenen and Clara Pels (note: Clara Pels's family, Evert Pels, owned the very Greenbush house next to the brewery where Jellis Douw Fonda petitioned to distill liquor in 1651!).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Annetie van Wagenen (Van_Wagenen-177)",
+          "url": "https://www.wikitree.com/wiki/Van_Wagenen-177",
+          "excerpt": "Born before 7 Sep 1684 Province of NY; daughter of Gerret Aertse Van Wagenen & Clara Pels; wife of Hendrick Heermans."
+        }
+      ]
+    },
+    {
+      "id": "gen11-jan-focken-heermans",
+      "generation": 11,
+      "line": "maternal-heermance-fonda",
+      "name": "Jan Focken Heermans",
+      "birth_date": "abt 1650",
+      "birth_place": "Drenthe, Netherlands / New Netherland",
+      "death_date": "aft 1700",
+      "death_place": "Kingston / Ulster County, Province of New York",
+      "spouse": "Engel Breestede",
+      "parents": [
+        "gen12-focke-jansz",
+        "gen12-gerritje-willemsdr-horst"
+      ],
+      "children": [
+        "gen10-hendrick-heermans"
+      ],
+      "occupations": [
+        "Colonial New York Settler"
+      ],
+      "notes": "Son of Dutch New Netherland immigrant Focke Jansz; adopted the surname Heermans/Heermance in colonial New York and married Engel Breestede (of the prominent New Amsterdam Breestede family).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Focke Jansz (Jansz-70) & Hendrick Heermans (Heremans-16)",
+          "url": "https://www.wikitree.com/wiki/Jansz-70",
+          "excerpt": "Jan (Focken) Heermans, son of Focke Jansz; married Engel Breestede; father of Hendrick Heermans."
+        }
+      ]
+    },
+    {
+      "id": "gen11-engel-breestede",
+      "generation": 11,
+      "line": "maternal-heermance-fonda",
+      "name": "Engel Breestede (Heermans)",
+      "birth_date": "abt 1654",
+      "birth_place": "New Amsterdam, New Netherland",
+      "death_date": "Unknown",
+      "death_place": "Province of New York",
+      "spouse": "Jan Focken Heermans",
+      "parents": [],
+      "children": [
+        "gen10-hendrick-heermans"
+      ],
+      "occupations": [],
+      "notes": "Member of the colonial Dutch Breestede family of New Amsterdam; married Jan Focken Heermans.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Hendrick (Heremans) Heermans (Heremans-16)",
+          "url": "https://www.wikitree.com/wiki/Heremans-16",
+          "excerpt": "Lists Engel Breestede as wife of Jan (Focken) Heermans and mother of Hendrick Heermans."
+        }
+      ]
+    },
+    {
+      "id": "gen12-focke-jansz",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Focke Jansz (Janszn)",
+      "birth_date": "abt 1626",
+      "birth_place": "Ruinen, Landschap Drenthe, Dutch Republic (Netherlands)",
+      "death_date": "1668-01-22",
+      "death_place": "New York City (formerly New Amsterdam), Province of New York",
+      "spouse": "Gerritje Willemsdr Horst (m. 1640, Drenthe, Netherlands); 2nd Margriet Hendricks",
+      "parents": [
+        "gen13-jan-focke"
+      ],
+      "children": [
+        "gen11-jan-focken-heermans"
+      ],
+      "occupations": [
+        "New Netherland Immigrant & Colonist"
+      ],
+      "notes": "Immigrant ancestor of the American Heermance/Heermans family. Born in Ruinen, Drenthe, in the Dutch Republic; emigrated to New Netherland and died in New York City on 22 January 1668, four years after the English took over New Amsterdam.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "WikiTree — Focke Jansz (Jansz-70)",
+          "url": "https://www.wikitree.com/wiki/Jansz-70",
+          "excerpt": "Born abt 1626 Ruinen, Drenthe, Dutch Republic; died 22 Jan 1668 New York City; son of Jan Focke; father of Jan (Focken) Heermans."
+        }
+      ]
+    },
+    {
+      "id": "gen12-gerritje-willemsdr-horst",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Gerritje Willemsdr Horst",
+      "birth_date": "abt 1624",
+      "birth_place": "Drenthe, Dutch Republic (Netherlands)",
+      "death_date": "Unknown",
+      "death_place": "New Netherland / Netherlands",
+      "spouse": "Focke Jansz (m. 1640, Drenthe, Netherlands)",
+      "parents": [],
+      "children": [
+        "gen11-jan-focken-heermans"
+      ],
+      "occupations": [],
+      "notes": "Wife of Focke Jansz, married in Drenthe, Dutch Republic.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Focke Jansz (Jansz-70)",
+          "url": "https://www.wikitree.com/wiki/Jansz-70",
+          "excerpt": "Lists Gerritje Willemsdr Horst as wife of Focke Jansz (m. 1640 Drenthe, Netherlands)."
+        }
+      ]
+    },
+    {
+      "id": "gen13-jan-focke",
+      "generation": 13,
+      "line": "maternal-heermance-fonda",
+      "name": "Jan Focke",
+      "birth_date": "abt 1590",
+      "birth_place": "Ruinen, Landschap Drenthe, Dutch Republic (Netherlands)",
+      "death_date": "Unknown",
+      "death_place": "Ruinen, Drenthe, Netherlands",
+      "spouse": "Unknown",
+      "parents": [],
+      "children": [
+        "gen12-focke-jansz"
+      ],
+      "occupations": [],
+      "notes": "Earliest known ancestor in the Drenthe, Netherlands Heermans/Heermance paternal line; father of New Netherland immigrant Focke Jansz.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Focke Jansz (Jansz-70)",
+          "url": "https://www.wikitree.com/wiki/Jansz-70",
+          "excerpt": "Lists Jan Focke (b. abt 1590, Ruinen, Landschap Drenthe, Dutch Republic) as father of Focke Jansz."
+        }
+      ]
+    },
+    {
+      "id": "gen7-elizabeth-melius-fonda",
+      "generation": 7,
+      "line": "maternal-heermance-fonda",
+      "name": "Elizabeth Melius Fonda (Heermance)",
+      "birth_date": "1811-10-20",
+      "birth_place": "Livingston, Columbia County, New York",
+      "death_date": "1897-11-21",
+      "death_place": "Columbia County, New York",
+      "spouse": "Henry Philip Heermance (m. 27 Feb 1830, Livingston, NY)",
+      "parents": [
+        "gen8-isaac-dubois-fonda",
+        "gen8-elizabeth-schemerhorn-melius"
+      ],
+      "children": [
+        "gen6-annie-heermance"
+      ],
+      "occupations": [],
+      "notes": "Seventh-generation Fonda in New York; daughter of Isaac Dubois Fonda and Elizabeth Schemerhorn Melius. Married Henry Philip Heermance in Livingston, NY in 1830; mother of Annie Heermance Collett (with whom she traveled west to Atchison, KS in 1883 before returning to Columbia County, NY).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #103)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Elizabeth Melius Fonda, born 20 Oct 1811 Livingston, Columbia Co., NY; died 21 Nov 1897; daughter of Isaac Dubois Fonda & Elizabeth Schemerhorn Melius."
+        }
+      ]
+    },
+    {
+      "id": "gen8-isaac-dubois-fonda",
+      "generation": 8,
+      "line": "maternal-heermance-fonda",
+      "name": "Isaac Dubois Fonda",
+      "birth_date": "1778-11-26",
+      "birth_place": "Ulster County, New York",
+      "death_date": "1863-10-10",
+      "death_place": "Livingston, Columbia County, New York (buried Livingston Reformed Church Cemetery)",
+      "spouse": "1st Annatje Maria Heenor (m. 1800); 2nd Elizabeth Schemerhorn Melius",
+      "parents": [
+        "gen9-johannes-abraham-fonda",
+        "gen9-catalyntje-dubois"
+      ],
+      "children": [
+        "gen7-elizabeth-melius-fonda"
+      ],
+      "occupations": [
+        "Hudson Valley Farmer"
+      ],
+      "notes": "Son of Revolutionary War Patriot Capt. Johannes Abraham Fonda; recorded in the 1790–1850 US Federal Censuses and 1855 NY State Census in Albany, Livingston, and Taghkanic, Columbia County, NY. Buried at Livingston Reformed Church Cemetery.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #103)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Isaac Dubois Fonda (26 Nov 1778 Ulster Co., NY – 10 Oct 1863, bur. Livingston Reformed Church Cemetery); m. (2) Elizabeth Schemerhorn Melius."
+        }
+      ]
+    },
+    {
+      "id": "gen8-elizabeth-schemerhorn-melius",
+      "generation": 8,
+      "line": "maternal-heermance-fonda",
+      "name": "Elizabeth Schemerhorn Melius (Fonda)",
+      "birth_date": "1780-06-02",
+      "birth_place": "Churchtown, Columbia County, New York",
+      "death_date": "1857-11-10",
+      "death_place": "Livingston, Columbia County, New York (buried Livingston Reformed Church Cemetery)",
+      "spouse": "Isaac Dubois Fonda",
+      "parents": [],
+      "children": [
+        "gen7-elizabeth-melius-fonda"
+      ],
+      "occupations": [],
+      "notes": "Daughter of William Melius and Elizabeth Schemerhorn of Churchtown, Columbia County, NY; recorded in 1850 Federal and 1855 NY State Censuses in Livingston, NY.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #103)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Born 2 Jun 1780 Churchtown, NY, d. 10 Nov 1857, bur. Livingston Reformed Church Cemetery; d/o William Melius & Elizabeth Schemerhorn."
+        }
+      ]
+    },
+    {
+      "id": "gen9-johannes-abraham-fonda",
+      "generation": 9,
+      "line": "maternal-heermance-fonda",
+      "name": "Capt. Johannes Abraham Fonda",
+      "birth_date": "1749-04-20 (bapt. 1749-06-07)",
+      "birth_place": "Catskill, Greene County, New York (bapt. Linlithgo Reformed Church, Livingston, NY)",
+      "death_date": "1810",
+      "death_place": "Livingston, Columbia County, New York",
+      "spouse": "Catalyntje Sammons 'Lana' DuBois (m. 7 Aug 1775, Linlithgo, Columbia Co., NY)",
+      "parents": [
+        "gen10-abraham-janse-fonda",
+        "gen10-jannetje-muller"
+      ],
+      "children": [
+        "gen8-isaac-dubois-fonda"
+      ],
+      "occupations": [
+        "Captain, 8th Albany County Militia (1st Claverack Battalion)",
+        "Member, Livingston Committee of Safety (1776)",
+        "Revolutionary War Patriot"
+      ],
+      "notes": "SECOND REVOLUTIONARY WAR PATRIOT in Fletcher's direct ancestry (born the exact same year, 1749, as paternal Patriot Pvt. Josiah Stovall Sr.!). Served as Captain in the 8th Albany County Militia (1st Claverack Battalion) alongside five of his brothers, and sat on the Livingston Committee of Safety in 1776. Listed in the DAR Patriot Index Centennial Edition and SAR Graves Registry.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #44)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Johannes Abraham Fonda (20 Apr 1749–1810), DAR Patriot Index, CPT 8th Albany Co. Militia (1st Claverack Batt'n), 1776 Livingston Committee of Safety; NYG&B Record 60:325."
+        }
+      ]
+    },
+    {
+      "id": "gen9-catalyntje-dubois",
+      "generation": 9,
+      "line": "maternal-heermance-fonda",
+      "name": "Catalyntje Sammons 'Lana' DuBois (Fonda)",
+      "birth_date": "1753-04-23",
+      "birth_place": "Catskill, Greene County, New York",
+      "death_date": "1790",
+      "death_place": "Columbia County, New York",
+      "spouse": "Capt. Johannes Abraham Fonda (m. 7 Aug 1775, Linlithgo, NY)",
+      "parents": [],
+      "children": [
+        "gen8-isaac-dubois-fonda"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Isaac DuBois of Albany and Helena 'Lena' Sammons of Shawangunk (descended from Huguenot New Paltz founders Louis and Jacques DuBois); named in her father Isaac DuBois's 4 Sep 1793 will leaving shares to her four minor children Abraham, Isaac, Lenah, and Jacob.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #44)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Born 23 Apr 1753 Catskill, NY, d. 1790; d/o Isaac DuBois & Helena Sammons; cited in 4 Sep 1793 will of Isaac DuBois."
+        }
+      ]
+    },
+    {
+      "id": "gen10-abraham-janse-fonda",
+      "generation": 10,
+      "line": "maternal-heermance-fonda",
+      "name": "Capt. Abraham Janse Fonda",
+      "birth_date": "1707 (bapt. 1708-01-18)",
+      "birth_place": "Albany, Albany County, Province of New York",
+      "death_date": "1762-07-30",
+      "death_place": "Albany / Claverack, Province of New York",
+      "spouse": "1st Elbertje Muller VanAlen (m. 1733); 2nd Jannetje Hallenbeck 'Jane' Muller (m. 29 Sep 1748, Claverack, NY)",
+      "parents": [
+        "gen11-jan-douw-fonda",
+        "gen11-maritje-loockermans"
+      ],
+      "children": [
+        "gen9-johannes-abraham-fonda"
+      ],
+      "occupations": [
+        "Ship Captain"
+      ],
+      "notes": "Baptized 18 Jan 1708 at First Dutch Reformed Church, Albany; Hudson River Ship Captain who moved between Claverack and Albany. Six of his sons served in the 8th Regiment, Albany County Militia (Claverack Battalion) during the American Revolution. His will dated 30 July 1762 (Abstracts of Wills Vol. VI) famously bequeathed his 'large bible for his birthright' to his eldest son Stephanus.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #13)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Abraham Janse Fonda (1707–30 Jul 1762), Ship Captain; 6 sons in Rev. War 8th Albany Co. Militia; Abstracts of Wills Vol. VI 1760–1766."
+        }
+      ]
+    },
+    {
+      "id": "gen10-jannetje-muller",
+      "generation": 10,
+      "line": "maternal-heermance-fonda",
+      "name": "Jannetje Hallenbeck 'Jane' Muller (Fonda)",
+      "birth_date": "1719 (bapt. 1721-06-11)",
+      "birth_place": "Claverack, Columbia County, Province of New York",
+      "death_date": "1812-12-16",
+      "death_place": "Claverack, Columbia County, New York",
+      "spouse": "Capt. Abraham Janse Fonda (m. 29 Sep 1748, Claverack, NY)",
+      "parents": [],
+      "children": [
+        "gen9-johannes-abraham-fonda"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Jeremias Cornelius Muller and Lysbeth Bosch Hallenbeck; baptized 11 Jun 1721 at Dutch Reformed Church, Claverack, NY; lived to age 93.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #13)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Born 1719, bapt. 11 Jun 1721 Claverack DRC, died 16 Dec 1812 Claverack, NY; d/o Jeremias Cornelius Muller & Lysbeth Bosch Hallenbeck."
+        }
+      ]
+    },
+    {
+      "id": "gen11-jan-douw-fonda",
+      "generation": 11,
+      "line": "maternal-heermance-fonda",
+      "name": "Jan Douw Fonda",
+      "birth_date": "1668",
+      "birth_place": "Albany (Beverwyck), Province of New York",
+      "death_date": "1740-06-26",
+      "death_place": "Albany, Albany County, Province of New York (buried Dutch Reformed Church Cemetery)",
+      "spouse": "Maritje Lambertse Loockermans (m. 5 Dec 1694, Dutch Reformed Church, Albany)",
+      "parents": [
+        "gen12-douw-jellis-fonda",
+        "gen12-rebecca-janse"
+      ],
+      "children": [
+        "gen10-abraham-janse-fonda"
+      ],
+      "occupations": [
+        "Gunstocker / Smith",
+        "Private, Capt. Henry Van Rensselaer's Company of Albany Militia (1715)"
+      ],
+      "notes": "Apprenticed to learn the smith's/gunstocker's trade at age 13; signed the Oath of Allegiance to King William on 11 January 1688; served as Private in Capt. Henry Van Rensselaer's Company of Albany Militia in 1715. Appears in the 1697 Albany Census ('Jan Vonda') and 1720 NY Census ('John Funda').",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #3)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Jan Douw Fonda (1668–26 Jun 1740, Albany, NY), Gunstocker, 1688 Oath of Allegiance, 1715 Albany Militia; Dutch Settlers Society Yearbook & NYG&B 82:53."
+        }
+      ]
+    },
+    {
+      "id": "gen11-maritje-loockermans",
+      "generation": 11,
+      "line": "maternal-heermance-fonda",
+      "name": "Maritje Lambertse Loockermans (Fonda)",
+      "birth_date": "1673",
+      "birth_place": "Albany, Province of New York",
+      "death_date": "1746-11-02",
+      "death_place": "Albany, Province of New York (buried Dutch Reformed Church Cemetery)",
+      "spouse": "Jan Douw Fonda (m. 5 Dec 1694, First Dutch Reformed Church, Albany)",
+      "parents": [],
+      "children": [
+        "gen10-abraham-janse-fonda"
+      ],
+      "occupations": [],
+      "notes": "Daughter of Pieter Jansz Loockermans and Maritje Lambertse of the prominent New Netherland Loockermans family.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #3)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Born 1673 Albany, NY; buried 2 Nov 1746 Dutch Reformed Church Cemetery, Albany; m. Jan Douw Fonda 5 Dec 1694."
+        }
+      ]
+    },
+    {
+      "id": "gen12-douw-jellis-fonda",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Douw Jellis Fonda",
+      "birth_date": "1641-11-24 (baptized)",
+      "birth_place": "Amsterdam, Noord-Holland, Dutch Republic (bapt. Nieuwe Kerk)",
+      "death_date": "1700-11-22",
+      "death_place": "Beverwyck (Albany), Province of New York",
+      "spouse": "Rebecca Janse (m. 1666, Albany, NY)",
+      "parents": [
+        "gen13-jellis-douw-fonda",
+        "gen13-hester-douw-jans"
+      ],
+      "children": [
+        "gen11-jan-douw-fonda"
+      ],
+      "occupations": [
+        "Beverwyck / Rensselaerwyck Settler & Landowner"
+      ],
+      "notes": "Baptized 24 November 1641 at the Nieuwe Kerk (Dutch Reformed Church) in Amsterdam; emigrated with his parents to Rensselaerswyck around 1651. In 1664 he assisted his widowed mother Hester Jans in the sale of distiller's kettles to Jan Costersen Van Aken; on 24 Oct 1672 he bought a house, barn, hay rick, orchard, and 3 morgens of land from Margarita Schuyler (widow of Philip Schuyler). Listed in the 1697 Albany Census ('Douwe Vonda').",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #2)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Bapt. 24 Nov 1641 Nieuwe Kerk, Amsterdam; d. 22 Nov 1700 Beverwyck (Albany), NY; 1664 sale of distiller's kettles; 1672 Schuyler land purchase."
+        }
+      ]
+    },
+    {
+      "id": "gen12-rebecca-janse",
+      "generation": 12,
+      "line": "maternal-heermance-fonda",
+      "name": "Rebecca Janse (Fonda)",
+      "birth_date": "1646",
+      "birth_place": "Albany (Beverwyck), New Netherland",
+      "death_date": "1727-06-10",
+      "death_place": "Albany, Province of New York (buried Dutch Reformed Church Cemetery)",
+      "spouse": "Douw Jellis Fonda (m. 1666, Albany, NY)",
+      "parents": [],
+      "children": [
+        "gen11-jan-douw-fonda"
+      ],
+      "occupations": [],
+      "notes": "Born in Beverwyck (Albany), New Netherland; married Douw Jellis Fonda in 1666 and lived to age 81.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #2)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Born 1646 Albany, NY; died 10 Jun 1727, buried Dutch Reformed Church Cemetery, Albany."
+        }
+      ]
+    },
+    {
+      "id": "gen13-jellis-douw-fonda",
+      "generation": 13,
+      "line": "maternal-heermance-fonda",
+      "name": "Jellis Douw Fonda (Jelle Douwes)",
+      "birth_date": "1615",
+      "birth_place": "Eagum (Aegum), Friesland, Dutch Republic (Netherlands)",
+      "death_date": "1659",
+      "death_place": "Beverwyck (Albany), New Netherland",
+      "spouse": "Hester Douw Jans (m. 10 Feb 1641, Diemen, Noord-Holland, Netherlands)",
+      "parents": [
+        "gen14-douwe-everts",
+        "gen14-wytz-dircxdr"
+      ],
+      "children": [
+        "gen12-douw-jellis-fonda"
+      ],
+      "occupations": [
+        "Colonial Liquor Distiller (1651 Rensselaerswyck)",
+        "New Netherland Colonist"
+      ],
+      "notes": "Founding American ancestor of the Fonda family (making actors Henry, Jane, and Peter Fonda distant cousins!). Born in Eagum, Friesland in 1615; married Hester Douw Jans in Diemen near Amsterdam in 1641; arrived in Rensselaerswyck (modern Albany, NY) by 1651. In an extraordinary 375-year echo of Fletcher Stovall's own spirits/beverage career at TransChemical, Jellis's VERY FIRST appearance in American records — dated October 19, 1651 — is his formal petition to the Rensselaerswyck court for permission to DISTILL LIQUOR in Greenbush, in the house of Evert Pels next to the brewery!",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #1)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Born 1615 Eagum, Friesland; d. 1659 Beverwyck, NY; first appears 19 Oct 1651 requesting permission to distill liquor in Green Bos next to the brewery."
+        },
+        {
+          "title": "WikiTree — Jelle Douwes (Douwes-132)",
+          "url": "https://www.wikitree.com/wiki/Douwes-132",
+          "excerpt": "Born abt 1616 Aegum, Friesland; died bef 1659 Beverwyck; son of Douwe Everts & Wytz Dircxdr; m. Hester Douwessen 10 Feb 1641 Diemen."
+        }
+      ]
+    },
+    {
+      "id": "gen13-hester-douw-jans",
+      "generation": 13,
+      "line": "maternal-heermance-fonda",
+      "name": "Hester Douw Jans (Fonda)",
+      "birth_date": "1616",
+      "birth_place": "Leiden, South Holland, Dutch Republic (Netherlands)",
+      "death_date": "1690",
+      "death_place": "Albany County, Province of New York",
+      "spouse": "Jellis Douw Fonda (m. 10 Feb 1641, Diemen, Noord-Holland)",
+      "parents": [],
+      "children": [
+        "gen12-douw-jellis-fonda"
+      ],
+      "occupations": [
+        "Colonial Merchant & Estate Manager ('A Career Woman in 17th Century New York')"
+      ],
+      "notes": "Daughter of Douw Janszoon VanArentsvelt and Maria Jans of Leiden, South Holland; famed in Hudson Valley history as an enterprising Dutch businesswoman who managed family affairs and sold distiller's kettles in Beverwyck after Jellis's death.",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #1)",
+          "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
+          "excerpt": "Born 1616 Leiden, South-Holland; died 1690 Albany Co., NY; subject of historical study 'A Career Woman in 17th Century New York'."
+        }
+      ]
+    },
+    {
+      "id": "gen14-douwe-everts",
+      "generation": 14,
+      "line": "maternal-heermance-fonda",
+      "name": "Douwe Everts (Evertsz)",
+      "birth_date": "1580",
+      "birth_place": "Aegum, Friesland, Dutch Republic (Netherlands)",
+      "death_date": "bef 1670-07-27",
+      "death_place": "Aegum, Friesland, Dutch Republic (Netherlands)",
+      "spouse": "Wytz Dircxdr (m. 14 Jun 1615, Leeuwarden, Friesland)",
+      "parents": [
+        "gen15-euert-benedictus"
+      ],
+      "children": [
+        "gen13-jellis-douw-fonda"
+      ],
+      "occupations": [
+        "Frisian Landholder"
+      ],
+      "notes": "Father of New Netherland immigrant Jellis Douw Fonda; married Wytz Dircxdr in Leeuwarden, Friesland on 14 June 1615 and died in Aegum before 27 July 1670.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Douwe Everts (Everts-811)",
+          "url": "https://www.wikitree.com/wiki/Everts-811",
+          "excerpt": "Born 1580 Aegum, Friesland; died bef 27 Jul 1670 Aegum; son of Euert Benedictus; m. Wytz Dircxdr 14 Jun 1615 Leeuwarden."
+        }
+      ]
+    },
+    {
+      "id": "gen14-wytz-dircxdr",
+      "generation": 14,
+      "line": "maternal-heermance-fonda",
+      "name": "Wytz Dircxdr (Dircs)",
+      "birth_date": "abt 1585",
+      "birth_place": "Wirdum, Friesland, Dutch Republic (Netherlands)",
+      "death_date": "abt 1652",
+      "death_place": "Friesland, Dutch Republic (Netherlands)",
+      "spouse": "Douwe Everts (m. 14 Jun 1615, Leeuwarden, Friesland)",
+      "parents": [],
+      "children": [
+        "gen13-jellis-douw-fonda"
+      ],
+      "occupations": [],
+      "notes": "Native of Wirdum, Friesland; married Douwe Everts in Leeuwarden on 14 June 1615; mother of Jellis Douw Fonda.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Jelle Douwes (Douwes-132)",
+          "url": "https://www.wikitree.com/wiki/Douwes-132",
+          "excerpt": "Wytz Dircxdr (abt 1585–abt 1652, Wirdum, Friesland), mother of Jelle Douwes."
+        }
+      ]
+    },
+    {
+      "id": "gen15-euert-benedictus",
+      "generation": 15,
+      "line": "maternal-heermance-fonda",
+      "name": "Euert (Evert) Benedictus",
+      "birth_date": "abt 1569",
+      "birth_place": "Kollum, Friesland, Netherlands",
+      "death_date": "1610",
+      "death_place": "Friesland, Dutch Republic (Netherlands)",
+      "spouse": "Unknown",
+      "parents": [
+        "gen16-benedictus-jacobs",
+        "gen16-aecht-eernstdr"
+      ],
+      "children": [
+        "gen14-douwe-everts"
+      ],
+      "occupations": [],
+      "notes": "Frisian ancestor from Kollum, Friesland documented in Dutch Frisian archival reconstructions of the Fonda ancestry.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Douwe Everts (Everts-811)",
+          "url": "https://www.wikitree.com/wiki/Everts-811",
+          "excerpt": "Euert Benedictus (abt 1569–1610, Kollum, Friesland), son of Benedictus Jacobs & Aecht Eernstdr."
+        }
+      ]
+    },
+    {
+      "id": "gen16-benedictus-jacobs",
+      "generation": 16,
+      "line": "maternal-heermance-fonda",
+      "name": "Benedictus Jacobs",
+      "birth_date": "abt 1538",
+      "birth_place": "Nijland, Friesland, Habsburg Netherlands",
+      "death_date": "1582-03",
+      "death_place": "Friesland, Netherlands",
+      "spouse": "Aecht Eernstdr (1542–abt 1585)",
+      "parents": [
+        "gen17-jacob-harmens",
+        "gen17-both-hennedr"
+      ],
+      "children": [
+        "gen15-euert-benedictus"
+      ],
+      "occupations": [],
+      "notes": "Sixteenth-century Frisian ancestor from Nijland, Friesland, living through the opening decades of the Dutch Revolt (Eighty Years' War).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Douwe Everts (Everts-811)",
+          "url": "https://www.wikitree.com/wiki/Everts-811",
+          "excerpt": "Benedictus Jacobs (abt 1538–Mar 1582, Nijland, Friesland), son of Jacob Harmens & Both Hennedr."
+        }
+      ]
+    },
+    {
+      "id": "gen16-aecht-eernstdr",
+      "generation": 16,
+      "line": "maternal-heermance-fonda",
+      "name": "Aecht Eernstdr",
+      "birth_date": "1542",
+      "birth_place": "Friesland, Habsburg Netherlands",
+      "death_date": "abt 1585",
+      "death_place": "Friesland, Netherlands",
+      "spouse": "Benedictus Jacobs (abt 1538–1582)",
+      "parents": [],
+      "children": [
+        "gen15-euert-benedictus"
+      ],
+      "occupations": [],
+      "notes": "Wife of Benedictus Jacobs in sixteenth-century Friesland.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Douwe Everts (Everts-811)",
+          "url": "https://www.wikitree.com/wiki/Everts-811",
+          "excerpt": "Aecht Eernstdr (1542–abt 1585, Friesland, Netherlands)."
+        }
+      ]
+    },
+    {
+      "id": "gen17-jacob-harmens",
+      "generation": 17,
+      "line": "maternal-heermance-fonda",
+      "name": "Jacob Harmens",
+      "birth_date": "1515",
+      "birth_place": "Friesland, Netherlands",
+      "death_date": "aft 1556-05-17",
+      "death_place": "Friesland, Netherlands",
+      "spouse": "Both Hennedr (b. 1500, Lutkewierum, Friesland)",
+      "parents": [],
+      "children": [
+        "gen16-benedictus-jacobs"
+      ],
+      "occupations": [],
+      "notes": "Generation 17 ancestor in Friesland, Netherlands (born 1515, documented alive after 17 May 1556 in Frisian archival records) — alongside his wife Both Hennedr (b. 1500), the deepest documented generation in Fletcher Stovall's entire family tree!",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Douwe Everts (Everts-811)",
+          "url": "https://www.wikitree.com/wiki/Everts-811",
+          "excerpt": "Jacob Harmens (1515–aft 17 May 1556, Friesland, Netherlands), father of Benedictus Jacobs."
+        }
+      ]
+    },
+    {
+      "id": "gen17-both-hennedr",
+      "generation": 17,
+      "line": "maternal-heermance-fonda",
+      "name": "Both Hennedr",
+      "birth_date": "1500",
+      "birth_place": "Lutkewierum, Friesland, Netherlands",
+      "death_date": "Unknown",
+      "death_place": "Friesland, Netherlands",
+      "spouse": "Jacob Harmens (1515–aft 1556)",
+      "parents": [],
+      "children": [
+        "gen16-benedictus-jacobs"
+      ],
+      "occupations": [],
+      "notes": "Born ca. 1500 in Lutkewierum, Friesland — the earliest documented birth year (1500) in Fletcher Stovall's entire family tree (Generation 17, maternal Collett → Heermance → Fonda Frisian line).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "WikiTree — Douwe Everts (Everts-811)",
+          "url": "https://www.wikitree.com/wiki/Everts-811",
+          "excerpt": "Both Hennedr (b. 1500, Lutkewierum, Friesland, Netherlands)."
+        }
+      ]
+    },
+    {
+      "id": "gen6-william-d-groff",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Dr. William D. Groff",
+      "birth_date": "1865",
+      "birth_place": "Allenwood, Union County, Pennsylvania",
+      "death_date": "1936-09-19",
+      "death_place": "Williamsport, Pennsylvania (buried Nortonville Cemetery, Jefferson County, Kansas)",
+      "spouse": "Florence Webb",
+      "parents": [],
+      "children": [
+        "gen5-vera-frances-groff"
+      ],
+      "occupations": [
+        "Physician (40+ years in Northeast Kansas)",
+        "Druggist (Partner, Webb & Groff)",
+        "Nortonville City Councilman & City Clerk"
+      ],
+      "notes": "Born in Union County (Allenwood), Pennsylvania in 1865; moved to Nortonville, Jefferson County, Kansas in 1887, clerked for Dr. R. D. Webb's drug store, became partner in Webb & Groff (1890/91), served on the Nortonville City Council, and practiced medicine as a prominent rural physician across Northeast Kansas for over forty years. Died suddenly of heart trouble on 19 Sep 1936 while visiting relatives in Williamsport, PA; his son Webb Groff flew by airplane from the Topeka fair to reach his bedside hours before his death. Father of Vera Frances Groff ('Mrs. William Collett of St. Joseph, Mo.').",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "The Nortonville News (23 Aug 1895) & The Winchester Star (25 Sep 1936) — Dr. W. D. Groff",
+          "url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html",
+          "excerpt": "Born Union Co., PA 1865; parents in Allenwood, PA; moved to Nortonville, KS 1887; 40+ years physician; d. 19 Sep 1936 Williamsport, PA; survived by daughter Mrs. William Collett of St. Joseph, Mo."
+        }
+      ]
+    },
+    {
+      "id": "gen6-florence-webb",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Florence Webb (Groff)",
+      "birth_date": "Unknown",
+      "birth_place": "Kansas / Ohio (likely)",
+      "death_date": "Unknown",
+      "death_place": "Nortonville, Jefferson County, Kansas",
+      "spouse": "Dr. William D. Groff (1865–1936)",
+      "parents": [],
+      "children": [
+        "gen5-vera-frances-groff"
+      ],
+      "occupations": [],
+      "notes": "Wife of Dr. William D. Groff of Nortonville, Jefferson County, Kansas and mother of Vera Frances Groff Collett and druggist Webb Groff (1899–1945).",
+      "confidence": "verified",
+      "sources": [
+        {
+          "title": "The Winchester Star (18 Feb 1966) — Webb Groff Memorial",
+          "url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html",
+          "excerpt": "Identifies Webb Groff (b. 31 Mar 1899, Nortonville) as 'the son of the late Dr. W. D. Groff and Florence Webb Groff.'"
+        }
+      ]
+    },
+    {
+      "id": "gen5-parker-elliot-wiggin",
+      "generation": 5,
+      "line": "maternal-groff-wiggin",
+      "name": "Parker Elliot Wiggin",
+      "birth_date": "abt 1895–1900",
+      "birth_place": "Ellsworth, Ellsworth County, Kansas",
+      "death_date": "Unknown",
+      "death_place": "United States",
+      "spouse": "Gladys Florence Wegele",
+      "parents": [
+        "gen6-richard-durant-wiggin",
+        "gen6-clara-may-parker"
+      ],
+      "children": [
+        "gen4-lila-grace-wiggin"
+      ],
+      "occupations": [],
+      "notes": "Born in Ellsworth, Kansas, son of Richard Durant Wiggin (of Staffordshire, England descent) and Clara May Parker (of Wexford, Ireland descent); father of Lila Grace Wiggin (b. 6 Apr 1923, Pittsburgh, PA, wife of Groff Collett).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "EthniCelebs — Jidenna Family Genealogy (citing FamilySearch & 1930 US Census)",
+          "url": "https://ethnicelebs.com/jidenna",
+          "excerpt": "Identifies Lila Wiggin as daughter of Parker Elliot Wiggin (b. Ellsworth, KS, son of Richard Durant Wiggin & Clara May Parker) and Gladys Florence Wegele."
+        }
+      ]
+    },
+    {
+      "id": "gen5-gladys-florence-wegele",
+      "generation": 5,
+      "line": "maternal-groff-wiggin",
+      "name": "Gladys Florence Wegele (Wiggin)",
+      "birth_date": "abt 1895–1902",
+      "birth_place": "Pittsburgh, Allegheny County, Pennsylvania",
+      "death_date": "Unknown",
+      "death_place": "United States",
+      "spouse": "Parker Elliot Wiggin",
+      "parents": [
+        "gen6-charles-wegele",
+        "gen6-lila-grace-glenn"
+      ],
+      "children": [
+        "gen4-lila-grace-wiggin"
+      ],
+      "occupations": [],
+      "notes": "Born in Pittsburgh, Allegheny County, Pennsylvania, daughter of Charles Wegele (whose father emigrated from Baden, Germany) and Lila Grace Glenn (namesake of Lila Grace Wiggin Collett).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "EthniCelebs — Jidenna Family Genealogy (citing FamilySearch & 1930 US Census)",
+          "url": "https://ethnicelebs.com/jidenna",
+          "excerpt": "Gladys Florence Wegele, born Pittsburgh, Allegheny Co., PA, daughter of Charles Wegele (Baden, Germany roots) and Lila Grace Glenn."
+        }
+      ]
+    },
+    {
+      "id": "gen6-richard-durant-wiggin",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Richard Durant Wiggin",
+      "birth_date": "Unknown",
+      "birth_place": "United States / England",
+      "death_date": "Unknown",
+      "death_place": "Kansas (likely)",
+      "spouse": "Clara May Parker",
+      "parents": [],
+      "children": [
+        "gen5-parker-elliot-wiggin"
+      ],
+      "occupations": [],
+      "notes": "Father of Parker Elliot Wiggin of Ellsworth, Kansas; his own father was born in Staffordshire, England (the very same English county as the Colletts!).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "EthniCelebs — Jidenna Family Genealogy (citing FamilySearch)",
+          "url": "https://ethnicelebs.com/jidenna",
+          "excerpt": "Richard Durant Wiggin, whose father was born in Staffordshire, England; married Clara May Parker."
+        }
+      ]
+    },
+    {
+      "id": "gen6-clara-may-parker",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Clara May Parker (Wiggin)",
+      "birth_date": "Unknown",
+      "birth_place": "United States",
+      "death_date": "Unknown",
+      "death_place": "Kansas (likely)",
+      "spouse": "Richard Durant Wiggin",
+      "parents": [],
+      "children": [
+        "gen5-parker-elliot-wiggin"
+      ],
+      "occupations": [],
+      "notes": "Wife of Richard Durant Wiggin and mother of Parker Elliot Wiggin; her maternal grandparents emigrated from County Wexford, Ireland.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "EthniCelebs — Jidenna Family Genealogy (citing FamilySearch)",
+          "url": "https://ethnicelebs.com/jidenna",
+          "excerpt": "Clara May Parker, whose maternal grandparents were from Wexford, Ireland."
+        }
+      ]
+    },
+    {
+      "id": "gen6-charles-wegele",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Charles Wegele",
+      "birth_date": "Unknown",
+      "birth_place": "Pennsylvania (likely)",
+      "death_date": "Unknown",
+      "death_place": "Pittsburgh, Allegheny County, Pennsylvania (likely)",
+      "spouse": "Lila Grace Glenn",
+      "parents": [],
+      "children": [
+        "gen5-gladys-florence-wegele"
+      ],
+      "occupations": [],
+      "notes": "Father of Gladys Florence Wegele of Pittsburgh, PA; his father emigrated from Baden, Germany.",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "EthniCelebs — Jidenna Family Genealogy (citing FamilySearch)",
+          "url": "https://ethnicelebs.com/jidenna",
+          "excerpt": "Charles Wegele, whose father was from Baden, Germany; married Lila Grace Glenn."
+        }
+      ]
+    },
+    {
+      "id": "gen6-lila-grace-glenn",
+      "generation": 6,
+      "line": "maternal-groff-wiggin",
+      "name": "Lila Grace Glenn (Wegele)",
+      "birth_date": "Unknown",
+      "birth_place": "Pennsylvania (likely)",
+      "death_date": "Unknown",
+      "death_place": "Pittsburgh, Allegheny County, Pennsylvania (likely)",
+      "spouse": "Charles Wegele",
+      "parents": [],
+      "children": [
+        "gen5-gladys-florence-wegele"
+      ],
+      "occupations": [],
+      "notes": "Wife of Charles Wegele and maternal grandmother and namesake of Lila Grace Wiggin Collett (b. 1923, Pittsburgh, PA).",
+      "confidence": "probable",
+      "sources": [
+        {
+          "title": "EthniCelebs — Jidenna Family Genealogy (citing FamilySearch)",
+          "url": "https://ethnicelebs.com/jidenna",
+          "excerpt": "Lila Grace Glenn, wife of Charles Wegele and mother of Gladys Florence Wegele."
+        }
+      ]
     }
   ],
   "migration_stops": [
@@ -1508,6 +3542,105 @@
       "lng": -90.5771,
       "generation": "Gen 3–1 (Kent Collett, Jamie Collett Stovall & William Fletcher Stovall III)",
       "summary": "Kent Collett relocated to St. Louis County; Jamie Marie Collett graduated from Oakville Senior High School (1990) and married William Fletcher Stovall Jr., uniting the Staffordshire Collett and Surrey Stovall lines."
+    },
+    {
+      "line": "maternal-heermance-fonda",
+      "year_range": "1500–1641",
+      "place": "Lutkewierum, Nijland, Kollum & Eagum, Friesland, Netherlands",
+      "lat": 53.1333,
+      "lng": 5.8333,
+      "generation": "Gen 17–13",
+      "summary": "Earliest documented origins of the Fonda (Everts/Douwes) maternal line in Friesland, Dutch Republic, from Both Hennedr (b. 1500) and Jacob Harmens (b. 1515) through Jellis Douw Fonda (b. 1615, Eagum)."
+    },
+    {
+      "line": "maternal-heermance-fonda",
+      "year_range": "1590–1650",
+      "place": "Ruinen, Drenthe, Netherlands",
+      "lat": 52.7636,
+      "lng": 6.3608,
+      "generation": "Gen 13–12",
+      "summary": "Dutch Republic homeland of Jan Focke (b. ca. 1590) and his son Focke Jansz (ca. 1626–1668), progenitor of the American Heermance/Heermans family."
+    },
+    {
+      "line": "maternal-heermance-fonda",
+      "year_range": "1651–1762",
+      "place": "Beverwyck (Albany) & Rensselaerswyck, New Netherland / New York",
+      "lat": 42.6526,
+      "lng": -73.7562,
+      "generation": "Gen 13–10",
+      "summary": "Jellis Douw Fonda petitioned the Rensselaerswyck court on Oct 19, 1651 to distill liquor in Greenbush; his son Douw Jellis Fonda sold distiller's kettles in 1664; grandson Jan Douw Fonda served in the 1715 Albany Militia; great-grandson Capt. Abraham Janse Fonda was a Hudson River ship captain."
+    },
+    {
+      "line": "maternal-heermance-fonda",
+      "year_range": "1668–1883",
+      "place": "Kingston, Rhinebeck, Claverack, Livingston & Hudson, Hudson Valley, New York",
+      "lat": 42.2529,
+      "lng": -73.791,
+      "generation": "Gen 12–6",
+      "summary": "Multi-century Hudson Valley seat of both the Heermance and Fonda lines: Capt. Johannes Abraham Fonda led the 8th Albany County Militia (Claverack Batt'n) in the American Revolution; Henry Philip Heermance married Elizabeth Melius Fonda at Livingston in 1830; daughter Annie Heermance was born at Glenco in 1855 before moving to Atchison, KS in 1883."
+    },
+    {
+      "line": "paternal-burton-hatcher",
+      "year_range": "1634–1699",
+      "place": "Varina, Turkey Island & Cobbs, Henrico County, Virginia",
+      "lat": 37.4359,
+      "lng": -77.3294,
+      "generation": "Gen 12–10",
+      "summary": "Colonial James River seat of Burgess William Hatcher (1613–1680, censured & fined for supporting Bacon's Rebellion in 1676) and Thomas Burton of Cobbs (d. 1685/86), connecting via Anne Burton's 1693 marriage to Bartholomew Stovall Sr."
+    },
+    {
+      "line": "paternal-askew-outlaw-read",
+      "year_range": "1652–1717",
+      "place": "Norfolk, England → Norfolk & Isle of Wight Counties, Virginia",
+      "lat": 36.8508,
+      "lng": -76.2859,
+      "generation": "Gen 12–9",
+      "summary": "Colonial Tidewater Virginia entry of English immigrant Edward Outlaw I (ca. 1652–1714) and the Isle of Wight County Askew family."
+    },
+    {
+      "line": "paternal-askew-outlaw-read",
+      "year_range": "1717–1835",
+      "place": "Chowan & Bertie Counties, North Carolina",
+      "lat": 36.0682,
+      "lng": -76.9686,
+      "generation": "Gen 11–7",
+      "summary": "Four generations of the Askew and Outlaw families in northeastern North Carolina (Ralph Outlaw Sr., Edward Outlaw, David Askew & Millicent Outlaw, Josiah Askew & Mary Outlaw) before Aaron Outlaw Askew migrated to Panola County, Mississippi."
+    },
+    {
+      "line": "paternal-askew-outlaw-read",
+      "year_range": "1831–1874",
+      "place": "Decatur, Macon County, Illinois",
+      "lat": 39.8403,
+      "lng": -88.9548,
+      "generation": "Gen 7–6",
+      "summary": "Virginia-born pioneer physician Dr. Thomas Hill Read (1798–1874) served as Macon County Treasurer and Probate Judge; his daughter Mary Sophronia Read was born here in 1841 before marrying John Outlaw Askew in Mississippi."
+    },
+    {
+      "line": "maternal-groff-wiggin",
+      "year_range": "1865–1887",
+      "place": "Allenwood, Union County, Pennsylvania",
+      "lat": 41.107,
+      "lng": -76.9008,
+      "generation": "Gen 6",
+      "summary": "Pennsylvania origins of Dr. William D. Groff (1865–1936), who migrated west to Nortonville, Kansas in 1887."
+    },
+    {
+      "line": "maternal-groff-wiggin",
+      "year_range": "1887–1936",
+      "place": "Nortonville, Jefferson County, Kansas",
+      "lat": 39.4158,
+      "lng": -95.3316,
+      "generation": "Gen 6–5",
+      "summary": "Home of Dr. William D. Groff (40+ years as pioneer northeast Kansas physician & partner in Webb & Groff) and birthplace of Vera Frances Groff (1890–1985, wife of Lt. Col. William Barrow Collett Jr.)."
+    },
+    {
+      "line": "maternal-groff-wiggin",
+      "year_range": "1890–1946",
+      "place": "Ellsworth, Kansas & Pittsburgh, Pennsylvania",
+      "lat": 40.4406,
+      "lng": -79.9959,
+      "generation": "Gen 6–4",
+      "summary": "Convergence of the Wiggin (Ellsworth, KS; Staffordshire & Wexford roots) and Wegele/Glenn (Pittsburgh, PA; Baden, Germany roots) lines in Lila Grace Wiggin (b. 1923, Pittsburgh, PA, wife of Groff Collett)."
     }
   ],
   "gaps_and_questions": [
@@ -1535,24 +3668,66 @@
       "area": "Maternal Grandmother Line (Constance 'Connie' Hagen)",
       "question": "Who are Constance Hagen's parents in Wisconsin?",
       "why_it_matters": "Constance Hagen married Kent Groff Collett in Wisconsin Rapids, WI on Jan 22, 1972 (mother of Jamie Marie Collett Stovall). Adding her parents' names would open the Hagen maternal-grandmother branch."
+    },
+    {
+      "area": "Sara Clementine Ewing (Gen 6, m. Dr. William Tatum Stovall)",
+      "question": "Who were Sara Clementine Ewing's parents in Alabama (likely Lawrence County, AL) before her marriage to Dr. William Tatum Stovall and death on May 12, 1873?",
+      "why_it_matters": "Her exact Ewing parents are not yet conclusively indexed in open online records; confirming them would unlock the Ewing Scots-Irish line."
+    },
+    {
+      "area": "Willie O. Fletcher's Father (Gen 5, Cleveland, Bolivar County, MS)",
+      "question": "What was the full given name of N. E. Fletcher (husband of Mrs. N. E. Fletcher of Cleveland, MS, parents of Willie O. Fletcher Stovall)?",
+      "why_it_matters": "This is the origin of the 'Fletcher' name carried by three generations of William Fletcher Stovalls."
     }
   ],
   "branches": [
     {
       "id": "paternal-stovall",
       "label": "Stovall (Paternal)",
-      "origin": "Surrey, England (1555)",
-      "generations_traced": 13,
-      "generations_verified": 11,
+      "origin": "Albury & Cranleigh, Surrey, England (1510–1555)",
+      "generations_traced": 14,
+      "generations_verified": 13,
       "color": "#8B5E3C"
+    },
+    {
+      "id": "paternal-burton-hatcher",
+      "label": "Burton & Hatcher (Colonial Virginia)",
+      "origin": "England → Henrico County, Virginia (1613–1634)",
+      "generations_traced": 12,
+      "generations_verified": 11,
+      "color": "#A0522D"
+    },
+    {
+      "id": "paternal-askew-outlaw-read",
+      "label": "Askew, Outlaw & Read (VA / NC / IL / MS)",
+      "origin": "Norfolk, England → VA → NC → IL → Panola Co., MS (1652)",
+      "generations_traced": 12,
+      "generations_verified": 8,
+      "color": "#B87333"
     },
     {
       "id": "maternal-collett",
       "label": "Collett (Maternal)",
-      "origin": "Staffordshire, England (1646)",
+      "origin": "Mavesyn Ridware & Wolverhampton, Staffordshire, England (1646)",
       "generations_traced": 13,
       "generations_verified": 9,
       "color": "#2E6F6B"
+    },
+    {
+      "id": "maternal-heermance-fonda",
+      "label": "Heermance & Fonda (Dutch New Netherland)",
+      "origin": "Friesland (1500) & Drenthe (1590), Netherlands → Albany & Hudson Valley, NY (1651)",
+      "generations_traced": 17,
+      "generations_verified": 13,
+      "color": "#1F5E8C"
+    },
+    {
+      "id": "maternal-groff-wiggin",
+      "label": "Groff, Webb, Wiggin & Wegele (PA / KS)",
+      "origin": "Union County, PA (1865), Ellsworth, KS & Pittsburgh, PA",
+      "generations_traced": 6,
+      "generations_verified": 6,
+      "color": "#4A7C59"
     },
     {
       "id": "paternal-grandmother-maxwell",
@@ -1562,5 +3737,140 @@
       "generations_verified": 3,
       "color": "#6B5B95"
     }
-  ]
+  ],
+  "archive": {
+    "stories_path": "archive/stories.md",
+    "gedcom_path": "stovall-family.ged",
+    "media_manifest_path": "archive/media",
+    "articles": [
+      {
+        "filename": "01-jellis-douw-fonda-1651-distiller-and-patriot-line.md",
+        "path": "archive/articles/01-jellis-douw-fonda-1651-distiller-and-patriot-line.md",
+        "title": "Jellis Douw Fonda (1615–1659) & the Hudson Valley Fonda Patriots",
+        "person_ids": [
+          "gen13-jellis-douw-fonda",
+          "gen12-douw-jellis-fonda",
+          "gen11-jan-douw-fonda",
+          "gen10-abraham-janse-fonda",
+          "gen9-johannes-abraham-fonda",
+          "gen8-isaac-dubois-fonda",
+          "gen7-elizabeth-melius-fonda"
+        ],
+        "source_url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf"
+      },
+      {
+        "filename": "02-william-hatcher-henrico-burgess-and-bacons-rebellion.md",
+        "path": "archive/articles/02-william-hatcher-henrico-burgess-and-bacons-rebellion.md",
+        "title": "Burgess William Hatcher (c. 1613–1680) & Thomas Burton of Cobbs",
+        "person_ids": [
+          "gen12-william-hatcher-sr",
+          "gen11-william-hatcher-jr",
+          "gen11-thomas-burton-of-cobbs",
+          "gen11-susannah-hatcher-burton",
+          "gen10-anne-burton"
+        ],
+        "source_url": "https://henrico.gov/locations/william-hatcher/"
+      },
+      {
+        "filename": "03-bartholomew-stovall-1684-indenture-and-deep-creek-patent.md",
+        "path": "archive/articles/03-bartholomew-stovall-1684-indenture-and-deep-creek-patent.md",
+        "title": "Bartholomew Stovall (1665–1721): From Albury, Surrey to Jamestown, Virginia",
+        "person_ids": [
+          "gen10-bartholomew-stovall",
+          "gen11-george-stovold",
+          "gen11-joan-tickner",
+          "gen12-bartholomew-tickner"
+        ],
+        "source_url": "https://www.wikitree.com/wiki/Stovall-12"
+      },
+      {
+        "filename": "04-mary-polly-hicks-stovall-the-iron-lady.md",
+        "path": "archive/articles/04-mary-polly-hicks-stovall-the-iron-lady.md",
+        "title": "Mary 'Polly' Hicks Stovall (1751–1845): 'The Iron Lady' of Mississippi",
+        "person_ids": [
+          "gen8-mary-polly-hicks",
+          "gen8-josiah-stovall-sr",
+          "gen7-william-stovall"
+        ],
+        "source_url": "https://www.findagrave.com/memorial/16268115/mary-stovall"
+      },
+      {
+        "filename": "05-peter-simpson-stovall-mississippi-state-treasurer.md",
+        "path": "archive/articles/05-peter-simpson-stovall-mississippi-state-treasurer.md",
+        "title": "Peter Simpson Stovall (1863–1922) & the Askew / Read Families",
+        "person_ids": [
+          "gen5-peter-simpson-stovall",
+          "gen5-anna-read-askew",
+          "gen6-john-outlaw-askew",
+          "gen6-mary-sophronia-read",
+          "gen7-thomas-hill-read"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Mississippi_State_Treasurer"
+      },
+      {
+        "filename": "06-wb-collett-history-of-atchison-county-kansas-1916.md",
+        "path": "archive/articles/06-wb-collett-history-of-atchison-county-kansas-1916.md",
+        "title": "W. B. Collett & John Collett — History of Atchison County, Kansas (1916)",
+        "person_ids": [
+          "gen6-robert-william-barrow-collett",
+          "gen6-annie-heermance",
+          "gen7-john-collett-1832",
+          "gen7-mary-elizabeth-heuston",
+          "gen5-william-barrow-collett-jr"
+        ],
+        "source_url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/"
+      },
+      {
+        "filename": "07-dr-william-d-groff-nortonville-kansas-and-groff-collett-2021.md",
+        "path": "archive/articles/07-dr-william-d-groff-nortonville-kansas-and-groff-collett-2021.md",
+        "title": "Dr. William D. Groff (1865–1936) & Groff Collett (1923–2021)",
+        "person_ids": [
+          "gen6-william-d-groff",
+          "gen6-florence-webb",
+          "gen5-vera-frances-groff",
+          "gen4-groff-collett",
+          "gen4-lila-grace-wiggin"
+        ],
+        "source_url": "https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html"
+      }
+    ],
+    "media": [
+      {
+        "filename": "albury-old-parish-church-surrey.jpg",
+        "path": "archive/media/albury-old-parish-church-surrey.jpg",
+        "person_id": "gen10-bartholomew-stovall",
+        "person_ids": [
+          "gen10-bartholomew-stovall",
+          "gen11-george-stovold",
+          "gen11-joan-tickner",
+          "gen12-bartholomew-tickner",
+          "gen13-thomas-tickner",
+          "gen13-alice-frauncis",
+          "gen14-bartholomew-frauncis"
+        ],
+        "title": "Old St Peter and St Paul's Church, Albury, Surrey, England",
+        "caption": "The medieval Grade I listed parish church of Albury, Surrey, where generations of the Stovold/Stovall, Tickner, and Frauncis families were baptized, married, and buried from the 1500s through the 1680s, including Bartholomew Stovall (b. 1665).",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Old_St_Peter_and_Paul_Albury_view_from_south-east.jpg",
+        "license": "CC BY-SA (Wikimedia Commons)",
+        "attribution": "Wikimedia Commons contributor (Old St Peter and Paul Albury view from south-east)",
+        "public_path": "/archive/media/albury-old-parish-church-surrey.jpg"
+      },
+      {
+        "filename": "william-hatcher-henrico-marker.jpg",
+        "path": "archive/media/william-hatcher-henrico-marker.jpg",
+        "person_id": "gen12-william-hatcher-sr",
+        "person_ids": [
+          "gen12-william-hatcher-sr",
+          "gen11-william-hatcher-jr",
+          "gen10-anne-burton"
+        ],
+        "title": "William Hatcher Historical Marker (HC-46), Henrico County, Virginia",
+        "caption": "Official Henrico County historical marker (3300 New Market Road, Henrico, VA) commemorating English merchant, planter, and Virginia House of Burgesses member William Hatcher (c. 1613–c. 1680), who patented over 1,000 acres along the James River and was publicly censured and fined by Governor Berkeley for supporting Bacon's Rebellion in 1676.",
+        "source_url": "https://henrico.gov/locations/william-hatcher/",
+        "license": "Public government historical marker (Henrico County, Virginia)",
+        "attribution": "Henrico County, Virginia (henrico.gov)",
+        "public_path": "/archive/media/william-hatcher-henrico-marker.jpg"
+      }
+    ]
+  }
 }

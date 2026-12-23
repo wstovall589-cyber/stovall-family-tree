@@ -1,10 +1,15 @@
 export type Confidence = 'verified' | 'probable' | 'needs_confirmation'
 
-export type LineId =
-  | 'paternal'
-  | 'maternal-spouse'
+export type LineId = string
+
+export type BranchId =
+  | 'paternal-stovall'
+  | 'paternal-burton-hatcher'
+  | 'paternal-askew-outlaw-read'
   | 'paternal-grandmother-maxwell'
   | 'maternal-collett'
+  | 'maternal-heermance-fonda'
+  | 'maternal-groff-wiggin'
 
 export interface Source {
   title: string
@@ -32,7 +37,7 @@ export interface Person {
 }
 
 export interface MigrationStop {
-  line: 'paternal-stovall' | 'maternal-collett'
+  line: string
   year_range: string
   place: string
   lat: number
@@ -69,6 +74,6 @@ export interface LineageFile {
   branches: BranchMeta[]
 }
 
-export type BranchFilter = 'all' | 'stovall' | 'collett' | 'allied'
+export type BranchFilter = 'all' | BranchId
 export type AppView = 'tree' | 'artifacts' | 'timeline' | 'places' | 'summary'
-export type TreeMode = 'fan' | 'list'
+export type TreeMode = 'fan' | 'sides' | 'list'

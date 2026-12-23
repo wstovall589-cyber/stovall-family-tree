@@ -4,10 +4,10 @@ const data = JSON.parse(readFileSync(new URL('../src/data/lineage.json', import.
 const ids = new Set(data.people.map((person) => person.id))
 const errors = []
 
-if (data.people.length !== 40) errors.push(`people ${data.people.length}`)
-if (data.migration_stops.length !== 16) errors.push(`stops ${data.migration_stops.length}`)
-if (data.generations_traced_verified_or_probable !== 13) errors.push('generations')
-if (data.earliest_documented_year !== 1555) errors.push('year')
+if (data.people.length !== 112) errors.push(`people ${data.people.length}`)
+if (data.migration_stops.length !== 27) errors.push(`stops ${data.migration_stops.length}`)
+if (data.generations_traced_verified_or_probable !== 17) errors.push('generations')
+if (data.earliest_documented_year !== 1500) errors.push('year')
 
 const allowed = new Set(['verified', 'probable', 'needs_confirmation'])
 for (const person of data.people) {
@@ -26,15 +26,25 @@ for (const person of data.people) {
 }
 
 const root = 'gen1-william-fletcher-stovall-iii'
-for (const person of data.people) {
-  let current = person.id
+const allied = new Set(['gen11-william-hatcher-jr', 'gen12-william-hatcher-sr'])
+const byId = new Map(data.people.map((person) => [person.id, person]))
+function reachesRoot(start) {
+  const queue = [start]
   const seen = new Set()
-  while (current && current !== root && !seen.has(current)) {
-    seen.add(current)
-    const child = data.people.find((candidate) => candidate.parents.includes(current))
-    current = child?.id
+  while (queue.length) {
+    const id = queue.shift()
+    if (id === root) return true
+    if (seen.has(id)) continue
+    seen.add(id)
+    for (const child of childOf.get(id) ?? []) queue.push(child)
   }
-  if (current !== root) errors.push(`disconnected ${person.id}`)
+  return false
+}
+for (const person of data.people) {
+  if (!reachesRoot(person.id) && !allied.has(person.id)) errors.push(`disconnected ${person.id}`)
+  for (const parent of person.parents) {
+    if (!byId.has(parent)) errors.push(`missing parent ${parent} of ${person.id}`)
+  }
 }
 
 for (const stop of data.migration_stops) {

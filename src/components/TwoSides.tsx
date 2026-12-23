@@ -1,0 +1,253 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { useApp } from '../app-state'
+import { byId, lifespan, matchesBranch, paletteFor, resolvedParents, ROOT_ID, shortName } from '../lib/genealogy'
+import type { Person } from '../types'
+
+const NODE_W = 156
+const NODE_H = 48
+const COL = 196
+const ROW = 12
+
+interface LocalNode {
+  id: string
+  depth: number
+  y: number
+  parentIds: string[]
+}
+
+export function TwoSides({ maxGeneration }: { maxGeneration: number }) {
+  const app = useApp()
+  const frame = useRef<HTMLDivElement>(null)
+  const [camera, setCamera] = useState({ x: 0, y: 0, k: 0.92 })
+  const drag = useRef<{ x: number; y: number; ox: number; oy: number } | null>(null)
+  const layout = useMemo(() => buildLayout(maxGeneration), [maxGeneration])
+  const rootNode = layout.nodes.find((node) => node.id === ROOT_ID)
+  const anchorX = (rootNode?.x ?? layout.width / 2) + (rootNode ? 88 : 0)
+  const anchorY = (rootNode?.y ?? layout.height / 2) + (rootNode ? 29 : 0)
+
+  useEffect(() => {
+    const width = frame.current?.clientWidth ?? 1100
+    setCamera({ x: 0, y: 0, k: openingScale(width, maxGeneration) })
+  }, [maxGeneration])
+
+  return (
+    <div
+      ref={frame}
+      className="relative h-full touch-none"
+      onPointerDown={(event) => {
+        if (event.button !== 0) return
+        if ((event.target as Element).closest('[data-person-id]')) return
+        drag.current = { x: event.clientX, y: event.clientY, ox: camera.x, oy: camera.y }
+      }}
+      onPointerMove={(event) => {
+        if (!drag.current) return
+        setCamera((current) => ({
+          ...current,
+          x: drag.current!.ox + event.clientX - drag.current!.x,
+          y: drag.current!.oy + event.clientY - drag.current!.y,
+        }))
+      }}
+      onPointerUp={() => {
+        drag.current = null
+      }}
+      onWheel={(event) => {
+        const factor = event.deltaY < 0 ? 1.08 : 0.92
+        setCamera((current) => ({ ...current, k: clamp(current.k * factor, 0.28, 2.2) }))
+      }}
+    >
+      <div
+        className="absolute left-1/2 top-1/2"
+        style={{ transform: `translate(${camera.x}px, ${camera.y}px) scale(${camera.k})`, transformOrigin: '0 0' }}
+      >
+        <div className="relative" style={{ width: layout.width, height: layout.height, marginLeft: -anchorX, marginTop: -anchorY }}>
+          <svg className="absolute inset-0 h-full w-full" width={layout.width} height={layout.height}>
+            {layout.edges.map((edge) => (
+              <path key={edge.key} d={edge.d} fill="none" stroke="#D9D1C6" strokeWidth="1.4" />
+            ))}
+          </svg>
+          {layout.nodes.map((node) => {
+            const person = byId.get(node.id)
+            if (!person) return null
+            const colors = paletteFor(person)
+            const dim = !matchesBranch(person, app.branch)
+            return (
+              <button
+                key={node.id}
+                data-person-id={node.id}
+                onClick={() => app.openPerson(node.id)}
+                className="absolute overflow-hidden rounded-lg border px-2 py-1 text-left shadow-sm"
+                style={{
+                  left: node.x,
+                  top: node.y,
+                  width: node.id === ROOT_ID ? 176 : NODE_W,
+                  height: node.id === ROOT_ID ? 58 : NODE_H,
+                  background: colors.fill,
+                  borderColor: colors.accent,
+                  opacity: dim ? 0.35 : 1,
+                }}
+              >
+                <span className="block truncate font-serif text-[13px] leading-tight" style={{ color: colors.ink }}>
+                  {shortName(person.name)}
+                </span>
+                <span className="block truncate text-[10px] text-[#6F675E]">{lifespan(person)}</span>
+              </button>
+            )
+          })}
+        </div>
+      </div>
+      <div className="absolute bottom-3 right-3 z-20 flex items-center gap-1 rounded-full border border-line bg-white/90 p-1 shadow-sm">
+        <Zoom label="Zoom out" onClick={() => setCamera((current) => ({ ...current, k: clamp(current.k / 1.2, 0.28, 2.2) }))}>
+          −
+        </Zoom>
+        <span className="w-12 text-center text-xs tabular-nums text-muted">{Math.round(camera.k * 100)}%</span>
+        <Zoom label="Zoom in" onClick={() => setCamera((current) => ({ ...current, k: clamp(current.k * 1.2, 0.28, 2.2) }))}>
+          +
+        </Zoom>
+        <Zoom
+          label="Reset view"
+          onClick={() => {
+            const width = frame.current?.clientWidth ?? 1100
+            setCamera({ x: 0, y: 0, k: openingScale(width, maxGeneration) })
+          }}
+        >
+          ↺
+        </Zoom>
+      </div>
+    </div>
+  )
+}
+
+function Zoom({ label, onClick, children }: { label: string; onClick: () => void; children: string }) {
+  return (
+    <button aria-label={label} className="grid h-8 w-8 place-items-center rounded-full text-sm hover:bg-[#F4F1EA]" onClick={onClick}>
+      {children}
+    </button>
+  )
+}
+
+function buildLayout(maxGeneration: number) {
+  const root = byId.get(ROOT_ID)
+  const fatherId = root?.parents[0]
+  const motherId = root?.parents[1]
+  const left = fatherId ? layoutBranch(fatherId, maxGeneration) : null
+  const right = motherId ? layoutBranch(motherId, maxGeneration) : null
+  const nodes: { id: string; x: number; y: number }[] = []
+  const edges: { key: string; d: string }[] = []
+
+  const placeSide = (tree: ReturnType<typeof layoutBranch> | null, direction: -1 | 1) => {
+    if (!tree) return
+    const shift = -tree.anchor
+    for (const node of tree.nodes) {
+      const x = direction * (node.depth + 1) * COL + (direction < 0 ? -NODE_W : 0)
+      const y = node.y + shift
+      nodes.push({ id: node.id, x, y })
+    }
+  }
+  placeSide(left, -1)
+  placeSide(right, 1)
+
+  const rootX = -88
+  const rootY = -29
+  nodes.push({ id: ROOT_ID, x: rootX, y: rootY })
+
+  const at = new Map(nodes.map((node) => [node.id, node]))
+  const connect = (fromId: string, toId: string) => {
+    const from = at.get(fromId)
+    const to = at.get(toId)
+    if (!from || !to) return
+    const x1 = from.x + (from.id === ROOT_ID ? 176 : NODE_W) / 2
+    const y1 = from.y + (from.id === ROOT_ID ? 58 : NODE_H) / 2
+    const x2 = to.x + NODE_W / 2
+    const y2 = to.y + NODE_H / 2
+    const mid = (x1 + x2) / 2
+    edges.push({ key: `${fromId}-${toId}`, d: `M ${x1} ${y1} C ${mid} ${y1}, ${mid} ${y2}, ${x2} ${y2}` })
+  }
+  if (fatherId) connect(ROOT_ID, fatherId)
+  if (motherId) connect(ROOT_ID, motherId)
+  for (const tree of [left, right]) {
+    if (!tree) continue
+    for (const node of tree.nodes) {
+      for (const parentId of node.parentIds) connect(node.id, parentId)
+    }
+  }
+
+  let minX = 0
+  let minY = 0
+  let maxX = 200
+  let maxY = 80
+  for (const node of nodes) {
+    minX = Math.min(minX, node.x)
+    minY = Math.min(minY, node.y)
+    maxX = Math.max(maxX, node.x + 180)
+    maxY = Math.max(maxY, node.y + 64)
+  }
+  const pad = 32
+  const width = maxX - minX + pad * 2
+  const height = maxY - minY + pad * 2
+  return {
+    width,
+    height,
+    nodes: nodes.map((node) => ({ ...node, x: node.x - minX + pad, y: node.y - minY + pad })),
+    edges: edges.map((edge) => ({
+      ...edge,
+      d: shiftPath(edge.d, -minX + pad, -minY + pad),
+    })),
+  }
+}
+
+function shiftPath(path: string, dx: number, dy: number): string {
+  return path.replace(/-?\d+(\.\d+)?/g, (value, _fraction, offset: number) => {
+    const index = path.slice(0, offset).match(/-?\d+(\.\d+)?/g)?.length ?? 0
+    const number = Number(value)
+    return String(Math.round((index % 2 === 0 ? number + dx : number + dy) * 10) / 10)
+  })
+}
+
+function layoutBranch(rootId: string, maxGeneration: number) {
+  const seen = new Set<string>()
+  function walk(id: string, depth: number): { nodes: LocalNode[]; height: number; anchor: number } {
+    const person = byId.get(id)
+    if (!person || seen.has(id)) return { nodes: [], height: NODE_H, anchor: NODE_H / 2 }
+    seen.add(id)
+    const parents = chartParents(person, maxGeneration)
+    if (!parents.length) {
+      return { nodes: [{ id, depth, y: 0, parentIds: [] }], height: NODE_H, anchor: NODE_H / 2 }
+    }
+    let cursor = 0
+    const nodes: LocalNode[] = []
+    const anchors: number[] = []
+    for (const parent of parents) {
+      const sub = walk(parent.id, depth + 1)
+      if (!sub.nodes.length) continue
+      for (const node of sub.nodes) nodes.push({ ...node, y: node.y + cursor })
+      anchors.push(cursor + sub.anchor)
+      cursor += sub.height + ROW
+    }
+    if (!anchors.length) {
+      return { nodes: [{ id, depth, y: 0, parentIds: [] }], height: NODE_H, anchor: NODE_H / 2 }
+    }
+    const total = cursor - ROW
+    const anchor = (anchors[0] + anchors[anchors.length - 1]) / 2
+    nodes.push({ id, depth, y: anchor - NODE_H / 2, parentIds: parents.map((parent) => parent.id) })
+    return { nodes, height: Math.max(total, NODE_H), anchor }
+  }
+  return walk(rootId, 0)
+}
+
+function chartParents(person: Person, maxGeneration: number): Person[] {
+  const parents = resolvedParents(person).filter((parent) => parent.generation <= maxGeneration)
+  if (person.id === 'gen11-susannah-hatcher-burton') {
+    const extra = byId.get('gen11-william-hatcher-jr')
+    if (extra && extra.generation <= maxGeneration && !parents.some((parent) => parent.id === extra.id)) parents.push(extra)
+  }
+  return parents
+}
+
+function openingScale(width: number, maxGeneration: number) {
+  if (width < 800) return Math.min(0.72, (width * 0.88) / 740)
+  return maxGeneration >= 17 ? 0.34 : 0.92
+}
+
+function clamp(value: number, min: number, max: number) {
+  return Math.min(max, Math.max(min, value))
+}

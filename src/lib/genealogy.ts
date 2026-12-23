@@ -1,5 +1,5 @@
 import raw from '../data/lineage.json'
-import type { BranchFilter, Confidence, LineageFile, Person } from '../types'
+import type { BranchFilter, BranchId, Confidence, LineageFile, Person } from '../types'
 
 export const lineage = raw as unknown as LineageFile
 export const people: Person[] = lineage.people
@@ -93,15 +93,38 @@ export function lifespanLong(person: Person): string {
   return 'Dates unrecorded'
 }
 
-export type FamilyBranch = 'stovall' | 'collett' | 'allied'
+export type FamilyBranch = BranchId
 
-export function branchOf(person: Person): FamilyBranch {
-  if (person.line === 'paternal-grandmother-maxwell') return 'allied'
-  if (person.line === 'maternal-collett') return 'collett'
-  if (person.line === 'maternal-spouse' && /fletcher|askew/i.test(`${person.id} ${person.name}`)) {
-    return 'allied'
-  }
-  return 'stovall'
+export const BRANCH_SHORT: { id: BranchId; label: string }[] = [
+  { id: 'paternal-stovall', label: 'Stovall' },
+  { id: 'paternal-burton-hatcher', label: 'Burton & Hatcher' },
+  { id: 'paternal-askew-outlaw-read', label: 'Askew & Read' },
+  { id: 'paternal-grandmother-maxwell', label: 'Maxwell' },
+  { id: 'maternal-collett', label: 'Collett' },
+  { id: 'maternal-heermance-fonda', label: 'Fonda' },
+  { id: 'maternal-groff-wiggin', label: 'Groff' },
+]
+
+export function branchMeta(id: BranchId) {
+  return lineage.branches.find((branch) => branch.id === id) ?? lineage.branches[0]
+}
+
+export function branchOf(person: Person): BranchId {
+  const line = person.line
+  if (line === 'paternal' || line === 'paternal-stovall-surrey' || line === 'paternal-allied-south') return 'paternal-stovall'
+  if (line === 'paternal-burton-hatcher') return 'paternal-burton-hatcher'
+  if (line === 'paternal-askew-outlaw-read') return 'paternal-askew-outlaw-read'
+  if (line === 'paternal-grandmother-maxwell') return 'paternal-grandmother-maxwell'
+  if (line === 'maternal-collett') return 'maternal-collett'
+  if (line === 'maternal-heermance-fonda') return 'maternal-heermance-fonda'
+  if (line === 'maternal-groff-wiggin') return 'maternal-groff-wiggin'
+  const id = person.id
+  if (/burton|hatcher/.test(id)) return 'paternal-burton-hatcher'
+  if (/askew|outlaw|read|hewlett|allen/.test(id) && !/fletcher/.test(id)) return 'paternal-askew-outlaw-read'
+  if (/heermance|fonda|heuston|melius/.test(id)) return 'maternal-heermance-fonda'
+  if (/wiggin|groff|wegele|webb|hagen/.test(id)) return 'maternal-groff-wiggin'
+  if (/maxwell/.test(id)) return 'paternal-grandmother-maxwell'
+  return 'paternal-stovall'
 }
 
 export function matchesBranch(person: Person, filter: BranchFilter): boolean {
@@ -122,11 +145,16 @@ export interface Palette {
 }
 
 export function paletteFor(person: Person): Palette {
-  const branch = branchOf(person)
-  if (branch === 'allied') return { fill: '#D7E2EE', ink: '#24364A', accent: '#5E738C' }
-  if (branch === 'collett') return { fill: '#D5E4CC', ink: '#243528', accent: '#5C7A50' }
-  if (person.line === 'maternal-spouse') return { fill: '#F3E2D0', ink: '#5C3418', accent: '#C48A5A' }
-  return { fill: '#EBCFB6', ink: '#5A3014', accent: '#C17A45' }
+  const color = branchMeta(branchOf(person)).color
+  return { fill: mixHex(color, '#F6F1E8', 0.74), ink: mixHex(color, '#1C140E', 0.62), accent: color }
+}
+
+function mixHex(from: string, to: string, amount: number): string {
+  const parse = (hex: string) => [1, 3, 5].map((index) => Number.parseInt(hex.slice(index, index + 2), 16))
+  const left = parse(from)
+  const right = parse(to)
+  const mixed = left.map((value, index) => Math.round(value + (right[index] - value) * amount))
+  return `#${mixed.map((value) => value.toString(16).padStart(2, '0')).join('')}`
 }
 
 export function resolvedParents(person: Person): Person[] {
@@ -145,7 +173,16 @@ export function humanizeRef(ref: string): string {
 
 export function spousePerson(person: Person): Person | null {
   if (person.spouse_id && byId.has(person.spouse_id)) return byId.get(person.spouse_id) ?? null
-  return people.find((candidate) => candidate.spouse_id === person.id) ?? null
+  const reverse = people.find((candidate) => candidate.spouse_id === person.id)
+  if (reverse) return reverse
+  const hint = (person.spouse ?? '').toLowerCase()
+  if (!hint) return null
+  const ranked = people
+    .filter((candidate) => candidate.id !== person.id)
+    .map((candidate) => ({ candidate, name: shortName(candidate.name).toLowerCase() }))
+    .filter((row) => row.name.length > 8 && hint.includes(row.name))
+    .sort((a, b) => b.name.length - a.name.length)
+  return ranked[0]?.candidate ?? null
 }
 
 export function profileChildren(person: Person): Person[] {
@@ -171,19 +208,55 @@ export function siblingRecords(person: Person): { profiles: Person[]; named: str
   }
 }
 
-export function pathToRoot(id: string): Person[] {
-  const path: Person[] = []
-  const seen = new Set<string>()
-  let current = byId.get(id)
-  while (current && !seen.has(current.id)) {
-    path.push(current)
-    seen.add(current.id)
-    if (current.id === ROOT_ID) break
-    const child = people.find((candidate) => candidate.parents.includes(current!.id))
-    if (!child) break
-    current = child
+const childrenOf = new Map<string, string[]>()
+for (const person of people) {
+  for (const parentId of person.parents) {
+    if (!byId.has(parentId)) continue
+    const list = childrenOf.get(parentId) ?? []
+    list.push(person.id)
+    childrenOf.set(parentId, list)
   }
-  return path
+}
+
+export function pathToRoot(id: string): Person[] {
+  const start = byId.get(id)
+  if (!start) return []
+  if (id === ROOT_ID) return [start]
+  const previous = new Map<string, string | null>()
+  const queue = [id]
+  previous.set(id, null)
+  let found = false
+  while (queue.length) {
+    const current = queue.shift()
+    if (!current) break
+    if (current === ROOT_ID) {
+      found = true
+      break
+    }
+    for (const childId of childrenOf.get(current) ?? []) {
+      if (previous.has(childId)) continue
+      previous.set(childId, current)
+      queue.push(childId)
+    }
+  }
+  if (!found) return [start]
+  const chain: string[] = []
+  let cursor: string | null = ROOT_ID
+  while (cursor) {
+    chain.push(cursor)
+    cursor = previous.get(cursor) ?? null
+  }
+  chain.reverse()
+  return chain.map((personId) => byId.get(personId)).filter((person): person is Person => Boolean(person))
+}
+
+export function sideOf(person: Person): 'home' | 'paternal' | 'maternal' {
+  if (person.id === ROOT_ID) return 'home'
+  const path = pathToRoot(person.id)
+  const root = byId.get(ROOT_ID)
+  if (!root || path.at(-1)?.id !== ROOT_ID) return person.line.startsWith('maternal') ? 'maternal' : 'paternal'
+  const through = root.parents.find((parentId) => path.some((node) => node.id === parentId))
+  return through === root.parents[1] ? 'maternal' : 'paternal'
 }
 
 function ordinal(value: number): string {
@@ -199,7 +272,10 @@ function ordinal(value: number): string {
 export function relationshipLabel(person: Person): string {
   if (person.id === ROOT_ID) return 'Home person'
   const path = pathToRoot(person.id)
-  if (path.at(-1)?.id !== ROOT_ID) return 'Recorded relative'
+  if (path.at(-1)?.id !== ROOT_ID) {
+    const meta = branchMeta(branchOf(person))
+    return `${sideOf(person) === 'maternal' ? 'Maternal' : 'Paternal'} allied · ${meta.label}`
+  }
   const steps = path.length - 1
   const child = path[1]
   const female = Boolean(child && child.parents[1] === person.id)
@@ -251,6 +327,7 @@ export function fanNodes(maxGeneration: number): FanNode[] {
       relatedId: person.id,
       sort,
     })
+    if (person.id === 'gen11-susannah-hatcher-burton') visit('gen11-william-hatcher-jr', side, sort + 0.49)
     const refs = person.parents
     const resolved = refs.filter((ref) => {
       const parent = byId.get(ref)
@@ -307,10 +384,12 @@ export function fanNodes(maxGeneration: number): FanNode[] {
 
 export function graphProblems(): string[] {
   const problems: string[] = []
-  if (people.length !== 40) problems.push(`expected 40 people, found ${people.length}`)
-  if (lineage.migration_stops.length !== 16) problems.push('expected 16 migration stops')
+  if (people.length !== 112) problems.push(`expected 112 people, found ${people.length}`)
+  if (lineage.migration_stops.length !== 27) problems.push(`expected 27 migration stops, found ${lineage.migration_stops.length}`)
+  const allied = new Set(['gen11-william-hatcher-jr', 'gen12-william-hatcher-sr'])
   for (const person of people) {
-    if (pathToRoot(person.id).at(-1)?.id !== ROOT_ID) problems.push(`no path to Fletcher: ${person.id}`)
+    const reaches = pathToRoot(person.id).at(-1)?.id === ROOT_ID
+    if (!reaches && !allied.has(person.id)) problems.push(`no path to Fletcher: ${person.id}`)
   }
   return problems
 }

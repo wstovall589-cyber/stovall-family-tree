@@ -1,4 +1,5 @@
 import type { BranchFilter } from '../types'
+import { archiveArtifacts } from './archive'
 import { matchesBranch, people, type FamilyBranch } from './genealogy'
 
 export interface ArtifactFact {
@@ -20,16 +21,19 @@ export interface Artifact {
   sourceTitle: string
   sourceUrl: string
   relatedIds: string[]
+  image?: string
+  body?: string
+  attribution?: string
 }
 
-export const artifacts: Artifact[] = [
+const recordArtifacts: Artifact[] = [
   {
     id: 'booth-indenture',
     title: 'Indenture for the Booth',
     dateLabel: '7 July 1684',
     year: 1684,
     kind: 'Indenture',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary:
       'Bartholomew Stovall signed with his mark, binding himself to merchant John Bright for four years’ passage to Virginia.',
     excerpt:
@@ -53,7 +57,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '8 August 1693',
     year: 1693,
     kind: 'Parish & court record',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary:
       'Henrico County marriage of Bartholomew Stovall and Anne Burton, later confirmed when the court acknowledged her portion as an orphan of Thomas Burton.',
     excerpt:
@@ -75,7 +79,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '16 August 1715',
     year: 1715,
     kind: 'Virginia land grant',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: '318 acres on the south side of the James River at Deep Creek, then Henrico, now Powhatan County.',
     excerpt:
       'On Aug 16, 1715, received a Virginia Land Grant for 318 acres on the south side of the James River at Deep Creek (then Henrico Co., now Powhatan Co., ~30 miles west of Richmond).',
@@ -98,7 +102,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '1993 / 2021',
     year: 1993,
     kind: 'Scholarly genealogy',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary:
       'Neil D. Thompson, FASG, for the Stovall Family Association: eight generations of Stovalls in England and America.',
     excerpt:
@@ -120,7 +124,7 @@ export const artifacts: Artifact[] = [
     dateLabel: 'American Revolution',
     year: 1776,
     kind: 'DAR & NSSAR',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'Private, Granville County Regiment, North Carolina Militia. DAR Patriot #A110795. NSSAR #299119.',
     excerpt:
       'DAR Patriot Ancestor A110795; NSSAR Ancestor #299119. Born 1749 Lunenburg/Henrico Co., VA; died 20 Nov 1798 Lincoln Co., GA; son of John Stovall Sr. and Dorcas.',
@@ -142,7 +146,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '29 July 1781',
     year: 1781,
     kind: 'Will',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'Dated 29 July 1781 and probated November 1781 in Granville County, North Carolina. Dorcas is named. Her maiden name is unproven.',
     excerpt:
       'Son of John Stovall Sr. (1700–1781) and Dorcas; John’s will dated 29 July 1781 in Granville County, NC.',
@@ -163,7 +167,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '12 December 1845',
     year: 1845,
     kind: 'Cemetery transcription',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'MSGenWeb transcription for Mary Hicks Stovall, buried near Byram, Hinds County, Mississippi.',
     excerpt: 'Stovall, Mary Hicks, wf of Josiah b. VA 20 Nov 1751 d. 12 Dec 1845.',
     facts: [
@@ -183,7 +187,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '1958',
     year: 1958,
     kind: 'Compiled genealogy',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'Jewel Davis Scarborough’s entry for Peter Simpson Stovall, son of Dr. William Tatom Stovall and Sarah Clementine Ewing.',
     excerpt:
       'Entry 1-7-5: Peter Simpson Stovall, b. Aug 28, 1863, d. 1922, son of Dr. William Tatom Stovall and Sarah Clementine Ewing; married Annie Read Askew; elected State Treasurer of Mississippi Nov 7, 1911.',
@@ -205,7 +209,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '15 Jan 1912 – 17 Jan 1916',
     year: 1912,
     kind: 'Public office',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'Peter Simpson Stovall, Democrat, in the official list of Mississippi state treasurers. He ran in the 1915 primary and finished fifth.',
     excerpt: 'Peter Simpson Stovall, 31st State Treasurer of Mississippi, Democratic, January 15, 1912 – January 17, 1916.',
     facts: [
@@ -225,7 +229,7 @@ export const artifacts: Artifact[] = [
     dateLabel: 'Cooper Postcard Collection',
     year: 1912,
     kind: 'Archival postcard',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'A historic postcard of the Clinton, Hinds County home, preserved by the Mississippi Department of Archives and History.',
     excerpt: '“Home of P. S. Stovall, Clinton, Mississippi.” (Hinds County).',
     facts: [
@@ -244,7 +248,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '25 March 1946',
     year: 1946,
     kind: 'Newspaper',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'The Greenville Delta Democrat-Times names John A. Stovall as Sheriff and Tax Collector of Washington County.',
     excerpt: 'John A. Stovall listed as Sheriff and Tax Collector of Washington County, Mississippi.',
     facts: [
@@ -264,7 +268,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '1966',
     year: 1966,
     kind: 'Mississippi Supreme Court',
-    branch: 'allied',
+    branch: 'paternal-stovall',
     summary:
       'Willie Fletcher Stovall appears as executor of the estate of her mother, Mrs. N. E. Fletcher of Cleveland, Mississippi.',
     excerpt:
@@ -286,7 +290,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '2 August 2002',
     year: 2002,
     kind: 'Obituary',
-    branch: 'allied',
+    branch: 'paternal-stovall',
     summary:
       'The Troy Messenger names her sons Fletcher and Peter, her daughter Christine, and Fletcher’s wife Corinne of St. Louis.',
     excerpt:
@@ -308,7 +312,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '1974',
     year: 1974,
     kind: 'Company history',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary: 'Fletcher Stovall founded TransChemical, Inc. in St. Louis in 1974. It became a permitted distilled spirits plant in 1985.',
     excerpt: '1974: TransChemical, Inc. founded by Fletcher Stovall. 1985: TransChemical, Inc. becomes a permitted distilled spirits plant.',
     facts: [
@@ -328,7 +332,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '24 April 1867',
     year: 1867,
     kind: 'Passenger arrival',
-    branch: 'collett',
+    branch: 'maternal-collett',
     summary:
       'Mary Elizabeth Heuston and her children, including Robert William Barrow Collett, arrived in New York from Liverpool to join John Collett in Atchison.',
     excerpt:
@@ -352,7 +356,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '17 May 1956',
     year: 1956,
     kind: 'Cemetery record',
-    branch: 'collett',
+    branch: 'maternal-collett',
     summary: 'Section 3, Grave 2206A. WWI aviator, WWII lieutenant colonel, banker. Vera Frances Groff is buried beside him.',
     excerpt:
       '43Q102 William Barrow Collett II born Atchison, KS 2 Sept 1895; WWI 139th & 12th Aero Squadrons; WWII Lt. Col. US Air Corps; died Evanston, IL 17 May 1956; buried Arlington National Cemetery Section 3 Grave 2206A.',
@@ -374,7 +378,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '1640–2014',
     year: 1870,
     kind: 'Family archive',
-    branch: 'collett',
+    branch: 'maternal-collett',
     summary:
       'The Staffordshire line to Kentucky and Michigan. Groff Collett contributed the American branch. References run from 43I2 (Thomas, 1646) to 43T24 (Jamie Marie).',
     excerpt:
@@ -397,7 +401,7 @@ export const artifacts: Artifact[] = [
     dateLabel: '28 December 2021',
     year: 2021,
     kind: 'Obituary',
-    branch: 'collett',
+    branch: 'maternal-collett',
     summary:
       'Ryan Funeral Home. Born Atchison, 1923; died De Pere at 98. Names his granddaughter Jamie (Fletcher, Jr.) Stovall.',
     excerpt:
@@ -420,7 +424,7 @@ export const artifacts: Artifact[] = [
     dateLabel: 'about 1532',
     year: 1532,
     kind: 'Research caution',
-    branch: 'stovall',
+    branch: 'paternal-stovall',
     summary:
       'Many trees list John Stovold of Surrey as the father of George Stovold (1555–1609). The Stovall name study says no record has been found to substantiate it.',
     excerpt:
@@ -437,6 +441,8 @@ export const artifacts: Artifact[] = [
     relatedIds: ['thompson-stovall'],
   },
 ]
+
+export const artifacts: Artifact[] = [...archiveArtifacts, ...recordArtifacts]
 
 export function artifactsFor(filter: BranchFilter): Artifact[] {
   if (filter === 'all') return artifacts

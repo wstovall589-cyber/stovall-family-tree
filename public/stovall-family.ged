@@ -1,0 +1,2367 @@
+0 HEAD
+1 SOUR STOVALL_TREE
+2 NAME Stovall & Collett Family Tree Research Archive
+2 VERS 2.0
+1 DEST ANY
+1 DATE 22 DEC 2026
+1 SUBM @SUBM1@
+1 FILE stovall-family.ged
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @SUBM1@ SUBM
+1 NAME William Fletcher Stovall III
+0 @I1@ INDI
+1 NAME William Fletcher /Stovall/ III
+1 REFN gen1-william-fletcher-stovall-iii
+1 BIRT
+2 PLAC United States
+1 OCCU National Sales Manager, Alcoholic Beverage Division, TransChemical, Inc.
+1 FAMC @F1@
+1 NOTE Generation 1 | Branch: paternal | Confidence: verified. Resides in Kirkwood, Missouri (St. Louis County). Provided starting anchors on Dec 22, 2026 (paternal Stovall line, grandmot
+2 CONC her Corinne Maxwell, mother's maiden name Collett).
+1 SOUR @S1@
+2 NOTE Legal name William Fletcher Stovall III; father born 1968 or 1969 in Houston, TX; grandfather born 1932 in Mississippi.
+0 @I2@ INDI
+1 NAME William Fletcher /Stovall/ Jr.
+1 REFN gen2-william-fletcher-stovall-jr
+1 BIRT
+2 DATE 1968
+2 PLAC Houston, Harris County, Texas
+1 OCCU President, TCI Products Co.
+1 OCCU Director & Treasurer, Transit Terminal, Inc.
+1 FAMC @F2@
+1 FAMS @F1@
+1 NOTE Generation 2 | Branch: paternal | Confidence: verified. Spouse(s): Jamie Marie Collett (Stovall). Resides in Chesterfield, Missouri (St. Louis County). Public corporate filings lis
+2 CONC t him as Director/Treasurer of Transit Terminal, Inc. alongside William Fletcher Stovall Sr. and Marilyn Stovall-Fitzgerald.
+1 SOUR @S2@
+2 NOTE Officers: William Fletcher Stovall, Sr (president, director); William Fletcher Stovall, Jr (director, treasurer); Marilyn Stovall-Fitzgerald (director, secretary).
+1 SOUR @S3@
+2 NOTE William Fletcher Stovall Jr. listed as President of TCI Products Co.
+1 SOUR @S1@
+2 NOTE Father William Fletcher Stovall Jr. born 1968 or 1969 in Houston, TX.
+0 @I3@ INDI
+1 NAME William Fletcher /Stovall/ Sr.
+1 REFN gen3-william-fletcher-stovall-sr
+1 BIRT
+2 DATE 26 SEP 1932
+2 PLAC Greenville, Washington County, Mississippi
+1 OCCU Founder & President, TransChemical, Inc. (est. 1974)
+1 OCCU President & Director, Transit Terminal, Inc.
+1 FAMC @F3@
+1 FAMS @F2@
+1 NOTE Generation 3 | Branch: paternal | Confidence: verified. Spouse(s): Corinne Maxwell Stovall. Born September 26, 1932 in Mississippi (family home in Greenville, Washington County, MS
+2 CONC ). Founded TransChemical, Inc. in St. Louis in 1974 (which became a permitted distilled spirits plant in 1985). Resides in Chesterfield, Missouri (also past address in Fort Myers, 
+2 CONC FL). Confirmed as son of John Askew Stovall Sr. and Willie O. Fletcher via obituaries of his mother (2002) and brothers John A. Stovall Jr. (1999) and Peter Stovall (2008).
+1 SOUR @S4@
+2 NOTE Survivors include two sons and their wives, Fletcher and Corinne Stovall of St. Louis, Missouri and Peter and Merle Anne Stovall of Mt. Home, Arkansas; daughter and her husband, Ch
+3 CONC ristine and Bob Green of Troy.
+1 SOUR @S5@
+2 NOTE His living brothers and sister are Fletcher Stovall of St. Louis, Peter Stovall of Mountain Home, Ark., and Christine Green of Troy, Ala.
+1 SOUR @S6@
+2 NOTE 1974: TransChemical, Inc. founded by Fletcher Stovall. 1985: TransChemical, Inc. becomes a permitted distilled spirits plant.
+1 SOUR @S7@
+2 NOTE Date of Birth: 09/26/1932; lives in Chesterfield, MO; past address 419 E De Soto Ave, Saint Louis, MO 63147.
+0 @I4@ INDI
+1 NAME Corinne Maxwell /Stovall/
+1 REFN gen3-corinne-stovall
+1 BIRT
+2 DATE 29 JUN 1938
+2 PLAC United States (birthplace needs confirmation)
+1 FAMS @F2@
+1 NOTE Generation 3 | Branch: paternal-grandmother-maxwell | Confidence: verified. Spouse(s): William Fletcher Stovall Sr.. Maiden name Maxwell, confirmed by grandson Fletcher Stovall (De
+2 CONC c 22, 2026). Born June 29, 1938 (living; resides in Chesterfield, Missouri and Fort Myers, Lee County, Florida). Confirmed as wife of Fletcher Stovall Sr. in the obituaries of her 
+2 CONC mother-in-law Willie Fletcher Stovall (2002) and brother-in-law Peter Stovall (2008). Her parents and earlier Maxwell ancestors are not yet linked in open public records and await 
+2 CONC confirmation of her parents' names or hometown.
+1 SOUR @S4@
+2 NOTE Survivors include two sons and their wives, Fletcher and Corinne Stovall of St. Louis, Missouri...
+1 SOUR @S1@
+2 NOTE Grandmother Corinne's maiden name is Maxwell.
+1 SOUR @S8@
+2 NOTE Corinne M Stovall, born June 29, 1938, Fort Myers, Lee County, FL; associated with William F Stovall Sr.
+0 @I5@ INDI
+1 NAME John Askew /Stovall/ Sr.
+1 REFN gen4-john-askew-stovall-sr
+1 BIRT
+2 DATE 14 FEB 1902
+2 PLAC Greenville, Washington County, Mississippi
+1 DEAT
+2 DATE MAY 1957
+2 PLAC Mississippi / Missouri (SSN issued MO; family in Washington Co., MS)
+1 OCCU Sheriff and Tax Collector of Washington County, Mississippi
+1 FAMC @F4@
+1 FAMS @F3@
+1 NOTE Generation 4 | Branch: paternal | Confidence: verified. Spouse(s): Willie O. Fletcher. Born Feb 14, 1902 in Greenville, MS, son of Peter Simpson Stovall and Annie Read Askew. Atten
+2 CONC ded the University of Mississippi (Class of 1924, Sigma Alpha Epsilon, Mississippi Gamma chapter). Served as Sheriff and Tax Collector of Washington County, Mississippi in the mid-
+2 CONC 1940s. Died May 1957.
+1 SOUR @S9@
+2 NOTE John Askew Stovall Sr., b. Feb 14, 1902, Greenville, MS, son of Peter S. Stovall and Annie R. Askew, d. May 1957; son John Askew Stovall Jr., b. Dec 20, 1927, Greenville, MS, paren
+3 CONC ts John A. Stovall and Willie Fletcher.
+1 SOUR @S10@
+2 NOTE Lists John Askew Stovall Jr. initiated into Mississippi Gamma as son of John A. Stovall '24.
+1 SOUR @S11@
+2 NOTE John A. Stovall listed as Sheriff and Tax Collector of Washington County, Mississippi.
+1 SOUR @S4@
+2 NOTE Preceded in death by her husband, John A. Stovall, Sr.
+0 @I6@ INDI
+1 NAME Willie O. /Fletcher/
+1 REFN gen4-willie-o-fletcher
+1 BIRT
+2 DATE ABT 1907
+2 PLAC Mississippi
+1 DEAT
+2 DATE 31 JUL 2002
+2 PLAC Troy, Pike County, Alabama
+1 FAMC @F5@
+1 FAMS @F3@
+1 NOTE Generation 4 | Branch: maternal-spouse | Confidence: verified. Spouse(s): John Askew Stovall Sr.. Origin of the 'Fletcher' middle name carried by three generations of William Fletc
+2 CONC her Stovalls. Daughter of Mrs. N. E. Fletcher of Cleveland, Bolivar County, MS (served as Executor of her mother's estate in Mississippi Supreme Court case Fletcher v. Nemitz, 186 
+2 CONC So. 2d 232 (Miss. 1966)). Died July 31, 2002 at age 95 in Troy, AL; buried Aug 3, 2002 in Stoneville-Leland Cemetery, Stoneville, Washington County, MS.
+1 SOUR @S4@
+2 NOTE Willie Fletcher Stovall, 95, of Troy, died July 31, 2002; burial in Stoneville Cemetery in Leland, Miss.
+1 SOUR @S12@
+2 NOTE Graveside services for Willie Fletcher Stovall, 95, of Troy, Ala., in Leland-Stoneville Cemetery, Stoneville.
+1 SOUR @S13@
+2 NOTE Revived by daughter Mrs. Willie Fletcher Stovall, Executor of the Estate of Mrs. N. E. Fletcher of Cleveland, Mississippi.
+0 @I7@ INDI
+1 NAME Peter Simpson /Stovall/
+1 REFN gen5-peter-simpson-stovall
+1 BIRT
+2 DATE 28 AUG 1863
+2 PLAC Mississippi / Lawrence County, Alabama (sources cite MS or Lawrence Co., AL; parents lived in Pontotoc Co., MS by 1860)
+1 DEAT
+2 DATE 12 SEP 1922
+2 PLAC Mississippi (Hinds or Washington County)
+1 OCCU 31st State Treasurer of Mississippi (Jan 15, 1912 – Jan 17, 1916)
+1 OCCU 1915 Democratic Gubernatorial Candidate (finished 5th, 6,706 votes)
+1 FAMC @F6@
+1 FAMS @F4@
+1 NOTE Generation 5 | Branch: paternal | Confidence: verified. Spouse(s): Anna (Annie) Read Askew. Prominent Mississippi political figure from Clinton (Hinds County) and Greenville (Washi
+2 CONC ngton County). Served as 31st Mississippi State Treasurer (1912–1916). A historic postcard of 'Home of P. S. Stovall, Clinton, Mississippi' is preserved in the Mississippi Departme
+2 CONC nt of Archives and History. Member of Sigma Alpha Epsilon (Mississippi Gamma). Married Anna Read Askew on Nov 1, 1888 (or 1889) in Panola County / Tupelo, MS; family records credit
+2 CONC  them with 13–18 children.
+1 SOUR @S14@
+2 NOTE Peter Simpson Stovall, 31st State Treasurer of Mississippi, Democratic, January 15, 1912 – January 17, 1916.
+1 SOUR @S15@
+2 NOTE Entry 1-7-5: Peter Simpson Stovall, b. Aug 28, 1863, d. 1922, son of Dr. William Tatom Stovall and Sarah Clementine Ewing; married Annie Read Askew; elected State Treasurer of Miss
+3 CONC issippi Nov 7, 1911.
+1 SOUR @S16@
+2 NOTE Lists Peter Simpson Stovall (1863–1922) as son of Dr. William Tatum Stovall and Sara Clementine Ewing.
+1 SOUR @S17@
+2 NOTE 'Home of P. S. Stovall, Clinton, Mississippi.' (Hinds County).
+0 @I8@ INDI
+1 NAME Anna Read /Askew/
+1 REFN gen5-anna-read-askew
+1 BIRT
+2 DATE 17 JAN 1871
+2 PLAC Panola County, Mississippi
+1 DEAT
+2 DATE 21 MAR 1958
+2 PLAC Greenville, Washington County, Mississippi
+1 FAMC @F7@
+1 FAMS @F4@
+1 NOTE Generation 5 | Branch: maternal-spouse | Confidence: verified. Spouse(s): Peter Simpson Stovall. Daughter of Confederate veteran John Outlaw Askew (1839–1921) and Mary Sophronia Re
+2 CONC ad (1841–1918) of Askew, Panola County, Mississippi — the community named for the Askew family. Granddaughter of Aaron Outlaw Askew (1804 NC–1881 MS) and Lenora Hewlett (1812–1841)
+2 CONC . Identified as 'Mrs. P. S. Stovall of Greenville, Miss.' in her father's Nov 22, 1921 Commercial Appeal obituary. Daughter of Confederate veteran John Outlaw Askew (for whose fami
+2 CONC ly Askew, Panola County, MS was named) and Mary Sophronia Read (born in Decatur, IL, daughter of Macon County Probate Judge Dr. Thomas Hill Read).
+1 SOUR @S18@
+2 NOTE Daughter Anna Read b. Jan 17, 1871; 1921 Memphis Commercial Appeal obituary lists surviving daughter 'Mrs. P. S. Stovall of Greenville, Miss.'
+0 @I9@ INDI
+1 NAME Dr. William Tatum /Stovall/
+1 REFN gen6-william-tatum-stovall
+1 BIRT
+2 DATE 26 OCT 1828
+2 PLAC Moulton, Lawrence County, Alabama
+1 DEAT
+2 DATE 5 DEC 1906
+2 PLAC Leland, Washington County, Mississippi
+1 OCCU Physician (M.D.)
+1 FAMC @F8@
+1 FAMS @F6@
+1 NOTE Generation 6 | Branch: paternal | Confidence: verified. Spouse(s): Sara Clementine Ewing (m. May 20, 1852, Lawrence Co., AL; d. May 12, 1873); 2nd Lucy J. Ratliff (m. Oct 7, 1874, 
+2 CONC Itawamba Co., MS). Born in Moulton, Lawrence County, Alabama; practiced medicine in Alabama and Mississippi (appears in the 1860 US Census in Pontotoc County, Mississippi). Died at
+2 CONC  age 78 in Leland, Washington County, Mississippi — establishing the family's long connection to the Leland/Greenville area.
+1 SOUR @S16@
+2 NOTE Born 26 Oct 1828 Moulton, Lawrence County, AL; died 5 Dec 1906 Leland, Washington County, MS; son of William Stovall and Cynthia Ann Tatom; married Sara Clementine Ewing 20 May 185
+3 CONC 2; father of Peter Simpson Stovall (1863–1922).
+1 SOUR @S19@
+2 NOTE Documents Dr. William Tatom Stovall (1828–1906), son of William Stovall and Cynthia Ann Tatom, and his son Peter Simpson Stovall.
+0 @I10@ INDI
+1 NAME Sara Clementine /Ewing/
+1 REFN gen6-sara-clementine-ewing
+1 BIRT
+2 PLAC Alabama (likely)
+1 DEAT
+2 DATE 12 MAY 1873
+2 PLAC Mississippi
+1 FAMS @F6@
+1 NOTE Generation 6 | Branch: maternal-spouse | Confidence: verified. Spouse(s): Dr. William Tatum Stovall. Married Dr. William Tatum Stovall on May 20, 1852 in Lawrence County, Alabama. 
+2 CONC Mother of Peter Simpson Stovall and six siblings. Her name was carried forward in grandson Clement Ewing Stovall (1912–1993).
+1 SOUR @S16@
+2 NOTE Husband of Sara Clementine (Ewing) Stovall — married 20 May 1852 (to 12 May 1873) in Lawrence, Alabama.
+0 @I11@ INDI
+1 NAME William /Stovall/
+1 REFN gen7-william-stovall
+1 BIRT
+2 DATE 18 APR 1780
+2 PLAC Granville County, North Carolina
+1 DEAT
+2 DATE 9 NOV 1865
+2 PLAC Verona, Lee County, Mississippi
+1 OCCU Planter / Farmer
+1 FAMC @F9@
+1 FAMS @F8@
+1 NOTE Generation 7 | Branch: paternal | Confidence: verified. Spouse(s): Cynthia Ann Tatom (m. 1805, Georgia); 2nd Nancy Johnson (m. Apr 30, 1843, Lawrence Co., AL). Born in Granville Co
+2 CONC unty, NC during the Revolutionary War; moved with his parents to Wilkes/Lincoln County, Georgia, then settled in Lawrence County, Alabama (1850 US Census, District 8, Lawrence Co.,
+2 CONC  AL), and later moved to northeastern Mississippi, dying in Verona, Lee County, MS at age 85. One of 17–18 children of Josiah Stovall Sr. and Mary 'Polly' Hicks.
+1 SOUR @S20@
+2 NOTE Born 18 Apr 1780 Granville, NC; died 9 Nov 1865 Verona, Lee, MS; son of Josiah Stovall Sr. and Mary Polly Hicks; married Cynthia Ann Tatom in 1805 in Georgia; father of William Tat
+3 CONC um Stovall.
+1 SOUR @S16@
+2 NOTE Lists William Stovall (1780–1865) and Cynthia Ann Tatom (1788–1831) as parents.
+0 @I12@ INDI
+1 NAME Cynthia Ann /Tatom/
+1 REFN gen7-cynthia-ann-tatom
+1 BIRT
+2 DATE 7 MAR 1788
+2 PLAC Granville County, North Carolina
+1 DEAT
+2 DATE 24 JUN 1831
+2 PLAC Lawrence County, Alabama (likely)
+1 FAMC @F10@
+1 FAMS @F8@
+1 NOTE Generation 7 | Branch: maternal-spouse | Confidence: verified. Spouse(s): William Stovall. Daughter of Abner Tatom and Mary Curren. Four of Josiah Stovall Sr.'s children married in
+2 CONC to the Tatom family in Georgia/North Carolina.
+1 SOUR @S16@
+2 NOTE Cynthia Ann Tatom (07 Mar 1788 – 24 Jun 1831), daughter of Abner Tatom and Mary Curren.
+0 @I13@ INDI
+1 NAME Pvt. Josiah /Stovall/ Sr.
+1 REFN gen8-josiah-stovall-sr
+1 BIRT
+2 DATE 1749
+2 PLAC Henrico / Lunenburg County, Colony of Virginia
+1 DEAT
+2 DATE 20 NOV 1798
+2 PLAC Lincoln County (formerly Wilkes County), Georgia
+1 OCCU Planter
+1 OCCU Private, Granville County Regiment, North Carolina Militia (American Revolution)
+1 FAMC @F11@
+1 FAMS @F9@
+1 NOTE Generation 8 | Branch: paternal | Confidence: verified. Spouse(s): Mary 'Polly' Hicks (m. abt 1768). Recognized Revolutionary War Patriot: DAR Patriot Ancestor #A110795 and NSSAR P
+2 CONC atriot Ancestor #299119 (Private & Patriotic Service, Granville County Regiment, NC Militia). After the war, received a land grant in Wilkes (later Lincoln) County, Georgia, where 
+2 CONC he established a plantation and died in 1798 leaving his widow Mary 'Polly' Hicks and 17–18 children.
+1 SOUR @S21@
+2 NOTE DAR Patriot Ancestor A110795; NSSAR Ancestor #299119. Born 1749 Lunenburg/Henrico Co., VA; died 20 Nov 1798 Lincoln Co., GA; son of John Stovall Sr. and Dorcas.
+1 SOUR @S22@
+2 NOTE Widow of Revolutionary War soldier Josiah Stovall (d. GA 1798) and his children moved to Hinds County, MS.
+0 @I14@ INDI
+1 NAME Mary Polly /Hicks/
+1 REFN gen8-mary-polly-hicks
+1 BIRT
+2 DATE 20 NOV 1751
+2 PLAC Hanover County, Colony of Virginia
+1 DEAT
+2 DATE 12 DEC 1845
+2 PLAC Hinds County, Mississippi
+1 OCCU Frontier Matriarch
+1 FAMC @F12@
+1 FAMS @F9@
+1 NOTE Generation 8 | Branch: maternal-spouse | Confidence: verified. Spouse(s): Pvt. Josiah Stovall Sr.. Known in Mississippi family lore as 'The Iron Lady.' After her husband Josiah die
+2 CONC d in Georgia in 1798, she led her minor and adult children west to the Mississippi Territory (~1814), settling in Pike/Walthall County and later Hinds County, MS. Lived to age 94 a
+2 CONC nd is buried in the Ralph Stovall Family Cemetery near Byram, Hinds County, MS. Buried in the Ralph Stovall Family Cemetery near Byram, Hinds County, MS (Find a Grave Memorial #162
+2 CONC 68115; GPS 32.15918, -90.29104), ten miles south of Jackson. Remembered in Mississippi family lore as 'The Iron Lady' after leading her children westward from Georgia to the Missis
+2 CONC sippi Territory around 1814 and living to age 94.
+1 SOUR @S23@
+2 NOTE Born 20 Nov 1751 Hanover Co., VA; died 12 Dec 1845 Hinds Co., MS (age 94).
+1 SOUR @S24@
+2 NOTE Stovall, Mary Hicks, wf of Josiah b. VA 20 Nov 1751 d. 12 Dec 1845.
+1 SOUR @S25@
+2 NOTE Born 20 Nov 1751 VA, died 12 Dec 1845 Hinds County, MS (aged 94); buried Ralph Stovall Family Cemetery, Byram, MS.
+0 @I15@ INDI
+1 NAME John /Stovall/ Sr.
+1 REFN gen9-john-stovall-sr
+1 BIRT
+2 DATE ABT 1700
+2 PLAC Henrico County, Colony of Virginia
+1 DEAT
+2 DATE JUL 1781
+2 PLAC Granville County, North Carolina
+1 OCCU Planter
+1 OCCU Granville County Militia (1754)
+1 OCCU Revolutionary War Patriotic Service (supplies)
+1 FAMC @F13@
+1 FAMS @F11@
+1 NOTE Generation 9 | Branch: paternal | Confidence: verified. Spouse(s): Dorcas (maiden name unproven; often listed as Drury). Son of immigrant Bartholomew Stovall and Anne Burton. Held 
+2 CONC land on Deep Creek in Goochland County, VA (~1732–1748) and Couch's Creek in Lunenburg County, VA (~1748–1750) before settling on Grassy Creek in Granville County, NC in 1750. Serv
+2 CONC ed in the 1754 Granville County Militia and provided patriotic support during the American Revolution. Will dated July 29, 1781, probated Nov 1781 (Granville County, NC Deed Book I
+2 CONC , pp. 313–314).
+1 SOUR @S21@
+2 NOTE Son of John Stovall Sr. (1700–1781) and Dorcas; John's will dated 29 July 1781 in Granville County, NC.
+1 SOUR @S26@
+2 NOTE Cites Goochland Co., VA land deeds (1734), Lunenburg Co. tithes (1748–50), 1750 move to Grassy Creek, Granville Co., NC, and Granville Co. will (1781).
+0 @I16@ INDI
+1 NAME Dorcas /Stovall/
+1 REFN gen9-dorcas-stovall
+1 BIRT
+2 DATE ABT 1711
+2 PLAC Colony of Virginia
+1 DEAT
+2 DATE AFT 1781
+2 PLAC Granville County, North Carolina
+1 FAMS @F11@
+1 NOTE Generation 9 | Branch: maternal-spouse | Confidence: verified. Spouse(s): John Stovall Sr.. Signed dower rights on John Stovall Sr.'s 1734 Goochland County, VA deed and named in hi
+2 CONC s July 29, 1781 Granville County, NC will. Frequently listed in older trees as 'Dorcas Drury' or 'Dorcas Poole,' but DAR, SAR, and WikiTree Stovall Name Study all note her maiden n
+2 CONC ame remains unproven.
+1 SOUR @S26@
+2 NOTE It is generally accepted that her maiden name is unknown, and that the name Drury is based on her son by this name; both SAR and DAR indicate this fact.
+0 @I17@ INDI
+1 NAME Bartholomew /Stovall/ Sr.
+1 REFN gen10-bartholomew-stovall
+1 BIRT
+2 DATE 24 AUG 1665
+2 PLAC Albury Parish, Surrey, England
+1 DEAT
+2 DATE 1 MAY 1721
+2 PLAC Deep Creek / Deep Bottom, Henrico County (now Powhatan County), Colony of Virginia
+1 OCCU Indentured Servant (1684–1688)
+1 OCCU Virginia Planter & Landowner
+1 FAMC @F14@
+1 FAMS @F13@
+1 NOTE Generation 10 | Branch: paternal | Confidence: verified. Spouse(s): Anne Burton (m. Aug 8, 1693, St. John's Church, Henrico County, VA). The immigrant progenitor of the American St
+2 CONC ovall family. On July 7, 1684, Bartholomew (who signed with his mark) bound himself by indenture to merchant John Bright for four years to pay his passage, sailing aboard the ship 
+2 CONC 'Booth' to Jamestown, Virginia in late 1684. Married Anne Burton (orphan of Thomas Burton) on Aug 8, 1693 in Henrico County, VA. On Aug 16, 1715, received a Virginia Land Grant for
+2 CONC  318 acres on the south side of the James River at Deep Creek (then Henrico Co., now Powhatan Co., ~30 miles west of Richmond). Executed his will June 14, 1718; died May 1, 1721.
+1 SOUR @S27@
+2 NOTE Born Aug 24, 1664/65 Albury, Surrey, England; signed indenture July 7, 1684 to John Bright; sailed on ship Booth to Jamestown, VA; married Anne Burton Aug 8, 1693; 1715 patent for 
+3 CONC 318 acres at Deep Creek, Henrico Co., VA; died May 1, 1721.
+1 SOUR @S28@
+2 NOTE Definitive scholarly genealogy documenting Bartholomew Stovall's Albury, Surrey origins and American descendants.
+0 @I18@ INDI
+1 NAME Anne /Burton/
+1 REFN gen10-anne-burton
+1 BIRT
+2 DATE ABT 1663
+2 PLAC Henrico County, Colony of Virginia
+1 DEAT
+2 DATE BEF 1736
+2 PLAC Henrico County, Colony of Virginia
+1 FAMC @F15@
+1 FAMS @F13@
+1 NOTE Generation 10 | Branch: maternal-spouse | Confidence: verified. Spouse(s): Bartholomew Stovall Sr.. Married Bartholomew Stovall on Aug 8, 1693 in Henrico County, VA. On Dec 1, 1699
+2 CONC , Henrico County Court records note Bartholomew Stovall 'who marryed one of the orphan's of Thos. Burton, dec'd' acknowledged receipt of his wife's portion. Genealogical/Y-DNA note
+2 CONC : On 1 Dec 1699, Henrico County Court recorded Bartholomew Stovall receiving his wife's portion as 'one of the orphans of Thos. Burton, dec'd,' discharging her guardian John Stewar
+2 CONC t. Modern Y-DNA testing of direct male descendants of Anne's brothers (Abraham & John Burton) matches Hatcher Y-DNA, proving their mother Susannah married (1) William Hatcher Jr. (
+2 CONC c. 1638–1670, son of Burgess William Hatcher) before marrying (2) Thomas Burton of Cobbs (bef. 1628–1685). Thus Anne's biological father was William Hatcher Jr. if born before 1670
+2 CONC , or Thomas Burton of Cobbs if born after 1670; both lineages are documented in this tree. After Bartholomew Stovall's 1721 death, Anne married (2) John Saunders Sr. before 6 Aug 1
+2 CONC 722.
+1 SOUR @S29@
+2 NOTE Cites Aug 8, 1693 Henrico County marriage license and Dec 1, 1699 Henrico County Court record naming her orphan of Thomas Burton, dec'd.
+1 SOUR @S30@
+2 NOTE Documents 8 Aug 1693 marriage to Bartholomew Stovall, 1 Dec 1699 Henrico court order naming Thomas Burton, and Hatcher Y-DNA findings for her brothers.
+0 @I19@ INDI
+1 NAME George /Stovold/
+1 REFN gen11-george-stovold
+1 BIRT
+2 DATE 9 APR 1623
+2 PLAC Albury (Alborough), Surrey, England
+1 DEAT
+2 DATE NOV 1665
+2 PLAC Albury, Surrey, England
+1 OCCU Surrey Parishioner / Yeoman
+1 FAMC @F16@
+1 FAMS @F14@
+1 NOTE Generation 11 | Branch: paternal | Confidence: verified. Spouse(s): Joan Tickner (bapt. Apr 9, 1623 – bur. May 4, 1675; m. Oct 15, 1653, Albury, Surrey). Died in November 1665 just
+2 CONC  weeks after the birth of his son Bartholomew (Aug 1665), during the year of the Great Plague of London/Surrey.
+1 SOUR @S29@
+2 NOTE Parents: George Stovold (09 Apr 1623 – 08 Nov 1665, Albury, Surrey) and Joan Tickner (09 Apr 1623 – 04 May 1675, Albury, Surrey).
+1 SOUR @S31@
+2 NOTE Documents George Stovold (1623–1665) and Joan Tickner of Albury, Surrey, England.
+0 @I20@ INDI
+1 NAME George /Stovold/ Jr.
+1 REFN gen12-george-stovold-jr
+1 BIRT
+2 DATE 11 OCT 1588
+2 PLAC Albury, Surrey, England
+1 DEAT
+2 DATE 26 FEB 1657
+2 PLAC Albury, Surrey, England
+1 FAMC @F17@
+1 FAMS @F16@
+1 NOTE Generation 12 | Branch: paternal | Confidence: probable. Spouse(s): Margaret Farley (1593, Farley Green, Surrey – Feb 26, 1657, Albury, Surrey). Documented in Albury, Surrey parish
+2 CONC  records and Neil D. Thompson's English Stovall study. Married Margaret Farley, daughter of Richard Farley (1558–1621) and Elizabeth Aldridge (1568–1595) of Farley Green, Albury, S
+2 CONC urrey.
+1 SOUR @S29@
+2 NOTE Grandparents: George Stovold Jr. (11 Oct 1588 – 26 Feb 1657, Albury, Surrey) and Margaret Farley (1593 – 26 Feb 1657, Farley Green, Surrey).
+0 @I21@ INDI
+1 NAME George /Stovold/ Sr.
+1 REFN gen13-george-stovold-sr
+1 BIRT
+2 DATE 1555
+2 PLAC Cranleigh, Surrey, England
+1 DEAT
+2 DATE 16 FEB 1609
+2 PLAC Albury / Cranleigh, Surrey, England
+1 FAMC @F18@
+1 FAMS @F17@
+1 NOTE Generation 13 | Branch: paternal | Confidence: probable. Spouse(s): Lettice Stone (1558 – Apr 26, 1646, Farley Green, Albury, Surrey). Earliest generation with specific Surrey pari
+2 CONC sh dates in Neil D. Thompson's and WikiTree's Albury/Cranleigh Stovold pedigree. Married Lettice Stone (1558–1646).
+1 SOUR @S29@
+2 NOTE Great-grandparents: George Stovold (1555 – 16 Feb 1609, Cranleigh, Surrey) and Lettice Stone (1558 – 26 Apr 1646, Farley Green, Albury, Surrey).
+0 @I22@ INDI
+1 NAME John /Stovold/
+1 REFN gen14-john-stovold
+1 BIRT
+2 DATE ABT 1532
+2 PLAC Surrey, England
+1 DEAT
+2 PLAC Surrey, England
+1 FAMS @F18@
+1 NOTE Generation 14 | Branch: paternal | Confidence: needs_confirmation. Included in many Stovall family trees as father of George Stovold (1555–1609), but WikiTree's Stovall Name Study 
+2 CONC explicitly warns: 'While many family trees have this information and this person, there are no records found to substantiate this information.'
+1 SOUR @S32@
+2 NOTE While many family trees have this information and this person, there are no records found to substantiate this information.
+0 @I23@ INDI
+1 NAME Jamie Marie /Collett/
+1 REFN gen2-jamie-marie-collett
+1 BIRT
+2 DATE 16 AUG 1972
+2 PLAC Madison, Dane County, Wisconsin
+1 FAMC @F19@
+1 FAMS @F1@
+1 NOTE Generation 2 | Branch: maternal-collett | Confidence: verified. Spouse(s): William Fletcher Stovall Jr.. Born August 16, 1972 in Madison, Wisconsin; eldest of four children of Kent
+2 CONC  Groff Collett and Constance Hagen. Attended Oakville Senior High School in St. Louis County, Missouri (class of 1990). Resides in Chesterfield, Missouri. Confirmed as granddaughte
+2 CONC r 'Jamie (Fletcher, Jr.) Stovall' in the December 2021 obituary of Groff Collett and in the Collett Family History Archive (Ref. 43T24).
+1 SOUR @S33@
+2 NOTE Grandchildren include 'Jamie (Fletcher, Jr.) Stovall', linking the Collett and Stovall families.
+1 SOUR @S34@
+2 NOTE 43T24 Jamie Marie Collett was born at Madison in Wisconsin on 16th August 1972, eldest of the four children of Kent Groff Collett and Constance Hagen; married Fletcher Stovall juni
+3 CONC or.
+1 SOUR @S1@
+2 NOTE Mother's maiden name is Collett.
+0 @I24@ INDI
+1 NAME Kent Groff /Collett/
+1 REFN gen3-kent-groff-collett
+1 BIRT
+2 DATE 13 NOV 1952
+2 PLAC Appleton, Outagamie County, Wisconsin
+1 OCCU Manufacturer's Representative (St. Louis, MO)
+1 FAMC @F20@
+1 FAMS @F19@
+1 NOTE Generation 3 | Branch: maternal-collett | Confidence: verified. Spouse(s): Constance Hagen (m. 1972, div.). Born November 13, 1952 in Appleton, Wisconsin, son of Groff Collett and 
+2 CONC Lila Grace Wiggin. Attended Bucknell University in Pennsylvania and earned a marketing degree from the University of Wisconsin. Married Constance Hagen on January 22, 1972 at the M
+2 CONC oravian Church in Wisconsin Rapids (four children: Jamie, Roberta, and twins Jefferey and Gregory; later divorced). Moved to St. Louis, Missouri. Collett Family History Archive Ref
+2 CONC . 43S121.
+1 SOUR @S33@
+2 NOTE Survived by children: Tama Mobisson, Chrisanne (Jeffrey) Waldo, Kent Collett, and Leslie (Stephen) Moss.
+1 SOUR @S35@
+2 NOTE 43S121 Kent Groff Collett born at Appleton, Wisconsin on 13th November 1952; married Constance Hagen on 22nd January 1972 at Moravian Church in Wisconsin Rapids; lived in St. Louis
+3 CONC , Missouri.
+0 @I25@ INDI
+1 NAME Constance Connie /Hagen/
+1 REFN gen3-constance-hagen
+1 BIRT
+2 PLAC Wisconsin (probable)
+1 FAMS @F19@
+1 NOTE Generation 3 | Branch: maternal-collett | Confidence: verified. Spouse(s): Kent Groff Collett (m. 1972, div.); later Bob Worden. Married Kent Groff Collett on January 22, 1972 at t
+2 CONC he Moravian Church in Wisconsin Rapids, Wisconsin. Mother of Jamie Marie, Roberta Ann, Jefferey Charles, and Gregory Groff Collett. Later divorced and married Bob Worden (lived in 
+2 CONC Oakville, MO and Custer, WI).
+1 SOUR @S35@
+2 NOTE Married Kent Groff Collett on 22nd January 1972 at the Moravian Church in Wisconsin Rapids; four children including Jamie Marie Collett.
+1 SOUR @S36@
+2 NOTE Jefferey Collett, son of Kent Collett and Connie and Bob Worden of Oakville and Custer, Wis.
+0 @I26@ INDI
+1 NAME Groff /Collett/
+1 REFN gen4-groff-collett
+1 BIRT
+2 DATE 8 MAY 1923
+2 PLAC Atchison, Atchison County, Kansas
+1 DEAT
+2 DATE 28 DEC 2021
+2 PLAC De Pere, Brown County, Wisconsin
+1 OCCU Vice President, Consolidated Papers, Inc. (Wisconsin Rapids, WI; retired 1988)
+1 OCCU US Navy Electronic Technician (1944–1946)
+1 OCCU 1990 Citizen of the Year, Wisconsin Rapids Area Chamber of Commerce
+1 FAMC @F21@
+1 FAMS @F20@
+1 NOTE Generation 4 | Branch: maternal-collett | Confidence: verified. Spouse(s): Lila Grace Wiggin (m. June 29, 1946, Oak Park, IL). Born May 8, 1923 in Atchison, Kansas; grew up in Detr
+2 CONC oit, MI and St. Joseph, MO (Central High School). Earned his mathematics degree at Kenyon College and an MS in Business & Engineering Administration from MIT (1949), interrupting c
+2 CONC ollege to serve in the US Navy during WWII (1944–1946). Married Lila Grace Wiggin for 75 years. Retired in 1988 as VP at Consolidated Papers, Inc. An avid family genealogist, Groff
+2 CONC  personally documented and contributed this American branch to the Collett Family History Archive (Ref. 43R204). Fun family connection: his daughter Tama Mobisson is the mother of 
+2 CONC Grammy-nominated recording artist Jidenna Mobisson (first cousin to Jamie Collett Stovall).
+1 SOUR @S33@
+2 NOTE Born May 8, 1923 in Atchison, KS to Vera Groff Collett and William Barrow Collett, Jr.; died Dec 28, 2021 in De Pere, WI at age 98. Kenyon College, MIT, US Navy (1944–1946), VP at 
+3 CONC Consolidated Papers, Inc.
+1 SOUR @S37@
+2 NOTE 43R204 Groff Collett born at Atchison on 8th May 1923; married Lila Grace Wiggin on 29th June 1946 at Oak Park, IL; MIT MS 1949; VP Consolidated Papers 1966–1988.
+0 @I27@ INDI
+1 NAME Lila Grace /Wiggin/
+1 REFN gen4-lila-grace-wiggin
+1 BIRT
+2 DATE 6 APR 1923
+2 PLAC Pittsburgh, Allegheny County, Pennsylvania
+1 FAMC @F22@
+1 FAMS @F20@
+1 NOTE Generation 4 | Branch: maternal-collett | Confidence: verified. Spouse(s): Groff Collett (m. June 29, 1946, Oak Park, IL). Born April 6, 1923 in Pittsburgh, Pennsylvania, daughter 
+2 CONC of Parker Elloit Wiggin (b. Ellsworth, KS) and Gladys Florence Wegele (b. Pittsburgh, PA). Attended Denison University in Granville, Ohio, where she met Groff Collett in 1942. Marr
+2 CONC ied Groff on June 29, 1946 in Oak Park, Illinois; they shared 75 years of marriage. Survived Groff in December 2021. Daughter of Parker Elliot Wiggin (born Ellsworth, KS) and Glady
+2 CONC s Florence Wegele (born Pittsburgh, Allegheny Co., PA).
+1 SOUR @S33@
+2 NOTE Married Lila Grace Wiggin on June 29, 1946 in Oak Park, Illinois; survived by wife Lila Wiggin Collett after 75 years of marriage.
+1 SOUR @S37@
+2 NOTE Lila Grace Wiggin born at Pittsburgh on 6th April 1923; attended Denison College in Granville, Ohio.
+0 @I28@ INDI
+1 NAME Lt. Col. William Barrow /Collett/ Jr.
+1 REFN gen5-william-barrow-collett-jr
+1 BIRT
+2 DATE 2 SEP 1895
+2 PLAC Atchison, Atchison County, Kansas
+1 DEAT
+2 DATE 17 MAY 1956
+2 PLAC Evanston, Cook County, Illinois
+1 OCCU WWI Military Aviator — 139th & 12th Aero Squadrons (France); Commander, Ferry Pilot Landing Field at Gamaches on the Somme
+1 OCCU WWII US Army Air Corps Officer (Captain to Lt. Col.; Dow Field, Bangor, ME & England, 1942–1945)
+1 OCCU Banker & Life Insurance Executive
+1 FAMC @F23@
+1 FAMS @F21@
+1 NOTE Generation 5 | Branch: maternal-collett | Confidence: verified. Spouse(s): Vera Frances Groff (m. Sept 3, 1919, Nortonville, KS). Born September 2, 1895 in Atchison, Kansas; attend
+2 CONC ed Culver Military Academy in Indiana. Trained as an American Cadet with the Royal Flying Corps of Canada, commissioned 2nd Lt. at Fort Worth, TX (Feb 14, 1918), and flew rotary-en
+2 CONC gine Nieuports in France with the 139th and 12th Aero Squadrons. Commanded the Ferry Pilot Landing Field at Gamaches on the Somme and served post-Armistice at Orly near Paris (decl
+2 CONC ining command of the Paris Peace Conference courier service to return home). Returned to active duty in WWII (April 1942–1945), serving as second-in-command at Dow Field, Bangor, M
+2 CONC E (B-17 embarkation point) and in England, retiring as Lt. Colonel. Buried at Arlington National Cemetery (Section 3, Grave 2206A). Collett Family History Archive Ref. 43Q102.
+1 SOUR @S38@
+2 NOTE 43Q102 William Barrow Collett II born Atchison, KS 2 Sept 1895; WWI 139th & 12th Aero Squadrons; WWII Lt. Col. US Air Corps; died Evanston, IL 17 May 1956; buried Arlington Nationa
+3 CONC l Cemetery Section 3 Grave 2206A.
+1 SOUR @S33@
+2 NOTE Groff Collett born May 8, 1923 in Atchison, Kansas to Vera Groff Collett and William Barrow Collett, Jr.
+0 @I29@ INDI
+1 NAME Vera Frances /Groff/
+1 REFN gen5-vera-frances-groff
+1 BIRT
+2 DATE 13 JUL 1890
+2 PLAC Nortonville, Jefferson County, Kansas
+1 DEAT
+2 DATE 22 OCT 1985
+2 PLAC Wisconsin Rapids, Wood County, Wisconsin
+1 FAMC @F24@
+1 FAMS @F21@
+1 NOTE Generation 5 | Branch: maternal-collett | Confidence: verified. Spouse(s): Lt. Col. William Barrow Collett Jr. (m. Sept 3, 1919). Born July 13, 1890 in Nortonville, Jefferson Count
+2 CONC y, Kansas, daughter of William Downing Groff and Florence Lacy Webb. Met William Barrow Collett Jr. in 1916 while he worked at the First National Bank of Nortonville; married Septe
+2 CONC mber 3, 1919. Survived her husband by nearly 30 years and is buried beside him at Arlington National Cemetery. Daughter of pioneer northeast Kansas physician Dr. William D. Groff (
+2 CONC 1865–1936, originally of Allenwood, Union County, PA) and Florence Webb of Nortonville, KS; listed as 'Mrs. William Collett of St. Joseph, Mo.' in her father's 1936 obituary.
+1 SOUR @S38@
+2 NOTE Vera Frances Groff born 13 July 1890; married William Barrow Collett II on 3 Sept 1919 at Nortonville, KS; died 22 Oct 1985 at Wisconsin Rapids, WI; buried at Arlington National Ce
+3 CONC metery.
+1 SOUR @S39@
+2 NOTE Surviving daughters include Mrs. William Collett of St. Joseph, Mo. (Vera Frances Groff).
+0 @I30@ INDI
+1 NAME Robert William Barrow /Collett/
+1 REFN gen6-robert-william-barrow-collett
+1 BIRT
+2 DATE 31 JUL 1860
+2 PLAC Liverpool, Lancashire, England
+1 DEAT
+2 DATE 1 SEP 1930
+2 PLAC Cleveland, Cuyahoga County, Ohio
+1 OCCU Clerk (1880 Census)
+1 OCCU Life Insurance Executive
+1 FAMC @F25@
+1 FAMS @F23@
+1 NOTE Generation 6 | Branch: maternal-collett | Confidence: verified. Spouse(s): Annie Heermance. Born July 31, 1860 in Liverpool, England. As a young boy, crossed the Atlantic from Live
+2 CONC rpool to New York aboard the sailing ship 'City of Baltimore' (arriving April 24, 1867) with his mother Mary and younger sister Eliza, joining his father John Collett in Atchison, 
+2 CONC Kansas. Upon becoming a naturalized US citizen on January 11, 1916 (age 55), dropped his first name 'Robert' to become William Barrow Collett. Buried at Mount Vernon Cemetery in At
+2 CONC chison, Kansas. Collett Family History Archive Ref. 43P66. As a young man he worked at the Elgin Watch Works in Elgin, IL before moving to Atchison, KS in 1879 with Fowler Brothers
+2 CONC  Packing Co., then Bowman & Kellogg millers, entering insurance in 1887/88 and becoming the fourth district agent appointed in Kansas for Northwestern Mutual Life Insurance Co. (18
+2 CONC 93, part of the Kansas 'Old Guard'). Episcopalian, York Rite Mason, and YMCA leader. Naturalized US citizen on 11 Jan 1916, when he dropped 'Robert' from his name.
+1 SOUR @S40@
+2 NOTE 43P66 Robert William Barrow Collett born Liverpool 31 July 1860; sailed aboard 'City of Baltimore' arriving New York 24 April 1867; naturalized 11 Jan 1916; died Cleveland, OH 1 Se
+3 CONC pt 1930; buried Mount Vernon Cemetery, Atchison, KS.
+1 SOUR @S41@
+2 NOTE Detailed biography of W. B. Collett, his father John Collett, and his Dec 1886 marriage to Annie Heermance of Hudson, NY.
+0 @I31@ INDI
+1 NAME Annie /Heermance/
+1 REFN gen6-annie-heermance
+1 BIRT
+2 DATE 26 FEB 1855
+2 PLAC Glenco, New York
+1 DEAT
+2 DATE 2 FEB 1937
+2 PLAC Atchison, Kansas (buried Mount Vernon Cemetery)
+1 OCCU High School Teacher (Atchison High School)
+1 FAMC @F26@
+1 FAMS @F23@
+1 NOTE Generation 6 | Branch: maternal-collett | Confidence: verified. Spouse(s): Robert William Barrow Collett. Born February 26, 1855 in Glenco, New York (baptised July 31, 1855), daugh
+2 CONC ter of Henry Philip Heermance and Elizabeth Fonda. Married William Barrow Collett Sr. and raised their family in Atchison, Kansas; buried at Mount Vernon Cemetery, Atchison, Kansas
+2 CONC . Baptized at Glenco, Columbia County, NY on 31 July 1855; daughter of Henry Philip Heermance (1805–1872) and Elizabeth Melius Fonda (1811–1897), uniting two of New Netherland's ol
+2 CONC dest colonial Dutch families (Focke Jansz Heermans & Jellis Douw Fonda). Came to Atchison, KS with her mother in 1883 from Hudson, NY and taught at Atchison High School prior to ma
+2 CONC rrying William Barrow Collett Sr. in December 1886.
+1 SOUR @S40@
+2 NOTE Annie Heermance, daughter of Henry Philip Heermance and Elizabeth Fonda; born Glenco, NY 26 Feb 1855; buried Mount Vernon Cemetery, Atchison, KS.
+1 SOUR @S42@
+2 NOTE Annie Heermance, daughter of Henry Philip Heermance and Elizabeth Fonda; born Glenco, NY 26 Feb 1855, bapt. 31 Jul 1855, died 2 Feb 1937, buried Mount Vernon Cemetery, Atchison, KS
+3 CONC .
+1 SOUR @S43@
+2 NOTE Came to Atchison with her mother in 1883 from Hudson, NY; 'one of the old Holland families of New York' and taught in Atchison High School.
+0 @I32@ INDI
+1 NAME John /Collett/
+1 REFN gen7-john-collett-1832
+1 BIRT
+2 DATE 9 DEC 1832
+2 PLAC Great Haywood, Colwich, Staffordshire, England
+1 DEAT
+2 DATE 17 NOV 1911
+2 PLAC Richland Township, Vernon County, Missouri
+1 OCCU Merchant, Broker & Commercial Traveller (Liverpool)
+1 OCCU Property Speculator & Broker (Kansas / Missouri)
+1 FAMC @F27@
+1 FAMS @F25@
+1 NOTE Generation 7 | Branch: maternal-collett | Confidence: verified. Spouse(s): Mary Elizabeth Heuston (m. ca. 1857). Born December 9, 1832 at Great Haywood, Staffordshire (baptised May
+2 CONC  11, 1834 at Colwich). Worked as a merchant and broker in Liverpool before emigrating to America around 1865 with his two eldest daughters, settling in Atchison, Kansas (where his 
+2 CONC wife Mary and son Robert William Barrow joined him in 1867). Sold his Atchison house at 915 North 5th Street to his son in 1886 and later lived in Woodbine, KS and Richards, Vernon
+2 CONC  County, Missouri. Buried at White Cemetery near Richards, Missouri. Collett Family History Archive Ref. 43O11. Native of Wolverhampton, Staffordshire, England who served a seven-y
+2 CONC ear apprenticeship in the provision trade and became a prosperous Liverpool importing provision merchant until the American Civil War disrupted European port trade. Emigrated to th
+2 CONC e US, becoming head salesman for Fowler Brothers Packing Co. in Atchison (1879–1883), Armour Packing Co. in Kansas City (14 years) and branch manager in St. Paul, MN, and later Eur
+2 CONC opean representative for Jacob Dold Packing Co. of Buffalo, NY. Retired in 1908 to a farm near Richards, MO. Remembered in the 1916 Atchison County history as 'a master salesman...
+2 CONC  a money maker rather than a hoarder of dimes.'
+1 SOUR @S44@
+2 NOTE 43O11 John Collett born Great Haywood, Staffordshire 9 Dec 1832; baptised Colwich 11 May 1834; emigrated to Atchison, KS; died Richland Township, Vernon County, MO 17 Nov 1911; bur
+3 CONC ied White Cemetery near Richards, MO.
+1 SOUR @S43@
+2 NOTE Detailed career sketch of John Collett of Wolverhampton, Liverpool, Atchison, Kansas City, St. Paul, and Richards, MO.
+0 @I33@ INDI
+1 NAME Mary Elizabeth /Heuston/
+1 REFN gen7-mary-elizabeth-heuston
+1 BIRT
+2 DATE 19 NOV 1837
+2 PLAC County Tipperary, Ireland
+1 DEAT
+2 DATE 15 DEC 1927
+2 PLAC Kansas City, Missouri
+1 FAMS @F25@
+1 NOTE Generation 7 | Branch: maternal-collett | Confidence: verified. Spouse(s): John Collett (m. ca. 1857). Born November 19, 1837, daughter of Robert Heuston of Tipperary, Ireland and 
+2 CONC Elizabeth Tydd of England. Sailed from Liverpool to New York aboard the 'City of Baltimore' (arriving April 24, 1867) with her young children William and Eliza to reunite with her 
+2 CONC husband in Atchison, Kansas. Later lived at Edgewood Farm near Richards, MO and died in Kansas City on December 15, 1927 at age 90. Identified as a native of Tipperary, Ireland in 
+2 CONC the 1916 History of Atchison County, Kansas; survived her husband John Collett on their retirement farm near Richards, Missouri.
+1 SOUR @S44@
+2 NOTE Mary Elizabeth Heuston born 19 Nov 1837, daughter of Robert Heuston of Tipperary and Elizabeth Tydd of England; sailed aboard 'City of Baltimore' 1867; died Kansas City 15 Dec 1927
+3 CONC .
+1 SOUR @S43@
+2 NOTE Identifies Mary (Heuston) Collett as a native of Tipperary, Ireland.
+0 @I34@ INDI
+1 NAME John /Collett/
+1 REFN gen8-john-collett-1796
+1 BIRT
+2 DATE 25 OCT 1796
+2 PLAC Snead Farm, Colwich, Staffordshire, England
+1 DEAT
+2 DATE 10 OCT 1840
+2 PLAC Great Haywood, Staffordshire, England
+1 OCCU Gentleman Farmer & Brewer (Great Haywood, Staffordshire)
+1 FAMC @F28@
+1 FAMS @F27@
+1 NOTE Generation 8 | Branch: maternal-collett | Confidence: verified. Spouse(s): Mary Elizabeth Barrow (m. June 25, 1828, Wolverhampton). Born October 25, 1796 at Snead Farm, Colwich, St
+2 CONC affordshire. Spent his life in Great Haywood as a gentleman farmer and brewer — a remarkable early beverage-industry echo of his 5x great-grandson Fletcher Stovall's career! Died O
+2 CONC ctober 10, 1840 at age 44 from a fractured spine six weeks after being thrown from his horse-drawn gig (reported in the Staffordshire Advertiser). Collett Family History Archive Re
+2 CONC f. 43N4.
+1 SOUR @S45@
+2 NOTE 43N4 John Collett born 25 Oct 1796 at Snead Farm, Staffordshire; married Mary Elizabeth Barrow by licence at Wolverhampton 25 June 1828; gentleman farmer and brewer at Great Haywoo
+3 CONC d; died 10 Oct 1840.
+0 @I35@ INDI
+1 NAME Mary Elizabeth /Barrow/
+1 REFN gen8-mary-elizabeth-barrow
+1 BIRT
+2 DATE 2 JUN 1804
+2 PLAC Wolverhampton, Staffordshire, England
+1 DEAT
+2 PLAC Staffordshire, England
+1 FAMS @F27@
+1 NOTE Generation 8 | Branch: maternal-collett | Confidence: verified. Spouse(s): John Collett (m. June 25, 1828, Wolverhampton). Born June 2, 1804 in Wolverhampton, Staffordshire (baptis
+2 CONC ed March 9, 1806 at St. Peter's Church, Wolverhampton), daughter of Thomas and Hannah Barrow. Her maiden name 'Barrow' became a multi-generational middle name in the Collett family
+2 CONC  (Robert William Barrow Collett, William Barrow Collett II, and William Barrow Collett III).
+1 SOUR @S45@
+2 NOTE Mary Elizabeth Barrow born 2 June 1804 in Wolverhampton, daughter of Thomas and Hannah Barrow; married John Collett 25 June 1828.
+0 @I36@ INDI
+1 NAME John /Collett/
+1 REFN gen9-john-collett-1764
+1 BIRT
+2 DATE 10 NOV 1764
+2 PLAC Staffordshire, England (baptised Kinver / Kinfare Jan 4, 1766)
+1 DEAT
+2 DATE 1828
+2 PLAC Colwich, Staffordshire, England
+1 OCCU Farmer (Snead Farm, Colwich, Staffordshire)
+1 FAMC @F29@
+1 FAMS @F28@
+1 NOTE Generation 9 | Branch: maternal-collett | Confidence: verified. Spouse(s): Ann Winfield (1772–1846; m. Nov 10, 1794). Born November 10, 1764 in Staffordshire, son of Benjamin Colle
+2 CONC tt and Sarah Malpas; baptised at Kinfare (Kinver, near Stourbridge) January 4, 1766. Married Ann Winfield (1772–Feb 13, 1846) on November 10, 1794; farmed at Snead Farm in Colwich.
+2 CONC  Buried with Ann at St. Michael's & All Angels Churchyard, Colwich, Staffordshire. Collett Family History Archive Ref. 43M7.
+1 SOUR @S46@
+2 NOTE 43M7 John Collett born 10 Nov 1764, son of Benjamin Collett and Sarah Malpas; baptised Kinfare 4 Jan 1766; married Ann Winfield 10 Nov 1794; died 1828, buried St. Michael's & All A
+3 CONC ngels, Colwich.
+0 @I37@ INDI
+1 NAME Benjamin /Collett/
+1 REFN gen10-benjamin-collett
+1 BIRT
+2 DATE ABT 1740
+2 PLAC Colwich or Mavesyn Ridware, Staffordshire, England
+1 DEAT
+2 DATE 1771
+2 PLAC Staffordshire, England
+1 OCCU Iron Slitter (Kings Bromley, Staffordshire)
+1 FAMC @F30@
+1 FAMS @F29@
+1 NOTE Generation 10 | Branch: maternal-collett | Confidence: probable. Spouse(s): Sarah Malpas (bapt. Nov 5, 1744, Kings Bromley; m. March 1, 1764). Born ca. 1740–1744 in Staffordshire. 
+2 CONC Married Sarah Malpas at Kings Bromley on March 1, 1764. Recorded in the 1770 Staffordshire County Quarter Sessions as an iron slitter of Kings Bromley. His placement as son of Thom
+2 CONC as Collett (Ref. 43K7) is supported by parish proximity and the Collett Y-DNA study (Collett Family History Archive Ref. 43L13).
+1 SOUR @S47@
+2 NOTE 43L13 Benjamin Collett born ca. 1740–1744; married Sarah Malpas at Kings Bromley 1 March 1764; iron slitter in 1770 Staffordshire Quarter Sessions; linked to 43K7 Thomas Collett vi
+3 CONC a parish & DNA study.
+0 @I38@ INDI
+1 NAME Thomas /Collett/
+1 REFN gen11-thomas-collett-1717
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Mavesyn Ridware, Staffordshire, England
+1 DEAT
+2 DATE 1796
+2 PLAC Brereton / Longdon, Staffordshire, England
+1 FAMC @F31@
+1 FAMS @F30@
+1 NOTE Generation 11 | Branch: maternal-collett | Confidence: probable. Spouse(s): Ellen Perkin (m. Feb 10, 1734, Rugeley, Staffordshire). Baptised April 14, 1717 at Mavesyn Ridware, Staf
+2 CONC fordshire; moved to Brereton at age 10 (per his 1796 deposition in a Brereton/Longdon boundary dispute). Married Ellen Perkin at Rugeley on February 10, 1734. Collett Family Histor
+2 CONC y Archive Ref. 43K7.
+1 SOUR @S48@
+2 NOTE 43K7 Thomas Collett baptised Mavesyn Ridware 14 April 1717; married Ellen Perkin at Rugeley 10 Feb 1734; gave 1796 boundary deposition at Brereton.
+0 @I39@ INDI
+1 NAME William /Collett/
+1 REFN gen12-william-collett-1682
+1 BIRT
+2 DATE 1682
+2 PLAC Mavesyn Ridware, Staffordshire, England
+1 DEAT
+2 PLAC Staffordshire, England
+1 FAMC @F32@
+1 FAMS @F31@
+1 NOTE Generation 12 | Branch: maternal-collett | Confidence: probable. Spouse(s): Maria (2nd wife). Baptised December 3, 1682 (as Guilielmus Collett) at Mavesyn Ridware, Staffordshire. F
+2 CONC ather of Thomas Collett (bapt. 1717) by his second wife Maria. Collett Family History Archive Ref. 43J6.
+1 SOUR @S49@
+2 NOTE 43J6 William Collett baptised 3 Dec 1682 at Mavesyn Ridware; father of 43K7 Thomas Collett (1717) with second wife Maria.
+0 @I40@ INDI
+1 NAME Thomas /Collett/
+1 REFN gen13-thomas-collett-1646
+1 BIRT
+2 DATE 1646
+2 PLAC Mavesyn Ridware, Staffordshire, England
+1 DEAT
+2 PLAC Mavesyn Ridware, Staffordshire, England
+1 FAMS @F32@
+1 NOTE Generation 13 | Branch: maternal-collett | Confidence: probable. Spouse(s): Maria (m. 1671, Mavesyn Ridware). Earliest named ancestor of the Staffordshire Collett line (Part 43, Re
+2 CONC f. 43I2). Born 1646 at Mavesyn Ridware, Staffordshire; married Maria there in 1671.
+1 SOUR @S50@
+2 NOTE 43I2 Thomas Collett born at Mavesyn Ridware in 1646; married Maria in 1671.
+0 @I41@ INDI
+1 NAME Joan /Tickner/
+1 REFN gen11-joan-tickner
+1 BIRT
+2 DATE 9 APR 1623
+2 PLAC Albury, Surrey, England
+1 DEAT
+2 DATE 4 MAY 1675
+2 PLAC Albury, Surrey, England
+1 FAMC @F33@
+1 FAMS @F14@
+1 NOTE Generation 11 | Branch: paternal-stovall-surrey | Confidence: verified. Spouse(s): George Stovold (m. 15 Oct 1653, Albury, Surrey). Mother of Virginia immigrant Bartholomew Stovall
+2 CONC  Sr. Born and buried in Albury Parish, Surrey, England; married George Stovold on 15 October 1653 at Old St Peter and St Paul's Church, Albury. Her father Bartholomew Tickner died 
+2 CONC on the very day of her wedding (or within the same week in Oct 1653).
+1 SOUR @S51@
+2 NOTE Born 9 Apr 1623 Albury, Surrey; died 4 May 1675 Albury, Surrey; daughter of Bartholomew Tickner & Millicent; married George Stovold 15 Oct 1653.
+0 @I42@ INDI
+1 NAME Bartholomew /Tickner/
+1 REFN gen12-bartholomew-tickner
+1 BIRT
+2 DATE 19 MAR 1570
+2 PLAC Albury, Surrey, England
+1 DEAT
+2 DATE 15 OCT 1653
+2 PLAC Albury, Surrey, England
+1 FAMC @F34@
+1 FAMS @F33@
+1 NOTE Generation 12 | Branch: paternal-stovall-surrey | Confidence: verified. Spouse(s): Millicent (1581–1654); earlier Emlin Ameas Ikhurst (m. 28 Sep 1617). Christened 19 Mar 1570/71 at
+2 CONC  Albury, Surrey, England as 'Bartholomeus Ticner', son of Thomas Ticner (FHL microfilm 97,133). Namesake of his grandson Bartholomew Stovall Sr., the 1684 Jamestown immigrant.
+1 SOUR @S52@
+2 NOTE Christened 19 Mar 1570/1 Albury, Surrey, son of Thomas Ticner (FamilySearch FHL microfilm 97,133); died 15 Oct 1653 Albury, Surrey.
+0 @I43@ INDI
+1 NAME Millicent /Tickner/
+1 REFN gen12-millicent-tickner
+1 BIRT
+2 DATE ABT 1581
+2 PLAC Surrey, England
+1 DEAT
+2 DATE 1654
+2 PLAC Guildford / Albury, Surrey, England
+1 FAMS @F33@
+1 NOTE Generation 12 | Branch: paternal-stovall-surrey | Confidence: probable. Spouse(s): Bartholomew Tickner. Mother of Joan Tickner (1623–1675) in Albury/Guildford, Surrey, England.
+1 SOUR @S51@
+2 NOTE Lists Millicent (1581–1654, Guildford, Surrey) as mother of Joan Tickner.
+0 @I44@ INDI
+1 NAME Thomas /Tickner/
+1 REFN gen13-thomas-tickner
+1 BIRT
+2 DATE ABT 1530
+2 PLAC Albury, Surrey, England
+1 DEAT
+2 DATE 7 JAN 1580
+2 PLAC Albury, Surrey, England
+1 FAMS @F34@
+1 NOTE Generation 13 | Branch: paternal-stovall-surrey | Confidence: verified. Spouse(s): Alice Frauncis (m. 17 Jul 1564, Albury, Surrey). Recorded in Surrey parish registers marrying 'Al
+2 CONC ica Fraunis' on 17 July 1564 at Albury, Surrey, and as father of 'Bartholomeus Ticner' on 19 March 1571 (FHL microfilm 97,133). Lived during the Tudor reigns of Henry VIII, Edward 
+2 CONC VI, Mary I, and Elizabeth I.
+1 SOUR @S53@
+2 NOTE Surrey Baptisms, Marriages & Burials 1538–1812; married Alice Frauncis 17 Jul 1564 Albury, Surrey; father of Bartholomew Ticner (1571).
+0 @I45@ INDI
+1 NAME Alice /Frauncis/
+1 REFN gen13-alice-frauncis
+1 BIRT
+2 DATE ABT 1540
+2 PLAC Albury, Surrey, England
+1 DEAT
+2 DATE 22 DEC 1597
+2 PLAC Albury, Surrey, England
+1 FAMC @F35@
+1 FAMS @F34@
+1 NOTE Generation 13 | Branch: paternal-stovall-surrey | Confidence: verified. Spouse(s): Thomas Tickner (m. 17 Jul 1564, Albury, Surrey). Daughter of Bartholomew Frauncis of Albury, Surr
+2 CONC ey; married Thomas Tickner on 17 July 1564 in Albury Parish, Surrey.
+1 SOUR @S54@
+2 NOTE Alice Frauncis (1540–22 Dec 1597, Albury, Surrey), daughter of Bartholomew Frauncis.
+0 @I46@ INDI
+1 NAME Bartholomew /Frauncis/
+1 REFN gen14-bartholomew-frauncis
+1 BIRT
+2 DATE ABT 1510
+2 PLAC Albury, Surrey, England
+1 DEAT
+2 DATE 15 NOV 1571
+2 PLAC Albury, Surrey, England
+1 FAMS @F35@
+1 NOTE Generation 14 | Branch: paternal-stovall-surrey | Confidence: probable. Spouse(s): Unknown (abt 1510). Earliest documented Surrey, England ancestor in the Stovall–Tickner–Frauncis 
+2 CONC line (born ca. 1510 during the early reign of King Henry VIII; buried 15 Nov 1571 at Albury, Surrey). His given name 'Bartholomew' passed through his grandson Bartholomew Tickner t
+2 CONC o his great-great-grandson Bartholomew Stovall Sr. (1665–1721).
+1 SOUR @S52@
+2 NOTE Lists maternal grandfather Bartholomew Frauncis (1510–15 Nov 1571, Albury, Surrey, England).
+0 @I47@ INDI
+1 NAME Margaret /Farley/
+1 REFN gen12-margaret-farley
+1 BIRT
+2 DATE ABT 1592
+2 PLAC Surrey, England
+1 DEAT
+2 PLAC Albury, Surrey, England
+1 FAMS @F16@
+1 NOTE Generation 12 | Branch: paternal | Confidence: probable. Spouse(s): George Stovold Jr. (1588–1657). Wife of George Stovold Jr. and mother of George Stovold (bapt. 1623, Albury, Sur
+2 CONC rey).
+1 SOUR @S55@
+2 NOTE Recorded as wife of George Stovold Jr. in Albury, Surrey Stovold reconstructions.
+0 @I48@ INDI
+1 NAME Lettice /Stone/
+1 REFN gen13-lettice-stone
+1 BIRT
+2 DATE ABT 1559
+2 PLAC Surrey, England
+1 DEAT
+2 PLAC Cranleigh / Albury, Surrey, England
+1 FAMS @F17@
+1 NOTE Generation 13 | Branch: paternal | Confidence: probable. Spouse(s): George Stovold Sr. (1555–1609). Wife of George Stovold Sr. (1555–1609) of Cranleigh and Albury, Surrey, England.
+1 SOUR @S55@
+2 NOTE Recorded as wife of George Stovold Sr. (1555–1609) in Surrey Stovold reconstructions.
+0 @I49@ INDI
+1 NAME Thomas Burton of /Cobbs/
+1 REFN gen11-thomas-burton-of-cobbs
+1 BIRT
+2 DATE BEF 1628
+2 PLAC England (uncertain)
+1 DEAT
+2 DATE ABT 1685
+2 PLAC Bristol Parish, Henrico County, Colony of Virginia
+1 OCCU Colonial Virginia Planter (Cobbs Estate, Henrico County)
+1 FAMS @F15@
+1 NOTE Generation 11 | Branch: paternal-burton-hatcher | Confidence: verified. Spouse(s): Susannah (Unknown) Hatcher Burton Stewart (m. abt 1670, Henrico Co., VA). Prominent Henrico Count
+2 CONC y planter associated with the historic 'Cobbs' plantation on the Appomattox/James River (records recorded 1 Feb 1683/84). On 1 Dec 1699, Henrico Court named Anne Burton (wife of Ba
+2 CONC rtholomew Stovall) 'one of the orphans of Thos. Burton, dec'd.' Modern Y-DNA of Anne's brothers Abraham and John Burton shows Hatcher Y-DNA from Susannah's prior marriage to Willia
+2 CONC m Hatcher Jr. (d. 1670), making Thomas Burton either Anne's stepfather/legal father or biological father depending on her exact birth year.
+1 SOUR @S56@
+2 NOTE Born before 1628; died abt Jan 1685/86 Bristol Parish, Henrico Co., VA; Cobbs records 1 Feb 1683/84; married Susannah ca. 1670.
+0 @I50@ INDI
+1 NAME Susannah Hatcher Burton /Stewart/
+1 REFN gen11-susannah-hatcher-burton
+1 BIRT
+2 DATE ABT 1640
+2 PLAC Colony of Virginia
+1 DEAT
+2 DATE AFT 1699
+2 PLAC Henrico County, Colony of Virginia
+1 FAMS @F15@
+1 NOTE Generation 11 | Branch: paternal-burton-hatcher | Confidence: verified. Spouse(s): 1st William Hatcher Jr. (d. 1670); 2nd Thomas Burton of Cobbs (m. 1670, d. 1685); 3rd John Stewar
+2 CONC t. Mother of Anne Burton (wife of Bartholomew Stovall Sr.) and her brothers Thomas, John, Isaac, and Abraham Burton. Earlier secondary literature misidentified her as 'Susannah All
+2 CONC en,' a claim disproven by modern Virginia scholarship; her maiden name remains unproven.
+1 SOUR @S30@
+2 NOTE Susannah (abt 1640–aft Dec 1699, Henrico Co., VA), married William Hatcher Jr., Thomas Burton, and John Stewart.
+0 @I51@ INDI
+1 NAME William /Hatcher/ Jr.
+1 REFN gen11-william-hatcher-jr
+1 BIRT
+2 DATE ABT 1638
+2 PLAC Henrico County, Colony of Virginia
+1 DEAT
+2 DATE 1670
+2 PLAC Henrico County, Colony of Virginia
+1 OCCU Colonial Virginia Planter
+1 FAMC @F36@
+1 NOTE Generation 11 | Branch: paternal-burton-hatcher | Confidence: probable. Spouse(s): Susannah (Unknown) Hatcher Burton Stewart. Son of Virginia House of Burgesses member William Hatc
+2 CONC her (1613–1680) and first husband of Susannah (mother of Anne Burton). Y-DNA testing of descendants of Anne Burton's brothers Abraham and John Burton proved William Hatcher Jr. was
+2 CONC  their biological father; if Anne was born before his 1670 death (as WikiTree's ca. 1663 estimate suggests), William Hatcher Jr. is also Anne Burton's biological father.
+1 SOUR @S30@
+2 NOTE Documents Hatcher Y-DNA proof for Susannah's sons by William Hatcher Jr. (1638–1670) and the biological-father question for Anne Burton.
+0 @I52@ INDI
+1 NAME Burgess William /Hatcher/
+1 REFN gen12-william-hatcher-sr
+1 BIRT
+2 DATE ABT 1613
+2 PLAC England
+1 DEAT
+2 DATE BEF 1680
+2 PLAC Henrico County, Colony of Virginia
+1 OCCU English Merchant
+1 OCCU Virginia Planter (1,000+ acres)
+1 OCCU Member, Virginia House of Burgesses
+1 FAMS @F36@
+1 NOTE Generation 12 | Branch: paternal-burton-hatcher | Confidence: probable. Spouse(s): Unknown. Emigrated from England to Virginia around 1634–1635 and acquired over 1,000 acres along 
+2 CONC the James River through the headright system, including 200 acres at Varina and 100 acres at Turkey Island. Elected multiple terms to the Virginia House of Burgesses representing t
+2 CONC he western frontier. During Bacon's Rebellion (1676), though too old to fight, his vocal public support for the uprising led Royal Governor William Berkeley to publicly censure and
+2 CONC  fine him. Honored by Henrico County Historical Marker HC-46 (3300 New Market Road, Henrico, VA).
+1 SOUR @S57@
+2 NOTE English merchant and politician (c. 1613–c. 1680), immigrated c. 1634, 1,000+ acres (Varina, Turkey Island), Burgess, censured & fined for supporting Bacon's Rebellion.
+1 SOUR @S58@
+2 NOTE Born 1613 England; died before 1 Apr 1680 Henrico Co., VA; father of William Hatcher Jr.
+0 @I53@ INDI
+1 NAME William /Hicks/
+1 REFN gen9-william-hicks
+1 BIRT
+2 DATE ABT 1730
+2 PLAC Brunswick / Hanover County, Colony of Virginia
+1 DEAT
+2 DATE ABT 1800
+2 PLAC Virginia / North Carolina
+1 OCCU Planter
+1 FAMS @F12@
+1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: verified. Spouse(s): Sarah Reeves (1726–1792). Father of Mary 'Polly' Hicks ('The Iron Lady', 1751–1845), wife of Revolut
+2 CONC ionary War Patriot Pvt. Josiah Stovall Sr.
+1 SOUR @S23@
+2 NOTE Lists parents William Hicks (abt 1730–abt 1800, Brunswick, VA) and Sarah Reeves (1726–1792, Granville, NC).
+0 @I54@ INDI
+1 NAME Sarah /Reeves/
+1 REFN gen9-sarah-reeves
+1 BIRT
+2 DATE 1726
+2 PLAC Colony of Virginia / Granville, North Carolina
+1 DEAT
+2 DATE 1792
+2 PLAC Granville County, North Carolina
+1 FAMS @F12@
+1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: verified. Spouse(s): William Hicks (abt 1730–abt 1800). Mother of Mary 'Polly' Hicks Stovall (1751–1845); died in Granvil
+2 CONC le County, North Carolina in 1792. Her own parents remain unproven per WikiTree Reeves-1431.
+1 SOUR @S59@
+2 NOTE Born 1726, died 1792 Granville, NC; wife of William Hicks and mother of Mary Polly (Hicks) Stovall.
+0 @I55@ INDI
+1 NAME Abner /Tatom/
+1 REFN gen8-abner-tatom
+1 BIRT
+2 DATE ABT 1755
+2 PLAC Granville County, Province of North Carolina
+1 DEAT
+2 DATE 1819
+2 PLAC Madison County, Alabama
+1 OCCU Planter
+1 FAMC @F37@
+1 FAMS @F10@
+1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. Spouse(s): Mary Curren (m. abt 3 May 1780, Granville County, NC). Born in Granville County, NC, son of John Tat
+2 CONC om Sr. and Sarah Ann Wright; married Mary Curren in Granville County in May 1780 and migrated via Georgia to Madison County, Alabama, where his will was recorded in the Madison Cou
+2 CONC nty Orphans Court on 15 July 1819 and proven in September 1819. Father of Cynthia Ann Tatom (wife of William Stovall) and Elizabeth Ann Tatom (who also married into the Stovall fam
+2 CONC ily).
+1 SOUR @S60@
+2 NOTE Married Abner Tatom abt 3 May 1780 Granville, NC; Abner Tatom's will dated 15 Jul 1819, proven Sep 1819 Madison Co., AL Orphans Court p. 204.
+1 SOUR @S61@
+2 NOTE Abner Tatom (1755–1819, Madison Co., AL) + Mary Currin, son of John Tatom Sr. (ca. 1715/20–1794).
+0 @I56@ INDI
+1 NAME Mary /Curren/
+1 REFN gen8-mary-curren
+1 BIRT
+2 DATE ABT 1753
+2 PLAC Granville County, Province of North Carolina
+1 DEAT
+2 DATE AFT 1819
+2 PLAC Madison County, Alabama
+1 FAMS @F10@
+1 NOTE Generation 8 | Branch: paternal-allied-south | Confidence: verified. Spouse(s): Abner Tatom (m. abt 3 May 1780, Granville County, NC). Named in the 15 July 1819 Madison County, Ala
+2 CONC bama will of her husband Abner Tatom; mother of Cynthia Ann Tatom Stovall.
+1 SOUR @S60@
+2 NOTE Born abt 1753 Granville, NC; died after 1819 Madison Co., AL; Alabama Probate Records 1809–1985.
+0 @I57@ INDI
+1 NAME John /Tatom/ Sr.
+1 REFN gen9-john-tatom-sr
+1 BIRT
+2 DATE ABT 1715
+2 PLAC King William County, Colony of Virginia
+1 DEAT
+2 DATE 10 OCT 1794
+2 PLAC Granville County, North Carolina / Wilkes County, Georgia
+1 OCCU Colonial Virginia & North Carolina Planter
+1 FAMS @F37@
+1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: probable. Spouse(s): Sarah Ann Wright. Patriarch of the Granville County, NC and Wilkes County, GA Tatom family; father o
+2 CONC f nine children including Abner Tatom (1755–1819) and Absalom Tatum (1742–1802, Raleigh, NC). Probable son of John Tatom of King William & Spotsylvania Counties, VA (ca. 1680/90).
+1 SOUR @S62@
+2 NOTE Lists parents John Tatum Sr. (abt 1720–10 Oct 1794, King William, VA) and Sarah Ann Wright, and sibling Abner Tatom.
+1 SOUR @S63@
+2 NOTE John Tatom Sr. (ca. 1715/20–1794), Granville Co., NC and Wilkes Co., GA; nine children including A-8 Abner Tatom.
+0 @I58@ INDI
+1 NAME Sarah Ann /Wright/
+1 REFN gen9-sarah-ann-wright
+1 BIRT
+2 DATE ABT 1725
+2 PLAC Colony of Virginia
+1 DEAT
+2 PLAC North Carolina / Georgia
+1 FAMS @F37@
+1 NOTE Generation 9 | Branch: paternal-allied-south | Confidence: probable. Spouse(s): John Tatom Sr. (abt 1720–1794). Wife of John Tatom Sr. and mother of Abner Tatom (1755–1819).
+1 SOUR @S62@
+2 NOTE Lists Sarah Ann Wright (b. abt 1725) as wife of John Tatum Sr.
+0 @I59@ INDI
+1 NAME John Outlaw /Askew/
+1 REFN gen6-john-outlaw-askew
+1 BIRT
+2 DATE 7 SEP 1839
+2 PLAC Longtown, Panola County, Mississippi
+1 DEAT
+2 DATE 21 NOV 1921
+2 PLAC Askew, Panola County, Mississippi (buried Longtown Cemetery)
+1 OCCU Planter
+1 OCCU Confederate Veteran
+1 FAMC @F38@
+1 FAMS @F7@
+1 NOTE Generation 6 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): Mary Sophronia Read (m. 11 Dec 1867). Born in Longtown, Panola County, MS; married Mary Sophron
+2 CONC ia Read for over 50 years (m. 11 Dec 1867) and raised six children including Anna Read Askew (wife of MS State Treasurer Peter Simpson Stovall). The Panola County community of Aske
+2 CONC w, Mississippi was named in honor of his family. Buried at Longtown Cemetery, Panola County, MS (Find a Grave Memorial #21599334).
+1 SOUR @S18@
+2 NOTE Born 7 Sep 1839 Longtown, MS; died 21 Nov 1921 Askew, MS; Veteran; son of Aaron Outlaw Askew & Lenora Hewlett; married Mary Sophronia Read 11 Dec 1867; father of Anna Read Askew (b
+3 CONC . 17 Jan 1871).
+0 @I60@ INDI
+1 NAME Mary Sophronia /Read/
+1 REFN gen6-mary-sophronia-read
+1 BIRT
+2 DATE 22 MAR 1841
+2 PLAC Decatur, Macon County, Illinois
+1 DEAT
+2 DATE 16 NOV 1918
+2 PLAC Askew, Panola County, Mississippi
+1 FAMC @F39@
+1 FAMS @F7@
+1 NOTE Generation 6 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): John Outlaw Askew (m. 11 Dec 1867). Born in Decatur, Macon County, Illinois, daughter of pionee
+2 CONC r physician and Macon County Probate Judge Dr. Thomas Hill Read and Elizabeth Allen (both natives of Virginia); married John Outlaw Askew on 11 December 1867 and lived over 50 year
+2 CONC s in Askew, Panola County, Mississippi.
+1 SOUR @S64@
+2 NOTE Born 22 Mar 1841 Decatur, Macon Co., IL; died 16 Nov 1918 Askew, MS; daughter of Dr. Thomas H. Read (1798–1874) and Elizabeth Allen (1812–1897).
+0 @I61@ INDI
+1 NAME Dr. Thomas Hill /Read/
+1 REFN gen7-thomas-hill-read
+1 BIRT
+2 DATE 24 FEB 1798
+2 PLAC Virginia
+1 DEAT
+2 DATE 30 AUG 1874
+2 PLAC Decatur, Macon County, Illinois (buried Greenwood Cemetery)
+1 OCCU Physician
+1 OCCU Macon County Probate Judge (1846–1849)
+1 OCCU Macon County Treasurer (1845)
+1 OCCU Decatur Town Trustee (1839, 1846)
+1 FAMS @F39@
+1 NOTE Generation 7 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): Elizabeth Allen (m. 1836, Decatur, IL). Migrated from Virginia to Decatur, Macon County, Illino
+2 CONC is in 1831; married Elizabeth Allen (sister of prominent pioneer Capt. David L. Allen) in 1836. Widely respected physician known for treating children's ailments, and famed for suc
+2 CONC h scrupulous honesty that he was named administrator of more estates than anyone else in Macon County. Served as Decatur town trustee, County Treasurer (1845), and Probate Judge (1
+2 CONC 846–1849). Buried at Greenwood Cemetery, Decatur, IL (Find a Grave #46903870).
+1 SOUR @S65@
+2 NOTE Born 24 Feb 1798, died 30 Aug 1874; came from Virginia to Decatur, IL in 1831; married Elizabeth Allen 1836; Probate Judge 1846–1849.
+0 @I62@ INDI
+1 NAME Elizabeth /Allen/
+1 REFN gen7-elizabeth-allen
+1 BIRT
+2 DATE 4 AUG 1812
+2 PLAC Virginia
+1 DEAT
+2 DATE 30 JAN 1897
+2 PLAC Decatur, Macon County, Illinois (buried Greenwood Cemetery)
+1 FAMS @F39@
+1 NOTE Generation 7 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): Dr. Thomas Hill Read (m. 1836). Native of Virginia and sister of early Decatur, Illinois civic 
+2 CONC leader Capt. David L. Allen; married Dr. Thomas Hill Read in 1836. Buried at Greenwood Cemetery, Decatur, IL (Find a Grave #46903886).
+1 SOUR @S64@
+2 NOTE Elizabeth Allen (4 Aug 1812–30 Jan 1897), wife of Dr. Thomas H. Read.
+0 @I63@ INDI
+1 NAME Aaron Outlaw /Askew/
+1 REFN gen7-aaron-outlaw-askew
+1 BIRT
+2 DATE 30 JAN 1804
+2 PLAC Bertie County, North Carolina
+1 DEAT
+2 DATE 27 JAN 1881
+2 PLAC Panola County, Mississippi
+1 OCCU Planter
+1 FAMC @F40@
+1 FAMS @F38@
+1 NOTE Generation 7 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): Lenora Hewlett (1812–1841). Born in Bertie County, North Carolina to Josiah Askew and Mary Outl
+2 CONC aw; migrated west to Panola County, Mississippi, where his son John Outlaw Askew was born at Longtown in 1839.
+1 SOUR @S66@
+2 NOTE Born 30 Jan 1804, son of Josiah Askew (1760–1834) and Mary Outlaw (1765–1837).
+1 SOUR @S18@
+2 NOTE Names parents Aaron Outlaw Askew (30 Jan 1804 NC–27 Jan 1881 MS) and Lenora Hewlett (21 Nov 1812–29 Dec 1841).
+0 @I64@ INDI
+1 NAME Lenora /Hewlett/
+1 REFN gen7-lenora-hewlett
+1 BIRT
+2 DATE 21 NOV 1812
+2 PLAC North Carolina / Mississippi
+1 DEAT
+2 DATE 29 DEC 1841
+2 PLAC Panola County, Mississippi
+1 FAMS @F38@
+1 NOTE Generation 7 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): Aaron Outlaw Askew. Wife of Aaron Outlaw Askew and mother of John Outlaw Askew (1839–1921); die
+2 CONC d at age 29 shortly after the birth of her youngest son Thomas H. Askew in 1841.
+1 SOUR @S18@
+2 NOTE Lenora (Hewlett) Askew, born 21 Nov 1812, died 29 Dec 1841.
+0 @I65@ INDI
+1 NAME Josiah /Askew/
+1 REFN gen8-josiah-askew
+1 BIRT
+2 DATE 1760
+2 PLAC Bertie County, Province of North Carolina
+1 DEAT
+2 DATE 7 DEC 1834
+2 PLAC Bertie County, North Carolina
+1 OCCU Planter
+1 FAMC @F41@
+1 FAMS @F40@
+1 NOTE Generation 8 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): Mary Outlaw (m. 12 Feb 1796, Bertie County, NC). Born in Bertie County, North Carolina, son of 
+2 CONC David Askew and Millicent Outlaw; married Mary Outlaw on 12 February 1796 in Bertie County, NC.
+1 SOUR @S67@
+2 NOTE Born 1760, died 7 Dec 1834; son of David Askew (c. 1745–bef Nov 1815) and Millicent Outlaw.
+0 @I66@ INDI
+1 NAME Mary /Outlaw/
+1 REFN gen8-mary-outlaw
+1 BIRT
+2 DATE 1765
+2 PLAC Bertie County, Province of North Carolina
+1 DEAT
+2 DATE 1837
+2 PLAC Bertie County, North Carolina
+1 FAMS @F40@
+1 NOTE Generation 8 | Branch: paternal-askew-outlaw-read | Confidence: verified. Spouse(s): Josiah Askew (m. 12 Feb 1796, Bertie County, NC). Born in Bertie County, NC; married Josiah Ask
+2 CONC ew on 12 February 1796 in Bertie County, NC; mother of Aaron Outlaw Askew (1804–1881).
+1 SOUR @S68@
+2 NOTE Born 1765 Bertie Co., NC, died 1837; married Josiah Askew 12 Feb 1796 Bertie Co., NC.
+0 @I67@ INDI
+1 NAME David /Askew/
+1 REFN gen9-david-askew
+1 BIRT
+2 DATE ABT 1745
+2 PLAC Isle of Wight County, Colony of Virginia
+1 DEAT
+2 DATE NOV 1815
+2 PLAC Bertie County, North Carolina
+1 OCCU Planter
+1 FAMS @F41@
+1 NOTE Generation 9 | Branch: paternal-askew-outlaw-read | Confidence: probable. Spouse(s): Millicent 'Milly' Outlaw (1749–1824). Born in Isle of Wight County, Virginia (probable son of T
+2 CONC homas Askew of Isle of Wight Co., VA); migrated to Bertie County, North Carolina, where he appears in the 1790, 1800, and 1810 US Federal Censuses and died in November 1815.
+1 SOUR @S69@
+2 NOTE David Askew (b. 1745 Isle of Wight Co., VA, d. Nov 1815 Bertie Co., NC) & Millicent Outlaw (1749–1824); father of Josiah Askew.
+1 SOUR @S70@
+2 NOTE Documents 1790–1810 Bertie Co., NC census records and Isle of Wight VA origin.
+0 @I68@ INDI
+1 NAME Millicent Milly /Outlaw/
+1 REFN gen9-millicent-outlaw
+1 BIRT
+2 DATE 1749
+2 PLAC Bertie County, Province of North Carolina
+1 DEAT
+2 DATE 21 JUL 1824
+2 PLAC Bertie County, North Carolina
+1 FAMC @F42@
+1 FAMS @F41@
+1 NOTE Generation 9 | Branch: paternal-askew-outlaw-read | Confidence: probable. Spouse(s): David Askew (abt 1745–1815). Daughter of Edward Outlaw of Chowan and Bertie Counties, NC; marri
+2 CONC ed David Askew and bore twelve children in Bertie County, NC, including Josiah Askew.
+1 SOUR @S71@
+2 NOTE Lists Milly Outlaw (m. David Askew of Bertie Co., NC) as daughter of Edward Outlaw (ca. 1727–1808).
+0 @I69@ INDI
+1 NAME Edward /Outlaw/
+1 REFN gen10-edward-outlaw-1727
+1 BIRT
+2 DATE ABT 1727
+2 PLAC Chowan County, Province of North Carolina
+1 DEAT
+2 DATE 1808
+2 PLAC Bertie County, North Carolina
+1 OCCU Colonial North Carolina Planter
+1 FAMC @F43@
+1 FAMS @F42@
+1 NOTE Generation 10 | Branch: paternal-askew-outlaw-read | Confidence: probable. Spouse(s): Mary (Unknown). Son of Ralph Outlaw Sr. and Ann Rice; lived in Chowan and Bertie Counties, Nor
+2 CONC th Carolina. Father of Revolutionary War soldier Lewis Outlaw and Millicent Outlaw Askew.
+1 SOUR @S71@
+2 NOTE Edward Outlaw (ca. 1727 Chowan Co., NC–1808 Bertie Co., NC), son of Ralph Outlaw Sr.
+0 @I70@ INDI
+1 NAME Ralph /Outlaw/ Sr.
+1 REFN gen11-ralph-outlaw-sr
+1 BIRT
+2 DATE ABT 1687
+2 PLAC Norfolk County, Colony of Virginia
+1 DEAT
+2 DATE ABT 1760
+2 PLAC Chowan County, Province of North Carolina
+1 OCCU Colonial Planter
+1 FAMC @F44@
+1 FAMS @F43@
+1 NOTE Generation 11 | Branch: paternal-askew-outlaw-read | Confidence: probable. Spouse(s): Ann Rice (m. 1714, Norfolk County, VA). Born in Norfolk County, Virginia, son of English immig
+2 CONC rant Edward Outlaw I; married Ann Rice in 1714 and moved south to Chowan County, North Carolina around 1717.
+1 SOUR @S72@
+2 NOTE Born abt 1687 Norfolk Co., VA; died abt 1760 Chowan Co., NC; son of Edward Outlaw I & Elizabeth Dafnell; married Ann Rice 1714.
+0 @I71@ INDI
+1 NAME Ann /Rice/
+1 REFN gen11-ann-rice
+1 BIRT
+2 DATE ABT 1692
+2 PLAC Norfolk County, Colony of Virginia
+1 DEAT
+2 PLAC Chowan County, Province of North Carolina
+1 FAMS @F43@
+1 NOTE Generation 11 | Branch: paternal-askew-outlaw-read | Confidence: probable. Spouse(s): Ralph Outlaw Sr. (m. 1714, Norfolk County, VA). Married Ralph Outlaw Sr. in Norfolk County, Vi
+2 CONC rginia in 1714 and moved to Chowan County, North Carolina about 1717.
+1 SOUR @S72@
+2 NOTE Lists wife Ann (Rice) Outlaw, married 1714 Norfolk County, VA.
+0 @I72@ INDI
+1 NAME Edward /Outlaw/ I
+1 REFN gen12-edward-outlaw-i
+1 BIRT
+2 DATE ABT 1652
+2 PLAC Norfolk, England
+1 DEAT
+2 DATE ABT 1714
+2 PLAC Norfolk County, Colony of Virginia
+1 OCCU Colonial Virginia Immigrant & Planter
+1 FAMS @F44@
+1 NOTE Generation 12 | Branch: paternal-askew-outlaw-read | Confidence: probable. Spouse(s): Elizabeth Dafnell. English immigrant from Norfolk, England (probable son of Robert Outlaw of L
+2 CONC ittle Witchingham, Norfolk, bef. 1630, and grandson of Ralph Outlaw, c. 1595–1670) who settled in Norfolk County, Virginia and founded the Southern Outlaw family.
+1 SOUR @S73@
+2 NOTE Born abt 1652 Norfolk, England; died abt Dec 1714 Norfolk Co., VA; married Elizabeth Dafnell; father of Ralph Outlaw Sr.
+0 @I73@ INDI
+1 NAME Elizabeth /Dafnell/
+1 REFN gen12-elizabeth-dafnell
+1 BIRT
+2 DATE ABT 1655
+2 PLAC Colony of Virginia / England
+1 DEAT
+2 PLAC Norfolk County, Colony of Virginia
+1 FAMS @F44@
+1 NOTE Generation 12 | Branch: paternal-askew-outlaw-read | Confidence: probable. Spouse(s): Edward Outlaw I (abt 1652–1714). Wife of colonial Virginia immigrant Edward Outlaw I and mothe
+2 CONC r of Ralph Outlaw Sr.
+1 SOUR @S73@
+2 NOTE Lists Elizabeth (Dafnell) Outlaw as wife of Edward Outlaw I.
+0 @I74@ INDI
+1 NAME Mrs. N. E. /Fletcher/
+1 REFN gen5-mrs-n-e-fletcher
+1 BIRT
+2 PLAC Mississippi (likely)
+1 DEAT
+2 PLAC Cleveland, Bolivar County, Mississippi (likely)
+1 FAMS @F5@
+1 NOTE Generation 5 | Branch: paternal-allied-south | Confidence: verified. Spouse(s): N. E. Fletcher (given name needs confirmation). Mother of Willie O. Fletcher (ca. 1907–2002), who ma
+2 CONC rried Sheriff John Askew Stovall Sr. in 1927; documented as 'Mrs. N. E. Fletcher of Cleveland, Mississippi' in Mississippi marriage/society records. Her husband's full name and ear
+2 CONC lier Fletcher origins remain open for confirmation.
+1 SOUR @S74@
+2 NOTE Identifies Willie O. Fletcher as daughter of Mrs. N. E. Fletcher of Cleveland, Bolivar County, Mississippi.
+0 @I75@ INDI
+1 NAME Henry Philip /Heermance/
+1 REFN gen7-henry-philip-heermance
+1 BIRT
+2 DATE 24 MAR 1805
+2 PLAC Hudson, Columbia County, New York
+1 DEAT
+2 DATE 1872
+2 PLAC Columbia County, New York
+1 OCCU Hudson Valley Resident
+1 FAMC @F45@
+1 FAMS @F26@
+1 NOTE Generation 7 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Elizabeth Melius Fonda (m. 27 Feb 1830, Livingston, Columbia County, NY). Born in Hudson, Columbi
+2 CONC a County, New York; married Elizabeth Melius Fonda on 27 February 1830 in Livingston, NY, uniting two prominent Dutch New Netherland families (Heermans and Fonda). Father of Annie 
+2 CONC Heermance (1855–1937), who moved to Atchison, KS and married William Barrow Collett Sr.
+1 SOUR @S42@
+2 NOTE Names Henry Philip Heermance and Elizabeth Fonda as parents of Annie Heermance (b. 26 Feb 1855, Glenco, NY).
+1 SOUR @S75@
+2 NOTE Henry Philip Heermance (Israel5, Wilhelmus4, Hendricus3, Jan2 Fockens, Focke1 Jansz), b. 24 Mar 1805 Hudson, NY, d. 1872 Columbia Co., NY; m. Elizabeth Fonda 27 Feb 1830 Livingston
+3 CONC , NY.
+0 @I76@ INDI
+1 NAME Israel /Heermans/
+1 REFN gen8-israel-heermans
+1 BIRT
+2 DATE ABT 1775
+2 PLAC Dutchess / Columbia County, New York
+1 DEAT
+2 PLAC Columbia County, New York
+1 FAMC @F46@
+1 FAMS @F45@
+1 NOTE Generation 8 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Unknown. Fifth-generation descendant of New Netherland pioneer Focke Jansz; father of Henry Phili
+2 CONC p Heermance (b. 24 Mar 1805, Hudson, NY).
+1 SOUR @S75@
+2 NOTE Traces Henry Philip6 Heermance to Israel5 Heermans, Wilhelmus4, Hendricus3, Jan2 Fockens, Focke1 Jansz.
+0 @I77@ INDI
+1 NAME Wilhelmus /Heermans/
+1 REFN gen9-wilhelmus-heermans
+1 BIRT
+2 DATE ABT 1715
+2 PLAC Rhinebeck, Dutchess County, Province of New York
+1 DEAT
+2 PLAC Dutchess / Columbia County, New York
+1 FAMC @F47@
+1 FAMS @F46@
+1 NOTE Generation 9 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Unknown. Son of Hendrick (Henricus) Heermans and Annetie van Wagenen of Rhinebeck, Dutchess Count
+2 CONC y, New York.
+1 SOUR @S76@
+2 NOTE Lists Wilhelmus Heermans among the children of Hendrick Heermans and Annetie van Wagenen.
+0 @I78@ INDI
+1 NAME Hendrick /Heermans/
+1 REFN gen10-hendrick-heermans
+1 BIRT
+2 DATE BEF 1681
+2 PLAC Province of New York
+1 DEAT
+2 DATE 1750
+2 PLAC Rhinebeck, Dutchess County, Province of New York
+1 OCCU Hudson Valley Settler & Farmer
+1 FAMC @F48@
+1 FAMS @F47@
+1 NOTE Generation 10 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Annetie van Wagenen. Son of Jan Focken Heermans and Engel Breestede; settled in Rhinebeck, Dutch
+2 CONC ess County, New York, where he died in 1750. Married Annetie van Wagenen (daughter of Gerret Aertse Van Wagenen and Clara Pels).
+1 SOUR @S76@
+2 NOTE Born before 3 Sep 1681 Province of NY; died 1750 Rhinebeck, Dutchess Co., NY; son of Jan Focken Heermans & Engel Breestede; husband of Annetie van Wagenen.
+0 @I79@ INDI
+1 NAME Annetie van /Wagenen/
+1 REFN gen10-annetie-van-wagenen
+1 BIRT
+2 DATE BEF 1684
+2 PLAC Province of New York
+1 DEAT
+2 PLAC Dutchess County, Province of New York
+1 FAMS @F47@
+1 NOTE Generation 10 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Hendrick (Henricus) Heermans. Daughter of Dutch Hudson Valley settlers Gerret Aertse Van Wagenen
+2 CONC  and Clara Pels (note: Clara Pels's family, Evert Pels, owned the very Greenbush house next to the brewery where Jellis Douw Fonda petitioned to distill liquor in 1651!).
+1 SOUR @S77@
+2 NOTE Born before 7 Sep 1684 Province of NY; daughter of Gerret Aertse Van Wagenen & Clara Pels; wife of Hendrick Heermans.
+0 @I80@ INDI
+1 NAME Jan Focken /Heermans/
+1 REFN gen11-jan-focken-heermans
+1 BIRT
+2 DATE ABT 1650
+2 PLAC Drenthe, Netherlands / New Netherland
+1 DEAT
+2 DATE AFT 1700
+2 PLAC Kingston / Ulster County, Province of New York
+1 OCCU Colonial New York Settler
+1 FAMC @F49@
+1 FAMS @F48@
+1 NOTE Generation 11 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Engel Breestede. Son of Dutch New Netherland immigrant Focke Jansz; adopted the surname Heermans
+2 CONC /Heermance in colonial New York and married Engel Breestede (of the prominent New Amsterdam Breestede family).
+1 SOUR @S78@
+2 NOTE Jan (Focken) Heermans, son of Focke Jansz; married Engel Breestede; father of Hendrick Heermans.
+0 @I81@ INDI
+1 NAME Engel /Breestede/
+1 REFN gen11-engel-breestede
+1 BIRT
+2 DATE ABT 1654
+2 PLAC New Amsterdam, New Netherland
+1 DEAT
+2 PLAC Province of New York
+1 FAMS @F48@
+1 NOTE Generation 11 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Jan Focken Heermans. Member of the colonial Dutch Breestede family of New Amsterdam; married Jan
+2 CONC  Focken Heermans.
+1 SOUR @S76@
+2 NOTE Lists Engel Breestede as wife of Jan (Focken) Heermans and mother of Hendrick Heermans.
+0 @I82@ INDI
+1 NAME Focke /Jansz/
+1 REFN gen12-focke-jansz
+1 BIRT
+2 DATE ABT 1626
+2 PLAC Ruinen, Landschap Drenthe, Dutch Republic (Netherlands)
+1 DEAT
+2 DATE 22 JAN 1668
+2 PLAC New York City (formerly New Amsterdam), Province of New York
+1 OCCU New Netherland Immigrant & Colonist
+1 FAMC @F50@
+1 FAMS @F49@
+1 NOTE Generation 12 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Gerritje Willemsdr Horst (m. 1640, Drenthe, Netherlands); 2nd Margriet Hendricks. Immigrant ance
+2 CONC stor of the American Heermance/Heermans family. Born in Ruinen, Drenthe, in the Dutch Republic; emigrated to New Netherland and died in New York City on 22 January 1668, four years
+2 CONC  after the English took over New Amsterdam.
+1 SOUR @S79@
+2 NOTE Born abt 1626 Ruinen, Drenthe, Dutch Republic; died 22 Jan 1668 New York City; son of Jan Focke; father of Jan (Focken) Heermans.
+0 @I83@ INDI
+1 NAME Gerritje Willemsdr /Horst/
+1 REFN gen12-gerritje-willemsdr-horst
+1 BIRT
+2 DATE ABT 1624
+2 PLAC Drenthe, Dutch Republic (Netherlands)
+1 DEAT
+2 PLAC New Netherland / Netherlands
+1 FAMS @F49@
+1 NOTE Generation 12 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Focke Jansz (m. 1640, Drenthe, Netherlands). Wife of Focke Jansz, married in Drenthe, Dutch Repu
+2 CONC blic.
+1 SOUR @S79@
+2 NOTE Lists Gerritje Willemsdr Horst as wife of Focke Jansz (m. 1640 Drenthe, Netherlands).
+0 @I84@ INDI
+1 NAME Jan /Focke/
+1 REFN gen13-jan-focke
+1 BIRT
+2 DATE ABT 1590
+2 PLAC Ruinen, Landschap Drenthe, Dutch Republic (Netherlands)
+1 DEAT
+2 PLAC Ruinen, Drenthe, Netherlands
+1 FAMS @F50@
+1 NOTE Generation 13 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Unknown. Earliest known ancestor in the Drenthe, Netherlands Heermans/Heermance paternal line; f
+2 CONC ather of New Netherland immigrant Focke Jansz.
+1 SOUR @S79@
+2 NOTE Lists Jan Focke (b. abt 1590, Ruinen, Landschap Drenthe, Dutch Republic) as father of Focke Jansz.
+0 @I85@ INDI
+1 NAME Elizabeth Melius /Fonda/
+1 REFN gen7-elizabeth-melius-fonda
+1 BIRT
+2 DATE 20 OCT 1811
+2 PLAC Livingston, Columbia County, New York
+1 DEAT
+2 DATE 21 NOV 1897
+2 PLAC Columbia County, New York
+1 FAMC @F51@
+1 FAMS @F26@
+1 NOTE Generation 7 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Henry Philip Heermance (m. 27 Feb 1830, Livingston, NY). Seventh-generation Fonda in New York; da
+2 CONC ughter of Isaac Dubois Fonda and Elizabeth Schemerhorn Melius. Married Henry Philip Heermance in Livingston, NY in 1830; mother of Annie Heermance Collett (with whom she traveled w
+2 CONC est to Atchison, KS in 1883 before returning to Columbia County, NY).
+1 SOUR @S80@
+2 NOTE Elizabeth Melius Fonda, born 20 Oct 1811 Livingston, Columbia Co., NY; died 21 Nov 1897; daughter of Isaac Dubois Fonda & Elizabeth Schemerhorn Melius.
+0 @I86@ INDI
+1 NAME Isaac Dubois /Fonda/
+1 REFN gen8-isaac-dubois-fonda
+1 BIRT
+2 DATE 26 NOV 1778
+2 PLAC Ulster County, New York
+1 DEAT
+2 DATE 10 OCT 1863
+2 PLAC Livingston, Columbia County, New York (buried Livingston Reformed Church Cemetery)
+1 OCCU Hudson Valley Farmer
+1 FAMC @F52@
+1 FAMS @F51@
+1 NOTE Generation 8 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): 1st Annatje Maria Heenor (m. 1800); 2nd Elizabeth Schemerhorn Melius. Son of Revolutionary War Pa
+2 CONC triot Capt. Johannes Abraham Fonda; recorded in the 1790–1850 US Federal Censuses and 1855 NY State Census in Albany, Livingston, and Taghkanic, Columbia County, NY. Buried at Livi
+2 CONC ngston Reformed Church Cemetery.
+1 SOUR @S80@
+2 NOTE Isaac Dubois Fonda (26 Nov 1778 Ulster Co., NY – 10 Oct 1863, bur. Livingston Reformed Church Cemetery); m. (2) Elizabeth Schemerhorn Melius.
+0 @I87@ INDI
+1 NAME Elizabeth Schemerhorn /Melius/
+1 REFN gen8-elizabeth-schemerhorn-melius
+1 BIRT
+2 DATE 2 JUN 1780
+2 PLAC Churchtown, Columbia County, New York
+1 DEAT
+2 DATE 10 NOV 1857
+2 PLAC Livingston, Columbia County, New York (buried Livingston Reformed Church Cemetery)
+1 FAMS @F51@
+1 NOTE Generation 8 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Isaac Dubois Fonda. Daughter of William Melius and Elizabeth Schemerhorn of Churchtown, Columbia 
+2 CONC County, NY; recorded in 1850 Federal and 1855 NY State Censuses in Livingston, NY.
+1 SOUR @S80@
+2 NOTE Born 2 Jun 1780 Churchtown, NY, d. 10 Nov 1857, bur. Livingston Reformed Church Cemetery; d/o William Melius & Elizabeth Schemerhorn.
+0 @I88@ INDI
+1 NAME Capt. Johannes Abraham /Fonda/
+1 REFN gen9-johannes-abraham-fonda
+1 BIRT
+2 DATE 20 APR 1749
+2 PLAC Catskill, Greene County, New York (bapt. Linlithgo Reformed Church, Livingston, NY)
+1 DEAT
+2 DATE 1810
+2 PLAC Livingston, Columbia County, New York
+1 OCCU Captain, 8th Albany County Militia (1st Claverack Battalion)
+1 OCCU Member, Livingston Committee of Safety (1776)
+1 OCCU Revolutionary War Patriot
+1 FAMC @F53@
+1 FAMS @F52@
+1 NOTE Generation 9 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Catalyntje Sammons 'Lana' DuBois (m. 7 Aug 1775, Linlithgo, Columbia Co., NY). SECOND REVOLUTIONA
+2 CONC RY WAR PATRIOT in Fletcher's direct ancestry (born the exact same year, 1749, as paternal Patriot Pvt. Josiah Stovall Sr.!). Served as Captain in the 8th Albany County Militia (1st
+2 CONC  Claverack Battalion) alongside five of his brothers, and sat on the Livingston Committee of Safety in 1776. Listed in the DAR Patriot Index Centennial Edition and SAR Graves Regis
+2 CONC try.
+1 SOUR @S81@
+2 NOTE Johannes Abraham Fonda (20 Apr 1749–1810), DAR Patriot Index, CPT 8th Albany Co. Militia (1st Claverack Batt'n), 1776 Livingston Committee of Safety; NYG&B Record 60:325.
+0 @I89@ INDI
+1 NAME Catalyntje Sammons Lana /DuBois/
+1 REFN gen9-catalyntje-dubois
+1 BIRT
+2 DATE 23 APR 1753
+2 PLAC Catskill, Greene County, New York
+1 DEAT
+2 DATE 1790
+2 PLAC Columbia County, New York
+1 FAMS @F52@
+1 NOTE Generation 9 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Capt. Johannes Abraham Fonda (m. 7 Aug 1775, Linlithgo, NY). Daughter of Isaac DuBois of Albany a
+2 CONC nd Helena 'Lena' Sammons of Shawangunk (descended from Huguenot New Paltz founders Louis and Jacques DuBois); named in her father Isaac DuBois's 4 Sep 1793 will leaving shares to h
+2 CONC er four minor children Abraham, Isaac, Lenah, and Jacob.
+1 SOUR @S81@
+2 NOTE Born 23 Apr 1753 Catskill, NY, d. 1790; d/o Isaac DuBois & Helena Sammons; cited in 4 Sep 1793 will of Isaac DuBois.
+0 @I90@ INDI
+1 NAME Capt. Abraham Janse /Fonda/
+1 REFN gen10-abraham-janse-fonda
+1 BIRT
+2 DATE 1707
+2 PLAC Albany, Albany County, Province of New York
+1 DEAT
+2 DATE 30 JUL 1762
+2 PLAC Albany / Claverack, Province of New York
+1 OCCU Ship Captain
+1 FAMC @F54@
+1 FAMS @F53@
+1 NOTE Generation 10 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): 1st Elbertje Muller VanAlen (m. 1733); 2nd Jannetje Hallenbeck 'Jane' Muller (m. 29 Sep 1748, Cl
+2 CONC averack, NY). Baptized 18 Jan 1708 at First Dutch Reformed Church, Albany; Hudson River Ship Captain who moved between Claverack and Albany. Six of his sons served in the 8th Regim
+2 CONC ent, Albany County Militia (Claverack Battalion) during the American Revolution. His will dated 30 July 1762 (Abstracts of Wills Vol. VI) famously bequeathed his 'large bible for h
+2 CONC is birthright' to his eldest son Stephanus.
+1 SOUR @S82@
+2 NOTE Abraham Janse Fonda (1707–30 Jul 1762), Ship Captain; 6 sons in Rev. War 8th Albany Co. Militia; Abstracts of Wills Vol. VI 1760–1766.
+0 @I91@ INDI
+1 NAME Jannetje Hallenbeck Jane /Muller/
+1 REFN gen10-jannetje-muller
+1 BIRT
+2 DATE 1719
+2 PLAC Claverack, Columbia County, Province of New York
+1 DEAT
+2 DATE 16 DEC 1812
+2 PLAC Claverack, Columbia County, New York
+1 FAMS @F53@
+1 NOTE Generation 10 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Capt. Abraham Janse Fonda (m. 29 Sep 1748, Claverack, NY). Daughter of Jeremias Cornelius Muller
+2 CONC  and Lysbeth Bosch Hallenbeck; baptized 11 Jun 1721 at Dutch Reformed Church, Claverack, NY; lived to age 93.
+1 SOUR @S82@
+2 NOTE Born 1719, bapt. 11 Jun 1721 Claverack DRC, died 16 Dec 1812 Claverack, NY; d/o Jeremias Cornelius Muller & Lysbeth Bosch Hallenbeck.
+0 @I92@ INDI
+1 NAME Jan Douw /Fonda/
+1 REFN gen11-jan-douw-fonda
+1 BIRT
+2 DATE 1668
+2 PLAC Albany (Beverwyck), Province of New York
+1 DEAT
+2 DATE 26 JUN 1740
+2 PLAC Albany, Albany County, Province of New York (buried Dutch Reformed Church Cemetery)
+1 OCCU Gunstocker / Smith
+1 OCCU Private, Capt. Henry Van Rensselaer's Company of Albany Militia (1715)
+1 FAMC @F55@
+1 FAMS @F54@
+1 NOTE Generation 11 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Maritje Lambertse Loockermans (m. 5 Dec 1694, Dutch Reformed Church, Albany). Apprenticed to lea
+2 CONC rn the smith's/gunstocker's trade at age 13; signed the Oath of Allegiance to King William on 11 January 1688; served as Private in Capt. Henry Van Rensselaer's Company of Albany M
+2 CONC ilitia in 1715. Appears in the 1697 Albany Census ('Jan Vonda') and 1720 NY Census ('John Funda').
+1 SOUR @S83@
+2 NOTE Jan Douw Fonda (1668–26 Jun 1740, Albany, NY), Gunstocker, 1688 Oath of Allegiance, 1715 Albany Militia; Dutch Settlers Society Yearbook & NYG&B 82:53.
+0 @I93@ INDI
+1 NAME Maritje Lambertse /Loockermans/
+1 REFN gen11-maritje-loockermans
+1 BIRT
+2 DATE 1673
+2 PLAC Albany, Province of New York
+1 DEAT
+2 DATE 2 NOV 1746
+2 PLAC Albany, Province of New York (buried Dutch Reformed Church Cemetery)
+1 FAMS @F54@
+1 NOTE Generation 11 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Jan Douw Fonda (m. 5 Dec 1694, First Dutch Reformed Church, Albany). Daughter of Pieter Jansz Lo
+2 CONC ockermans and Maritje Lambertse of the prominent New Netherland Loockermans family.
+1 SOUR @S83@
+2 NOTE Born 1673 Albany, NY; buried 2 Nov 1746 Dutch Reformed Church Cemetery, Albany; m. Jan Douw Fonda 5 Dec 1694.
+0 @I94@ INDI
+1 NAME Douw Jellis /Fonda/
+1 REFN gen12-douw-jellis-fonda
+1 BIRT
+2 DATE 24 NOV 1641
+2 PLAC Amsterdam, Noord-Holland, Dutch Republic (bapt. Nieuwe Kerk)
+1 DEAT
+2 DATE 22 NOV 1700
+2 PLAC Beverwyck (Albany), Province of New York
+1 OCCU Beverwyck / Rensselaerwyck Settler & Landowner
+1 FAMC @F56@
+1 FAMS @F55@
+1 NOTE Generation 12 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Rebecca Janse (m. 1666, Albany, NY). Baptized 24 November 1641 at the Nieuwe Kerk (Dutch Reforme
+2 CONC d Church) in Amsterdam; emigrated with his parents to Rensselaerswyck around 1651. In 1664 he assisted his widowed mother Hester Jans in the sale of distiller's kettles to Jan Cost
+2 CONC ersen Van Aken; on 24 Oct 1672 he bought a house, barn, hay rick, orchard, and 3 morgens of land from Margarita Schuyler (widow of Philip Schuyler). Listed in the 1697 Albany Censu
+2 CONC s ('Douwe Vonda').
+1 SOUR @S84@
+2 NOTE Bapt. 24 Nov 1641 Nieuwe Kerk, Amsterdam; d. 22 Nov 1700 Beverwyck (Albany), NY; 1664 sale of distiller's kettles; 1672 Schuyler land purchase.
+0 @I95@ INDI
+1 NAME Rebecca /Janse/
+1 REFN gen12-rebecca-janse
+1 BIRT
+2 DATE 1646
+2 PLAC Albany (Beverwyck), New Netherland
+1 DEAT
+2 DATE 10 JUN 1727
+2 PLAC Albany, Province of New York (buried Dutch Reformed Church Cemetery)
+1 FAMS @F55@
+1 NOTE Generation 12 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Douw Jellis Fonda (m. 1666, Albany, NY). Born in Beverwyck (Albany), New Netherland; married Dou
+2 CONC w Jellis Fonda in 1666 and lived to age 81.
+1 SOUR @S84@
+2 NOTE Born 1646 Albany, NY; died 10 Jun 1727, buried Dutch Reformed Church Cemetery, Albany.
+0 @I96@ INDI
+1 NAME Jellis Douw /Fonda/
+1 REFN gen13-jellis-douw-fonda
+1 BIRT
+2 DATE 1615
+2 PLAC Eagum (Aegum), Friesland, Dutch Republic (Netherlands)
+1 DEAT
+2 DATE 1659
+2 PLAC Beverwyck (Albany), New Netherland
+1 OCCU Colonial Liquor Distiller (1651 Rensselaerswyck)
+1 OCCU New Netherland Colonist
+1 FAMC @F57@
+1 FAMS @F56@
+1 NOTE Generation 13 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Hester Douw Jans (m. 10 Feb 1641, Diemen, Noord-Holland, Netherlands). Founding American ancesto
+2 CONC r of the Fonda family (making actors Henry, Jane, and Peter Fonda distant cousins!). Born in Eagum, Friesland in 1615; married Hester Douw Jans in Diemen near Amsterdam in 1641; ar
+2 CONC rived in Rensselaerswyck (modern Albany, NY) by 1651. In an extraordinary 375-year echo of Fletcher Stovall's own spirits/beverage career at TransChemical, Jellis's VERY FIRST appe
+2 CONC arance in American records — dated October 19, 1651 — is his formal petition to the Rensselaerswyck court for permission to DISTILL LIQUOR in Greenbush, in the house of Evert Pels 
+2 CONC next to the brewery!
+1 SOUR @S85@
+2 NOTE Born 1615 Eagum, Friesland; d. 1659 Beverwyck, NY; first appears 19 Oct 1651 requesting permission to distill liquor in Green Bos next to the brewery.
+1 SOUR @S86@
+2 NOTE Born abt 1616 Aegum, Friesland; died bef 1659 Beverwyck; son of Douwe Everts & Wytz Dircxdr; m. Hester Douwessen 10 Feb 1641 Diemen.
+0 @I97@ INDI
+1 NAME Hester Douw /Jans/
+1 REFN gen13-hester-douw-jans
+1 BIRT
+2 DATE 1616
+2 PLAC Leiden, South Holland, Dutch Republic (Netherlands)
+1 DEAT
+2 DATE 1690
+2 PLAC Albany County, Province of New York
+1 OCCU Colonial Merchant & Estate Manager ('A Career Woman in 17th Century New York')
+1 FAMS @F56@
+1 NOTE Generation 13 | Branch: maternal-heermance-fonda | Confidence: verified. Spouse(s): Jellis Douw Fonda (m. 10 Feb 1641, Diemen, Noord-Holland). Daughter of Douw Janszoon VanArentsve
+2 CONC lt and Maria Jans of Leiden, South Holland; famed in Hudson Valley history as an enterprising Dutch businesswoman who managed family affairs and sold distiller's kettles in Beverwy
+2 CONC ck after Jellis's death.
+1 SOUR @S85@
+2 NOTE Born 1616 Leiden, South-Holland; died 1690 Albany Co., NY; subject of historical study 'A Career Woman in 17th Century New York'.
+0 @I98@ INDI
+1 NAME Douwe /Everts/
+1 REFN gen14-douwe-everts
+1 BIRT
+2 DATE 1580
+2 PLAC Aegum, Friesland, Dutch Republic (Netherlands)
+1 DEAT
+2 DATE BEF 1670
+2 PLAC Aegum, Friesland, Dutch Republic (Netherlands)
+1 OCCU Frisian Landholder
+1 FAMC @F58@
+1 FAMS @F57@
+1 NOTE Generation 14 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Wytz Dircxdr (m. 14 Jun 1615, Leeuwarden, Friesland). Father of New Netherland immigrant Jellis 
+2 CONC Douw Fonda; married Wytz Dircxdr in Leeuwarden, Friesland on 14 June 1615 and died in Aegum before 27 July 1670.
+1 SOUR @S87@
+2 NOTE Born 1580 Aegum, Friesland; died bef 27 Jul 1670 Aegum; son of Euert Benedictus; m. Wytz Dircxdr 14 Jun 1615 Leeuwarden.
+0 @I99@ INDI
+1 NAME Wytz /Dircxdr/
+1 REFN gen14-wytz-dircxdr
+1 BIRT
+2 DATE ABT 1585
+2 PLAC Wirdum, Friesland, Dutch Republic (Netherlands)
+1 DEAT
+2 DATE ABT 1652
+2 PLAC Friesland, Dutch Republic (Netherlands)
+1 FAMS @F57@
+1 NOTE Generation 14 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Douwe Everts (m. 14 Jun 1615, Leeuwarden, Friesland). Native of Wirdum, Friesland; married Douwe
+2 CONC  Everts in Leeuwarden on 14 June 1615; mother of Jellis Douw Fonda.
+1 SOUR @S86@
+2 NOTE Wytz Dircxdr (abt 1585–abt 1652, Wirdum, Friesland), mother of Jelle Douwes.
+0 @I100@ INDI
+1 NAME Euert /Benedictus/
+1 REFN gen15-euert-benedictus
+1 BIRT
+2 DATE ABT 1569
+2 PLAC Kollum, Friesland, Netherlands
+1 DEAT
+2 DATE 1610
+2 PLAC Friesland, Dutch Republic (Netherlands)
+1 FAMC @F59@
+1 FAMS @F58@
+1 NOTE Generation 15 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Unknown. Frisian ancestor from Kollum, Friesland documented in Dutch Frisian archival reconstruc
+2 CONC tions of the Fonda ancestry.
+1 SOUR @S87@
+2 NOTE Euert Benedictus (abt 1569–1610, Kollum, Friesland), son of Benedictus Jacobs & Aecht Eernstdr.
+0 @I101@ INDI
+1 NAME Benedictus /Jacobs/
+1 REFN gen16-benedictus-jacobs
+1 BIRT
+2 DATE ABT 1538
+2 PLAC Nijland, Friesland, Habsburg Netherlands
+1 DEAT
+2 DATE MAR 1582
+2 PLAC Friesland, Netherlands
+1 FAMC @F60@
+1 FAMS @F59@
+1 NOTE Generation 16 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Aecht Eernstdr (1542–abt 1585). Sixteenth-century Frisian ancestor from Nijland, Friesland, livi
+2 CONC ng through the opening decades of the Dutch Revolt (Eighty Years' War).
+1 SOUR @S87@
+2 NOTE Benedictus Jacobs (abt 1538–Mar 1582, Nijland, Friesland), son of Jacob Harmens & Both Hennedr.
+0 @I102@ INDI
+1 NAME Aecht /Eernstdr/
+1 REFN gen16-aecht-eernstdr
+1 BIRT
+2 DATE 1542
+2 PLAC Friesland, Habsburg Netherlands
+1 DEAT
+2 DATE ABT 1585
+2 PLAC Friesland, Netherlands
+1 FAMS @F59@
+1 NOTE Generation 16 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Benedictus Jacobs (abt 1538–1582). Wife of Benedictus Jacobs in sixteenth-century Friesland.
+1 SOUR @S87@
+2 NOTE Aecht Eernstdr (1542–abt 1585, Friesland, Netherlands).
+0 @I103@ INDI
+1 NAME Jacob /Harmens/
+1 REFN gen17-jacob-harmens
+1 BIRT
+2 DATE 1515
+2 PLAC Friesland, Netherlands
+1 DEAT
+2 DATE AFT 1556
+2 PLAC Friesland, Netherlands
+1 FAMS @F60@
+1 NOTE Generation 17 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Both Hennedr (b. 1500, Lutkewierum, Friesland). Generation 17 ancestor in Friesland, Netherlands
+2 CONC  (born 1515, documented alive after 17 May 1556 in Frisian archival records) — alongside his wife Both Hennedr (b. 1500), the deepest documented generation in Fletcher Stovall's en
+2 CONC tire family tree!
+1 SOUR @S87@
+2 NOTE Jacob Harmens (1515–aft 17 May 1556, Friesland, Netherlands), father of Benedictus Jacobs.
+0 @I104@ INDI
+1 NAME Both /Hennedr/
+1 REFN gen17-both-hennedr
+1 BIRT
+2 DATE 1500
+2 PLAC Lutkewierum, Friesland, Netherlands
+1 DEAT
+2 PLAC Friesland, Netherlands
+1 FAMS @F60@
+1 NOTE Generation 17 | Branch: maternal-heermance-fonda | Confidence: probable. Spouse(s): Jacob Harmens (1515–aft 1556). Born ca. 1500 in Lutkewierum, Friesland — the earliest documented
+2 CONC  birth year (1500) in Fletcher Stovall's entire family tree (Generation 17, maternal Collett → Heermance → Fonda Frisian line).
+1 SOUR @S87@
+2 NOTE Both Hennedr (b. 1500, Lutkewierum, Friesland, Netherlands).
+0 @I105@ INDI
+1 NAME Dr. William D. /Groff/
+1 REFN gen6-william-d-groff
+1 BIRT
+2 DATE 1865
+2 PLAC Allenwood, Union County, Pennsylvania
+1 DEAT
+2 DATE 19 SEP 1936
+2 PLAC Williamsport, Pennsylvania (buried Nortonville Cemetery, Jefferson County, Kansas)
+1 OCCU Physician (40+ years in Northeast Kansas)
+1 OCCU Druggist (Partner, Webb & Groff)
+1 OCCU Nortonville City Councilman & City Clerk
+1 FAMS @F24@
+1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. Spouse(s): Florence Webb. Born in Union County (Allenwood), Pennsylvania in 1865; moved to Nortonville, Jeffers
+2 CONC on County, Kansas in 1887, clerked for Dr. R. D. Webb's drug store, became partner in Webb & Groff (1890/91), served on the Nortonville City Council, and practiced medicine as a pr
+2 CONC ominent rural physician across Northeast Kansas for over forty years. Died suddenly of heart trouble on 19 Sep 1936 while visiting relatives in Williamsport, PA; his son Webb Groff
+2 CONC  flew by airplane from the Topeka fair to reach his bedside hours before his death. Father of Vera Frances Groff ('Mrs. William Collett of St. Joseph, Mo.').
+1 SOUR @S88@
+2 NOTE Born Union Co., PA 1865; parents in Allenwood, PA; moved to Nortonville, KS 1887; 40+ years physician; d. 19 Sep 1936 Williamsport, PA; survived by daughter Mrs. William Collett of
+3 CONC  St. Joseph, Mo.
+0 @I106@ INDI
+1 NAME Florence /Webb/
+1 REFN gen6-florence-webb
+1 BIRT
+2 PLAC Kansas / Ohio (likely)
+1 DEAT
+2 PLAC Nortonville, Jefferson County, Kansas
+1 FAMS @F24@
+1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: verified. Spouse(s): Dr. William D. Groff (1865–1936). Wife of Dr. William D. Groff of Nortonville, Jefferson County, Kan
+2 CONC sas and mother of Vera Frances Groff Collett and druggist Webb Groff (1899–1945).
+1 SOUR @S89@
+2 NOTE Identifies Webb Groff (b. 31 Mar 1899, Nortonville) as 'the son of the late Dr. W. D. Groff and Florence Webb Groff.'
+0 @I107@ INDI
+1 NAME Parker Elliot /Wiggin/
+1 REFN gen5-parker-elliot-wiggin
+1 BIRT
+2 DATE ABT 1895
+2 PLAC Ellsworth, Ellsworth County, Kansas
+1 DEAT
+2 PLAC United States
+1 FAMC @F61@
+1 FAMS @F22@
+1 NOTE Generation 5 | Branch: maternal-groff-wiggin | Confidence: probable. Spouse(s): Gladys Florence Wegele. Born in Ellsworth, Kansas, son of Richard Durant Wiggin (of Staffordshire, E
+2 CONC ngland descent) and Clara May Parker (of Wexford, Ireland descent); father of Lila Grace Wiggin (b. 6 Apr 1923, Pittsburgh, PA, wife of Groff Collett).
+1 SOUR @S90@
+2 NOTE Identifies Lila Wiggin as daughter of Parker Elliot Wiggin (b. Ellsworth, KS, son of Richard Durant Wiggin & Clara May Parker) and Gladys Florence Wegele.
+0 @I108@ INDI
+1 NAME Gladys Florence /Wegele/
+1 REFN gen5-gladys-florence-wegele
+1 BIRT
+2 DATE ABT 1895
+2 PLAC Pittsburgh, Allegheny County, Pennsylvania
+1 DEAT
+2 PLAC United States
+1 FAMC @F62@
+1 FAMS @F22@
+1 NOTE Generation 5 | Branch: maternal-groff-wiggin | Confidence: probable. Spouse(s): Parker Elliot Wiggin. Born in Pittsburgh, Allegheny County, Pennsylvania, daughter of Charles Wegele
+2 CONC  (whose father emigrated from Baden, Germany) and Lila Grace Glenn (namesake of Lila Grace Wiggin Collett).
+1 SOUR @S90@
+2 NOTE Gladys Florence Wegele, born Pittsburgh, Allegheny Co., PA, daughter of Charles Wegele (Baden, Germany roots) and Lila Grace Glenn.
+0 @I109@ INDI
+1 NAME Richard Durant /Wiggin/
+1 REFN gen6-richard-durant-wiggin
+1 BIRT
+2 PLAC United States / England
+1 DEAT
+2 PLAC Kansas (likely)
+1 FAMS @F61@
+1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: probable. Spouse(s): Clara May Parker. Father of Parker Elliot Wiggin of Ellsworth, Kansas; his own father was born in St
+2 CONC affordshire, England (the very same English county as the Colletts!).
+1 SOUR @S91@
+2 NOTE Richard Durant Wiggin, whose father was born in Staffordshire, England; married Clara May Parker.
+0 @I110@ INDI
+1 NAME Clara May /Parker/
+1 REFN gen6-clara-may-parker
+1 BIRT
+2 PLAC United States
+1 DEAT
+2 PLAC Kansas (likely)
+1 FAMS @F61@
+1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: probable. Spouse(s): Richard Durant Wiggin. Wife of Richard Durant Wiggin and mother of Parker Elliot Wiggin; her materna
+2 CONC l grandparents emigrated from County Wexford, Ireland.
+1 SOUR @S91@
+2 NOTE Clara May Parker, whose maternal grandparents were from Wexford, Ireland.
+0 @I111@ INDI
+1 NAME Charles /Wegele/
+1 REFN gen6-charles-wegele
+1 BIRT
+2 PLAC Pennsylvania (likely)
+1 DEAT
+2 PLAC Pittsburgh, Allegheny County, Pennsylvania (likely)
+1 FAMS @F62@
+1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: probable. Spouse(s): Lila Grace Glenn. Father of Gladys Florence Wegele of Pittsburgh, PA; his father emigrated from Bade
+2 CONC n, Germany.
+1 SOUR @S91@
+2 NOTE Charles Wegele, whose father was from Baden, Germany; married Lila Grace Glenn.
+0 @I112@ INDI
+1 NAME Lila Grace /Glenn/
+1 REFN gen6-lila-grace-glenn
+1 BIRT
+2 PLAC Pennsylvania (likely)
+1 DEAT
+2 PLAC Pittsburgh, Allegheny County, Pennsylvania (likely)
+1 FAMS @F62@
+1 NOTE Generation 6 | Branch: maternal-groff-wiggin | Confidence: probable. Spouse(s): Charles Wegele. Wife of Charles Wegele and maternal grandmother and namesake of Lila Grace Wiggin Co
+2 CONC llett (b. 1923, Pittsburgh, PA).
+1 SOUR @S91@
+2 NOTE Lila Grace Glenn, wife of Charles Wegele and mother of Gladys Florence Wegele.
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I23@
+1 CHIL @I1@
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I2@
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I3@
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 CHIL @I5@
+0 @F5@ FAM
+1 HUSB @I74@
+1 CHIL @I6@
+0 @F6@ FAM
+1 HUSB @I9@
+1 WIFE @I10@
+1 CHIL @I7@
+0 @F7@ FAM
+1 HUSB @I59@
+1 WIFE @I60@
+1 CHIL @I8@
+0 @F8@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I9@
+0 @F9@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 CHIL @I11@
+0 @F10@ FAM
+1 HUSB @I55@
+1 WIFE @I56@
+1 CHIL @I12@
+0 @F11@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I13@
+0 @F12@ FAM
+1 HUSB @I53@
+1 WIFE @I54@
+1 CHIL @I14@
+0 @F13@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I15@
+0 @F14@ FAM
+1 HUSB @I19@
+1 WIFE @I41@
+1 CHIL @I17@
+0 @F15@ FAM
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I18@
+0 @F16@ FAM
+1 HUSB @I20@
+1 WIFE @I47@
+1 CHIL @I19@
+0 @F17@ FAM
+1 HUSB @I21@
+1 WIFE @I48@
+1 CHIL @I20@
+0 @F18@ FAM
+1 HUSB @I22@
+1 CHIL @I21@
+0 @F19@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 CHIL @I23@
+0 @F20@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @I24@
+0 @F21@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I26@
+0 @F22@ FAM
+1 HUSB @I107@
+1 WIFE @I108@
+1 CHIL @I27@
+0 @F23@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I28@
+0 @F24@ FAM
+1 HUSB @I105@
+1 WIFE @I106@
+1 CHIL @I29@
+0 @F25@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I30@
+0 @F26@ FAM
+1 HUSB @I75@
+1 WIFE @I85@
+1 CHIL @I31@
+0 @F27@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I32@
+0 @F28@ FAM
+1 HUSB @I36@
+1 CHIL @I34@
+0 @F29@ FAM
+1 HUSB @I37@
+1 CHIL @I36@
+0 @F30@ FAM
+1 HUSB @I38@
+1 CHIL @I37@
+0 @F31@ FAM
+1 HUSB @I39@
+1 CHIL @I38@
+0 @F32@ FAM
+1 HUSB @I40@
+1 CHIL @I39@
+0 @F33@ FAM
+1 HUSB @I42@
+1 WIFE @I43@
+1 CHIL @I41@
+0 @F34@ FAM
+1 HUSB @I44@
+1 WIFE @I45@
+1 CHIL @I42@
+0 @F35@ FAM
+1 HUSB @I46@
+1 CHIL @I45@
+0 @F36@ FAM
+1 HUSB @I52@
+1 CHIL @I51@
+0 @F37@ FAM
+1 HUSB @I57@
+1 WIFE @I58@
+1 CHIL @I55@
+0 @F38@ FAM
+1 HUSB @I63@
+1 WIFE @I64@
+1 CHIL @I59@
+0 @F39@ FAM
+1 HUSB @I61@
+1 WIFE @I62@
+1 CHIL @I60@
+0 @F40@ FAM
+1 HUSB @I65@
+1 WIFE @I66@
+1 CHIL @I63@
+0 @F41@ FAM
+1 HUSB @I67@
+1 WIFE @I68@
+1 CHIL @I65@
+0 @F42@ FAM
+1 HUSB @I69@
+1 CHIL @I68@
+0 @F43@ FAM
+1 HUSB @I70@
+1 WIFE @I71@
+1 CHIL @I69@
+0 @F44@ FAM
+1 HUSB @I72@
+1 WIFE @I73@
+1 CHIL @I70@
+0 @F45@ FAM
+1 HUSB @I76@
+1 CHIL @I75@
+0 @F46@ FAM
+1 HUSB @I77@
+1 CHIL @I76@
+0 @F47@ FAM
+1 HUSB @I78@
+1 WIFE @I79@
+1 CHIL @I77@
+0 @F48@ FAM
+1 HUSB @I80@
+1 WIFE @I81@
+1 CHIL @I78@
+0 @F49@ FAM
+1 HUSB @I82@
+1 WIFE @I83@
+1 CHIL @I80@
+0 @F50@ FAM
+1 HUSB @I84@
+1 CHIL @I82@
+0 @F51@ FAM
+1 HUSB @I86@
+1 WIFE @I87@
+1 CHIL @I85@
+0 @F52@ FAM
+1 HUSB @I88@
+1 WIFE @I89@
+1 CHIL @I86@
+0 @F53@ FAM
+1 HUSB @I90@
+1 WIFE @I91@
+1 CHIL @I88@
+0 @F54@ FAM
+1 HUSB @I92@
+1 WIFE @I93@
+1 CHIL @I90@
+0 @F55@ FAM
+1 HUSB @I94@
+1 WIFE @I95@
+1 CHIL @I92@
+0 @F56@ FAM
+1 HUSB @I96@
+1 WIFE @I97@
+1 CHIL @I94@
+0 @F57@ FAM
+1 HUSB @I98@
+1 WIFE @I99@
+1 CHIL @I96@
+0 @F58@ FAM
+1 HUSB @I100@
+1 CHIL @I98@
+0 @F59@ FAM
+1 HUSB @I101@
+1 WIFE @I102@
+1 CHIL @I100@
+0 @F60@ FAM
+1 HUSB @I103@
+1 WIFE @I104@
+1 CHIL @I101@
+0 @F61@ FAM
+1 HUSB @I109@
+1 WIFE @I110@
+1 CHIL @I107@
+0 @F62@ FAM
+1 HUSB @I111@
+1 WIFE @I112@
+1 CHIL @I108@
+0 @S1@ SOUR
+1 TITL User-provided anchor (Fletcher Stovall, Dec 22, 2026)
+1 PUBL user-anchor://2026-12-22
+0 @S2@ SOUR
+1 TITL TRANSIT TERMINAL, INC. — Missouri Secretary of State Entity Record (via Exa/OpenCorporates)
+1 PUBL https://exa.ai/library/legal/entity/4vm0t2sywx1
+0 @S3@ SOUR
+1 TITL TCI PRODUCTS CO. — Corporate Entity Record
+1 PUBL https://exa.ai/library/legal/entity/n2fwkrzjhn8
+0 @S4@ SOUR
+1 TITL Willie Fletcher Stovall Obituary — The Troy Messenger (Aug 2, 2002)
+1 PUBL https://www.troymessenger.com/news/obituaries-published-in-the-friday-aug-2-2002-edition-of-the-messenger-6661
+0 @S5@ SOUR
+1 TITL John A. Stovall Jr. Obituary (Feb 1999, Destin, FL) — GenealogyBuff Okaloosa County Archive
+1 PUBL https://www.genealogybuff.com/uco/webbbs_config.pl/read/1001
+0 @S6@ SOUR
+1 TITL Avantis (TransChemical) — Our History
+1 PUBL https://avantisusa.com/our-company/
+0 @S7@ SOUR
+1 TITL MyLife Public Record Summary — William Fletcher Stovall (age 94, Chesterfield, MO)
+1 PUBL https://www.mylife.com/william-stovall/e225972766812
+0 @S8@ SOUR
+1 TITL Florida Voter Directory — Lee County Public Voter Record (Corinne M Stovall)
+1 PUBL https://www.floridavoterdirectory.com/person/118592378/corinne-m-stovall
+0 @S9@ SOUR
+1 TITL Stovall Family History — Social Security Applications & Claims Index (SortedByName)
+1 PUBL https://sortedbyname.com/letter_s/stovall/index_142.html
+0 @S10@ SOUR
+1 TITL The Record of Sigma Alpha Epsilon, Vol. 66 No. 4 (Dec 1946)
+1 PUBL https://saearchives.net/wp-content/uploads/2023/10/1946_Dec_the_record_Vol66_No4__.pdf
+0 @S11@ SOUR
+1 TITL Greenville Delta Democrat-Times (Mar 25, 1946, p. 1)
+1 PUBL https://newspaperarchive.com/greenville-delta-democrat-times-mar-25-1946-p-1/
+0 @S12@ SOUR
+1 TITL Mississippi Obituary Archive — Stoneville Death Notice (2002)
+1 PUBL https://www.genlookups.com/ms/webbbs_config.pl/noframes/read/73
+0 @S13@ SOUR
+1 TITL Fletcher v. Nemitz, 186 So. 2d 232 (Miss. 1966) — CourtListener
+1 PUBL https://www.courtlistener.com/opinion/7495705/fletcher-v-nemitz/
+0 @S14@ SOUR
+1 TITL Wikipedia — Mississippi State Treasurer (Official List)
+1 PUBL https://en.wikipedia.org/wiki/Mississippi_State_Treasurer
+0 @S15@ SOUR
+1 TITL Jewel Davis Scarborough, Southern Kith and Kin, Vol. 4 (1958) — Internet Archive
+1 PUBL https://archive.org/stream/southernkithkinr04scar/southernkithkinr04scar_djvu.txt
+0 @S16@ SOUR
+1 TITL WikiTree — Dr. William Tatum Stovall (Stovall-2)
+1 PUBL https://www.wikitree.com/wiki/Stovall-2
+0 @S17@ SOUR
+1 TITL Mississippi Dept. of Archives & History — Cooper Postcard Collection
+1 PUBL https://da.mdah.ms.gov/series/cooper/detail/19055
+0 @S18@ SOUR
+1 TITL Find a Grave — John Outlaw Askew (Memorial #21599334)
+1 PUBL https://www.findagrave.com/memorial/21599334/john_outlaw-askew
+0 @S19@ SOUR
+1 TITL Jewel Davis Scarborough, Southern Kith and Kin, Vol. 4 (1958)
+1 PUBL https://archive.org/stream/southernkithkinr04scar/southernkithkinr04scar_djvu.txt
+0 @S20@ SOUR
+1 TITL WikiTree — William Stovall (Stovall-79)
+1 PUBL https://www.wikitree.com/wiki/Stovall-79
+0 @S21@ SOUR
+1 TITL WikiTree — Pvt. Josiah Stovall Sr. (Stovall-52)
+1 PUBL https://www.wikitree.com/wiki/Stovall-52
+0 @S22@ SOUR
+1 TITL Ralph Stovall Family Cemetery Transcription — Hinds County, MS (MSGenWeb)
+1 PUBL http://msgw.org/hinds/cem_ralph_stovall_fam.html
+0 @S23@ SOUR
+1 TITL WikiTree — Mary Polly (Hicks) Stovall (Hicks-973)
+1 PUBL https://www.wikitree.com/wiki/Hicks-973
+0 @S24@ SOUR
+1 TITL Ralph Stovall Family Cemetery Transcription — Hinds County, MS
+1 PUBL http://msgw.org/hinds/cem_ralph_stovall_fam.html
+0 @S25@ SOUR
+1 TITL Find a Grave — Mary 'Polly' Hicks Stovall (Memorial #16268115)
+1 PUBL https://www.findagrave.com/memorial/16268115/mary-stovall
+0 @S26@ SOUR
+1 TITL WikiTree — Dorcas Stovall (Drury-216)
+1 PUBL https://www.wikitree.com/wiki/Drury-216
+0 @S27@ SOUR
+1 TITL WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8, Virginia Project)
+1 PUBL https://www.wikitree.com/wiki/Stoffold-8
+0 @S28@ SOUR
+1 TITL Neil D. Thompson, FASG — The Family of Bartholomew Stovall: Eight Generations of Stovalls in England and America (Stovall Family Association, 1993/2021)
+1 PUBL https://stovall.org/product/the-family-of-bartholomew-stovall-eight-generations-of-stovalls-in-england-and-america/
+0 @S29@ SOUR
+1 TITL WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8)
+1 PUBL https://www.wikitree.com/wiki/Stoffold-8
+0 @S30@ SOUR
+1 TITL WikiTree — Anne (Burton) Saunders (Burton-681)
+1 PUBL https://www.wikitree.com/wiki/Burton-681
+0 @S31@ SOUR
+1 TITL Neil D. Thompson, FASG — The Family of Bartholomew Stovall (1993/2021)
+1 PUBL https://stovall.org/product/the-family-of-bartholomew-stovall-eight-generations-of-stovalls-in-england-and-america/
+0 @S32@ SOUR
+1 TITL WikiTree — John Stovold (Stovold-33)
+1 PUBL https://www.wikitree.com/wiki/Stovold-33
+0 @S33@ SOUR
+1 TITL Groff Collett Obituary — Ryan Funeral Home & Crematory (Dec 28, 2021)
+1 PUBL https://www.ryanfh.com/obituaries/groff-collett
+0 @S34@ SOUR
+1 TITL Collett Family History Archive — Part 43: The Staffordshire Line to Kentucky and Michigan (1870–2014), Ref. 43T24
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S35@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1870–2014), Ref. 43S121
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S36@ SOUR
+1 TITL DeVenney and Collett plan to exchange vows July 29 — St. Louis Call Newspapers (July 25, 2006)
+1 PUBL https://callnewspapers.com/devenney-and-collett-plan-to-exchange-vows-july-29/
+0 @S37@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1870–2014), Ref. 43R204
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S38@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1870–2014), Ref. 43Q102
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S39@ SOUR
+1 TITL The Winchester Star (Winchester, KS), 25 Sep 1936 — Dr. W. D. Groff Obituary
+1 PUBL https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html
+0 @S40@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1870–2014), Ref. 43P66
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S41@ SOUR
+1 TITL Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264: W. B. Collett
+1 PUBL https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/
+0 @S42@ SOUR
+1 TITL Collett Family History — Part 43 (Staffordshire Line)
+1 PUBL https://www.collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1870-to-2014-Rev.23i.htm
+0 @S43@ SOUR
+1 TITL Sheffield Ingalls, History of Atchison County, Kansas (1916), Ch. 264
+1 PUBL https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/
+0 @S44@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1640–1870), Ref. 43O11
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm
+0 @S45@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1640–1870), Ref. 43N4
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm
+0 @S46@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1640–1870), Ref. 43M7
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm
+0 @S47@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1640–1870), Ref. 43L13
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm
+0 @S48@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1640–1870), Ref. 43K7
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm
+0 @S49@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1640–1870), Ref. 43J6
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm
+0 @S50@ SOUR
+1 TITL Collett Family History Archive — Part 43 (1640–1870), Ref. 43I2
+1 PUBL https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm
+0 @S51@ SOUR
+1 TITL WikiTree — Joan (Tickner) Stoffold (Tickner-5)
+1 PUBL https://www.wikitree.com/wiki/Tickner-5
+0 @S52@ SOUR
+1 TITL WikiTree — Bartholomew Tickner (Tickner-50)
+1 PUBL https://www.wikitree.com/wiki/Tickner-50
+0 @S53@ SOUR
+1 TITL WikiTree — Thomas Tickner (Tickner-49)
+1 PUBL https://www.wikitree.com/wiki/Tickner-49
+0 @S54@ SOUR
+1 TITL WikiTree — Bartholomew Tickner (Tickner-50) & Thomas Tickner (Tickner-49)
+1 PUBL https://www.wikitree.com/wiki/Tickner-50
+0 @S55@ SOUR
+1 TITL Stovall Surrey Parish Research (existing tree anchor)
+1 PUBL https://www.wikitree.com/wiki/Stovall-12
+0 @S56@ SOUR
+1 TITL WikiTree — Thomas Burton (Burton-2424)
+1 PUBL https://www.wikitree.com/wiki/Burton-2424
+0 @S57@ SOUR
+1 TITL Henrico County, Virginia — Official Historical Marker HC-46 (William Hatcher)
+1 PUBL https://henrico.gov/locations/william-hatcher/
+0 @S58@ SOUR
+1 TITL WikiTree — William Hatcher (Hatcher-46)
+1 PUBL https://www.wikitree.com/wiki/Hatcher-46
+0 @S59@ SOUR
+1 TITL WikiTree — Sarah (Reeves) Hicks (Reeves-1431)
+1 PUBL https://www.wikitree.com/wiki/Reeves-1431
+0 @S60@ SOUR
+1 TITL WikiTree — Mary (Curren) Tatom (Curren-223)
+1 PUBL https://www.wikitree.com/wiki/Curren-223
+0 @S61@ SOUR
+1 TITL PlanetMurphy — Tatoms from Virginia (Part-A, A-8)
+1 PUBL https://www.planetmurphy.org/pagebuild.php?pagebody1=TatomsfromVirginia.htm
+0 @S62@ SOUR
+1 TITL WikiTree — Absalom Tatum (Tatum-624)
+1 PUBL https://www.wikitree.com/wiki/Tatum-624
+0 @S63@ SOUR
+1 TITL PlanetMurphy — Tatoms from Virginia (Part-A)
+1 PUBL https://www.planetmurphy.org/pagebuild.php?pagebody1=TatomsfromVirginia.htm
+0 @S64@ SOUR
+1 TITL Allen Genealogy — John Outlaw Askew & Mary Sophronia Read
+1 PUBL http://allengenealogy.x10.mx/genealogy/wc22/wc22_429.html
+0 @S65@ SOUR
+1 TITL Find a Grave — Dr. Thomas Hill Read (Memorial #46903870)
+1 PUBL https://www.findagrave.com/memorial/46903870/thomas-hill-read
+0 @S66@ SOUR
+1 TITL Carolina Cousins — Aaron Outlaw Askew (#102646)
+1 PUBL https://carolinacousins.org/g102/p102646.htm
+0 @S67@ SOUR
+1 TITL Carolina Cousins — Josiah Askew (#102507)
+1 PUBL https://www.carolinacousins.org/g102/p102507.htm
+0 @S68@ SOUR
+1 TITL Carolina Cousins — Mary Outlaw (#102644)
+1 PUBL https://carolinacousins.org/g102/p102644.htm
+0 @S69@ SOUR
+1 TITL SteveEskew.com Genealogy — Millicent Outlaw & David Askew (I20189/F6752)
+1 PUBL https://steveeskew.com/tng/getperson.php?personID=I20189&tree=tree1
+0 @S70@ SOUR
+1 TITL Sally's Family Place — David Askew & Millicent Outlaw
+1 PUBL https://sallysfamilyplace.com/david-askew-millicent-outlaw/
+0 @S71@ SOUR
+1 TITL Sally's Family Place — Edward Outlaw & Mary
+1 PUBL https://sallysfamilyplace.com/edward-outlaw-mary/
+0 @S72@ SOUR
+1 TITL WikiTree — Ralph Outlaw Sr. (Outlaw-10)
+1 PUBL https://www.wikitree.com/wiki/Outlaw-10
+0 @S73@ SOUR
+1 TITL WikiTree — Edward Outlaw I (Outlaw-8)
+1 PUBL https://www.wikitree.com/wiki/Outlaw-8
+0 @S74@ SOUR
+1 TITL Mississippi Wedding/Society Record (1927, existing tree anchor)
+1 PUBL https://www.genlookups.com/ms/webbbs_config.pl/noframes/read/73
+0 @S75@ SOUR
+1 TITL Descendants of Focke Jansz (Genealogy.com — Barbara Cope Svetlick, #137)
+1 PUBL https://www.genealogy.com/ftm/s/v/e/Barbara-Cope-Svetlick/GENE12-0022.html
+0 @S76@ SOUR
+1 TITL WikiTree — Hendrick (Heremans) Heermans (Heremans-16)
+1 PUBL https://www.wikitree.com/wiki/Heremans-16
+0 @S77@ SOUR
+1 TITL WikiTree — Annetie van Wagenen (Van_Wagenen-177)
+1 PUBL https://www.wikitree.com/wiki/Van_Wagenen-177
+0 @S78@ SOUR
+1 TITL WikiTree — Focke Jansz (Jansz-70) & Hendrick Heermans (Heremans-16)
+1 PUBL https://www.wikitree.com/wiki/Jansz-70
+0 @S79@ SOUR
+1 TITL WikiTree — Focke Jansz (Jansz-70)
+1 PUBL https://www.wikitree.com/wiki/Jansz-70
+0 @S80@ SOUR
+1 TITL Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #103)
+1 PUBL https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf
+0 @S81@ SOUR
+1 TITL Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #44)
+1 PUBL https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf
+0 @S82@ SOUR
+1 TITL Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #13)
+1 PUBL https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf
+0 @S83@ SOUR
+1 TITL Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #3)
+1 PUBL https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf
+0 @S84@ SOUR
+1 TITL Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #2)
+1 PUBL https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf
+0 @S85@ SOUR
+1 TITL Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #1)
+1 PUBL https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf
+0 @S86@ SOUR
+1 TITL WikiTree — Jelle Douwes (Douwes-132)
+1 PUBL https://www.wikitree.com/wiki/Douwes-132
+0 @S87@ SOUR
+1 TITL WikiTree — Douwe Everts (Everts-811)
+1 PUBL https://www.wikitree.com/wiki/Everts-811
+0 @S88@ SOUR
+1 TITL The Nortonville News (23 Aug 1895) & The Winchester Star (25 Sep 1936) — Dr. W. D. Groff
+1 PUBL https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html
+0 @S89@ SOUR
+1 TITL The Winchester Star (18 Feb 1966) — Webb Groff Memorial
+1 PUBL https://www.genealogytrails.com/kan/jefferson/biographies/Groff_William.html
+0 @S90@ SOUR
+1 TITL EthniCelebs — Jidenna Family Genealogy (citing FamilySearch & 1930 US Census)
+1 PUBL https://ethnicelebs.com/jidenna
+0 @S91@ SOUR
+1 TITL EthniCelebs — Jidenna Family Genealogy (citing FamilySearch)
+1 PUBL https://ethnicelebs.com/jidenna
+0 TRLR

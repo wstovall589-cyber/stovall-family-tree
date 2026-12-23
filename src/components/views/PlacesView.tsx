@@ -2,20 +2,19 @@ import { useEffect, useMemo, useState } from 'react'
 import { MapContainer, Marker, Polyline, TileLayer, useMap } from 'react-leaflet'
 import L from 'leaflet'
 import { useApp } from '../../app-state'
-import { byId, lifespan, relationshipLabel, shortName } from '../../lib/genealogy'
-import { arcBetween, placeMatches, places, routeFor } from '../../lib/places'
+import { branchMeta, byId, lifespan, relationshipLabel, shortName } from '../../lib/genealogy'
+import { arcBetween, placeMatches, places, routeFor, routeLines } from '../../lib/places'
 import { timelineEntries } from '../../lib/timeline'
 import { ConfidenceBadge } from '../ui'
 
 export function PlacesView() {
   const app = useApp()
   const [routes, setRoutes] = useState(true)
+  const [hiddenRoutes, setHiddenRoutes] = useState<string[]>([])
   const visible = places.filter((place) => placeMatches(place, app.branch))
   const selected = app.placeIndex !== null ? places[app.placeIndex] : undefined
   const positions = visible.map((place) => [place.stop.lat, place.stop.lng] as [number, number])
   const fitKey = visible.map((place) => place.index).join(',')
-  const stovall = routeFor('paternal-stovall', app.branch)
-  const collett = routeFor('maternal-collett', app.branch)
 
   return (
     <div className="relative h-full">
@@ -27,13 +26,15 @@ export function PlacesView() {
         <TileLayer url="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}" />
         <Fit positions={positions} fitKey={fitKey} />
         {selected && <FlyTo lat={selected.stop.lat} lng={selected.stop.lng} />}
-        {routes && <Route points={stovall} color="#C17A45" />}
-        {routes && <Route points={collett} color="#5C7A50" />}
+        {routes &&
+          routeLines.map((route) =>
+            hiddenRoutes.includes(route.line) ? null : <Route key={route.line} points={routeFor(route.line, app.branch)} color={route.color} />,
+          )}
         {visible.map((place) => (
           <Marker
             key={place.index}
             position={[place.stop.lat, place.stop.lng]}
-            icon={pinIcon(place.index + 1, place.stop.line === 'paternal-stovall' ? 'stovall' : 'collett', app.placeIndex === place.index)}
+            icon={pinIcon(place.index + 1, branchMeta(place.branch).color, app.placeIndex === place.index)}
             eventHandlers={{ click: () => app.openPlace(place.index) }}
           />
         ))}
@@ -42,13 +43,20 @@ export function PlacesView() {
         <button className="rounded-full border border-line bg-white/95 px-3 py-1.5 text-sm shadow-sm" onClick={() => setRoutes((value) => !value)}>
           {routes ? 'Hide routes' : 'Show routes'}
         </button>
-        <div className="rounded-2xl border border-line bg-white/95 px-3 py-2 text-xs text-muted shadow-sm">
-          <p className="flex items-center gap-2">
-            <span className="h-1.5 w-6 rounded-full bg-[#C17A45]" /> Stovall · Surrey to St. Louis
-          </p>
-          <p className="mt-1 flex items-center gap-2">
-            <span className="h-1.5 w-6 rounded-full bg-[#5C7A50]" /> Collett · Staffordshire to St. Louis
-          </p>
+        <div className="max-h-[40vh] overflow-y-auto rounded-2xl border border-line bg-white/95 px-3 py-2 text-xs text-muted shadow-sm">
+          {routeLines.map((route) => {
+            const off = hiddenRoutes.includes(route.line)
+            return (
+              <button
+                key={route.line}
+                className={`mt-1 flex w-full items-center gap-2 text-left first:mt-0 ${off ? 'opacity-40' : ''}`}
+                onClick={() => setHiddenRoutes((current) => (current.includes(route.line) ? current.filter((line) => line !== route.line) : [...current, route.line]))}
+              >
+                <span className="h-1.5 w-6 shrink-0 rounded-full" style={{ background: route.color }} />
+                {route.label}
+              </button>
+            )
+          })}
         </div>
       </div>
       {selected && (
@@ -138,10 +146,10 @@ function FlyTo({ lat, lng }: { lat: number; lng: number }) {
   return null
 }
 
-function pinIcon(number: number, line: string, active: boolean) {
+function pinIcon(number: number, color: string, active: boolean) {
   return L.divIcon({
     className: 'stop-pin',
-    html: `<div class="pin ${line}${active ? ' active' : ''}">${number}</div>`,
+    html: `<div class="pin${active ? ' active' : ''}" style="background:${color}">${number}</div>`,
     iconSize: [28, 28],
     iconAnchor: [14, 14],
   })

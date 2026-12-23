@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useApp } from '../../app-state'
-import { byId, shortName } from '../../lib/genealogy'
+import { byId, lineage, shortName } from '../../lib/genealogy'
 import { timelineEntries, type TimelineEntry } from '../../lib/timeline'
 
 export function TimelineView() {
@@ -22,7 +22,7 @@ export function TimelineView() {
       <div className="mx-auto max-w-3xl">
         <div className="mb-8 flex items-center justify-between gap-3">
           <div>
-            <p className="font-serif text-sm italic text-stovall">1555–2026</p>
+            <p className="font-serif text-sm italic text-stovall">{lineage.earliest_documented_year}–2026</p>
             <h1 className="font-serif text-4xl">Timeline</h1>
           </div>
           <div className="flex rounded-full border border-line bg-white p-1 text-sm">

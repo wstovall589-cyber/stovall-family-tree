@@ -1,7 +1,10 @@
 import { useState } from 'react'
 import { useApp } from '../../app-state'
 import { FanChart } from '../FanChart'
+import { TwoSides } from '../TwoSides'
 import {
+  BRANCH_SHORT,
+  branchMeta,
   byId,
   lifespan,
   matchesBranch,
@@ -11,61 +14,95 @@ import {
   shortName,
   unresolvedParents,
 } from '../../lib/genealogy'
-import { ConfidenceBadge, Swatch } from '../ui'
+import { ConfidenceBadge } from '../ui'
 import type { TreeMode } from '../../types'
 
 export function TreeView() {
   const app = useApp()
-  const [maxGen, setMaxGen] = useState(13)
+  const [maxGen, setMaxGen] = useState(app.treeMode === 'sides' ? 8 : 13)
 
   return (
-    <div className="relative h-full">
-      <div className="absolute left-3 top-3 z-20 hidden flex-col gap-1 text-[11px] text-muted sm:flex">
-        <span className="inline-flex items-center gap-2">
-          <Swatch color="#EBCFB6" /> Stovall
-        </span>
-        <span className="inline-flex items-center gap-2">
-          <Swatch color="#D5E4CC" /> Collett
-        </span>
-        <span className="inline-flex items-center gap-2">
-          <Swatch color="#D7E2EE" /> Maxwell, Fletcher & Askew
-        </span>
+    <div className="flex h-full flex-col">
+      <div className="z-20 flex flex-wrap items-center justify-end gap-2 px-3 pt-3">
+        {app.treeMode === 'sides' && (
+          <div className="mr-auto flex gap-4 px-1 text-xs">
+            <span className="text-stovall">← Dad’s side</span>
+            <span className="text-collett">Mom’s side →</span>
+          </div>
+        )}
+        <div className="flex rounded-full border border-line bg-white/95 p-1 text-sm shadow-sm">
+          {(
+            [
+              ['fan', 'Fan chart'],
+              ['sides', 'Two sides'],
+              ['list', 'Pedigree list'],
+            ] as [TreeMode, string][]
+          ).map(([mode, label]) => (
+            <button
+              key={mode}
+              onClick={() => {
+                app.setTreeMode(mode)
+                if (mode === 'sides') setMaxGen((value) => (value > 10 ? 8 : value))
+                if (mode === 'fan') setMaxGen((value) => (value === 8 || value === 17 ? value : 13))
+              }}
+              className={`rounded-full px-3 py-1 ${app.treeMode === mode ? 'bg-ink text-[#F7F6F2]' : 'text-muted'}`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        {app.treeMode === 'sides' ? (
+          <div className="flex items-center gap-1 rounded-full border border-line bg-white/95 px-2 py-1 text-sm shadow-sm">
+            <span className="px-1 text-xs text-muted">Generations</span>
+            <button aria-label="Fewer generations" className="grid h-7 w-7 place-items-center rounded-full hover:bg-[#F4F1EA]" onClick={() => setMaxGen((value) => Math.max(2, value - 1))}>
+              −
+            </button>
+            <span className="w-6 text-center tabular-nums">{maxGen >= 17 ? 'All' : maxGen}</span>
+            <button aria-label="More generations" className="grid h-7 w-7 place-items-center rounded-full hover:bg-[#F4F1EA]" onClick={() => setMaxGen((value) => Math.min(17, value + 1))}>
+              +
+            </button>
+            <button aria-label="All generations" className={`rounded-full px-2 py-1 text-xs ${maxGen >= 17 ? 'bg-ink text-[#F7F6F2]' : ''}`} onClick={() => setMaxGen(17)}>
+              All
+            </button>
+          </div>
+        ) : (
+          <label className="flex items-center rounded-full border border-line bg-white/95 px-3 py-1.5 text-sm shadow-sm">
+            <select
+              aria-label="Generations shown"
+              value={maxGen > 17 ? 17 : maxGen}
+              onChange={(event) => setMaxGen(Number(event.target.value))}
+              className="bg-transparent outline-none"
+            >
+              <option value={8}>8 generations</option>
+              <option value={13}>13 generations</option>
+              <option value={17}>17 generations</option>
+            </select>
+          </label>
+        )}
       </div>
-      <div className="absolute right-3 top-3 z-20 flex flex-wrap justify-end gap-2">
-        <label className="flex items-center rounded-full border border-line bg-white/95 px-3 py-1.5 text-sm shadow-sm">
-          <select
-            aria-label="Generations shown"
-            value={maxGen}
-            onChange={(event) => setMaxGen(Number(event.target.value))}
-            className="bg-transparent outline-none"
-          >
-            <option value={8}>8 generations</option>
-            <option value={11}>11 generations</option>
-            <option value={13}>13 generations</option>
-            <option value={14}>14, with John Stovold</option>
-          </select>
-        </label>
-        <label className="flex items-center rounded-full border border-line bg-white/95 px-3 py-1.5 text-sm shadow-sm">
-          <select
-            aria-label="Chart type"
-            value={app.treeMode}
-            onChange={(event) => app.setTreeMode(event.target.value as TreeMode)}
-            className="bg-transparent outline-none"
-          >
-            <option value="fan">Fan chart</option>
-            <option value="list">Pedigree list</option>
-          </select>
-        </label>
-      </div>
+      <div className="relative min-h-0 flex-1">
+      {app.treeMode !== 'list' && (
+        <div className="pointer-events-none absolute bottom-3 left-3 z-20 hidden max-w-[220px] flex-col gap-1 rounded-2xl border border-line bg-white/90 px-3 py-2 text-[11px] text-muted shadow-sm sm:flex">
+          {BRANCH_SHORT.map((branch) => (
+            <span key={branch.id} className="inline-flex items-center gap-2">
+              <span className="h-2.5 w-2.5 rounded-full" style={{ background: branchMeta(branch.id).color }} />
+              {branch.label}
+            </span>
+          ))}
+        </div>
+      )}
       {app.treeMode === 'fan' ? (
         <FanChart maxGeneration={maxGen} />
+      ) : app.treeMode === 'sides' ? (
+        <TwoSides maxGeneration={maxGen} />
       ) : (
-        <div className="h-full overflow-y-auto px-4 pb-28 pt-16 md:px-10">
+        <div className="h-full overflow-y-auto px-4 pb-28 pt-3 md:px-10">
           <div className="mx-auto max-w-xl">
             <Pedigree id={ROOT_ID} maxGen={maxGen} />
           </div>
         </div>
       )}
+      </div>
     </div>
   )
 }

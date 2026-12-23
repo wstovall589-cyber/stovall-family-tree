@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useApp } from '../app-state'
 import { artifacts } from '../lib/artifacts'
 import {
+  BRANCH_SHORT,
   branchOf,
   lineage,
   lifespan,
@@ -76,12 +77,7 @@ export function Header() {
 
       <div className="order-last flex w-full gap-1 overflow-x-auto no-scrollbar md:order-none md:ml-1 md:w-auto">
         {(
-          [
-            ['all', 'All'],
-            ['stovall', 'Stovall'],
-            ['collett', 'Collett'],
-            ['allied', 'Maxwell & Allied'],
-          ] as [BranchFilter, string][]
+          [['all', 'All'], ...BRANCH_SHORT.map((branch) => [branch.id, branch.label] as [BranchFilter, string])] as [BranchFilter, string][]
         ).map(([id, label]) => (
           <button
             key={id}
@@ -99,6 +95,13 @@ export function Header() {
       </p>
 
       <div className="ml-auto flex items-center gap-2">
+        <a
+          href="/stovall-family.ged"
+          download="stovall-family.ged"
+          className="hidden rounded-full border border-line bg-white px-3 py-1.5 text-sm text-muted shadow-sm md:inline-flex"
+        >
+          GEDCOM
+        </a>
         <button
           className="flex items-center gap-2 rounded-full border border-line bg-white px-3 py-1.5 text-sm text-muted shadow-sm"
           onClick={() => app.setPalette(true)}
@@ -135,6 +138,9 @@ export function Header() {
               >
                 Write a family note
               </button>
+              <a href="/stovall-family.ged" download="stovall-family.ged" className="block rounded-xl px-3 py-2 text-sm hover:bg-[#F4F1EA]">
+                Download GEDCOM
+              </a>
             </div>
           )}
         </div>

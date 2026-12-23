@@ -1,0 +1,115 @@
+# Stovall & Collett Family Stories, Curiosities & Historical Anecdotes
+
+*A curated, primary-sourced collection of the most colorful, surprising, and memorable stories uncovered across 17 generations of Fletcher Stovall's family tree.*
+
+---
+
+## 1. The 1651 New Netherland Liquor Distiller — A 375-Year Echo of TransChemical
+**Ancestors:** Jellis Douw Fonda (1615–1659) & Douw Jellis Fonda (1641–1700) — *Maternal Collett → Heermance → Fonda line (Gen 13 & 12)*
+
+In one of the most uncanny historical coincidences in the entire tree, Fletcher Stovall — National Sales Manager of TransChemical's Alcoholic Beverage Division, supplying bulk spirits and ethanol to distilleries nationwide — descends directly from **one of the earliest documented liquor distillers in colonial New York**.
+
+Born in Eagum, Friesland, Netherlands in 1615, **Jellis Douw Fonda** emigrated to Rensselaerswyck (near modern Albany, NY) by 1651. His very first appearance in the colony's court records, dated **October 19, 1651**, records him petitioning the Rensselaerswyck authorities for *"permission to distill liquor in the Green Bos [Greenbush], in the house belonging to Evert Pels, next to the brewery."* Thirteen years later, in 1664, his son **Douw Jellis Fonda** assisted his widowed mother Hester Jans in selling the family's **distiller's kettles** in Beverwyck! (As a bonus pop-culture footnote, Jellis Douw Fonda is also the founding American ancestor of actors Henry, Jane, and Peter Fonda — making them distant Hudson Valley cousins.)
+
+*Source: The Dutch Settlers Society of Albany Yearbook (R038a); Fonda Family History (fonda.org).*
+
+---
+
+## 2. Censured and Fined for Cheering Bacon's Rebellion (1676)
+**Ancestor:** Burgess William Hatcher (c. 1613–1680) — *Paternal Stovall → Burton/Hatcher line (Gen 12)*
+
+English merchant and planter **William Hatcher** arrived in Henrico County, Virginia around 1634, amassed over **1,000 acres** along the James River (including Varina and Turkey Island), and served multiple terms in the **Virginia House of Burgesses** representing the western frontier. When **Bacon's Rebellion** erupted against Royal Governor Sir William Berkeley in 1676, Hatcher was in his sixties — officially "too old to participate" in the fighting — yet he couldn't resist speaking out loudly in favor of the rebels. Once Governor Berkeley regained control, he had the outspoken old burgess **publicly censured and fined**. Today, Henrico County honors him with official Historical Marker HC-46 on New Market Road.
+
+*Source: Henrico County, VA Historical Marker HC-46 (henrico.gov/locations/william-hatcher/); WikiTree Hatcher-46.*
+
+---
+
+## 3. From Four-Year Indentured Servant to 318-Acre Virginia Planter
+**Ancestor:** Bartholomew Stovall Sr. (1665–1721) — *Paternal Stovall Immigrant Ancestor (Gen 10)*
+
+Orphaned in Albury, Surrey, England after both his parents died by the time he was ten, eighteen-year-old **Bartholomew Stovall** signed a four-year indenture in London on **July 7, 1684** and sailed aboard the ship ***Booth*** to Jamestown, Virginia. Starting with nothing but his labor contract, Bartholomew worked off his four years, married **Anne Burton** in Henrico County in 1693, and by **August 16, 1715** patented **318 acres on Deep Creek** on the south side of the James River (modern Powhatan County) — founding the American Stovall dynasty.
+
+*Source: Albury Parish Registers (FHL 97,133); Virginia Land Patent Book 10, p. 253.*
+
+---
+
+## 4. "The Iron Lady" of the Mississippi Frontier
+**Ancestors:** Mary "Polly" Hicks Stovall (1751–1845) & Pvt. Josiah Stovall Sr. (1749–1798) — *Paternal Stovall line (Gen 8)*
+
+**Mary "Polly" Hicks** bore **17 to 18 children** with her husband **Pvt. Josiah Stovall Sr.**, a Revolutionary War Patriot who served in the Granville County Regiment of the North Carolina Militia (DAR #A110795). When Josiah died in Lincoln County, Georgia in 1798, Polly kept the family together, and around **1814** — well into her sixties — she led a great wagon migration of her children and grandchildren west into the raw **Mississippi Territory**. Family lore remembers her simply as **"The Iron Lady."** She outlived her husband by 47 years, living to **age 94** in Hinds County, Mississippi.
+
+*Source: Find a Grave #16268115; DAR Patriot Index #A110795; WikiTree Hicks-973.*
+
+---
+
+## 5. Two Revolutionary War Patriots — North and South
+**Ancestors:** Pvt. Josiah Stovall Sr. (1749–1798, NC Militia) & Capt. Johannes Abraham Fonda (1749–1810, NY Militia)
+
+Born in the exact same year (**1749**), two of Fletcher's direct ancestors fought on opposite ends of the thirteen colonies during the American Revolution:
+- On the paternal side, **Pvt. Josiah Stovall Sr.** served in the **Granville County Regiment, North Carolina Militia**.
+- On the maternal side, **Capt. Johannes Abraham Fonda** commanded in the **8th Albany County Militia (1st Claverack Battalion)** in New York and sat on the **1776 Livingston Committee of Safety** — alongside **five of his brothers** who all served in the same Claverack Battalion!
+
+*Source: DAR Patriot Index; Fonda Family History (fonda.org); NYG&B Record 60:325.*
+
+---
+
+## 6. "A Money Maker Rather Than a Hoarder of Dimes"
+**Ancestor:** John Collett (1832–1911) — *Maternal Collett Immigrant Ancestor (Gen 7)*
+
+Born in Wolverhampton, Staffordshire, England, **John Collett** built a thriving provision-importing business in Liverpool — until the **American Civil War** disrupted transatlantic trade so severely that his European firm collapsed. Undaunted, he emigrated to America, brought his wife **Mary Elizabeth Heuston** (a native of Tipperary, Ireland) and children over on the *City of Baltimore* in 1867, and became a legendary **master salesman** in the American meatpacking industry (Fowler Brothers, Armour Packing Co. in Kansas City & St. Paul, and European representative for Jacob Dold Packing Co.). The 1916 *History of Atchison County, Kansas* summed him up memorably: *"He was a master salesman and always commanded a large salary... he was a money maker rather than a hoarder of dimes."*
+
+*Source: Sheffield Ingalls, History of Atchison County, Kansas (1916), Chapter 264.*
+
+---
+
+## 7. The 31st State Treasurer of Mississippi & the Town Named Askew
+**Ancestors:** Peter Simpson Stovall (1863–1922) & Anna Read Askew (1871–1958) — *Paternal Stovall line (Gen 5)*
+
+**Peter Simpson Stovall**, son of physician Dr. William Tatum Stovall, rose to become the **31st State Treasurer of Mississippi (1912–1916)** and ran for Governor of Mississippi in 1915. His wife, **Anna Read Askew**, came from Panola County's prominent Askew family — the community of **Askew, Mississippi** was named for her father **John Outlaw Askew** (1839–1921). And her maternal grandfather, **Dr. Thomas Hill Read** (1798–1874) of Decatur, Illinois, had such a spotless reputation for honesty that he was appointed administrator of more estates than anyone else in Macon County before serving as Probate Judge!
+
+*Source: Official and Statistical Register of Mississippi; Find a Grave #21599334 & #46903870.*
+
+---
+
+## 8. WWI Aviator in France & Arlington National Cemetery
+**Ancestor:** Lt. Col. William Barrow Collett Jr. (1895–1956) — *Maternal Collett line (Gen 5)*
+
+Educated at Culver Military Academy and Kansas State Agricultural College, **William Barrow Collett Jr.** flew as a **military aviator in France during World War I** and went on to serve as a **Lieutenant Colonel in the US Army Air Corps during World War II**. He is buried with full military honors at **Arlington National Cemetery** (Section 3, Grave 2206A).
+
+*Source: Arlington National Cemetery records; History of Atchison County, Kansas (1916).*
+
+---
+
+## 9. Flying by Plane to Reach His Father's Bedside (1936)
+**Ancestor:** Dr. William D. Groff (1865–1936) — *Maternal Collett → Groff line (Gen 6)*
+
+Born in Allenwood, Union County, Pennsylvania, **Dr. William D. Groff** moved to Nortonville, Kansas in 1887, partnered in the **Webb & Groff** drugstore, married Florence Webb, and practiced as a beloved rural physician across Northeast Kansas for **more than forty years**. When he suffered a sudden heart attack in September 1936 while visiting relatives back in Williamsport, Pennsylvania, his son Webb Groff — attending the Topeka fair — took a **chartered/commercial airplane** across the country in 1936 to reach his father's bedside just hours before he passed.
+
+*Source: The Winchester Star (Winchester, KS), 25 Sep 1936; The Nortonville News, 23 Aug 1895.*
+
+---
+
+## 10. MIT, the US Navy, 98 Years of Life — and a Grammy-Nominated Grandson
+**Ancestors:** Groff Collett (1923–2021) & Lila Grace Wiggin (b. 1923) — *Maternal Collett line (Gen 4)*
+
+**Groff Collett** studied at Kenyon College and **MIT**, served in the **US Navy (1944–1946)**, rose to **Vice President at Consolidated Papers, Inc.** in Wisconsin Rapids, WI, was named **1990 Citizen of the Year**, and lived an active, intellectually curious life to **age 98** — doing much of the family's Staffordshire genealogy research himself. Through his daughter Tama, he is also the grandfather of Grammy-nominated recording artist **Jidenna** ("Classic Man") — making Jidenna a first cousin of Fletcher's mother Jamie Marie Collett!
+
+*Source: Ryan Funeral Home Obituary (Dec 28, 2021); EthniCelebs / 1950 US Census.*
+
+---
+
+## 11. The Henrico County Y-DNA Twist (1670)
+**Ancestors:** Anne Burton (c. 1663–bef. 1736), Susannah, Thomas Burton of Cobbs & William Hatcher Jr. — *Paternal Stovall line (Gen 10–11)*
+
+For over a century, genealogists assumed **Anne Burton** (wife of Bartholomew Stovall Sr.) was purely the daughter of **Thomas Burton of Cobbs** because a 1699 Henrico County court record called her *"one of the orphans of Thos. Burton, dec'd."* Then modern **Y-DNA testing** of direct male-line descendants of Anne's brothers (Abraham and John Burton) delivered a plot twist: they carry **Hatcher Y-DNA**! Their mother Susannah had married **William Hatcher Jr.** first, before marrying Thomas Burton of Cobbs after Hatcher's 1670 death — meaning Anne was raised as a Burton ward while her biological father was either William Hatcher Jr. or Thomas Burton depending on her exact birth year.
+
+*Source: WikiTree Burton-681 & Burton-2424; Henrico County Court Orders (1 Dec 1699).*
+
+---
+
+## 12. From Sheriff of Washington County to TransChemical
+**Ancestors:** John Askew Stovall Sr. (1902–1957) & William Fletcher Stovall Sr. (b. 1932) — *Paternal Stovall line (Gen 4 & 3)*
+
+**John Askew Stovall Sr.** served as **Sheriff and Tax Collector of Washington County, Mississippi** in Greenville and married **Willie O. Fletcher** of Cleveland, MS — giving the family the middle/first name **Fletcher** carried by three generations of William Fletcher Stovalls. Their son **William Fletcher Stovall Sr.** (born Sept 26, 1932 in Greenville, MS) moved into the chemical industry and founded **TransChemical, Inc.** in **1974** — the family business where William Fletcher Stovall III carries the legacy forward today.
+
+*Source: Mississippi public & family records; user-provided anchors.*
