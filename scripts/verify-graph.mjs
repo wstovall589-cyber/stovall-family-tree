@@ -4,11 +4,11 @@ const data = JSON.parse(readFileSync(new URL('../src/data/lineage.json', import.
 const ids = new Set(data.people.map((person) => person.id))
 const errors = []
 
-if (data.people.length !== 274) errors.push(`people ${data.people.length}`)
+if (data.people.length !== 291) errors.push(`people ${data.people.length}`)
 if (data.migration_stops.length !== 38) errors.push(`stops ${data.migration_stops.length}`)
 const counts = { verified: 0, probable: 0, needs_confirmation: 0 }
 for (const person of data.people) counts[person.confidence] = (counts[person.confidence] ?? 0) + 1
-if (counts.verified !== 226 || counts.probable !== 47 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
+if (counts.verified !== 228 || counts.probable !== 62 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
 if (data.generations_traced_verified_or_probable !== 18) errors.push('generations')
 if (data.earliest_documented_year !== 1475) errors.push('year')
 
@@ -49,6 +49,14 @@ const required = [
   'gen13-richard-farley',
   'gen13-elizabeth-aldridge',
   'gen12-evert-evertsen-pels',
+  'gen5-samuel-thomas-maxwell',
+  'gen5-sarah-nelson-chapman',
+  'gen11-thomas-winslow',
+  'gen12-kenelm-winslow',
+  'gen11-hugh-mcwhorter-sr',
+  'gen12-phoebe-bruen',
+  'gen11-william-barry-sr',
+  'gen12-duncan-campbell',
 ]
 const byIdEarly = new Map(data.people.map((person) => [person.id, person]))
 for (const id of required) {

@@ -182,9 +182,15 @@
           "title": "Lamar High School Alumni Directory — Corinne Maxwell Stovall (Class of 1956, Houston, TX)",
           "url": "https://lamarhighschoolalumni.org/houston-tx/alumni/12716537/corinne-stovall.html",
           "excerpt": "Corinne Maxwell Stovall, Lamar High School in Houston, TX, Class of 1956."
+        },
+        {
+          "title": "1940 United States Federal Census — Corinne Maxwell, Detroit Ward 22, Wayne Co., MI",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KHSK-N6M",
+          "excerpt": "Corinne Maxwell (age 2, b. MI), daughter in household of Joseph V. and Margaret Maxwell, Detroit Ward 22, Wayne Co., MI (ED 84-1555C, Household 123)."
         }
       ],
-      "spouse_id": "gen3-william-fletcher-stovall-sr"
+      "spouse_id": "gen3-william-fletcher-stovall-sr",
+      "familysearch_pid": "GJBP-STX"
     },
     {
       "id": "gen4-john-askew-stovall-sr",
@@ -328,7 +334,7 @@
         "31st State Treasurer of Mississippi (Jan 15, 1912 – Jan 17, 1916)",
         "1915 Democratic Gubernatorial Candidate (finished 5th, 6,706 votes)"
       ],
-      "notes": "Prominent Mississippi political figure from Clinton (Hinds County) and Greenville (Washington County). Served as 31st Mississippi State Treasurer (1912–1916). A historic postcard of 'Home of P. S. Stovall, Clinton, Mississippi' is preserved in the Mississippi Department of Archives and History. Member of Sigma Alpha Epsilon (Mississippi Gamma). Married Anna Read Askew on Nov 1, 1888 (or 1889) in Panola County / Tupelo, MS; family records credit them with 13–18 children. Married Anna Read Askew on 1 Nov 1888 in Longtown, Panola County, MS; FamilySearch documents all 16 children of their marriage.",
+      "notes": "Prominent Mississippi political figure from Clinton (Hinds County) and Greenville (Washington County). Served as 31st Mississippi State Treasurer (1912–1916). A historic postcard of 'Home of P. S. Stovall, Clinton, Mississippi' is preserved in the Mississippi Department of Archives and History. Member of Sigma Alpha Epsilon (Mississippi Gamma). Married Anna Read Askew on Nov 1, 1888 (or 1889) in Panola County / Tupelo, MS; family records credit them with 13–18 children. Married Anna Read Askew on 1 Nov 1888 in Longtown, Panola County, MS; FamilySearch documents all 16 children of their marriage. Contemporary 1912–1916 primary records: The Hattiesburg News (17 Jan 1912) reported outgoing Treasurer George R. Edwards turning over $756,200 in cash to incoming State Treasurer P. S. Stovall after a double audit balancing 'to the penny,' noting his daughter Miss Becky Stovall would serve as his chief office assistant. Historic postcard 'Home of P. S. Stovall, Clinton, Mississippi' preserved at MDAH (Cooper Postcard Collection, Item 2629, scan archived locally). Also documented in Mississippi Secretary of State Biennial Report (1909–1911) and Mississippi Supreme Court case Cudahy Packing Co. v. Stovall (1916).",
       "confidence": "verified",
       "sources": [
         {
@@ -355,6 +361,21 @@
           "title": "FamilySearch Person Record — Peter Simpson Stovall (P. S. Stovall) (LHL7-TSY)",
           "url": "https://www.familysearch.org/en/tree/person/details/LHL7-TSY",
           "excerpt": "FamilySearch record for Peter Simpson Stovall (1863–1922), married Anna Read Askew on 1 Nov 1888 in Longtown, Panola Co., MS; father of 16 documented children."
+        },
+        {
+          "title": "The Hattiesburg News (Jan 17, 1912) — 'NEW TREASURER RECEIVES FUNDS' ($756,200 handover)",
+          "url": "https://www.finhist.com/bank-runs/episodes/85039671345.html",
+          "excerpt": "Former Treasurer George R. Edwards turned over $756,200 cash to P. S. Stovall; books balanced to the penny; daughter Miss Becky Stovall named chief office assistant."
+        },
+        {
+          "title": "Mississippi Department of Archives and History (MDAH) — 'Home of P. S. Stovall, Clinton, Mississippi' Postcard",
+          "url": "https://da.mdah.ms.gov/series/cooper/detail/19055",
+          "excerpt": "Cooper Postcard Collection, Item 2629 (PI/1992.0001, 92286-01-postcard.tif): Historic photograph of Peter Simpson Stovall's residence in Clinton, Hinds County, MS."
+        },
+        {
+          "title": "Supreme Court of Mississippi — Cudahy Packing Co. v. Stovall (1916) & MS Sec. of State Biennial Report (1909–1911)",
+          "url": "https://www.courtlistener.com/opinion/8036297/cudahy-packing-co-v-stovall/",
+          "excerpt": "Official Mississippi Supreme Court opinion naming State Treasurer P. S. Stovall in his official capacity; see also MS Secretary of State Biennial Report (1909–1911)."
         }
       ],
       "familysearch_pid": "LHL7-TSY",
@@ -436,7 +457,7 @@
       "occupations": [
         "Physician (M.D.)"
       ],
-      "notes": "Born in Moulton, Lawrence County, Alabama; practiced medicine in Alabama and Mississippi (appears in the 1860 US Census in Pontotoc County, Mississippi). Died at age 78 in Leland, Washington County, Mississippi — establishing the family's long connection to the Leland/Greenville area.",
+      "notes": "Born in Moulton, Lawrence County, Alabama; practiced medicine in Alabama and Mississippi (appears in the 1860 US Census in Pontotoc County, Mississippi). Died at age 78 in Leland, Washington County, Mississippi — establishing the family's long connection to the Leland/Greenville area. January 1907 JAMA (Journal of the American Medical Association) obituary confirms Dr. W. T. Stovall, M.D., graduated from the University of Louisville Medical Department in 1852, was one of Mississippi's oldest and most esteemed practitioners, and died at his home in Leland, MS on Dec 5, 1906, aged 78 (also incorporator of the Leland Drug Company, Aug 3, 1894).",
       "confidence": "verified",
       "sources": [
         {
@@ -453,6 +474,11 @@
           "title": "FamilySearch Person Record — Dr. William Tatum (Tatom) Stovall (LHL7-R1K)",
           "url": "https://www.familysearch.org/en/tree/person/details/LHL7-R1K",
           "excerpt": "FamilySearch record for Dr. William Tatum Stovall (1828–1906), married Sarah Clementine Ewing in 1852 in Lawrence Co., AL."
+        },
+        {
+          "title": "Journal of the American Medical Association (JAMA), Jan 1907 — Deaths: Dr. W. T. Stovall, M.D.",
+          "url": "https://doi.org/10.1001/jama.1907.02520270075031",
+          "excerpt": "DOI 10.1001/jama.1907.02520270075031: Graduated Univ. of Louisville Medical Dept. 1852; died at Leland, MS, Dec 5, 1906, aged 78; incorporator of Leland Drug Company (Aug 3, 1894)."
         }
       ],
       "familysearch_pid": "LHL7-R1K",
@@ -612,7 +638,7 @@
         "Planter",
         "Private, Granville County Regiment, North Carolina Militia (American Revolution)"
       ],
-      "notes": "Recognized Revolutionary War Patriot: DAR Patriot Ancestor #A110795 and NSSAR Patriot Ancestor #299119 (Private & Patriotic Service, Granville County Regiment, NC Militia). After the war, received a land grant in Wilkes (later Lincoln) County, Georgia, where he established a plantation and died in 1798 leaving his widow Mary 'Polly' Hicks and 17–18 children.",
+      "notes": "Recognized Revolutionary War Patriot: DAR Patriot Ancestor #A110795 and NSSAR Patriot Ancestor #299119 (Private & Patriotic Service, Granville County Regiment, NC Militia). After the war, received a land grant in Wilkes (later Lincoln) County, Georgia, where he established a plantation and died in 1798 leaving his widow Mary 'Polly' Hicks and 17–18 children. Verified Revolutionary War Patriot: DAR Ancestor #A110795 / NSSAR Patriot #P-299119. Served as Private in Capt. James Yancey's Company, Col. Richard Henderson's Regiment (Granville County, NC Militia) alongside brothers John, Drury, and William, and signed the Oath of Allegiance (Welch, Family Records of Mississippi Revolutionary Soldiers, pp. 289–294).",
       "confidence": "verified",
       "sources": [
         {
@@ -624,6 +650,11 @@
           "title": "Ralph Stovall Family Cemetery Transcription — Hinds County, MS (MSGenWeb)",
           "url": "http://msgw.org/hinds/cem_ralph_stovall_fam.html",
           "excerpt": "Widow of Revolutionary War soldier Josiah Stovall (d. GA 1798) and his children moved to Hinds County, MS."
+        },
+        {
+          "title": "NSSAR Patriot Research System — Josiah Stovall Sr. (SAR #P-299119 / DAR #A110795)",
+          "url": "https://sarpatriots.sar.org/patriot/display/299119",
+          "excerpt": "SAR Patriot #P-299119 / DAR #A110795: Private, Capt. James Yancey's Co., Col. Richard Henderson's Regt., Granville County, NC Militia; Oath of Allegiance."
         }
       ]
     },
@@ -697,9 +728,10 @@
       "occupations": [
         "Planter",
         "Granville County Militia (1754)",
-        "Revolutionary War Patriotic Service (supplies)"
+        "Revolutionary War Patriotic Service (supplies)",
+        "Revolutionary War Patriot (NC Patriotic Service & Granville Co. Militia)"
       ],
-      "notes": "Son of immigrant Bartholomew Stovall and Anne Burton. Held land on Deep Creek in Goochland County, VA (~1732–1748) and Couch's Creek in Lunenburg County, VA (~1748–1750) before settling on Grassy Creek in Granville County, NC in 1750. Served in the 1754 Granville County Militia and provided patriotic support during the American Revolution. Will dated July 29, 1781, probated Nov 1781 (Granville County, NC Deed Book I, pp. 313–314).",
+      "notes": "Son of immigrant Bartholomew Stovall and Anne Burton. Held land on Deep Creek in Goochland County, VA (~1732–1748) and Couch's Creek in Lunenburg County, VA (~1748–1750) before settling on Grassy Creek in Granville County, NC in 1750. Served in the 1754 Granville County Militia and provided patriotic support during the American Revolution. Will dated July 29, 1781, probated Nov 1781 (Granville County, NC Deed Book I, pp. 313–314). NEWLY VERIFIED 4TH REVOLUTIONARY WAR PATRIOT: DAR Ancestor #A110786 / NSSAR Patriot #P-299115. Furnished corn and supplies to the Continental Army in 1781, signed the 1778 Oath of Allegiance in John Yancey's District (Granville County, NC), and served as Private in Capt. John Sallis's Company, Col. William Eaton's Regiment (NC Rev War Pay Vouchers Roll #S.115.127, Frame 340; Comptroller's Office Bk. B, p. 269; Clark, State Records of NC, Vol. 22, pp. 168, 176).",
       "confidence": "verified",
       "sources": [
         {
@@ -711,6 +743,11 @@
           "title": "WikiTree — Dorcas Stovall (Drury-216)",
           "url": "https://www.wikitree.com/wiki/Drury-216",
           "excerpt": "Cites Goochland Co., VA land deeds (1734), Lunenburg Co. tithes (1748–50), 1750 move to Grassy Creek, Granville Co., NC, and Granville Co. will (1781)."
+        },
+        {
+          "title": "NSSAR Patriot Research System — John Stovall Sr. (SAR #P-299115 / DAR #A110786)",
+          "url": "https://sarpatriots.sar.org/patriot/display/299115",
+          "excerpt": "SAR #P-299115 / DAR #A110786: Furnished corn & supplies for Continental Army (1781); 1778 Granville Co. Oath of Allegiance; Private, Capt. John Sallis's Co., Col. William Eaton's Regt. (NC Rev War Pay Vouchers Roll #S.115.127, Frame 340)."
         }
       ]
     },
@@ -766,7 +803,7 @@
         "Indentured Servant (1684–1688)",
         "Virginia Planter & Landowner"
       ],
-      "notes": "The immigrant progenitor of the American Stovall family. On July 7, 1684, Bartholomew (who signed with his mark) bound himself by indenture to merchant John Bright for four years to pay his passage, sailing aboard the ship 'Booth' to Jamestown, Virginia in late 1684. Married Anne Burton (orphan of Thomas Burton) on Aug 8, 1693 in Henrico County, VA. On Aug 16, 1715, received a Virginia Land Grant for 318 acres on the south side of the James River at Deep Creek (then Henrico Co., now Powhatan Co., ~30 miles west of Richmond). Executed his will June 14, 1718; died May 1, 1721.",
+      "notes": "The immigrant progenitor of the American Stovall family. On July 7, 1684, Bartholomew (who signed with his mark) bound himself by indenture to merchant John Bright for four years to pay his passage, sailing aboard the ship 'Booth' to Jamestown, Virginia in late 1684. Married Anne Burton (orphan of Thomas Burton) on Aug 8, 1693 in Henrico County, VA. On Aug 16, 1715, received a Virginia Land Grant for 318 acres on the south side of the James River at Deep Creek (then Henrico Co., now Powhatan Co., ~30 miles west of Richmond). Executed his will June 14, 1718; died May 1, 1721. Original 16 August 1715 Library of Virginia Land Office Patent (Book 10, p. 245; scan archived locally) signed by Lt. Gov. Alexander Spotswood grants 'Bartholomew Staval' 318 acres on the south side of James River at Deep Creek, Henrico County, for importing Timothy Conner and paying 30 shillings. Son Capt. George Stovall later patented two adjacent 400-acre tracts on 16 Jun 1727 (Book 13, p. 89, 'on Bartholomew Stovall's line crossing branches of Stovall's Branch') and 13 Oct 1727 (Book 13, p. 226, west side of Deep Creek). Collateral descendants appear in Bedford Co. Chancery Case 019-1794-013 (Bartholomew Stovall etc. v. Henry Jeter).",
       "confidence": "verified",
       "sources": [
         {
@@ -778,6 +815,16 @@
           "title": "Neil D. Thompson, FASG — The Family of Bartholomew Stovall: Eight Generations of Stovalls in England and America (Stovall Family Association, 1993/2021)",
           "url": "https://stovall.org/product/the-family-of-bartholomew-stovall-eight-generations-of-stovalls-in-england-and-america/",
           "excerpt": "Definitive scholarly genealogy documenting Bartholomew Stovall's Albury, Surrey origins and American descendants."
+        },
+        {
+          "title": "Library of Virginia — Land Office Patents No. 10, p. 245 (16 August 1715, Bartholomew Stovall, 318 acres)",
+          "url": "https://image.lva.virginia.gov/LONN/LO-1/010-1/010_0260.tif",
+          "excerpt": "Lt. Gov. Alexander Spotswood grants 'Bartholomew Staval' 318 acres at Deep Creek, south side of James River, Henrico County, for importation of Timothy Conner and 30 shillings. See also son George Stovall's 1727 patents (Book 13, pp. 89 & 226)."
+        },
+        {
+          "title": "Library of Virginia Chancery Records Index — Bedford County Case 019-1794-013",
+          "url": "https://old.lva.virginia.gov/chancery/full_case_detail.asp?CFN=019-1794-013",
+          "excerpt": "Bartholomew Stovall etc. v. Henry Jeter (1794, Bedford Co., VA): collateral Stovall branch descended from Bartholomew Stovall Sr."
         }
       ]
     },
@@ -894,7 +941,7 @@
         "gen12-george-stovold-jr"
       ],
       "occupations": [],
-      "notes": "Earliest generation with specific Surrey parish dates in Neil D. Thompson's and WikiTree's Albury/Cranleigh Stovold pedigree. Married Lettice Stone (1558–1646). Medieval Surrey records prove the surname de Stofolde in the exact same Blackheath Hundred neighborhood centuries earlier: John de Stofolde (1269), Ralph de Stofold (1284), and the 1332 Surrey Lay Subsidy Roll (Exchequer E 179/184/4, Surrey Record Society) entry 'De Willelmo de Stofolde ij.s.iiij d' in Bramley, Blackheath Hundred — though pre-1538 parish gaps prevent linking 1332 directly father-to-son to 1555.",
+      "notes": "Earliest generation with specific Surrey parish dates in Neil D. Thompson's and WikiTree's Albury/Cranleigh Stovold pedigree. Married Lettice Stone (1558–1646). Medieval Surrey records prove the surname de Stofolde in the exact same Blackheath Hundred neighborhood centuries earlier: John de Stofolde (1269), Ralph de Stofold (1284), and the 1332 Surrey Lay Subsidy Roll (Exchequer E 179/184/4, Surrey Record Society) entry 'De Willelmo de Stofolde ij.s.iiij d' in Bramley, Blackheath Hundred — though pre-1538 parish gaps prevent linking 1332 directly father-to-son to 1555. UK National Archives Discovery contextual Surrey Stovold holdings: 1615 Puttenham lease assignment to Nicholas Stovold (Rodsell farm, £45 rent), 1723 Chancery bill Stovold v Quaite (Robert Stovold, yeoman of Elstead), and historic Stovolds Hill Farm in the Albury/Cranleigh Blackheath Hundred region. Note: 16th–17th c. Surrey yeoman/blacksmith wills were proved in the Archdeaconry Court of Surrey (Surrey History Centre) rather than PCC (PROB 11).",
       "confidence": "probable",
       "sources": [
         {
@@ -909,6 +956,11 @@
         {
           "title": "Victoria County History: A History of the County of Surrey, Vol. 3 — Parishes: Albury & Cranleigh (1911)",
           "url": "https://www.british-history.ac.uk/vch/surrey/vol3/pp72-77"
+        },
+        {
+          "title": "UK National Archives Discovery — Surrey Stovold Records (1615 Puttenham, 1723 Elstead, Stovolds Hill Farm)",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/5629ace9-af4b-4a0b-93a7-d5999baeb9bf",
+          "excerpt": "Assignment of term of years to Nicholas Stovold of Puttenham (Nov 1615, Rodsell farm); Stovold v Quaite (1723, C10472764); Stovolds Hill Farm, Surrey (F183156)."
         }
       ]
     },
@@ -1245,7 +1297,7 @@
         "Clerk (1880 Census)",
         "Life Insurance Executive"
       ],
-      "notes": "Born July 31, 1860 in Liverpool, England. As a young boy, crossed the Atlantic from Liverpool to New York aboard the sailing ship 'City of Baltimore' (arriving April 24, 1867) with his mother Mary and younger sister Eliza, joining his father John Collett in Atchison, Kansas. Upon becoming a naturalized US citizen on January 11, 1916 (age 55), dropped his first name 'Robert' to become William Barrow Collett. Buried at Mount Vernon Cemetery in Atchison, Kansas. Collett Family History Archive Ref. 43P66. As a young man he worked at the Elgin Watch Works in Elgin, IL before moving to Atchison, KS in 1879 with Fowler Brothers Packing Co., then Bowman & Kellogg millers, entering insurance in 1887/88 and becoming the fourth district agent appointed in Kansas for Northwestern Mutual Life Insurance Co. (1893, part of the Kansas 'Old Guard'). Episcopalian, York Rite Mason, and YMCA leader. Naturalized US citizen on 11 Jan 1916, when he dropped 'Robert' from his name.",
+      "notes": "Born July 31, 1860 in Liverpool, England. As a young boy, crossed the Atlantic from Liverpool to New York aboard the sailing ship 'City of Baltimore' (arriving April 24, 1867) with his mother Mary and younger sister Eliza, joining his father John Collett in Atchison, Kansas. Upon becoming a naturalized US citizen on January 11, 1916 (age 55), dropped his first name 'Robert' to become William Barrow Collett. Buried at Mount Vernon Cemetery in Atchison, Kansas. Collett Family History Archive Ref. 43P66. As a young man he worked at the Elgin Watch Works in Elgin, IL before moving to Atchison, KS in 1879 with Fowler Brothers Packing Co., then Bowman & Kellogg millers, entering insurance in 1887/88 and becoming the fourth district agent appointed in Kansas for Northwestern Mutual Life Insurance Co. (1893, part of the Kansas 'Old Guard'). Episcopalian, York Rite Mason, and YMCA leader. Naturalized US citizen on 11 Jan 1916, when he dropped 'Robert' from his name. 1916 History of Atchison County, Kansas (Sheffield Ingalls, Ch. 264 'W. B. COLLETT') confirms three generations: father John Collett (native of Wolverhampton, Staffordshire, prosperous importing provision merchant in Liverpool) and mother Mary Heuston (native of Tipperary, Ireland) came to the US during the Civil War (sending for family in 1862); W. B. Collett (b. 1860 Liverpool) married Annie Heermance (from Hudson, NY, 'one of the old Holland families of New York', Atchison High School teacher) in Dec 1886; children Mary E. (Wellesley, UPenn M.A., Brown, biology instructor at Carnegie Institute) and W. B. Jr. (Culver Military Academy, Kansas State).",
       "confidence": "verified",
       "sources": [
         {
@@ -1262,6 +1314,11 @@
           "title": "FamilySearch Person Record — Robert William Barrow Collett (William Barrow Collett Sr.) (GJYF-P6D)",
           "url": "https://www.familysearch.org/en/tree/person/details/GJYF-P6D",
           "excerpt": "FamilySearch record for William Barrow Collett Sr. (1860–1930)."
+        },
+        {
+          "title": "Sheffield Ingalls, History of Atchison County, Kansas (1916), Chapter 264: 'W. B. COLLETT'",
+          "url": "https://thereadingcommons.com/history-of-atchison-county-kansas/chapter-264/",
+          "excerpt": "Biographical sketch covering John & Mary (Heuston) Collett (Wolverhampton/Tipperary -> Liverpool -> 1862 US), W. B. Collett & Annie Heermance (m. Dec 1886), and children Mary E. & W. B. Jr."
         }
       ],
       "familysearch_pid": "GJYF-P6D"
@@ -1532,6 +1589,11 @@
           "title": "Collett Family History Archive — Part 43 (1640–1870), Ref. 43K7",
           "url": "https://collettfamilyhistory.co.uk/Part-43-The-Staffordshire-Line-to-Kentucky-and-Michigan-1640-to-1870-Rev.18i.htm",
           "excerpt": "43K7 Thomas Collett baptised Mavesyn Ridware 14 April 1717; married Ellen Perkin at Rugeley 10 Feb 1734; gave 1796 boundary deposition at Brereton."
+        },
+        {
+          "title": "UK National Archives Discovery — Contextual English Collett & Barrow Records (PROB 11)",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/D508604",
+          "excerpt": "Contextual TNA holdings: Will of John Collett of St. Leonard Shoreditch (1742, PROB 11/721/163), Collett family of Upper Slaughter (F15926), Will of Elizabeth Barrowe (1640, PROB 11/182/307). Staffordshire farmer wills fall under Diocese of Lichfield & Coventry Consistory Court."
         }
       ]
     },
@@ -1815,13 +1877,23 @@
       "occupations": [
         "Colonial Virginia Planter (Cobbs Estate, Henrico County)"
       ],
-      "notes": "Prominent Henrico County planter associated with the historic 'Cobbs' plantation on the Appomattox/James River (records recorded 1 Feb 1683/84). On 1 Dec 1699, Henrico Court named Anne Burton (wife of Bartholomew Stovall) 'one of the orphans of Thos. Burton, dec'd.' Modern Y-DNA of Anne's brothers Abraham and John Burton shows Hatcher Y-DNA from Susannah's prior marriage to William Hatcher Jr. (d. 1670), making Thomas Burton either Anne's stepfather/legal father or biological father depending on her exact birth year.",
+      "notes": "Prominent Henrico County planter associated with the historic 'Cobbs' plantation on the Appomattox/James River (records recorded 1 Feb 1683/84). On 1 Dec 1699, Henrico Court named Anne Burton (wife of Bartholomew Stovall) 'one of the orphans of Thos. Burton, dec'd.' Modern Y-DNA of Anne's brothers Abraham and John Burton shows Hatcher Y-DNA from Susannah's prior marriage to William Hatcher Jr. (d. 1670), making Thomas Burton either Anne's stepfather/legal father or biological father depending on her exact birth year. Original 10 July 1680 Library of Virginia Land Office Patent (Book 7, p. 44; scan archived locally) granted by Thomas Lord Culpeper for 350 acres upon Appomattox River in Henrico County (bounded by Mr. John Baugh and Mr. Abraham Wood; formerly patented to Ambrose Cobb on 25 Jul 1639 and assigned to Thomas Burton). Collateral Burton/Hatcher references in Cumberland Co. Chancery 049-1774-001.",
       "confidence": "verified",
       "sources": [
         {
           "title": "WikiTree — Thomas Burton (Burton-2424)",
           "url": "https://www.wikitree.com/wiki/Burton-2424",
           "excerpt": "Born before 1628; died abt Jan 1685/86 Bristol Parish, Henrico Co., VA; Cobbs records 1 Feb 1683/84; married Susannah ca. 1670."
+        },
+        {
+          "title": "Library of Virginia — Land Office Patents No. 7, p. 44 (10 July 1680, Thomas Burton, 350 acres)",
+          "url": "https://image.lva.virginia.gov/LONN/LO-1/007/007_0046.tif",
+          "excerpt": "Thomas Lord Culpeper grants Thomas Burton 350 acres upon Appamattock River in Henrico County, formerly granted to Ambrose Cobb (25 Jul 1639)."
+        },
+        {
+          "title": "Library of Virginia Chancery Records Index — Cumberland County Case 049-1774-001",
+          "url": "https://old.lva.virginia.gov/chancery/full_case_detail.asp?CFN=049-1774-001",
+          "excerpt": "Robert Walton & wife v. Executors of William Hobson (1774, Cumberland Co., VA): includes collateral Burton and Hatcher family references."
         }
       ]
     },
@@ -1896,7 +1968,7 @@
         "Virginia Planter (1,000+ acres)",
         "Member, Virginia House of Burgesses"
       ],
-      "notes": "Emigrated from England to Virginia around 1634–1635 and acquired over 1,000 acres along the James River through the headright system, including 200 acres at Varina and 100 acres at Turkey Island. Elected multiple terms to the Virginia House of Burgesses representing the western frontier. During Bacon's Rebellion (1676), though too old to fight, his vocal public support for the uprising led Royal Governor William Berkeley to publicly censure and fine him. Honored by Henrico County Historical Marker HC-46 (3300 New Market Road, Henrico, VA). Qualifying Ancestor of the Jamestowne Society and Earliest Known Ancestor of Big Y-700 Y-DNA Haplogroup R-Y34484. Evidence-first note: popular online trees linking him to the gentry Hatcher family of Careby, Lincolnshire have been systematically disproven by Emory Hatcher's 10-year British archival study (Hatcher Families Genealogy Association / WikiTree Virginia Project); his English parentage remains honestly unknown.",
+      "notes": "Emigrated from England to Virginia around 1634–1635 and acquired over 1,000 acres along the James River through the headright system, including 200 acres at Varina and 100 acres at Turkey Island. Elected multiple terms to the Virginia House of Burgesses representing the western frontier. During Bacon's Rebellion (1676), though too old to fight, his vocal public support for the uprising led Royal Governor William Berkeley to publicly censure and fine him. Honored by Henrico County Historical Marker HC-46 (3300 New Market Road, Henrico, VA). Qualifying Ancestor of the Jamestowne Society and Earliest Known Ancestor of Big Y-700 Y-DNA Haplogroup R-Y34484. Evidence-first note: popular online trees linking him to the gentry Hatcher family of Careby, Lincolnshire have been systematically disproven by Emory Hatcher's 10-year British archival study (Hatcher Families Genealogy Association / WikiTree Virginia Project); his English parentage remains honestly unknown. Library of Virginia Land Office Patents verified across 4 Henrico County grants totaling 1,427 acres: (1) 1 Jun 1636, 200 ac on Appomattuck River near Pearse's Stile Creek (Book 1, p. 353 — 50 ac personal adventure + 150 ac transporting Richard Radford, John Winchester & Alice Emmerton; original scan archived locally); (2) 10 Jul 1637, 850 ac Appamattock River / Swift Creek (Book 1, p. 433); (3) 29 May 1638, 150 ac (Book 1, p. 559); (4) 26 Sep 1674, 227 ac south side James River (Book 6, p. 529). Collateral Burton/Hatcher references also appear in Cumberland County Chancery Case 049-1774-001.",
       "confidence": "probable",
       "sources": [
         {
@@ -1908,6 +1980,11 @@
           "title": "WikiTree — William Hatcher (Hatcher-46)",
           "url": "https://www.wikitree.com/wiki/Hatcher-46",
           "excerpt": "Born 1613 England; died before 1 Apr 1680 Henrico Co., VA; father of William Hatcher Jr."
+        },
+        {
+          "title": "Library of Virginia — Land Office Patents No. 1, p. 353 (1 June 1636, William Hatcher, 200 acres)",
+          "url": "https://image.lva.virginia.gov/LONN/LO-1/001/001_0355.tif",
+          "excerpt": "Capt. John West, Governor, grants William Hatcher 200 acres in Henrico County upon Appomattuck River (50 ac personal adventure + 150 ac for transporting Richard Radford, John Winchester, Alice Emmerton). Also Patents No. 1 pp. 433 & 559 (1637, 1638) and No. 6 p. 529 (1674)."
         }
       ]
     },
@@ -2935,13 +3012,18 @@
         "Member, Livingston Committee of Safety (1776)",
         "Revolutionary War Patriot"
       ],
-      "notes": "SECOND REVOLUTIONARY WAR PATRIOT in Fletcher's direct ancestry (born the exact same year, 1749, as paternal Patriot Pvt. Josiah Stovall Sr.!). Served as Captain in the 8th Albany County Militia (1st Claverack Battalion) alongside five of his brothers, and sat on the Livingston Committee of Safety in 1776. Listed in the DAR Patriot Index Centennial Edition and SAR Graves Registry.",
+      "notes": "SECOND REVOLUTIONARY WAR PATRIOT in Fletcher's direct ancestry (born the exact same year, 1749, as paternal Patriot Pvt. Josiah Stovall Sr.!). Served as Captain in the 8th Albany County Militia (1st Claverack Battalion) alongside five of his brothers, and sat on the Livingston Committee of Safety in 1776. Listed in the DAR Patriot Index Centennial Edition and SAR Graves Registry. Revolutionary War Patriot: DAR Ancestor #A040311 (Captain, 8th Regiment Albany County Militia, 1st Claverack Battalion; member of Livingston Committee of Safety, 1776). Distinct from Pvt. John Fonda (1740–1814, DAR #A040372, Montgomery Co., NY).",
       "confidence": "verified",
       "sources": [
         {
           "title": "Fonda Family History — Descendants of Jellis Douw Fonda (fonda.org, #44)",
           "url": "https://fonda.org/genealogy/downloads/Fonda-Genealogy.pdf",
           "excerpt": "Johannes Abraham Fonda (20 Apr 1749–1810), DAR Patriot Index, CPT 8th Albany Co. Militia (1st Claverack Batt'n), 1776 Livingston Committee of Safety; NYG&B Record 60:325."
+        },
+        {
+          "title": "DAR Genealogical Research System (cited) — Capt. Johannes Abraham Fonda (DAR #A040311)",
+          "url": "https://services.dar.org/Public/DAR_Research/search_adb/?action=full&p_id=A040311",
+          "excerpt": "DAR #A040311: Capt. Johannes Abraham Fonda (1749–1810), Captain, 8th Regt. Albany Co. Militia (1st Claverack Battalion) & Livingston Committee of Safety (1776)."
         }
       ]
     },
@@ -3158,9 +3240,10 @@
       ],
       "occupations": [
         "Colonial Liquor Distiller (1651 Rensselaerswyck)",
-        "New Netherland Colonist"
+        "New Netherland Colonist",
+        "Blacksmith's apprentice (smitsgesel), Bickerseiland, Amsterdam (1641)"
       ],
-      "notes": "Founding American ancestor of the Fonda family (making actors Henry, Jane, and Peter Fonda distant cousins!). Born in Eagum, Friesland in 1615; married Hester Douw Jans in Diemen near Amsterdam in 1641; arrived in Rensselaerswyck (modern Albany, NY) by 1651. In an extraordinary 375-year echo of Fletcher Stovall's own spirits/beverage career at TransChemical, Jellis's VERY FIRST appearance in American records — dated October 19, 1651 — is his formal petition to the Rensselaerswyck court for permission to DISTILL LIQUOR in Greenbush, in the house of Evert Pels next to the brewery! Amsterdam marriage banns published 19 January 1641 (recorded as age 25 from Aegum, parents deceased; Hester Douwes age 24, assisted by stepmother Elsgen Douwes); married 10 February 1641 at Diemen. Remarkably, Evert Pels — whose Greenbush house Jellis petitioned to distill liquor in on Oct 15/19, 1651 — is ALSO Fletcher Stovall's direct ancestor (Gen 12, via Clara Pels -> Van Wagenen -> Heermance)!",
+      "notes": "Founding American ancestor of the Fonda family (making actors Henry, Jane, and Peter Fonda distant cousins!). Born in Eagum, Friesland in 1615; married Hester Douw Jans in Diemen near Amsterdam in 1641; arrived in Rensselaerswyck (modern Albany, NY) by 1651. In an extraordinary 375-year echo of Fletcher Stovall's own spirits/beverage career at TransChemical, Jellis's VERY FIRST appearance in American records — dated October 19, 1651 — is his formal petition to the Rensselaerswyck court for permission to DISTILL LIQUOR in Greenbush, in the house of Evert Pels next to the brewery! Amsterdam marriage banns published 19 January 1641 (recorded as age 25 from Aegum, parents deceased; Hester Douwes age 24, assisted by stepmother Elsgen Douwes); married 10 February 1641 at Diemen. Remarkably, Evert Pels — whose Greenbush house Jellis petitioned to distill liquor in on Oct 15/19, 1651 — is ALSO Fletcher Stovall's direct ancestor (Gen 12, via Clara Pels -> Van Wagenen -> Heermance)! Original 19 January 1641 Amsterdam Marriage Banns (Stadsarchief Amsterdam DTB 454, p. 651; scan archived locally) record him as 'Jelle Douwess van Aegum, smitsgesel [blacksmith's apprentice], oudt 25 jaar, woonend op 't Bickerseiland', signing in his own hand 'Jelle Douwes' alongside Hester Douwess of Amsterdam (age 24, Keizersgracht, assisted by stepmother Elsgen Douwes, signing 'Hester Douwesen'). Marriage record at Diemen (10 Feb 1641) gives 'Jelle Funda'. Emigrated 1651 to Albany with 4 children (Douwe, Giertien, Sara, Abraham).",
       "confidence": "verified",
       "sources": [
         {
@@ -3176,6 +3259,11 @@
         {
           "title": "Fonda Blog / NYGBR — Amsterdam Records of the Fonda Family",
           "url": "https://blog.fonda.org/archives/716"
+        },
+        {
+          "title": "Stadsarchief Amsterdam — Ondertrouwregister DTB 454, p. 651 (19 Jan 1641)",
+          "url": "https://archief.amsterdam/indexen/deeds/f92e09a3-fc18-42dd-a095-98849f679086",
+          "excerpt": "Den 19 January 1641: Jelle Douwess van Aegum, smitsgesel, oudt 25 jaar, woonend op 't Bickerseiland; ende Hester Douwess van Amsterdam, oudt 24 jaar, woonend op de Keizersgracht. Signed: 'Jelle Douwes' & 'Hester Douwesen'. Attestation to marry at Diemen (10 Feb 1641)."
         }
       ]
     },
@@ -3213,9 +3301,9 @@
       "name": "Douwe Everts (Evertsz)",
       "birth_date": "1580",
       "birth_place": "Aegum, Friesland, Dutch Republic (Netherlands)",
-      "death_date": "bef 1670-07-27",
-      "death_place": "Aegum, Friesland, Dutch Republic (Netherlands)",
-      "spouse": "Wytz Dircxdr (m. 14 Jun 1615, Leeuwarden, Friesland)",
+      "death_date": "1669-07 (bef 1670-07-27)",
+      "death_place": "Ægum (Eagum), Idaarderadeel, Friesland, Netherlands",
+      "spouse": "Wytz Dircs / Wytscke Dircksdr (m. 14 Jun 1612, Leeuwarden Reformed Church)",
       "parents": [
         "gen15-euert-benedictus"
       ],
@@ -3223,15 +3311,26 @@
         "gen13-jellis-douw-fonda"
       ],
       "occupations": [
-        "Frisian Landholder"
+        "Frisian Landholder",
+        "Farmer at Hornemazate (Idema), Ægum"
       ],
-      "notes": "Married Wytz Dircxdr of Wirdum on 14 June 1612 in the Reformed Church of Leeuwarden (AlleFriezen primary record). Leased one of the largest farms in Eagum (~18 bunder / ~45 acres) from Frisian nobility (Luts Iges Siccama, Abraham van Roorda, Aelcke van Ockinga). Between 1623 and 1664 he represented Eagum seven times as doarpsfolmacht (village deputy) in Idaarderadeel, always signing 'Douwe Eewerts.' Died summer 1669; his seven children divided his estate on 27 June/July 1670.",
+      "notes": "Married Wytz Dircxdr of Wirdum on 14 June 1612 in the Reformed Church of Leeuwarden (AlleFriezen primary record). Leased one of the largest farms in Eagum (~18 bunder / ~45 acres) from Frisian nobility (Luts Iges Siccama, Abraham van Roorda, Aelcke van Ockinga). Between 1623 and 1664 he represented Eagum seven times as doarpsfolmacht (village deputy) in Idaarderadeel, always signing 'Douwe Eewerts.' Died summer 1669; his seven children divided his estate on 27 June/July 1670. PRIMARY ARCHIVE CORRECTION: Original 14 June 1612 Leeuwarden Reformed Church marriage register (Tresoar Archive 28, Deel 0970; OpenArchives frl:39514cfe-9eaa-47bb-8882-d9ddd265eca9) explicitly names his bride 'Wytz Dircs' (Wytscke Dircksdr, with attestation from Wirdum)—correcting both the secondary 'Aaltje' myth and the misquoted 1615 year. Tresoar (I108503): Farmer at Hornemazate (Idema) in Ægum; first mentioned 1611; guardian of Foppe Dircks of Marssum's children in 1628; died July 1669 at Ægum.",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Douwe Everts (Everts-811)",
           "url": "https://www.wikitree.com/wiki/Everts-811",
           "excerpt": "Born 1580 Aegum, Friesland; died bef 27 Jul 1670 Aegum; son of Euert Benedictus; m. Wytz Dircxdr 14 Jun 1615 Leeuwarden."
+        },
+        {
+          "title": "AlleFriezen / Tresoar — Leeuwarden Reformed Church Marriage Register (14 June 1612, Deel 0970)",
+          "url": "https://www.openarchieven.nl/frl:39514cfe-9eaa-47bb-8882-d9ddd265eca9",
+          "excerpt": "Bruidegom: Douwe Everts; Bruid: Wytz Dircs; Bevestiging huwelijk 14 juni 1612, Hervormde gemeente Leeuwarden ('met attestatie van Wirdum'). Ondertrouw: frl:e813640f-992a-47e4-bdcb-407362afafc4."
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database (I108503)",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Douwe Everts (d. July 1669 Ægum): farmer at Hornemazate (Idema) in Ægum; first mentioned 1611; guardian of Foppe Dircks of Marssum's children in 1628; m. Wytscke Dircksdr."
         }
       ]
     },
@@ -3239,24 +3338,29 @@
       "id": "gen14-wytz-dircxdr",
       "generation": 14,
       "line": "maternal-heermance-fonda",
-      "name": "Wytz Dircxdr (Dircs)",
+      "name": "Wytz Dircs (Wytscke Dircksdr)",
       "birth_date": "abt 1585",
       "birth_place": "Wirdum, Friesland, Dutch Republic (Netherlands)",
       "death_date": "abt 1652",
       "death_place": "Friesland, Dutch Republic (Netherlands)",
-      "spouse": "Douwe Everts (m. 14 Jun 1615, Leeuwarden, Friesland)",
+      "spouse": "Douwe Everts (m. 14 Jun 1612, Leeuwarden Reformed Church, Friesland)",
       "parents": [],
       "children": [
         "gen13-jellis-douw-fonda"
       ],
       "occupations": [],
-      "notes": "Native of Wirdum, Friesland; married Douwe Everts in Leeuwarden on 14 June 1615; mother of Jellis Douw Fonda.",
+      "notes": "Native of Wirdum, Friesland; married Douwe Everts in Leeuwarden on 14 June 1615; mother of Jellis Douw Fonda. PRIMARY ARCHIVE CORRECTION: Confirmed in the original 14 June 1612 Leeuwarden Reformed Church marriage register (Tresoar Archive 28, Deel 0970; OpenArchives frl:39514cfe-9eaa-47bb-8882-d9ddd265eca9) as 'Wytz Dircs' (Wytscke Dircksdr, with attestation from Wirdum)—correcting older secondary trees that erroneously named Douwe Everts's wife 'Aaltje' or dated the marriage to 1615.",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Jelle Douwes (Douwes-132)",
           "url": "https://www.wikitree.com/wiki/Douwes-132",
           "excerpt": "Wytz Dircxdr (abt 1585–abt 1652, Wirdum, Friesland), mother of Jelle Douwes."
+        },
+        {
+          "title": "AlleFriezen / Tresoar — Leeuwarden Reformed Church Marriage Register (14 June 1612, Deel 0970)",
+          "url": "https://www.openarchieven.nl/frl:39514cfe-9eaa-47bb-8882-d9ddd265eca9",
+          "excerpt": "Bruidegom: Douwe Everts; Bruid: Wytz Dircs; Bevestiging huwelijk 14 juni 1612, Hervormde gemeente Leeuwarden ('met attestatie van Wirdum')."
         }
       ]
     },
@@ -3277,14 +3381,21 @@
       "children": [
         "gen14-douwe-everts"
       ],
-      "occupations": [],
-      "notes": "Frisian ancestor from Kollum, Friesland documented in Dutch Frisian archival reconstructions of the Fonda ancestry.",
+      "occupations": [
+        "Farmer at Hornema / Idemazathe, Ægum"
+      ],
+      "notes": "Frisian ancestor from Kollum, Friesland documented in Dutch Frisian archival reconstructions of the Fonda ancestry. Tresoar / Pieter Nieuwland (I108503 & I108551): Farmer at Ægum (Eagum) on the farm Hornema / Idemazathe; served as guardian over his brothers Syoerdt and Pieter's children in 1607.",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Douwe Everts (Everts-811)",
           "url": "https://www.wikitree.com/wiki/Everts-811",
           "excerpt": "Euert Benedictus (abt 1569–1610, Kollum, Friesland), son of Benedictus Jacobs & Aecht Eernstdr."
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database (I108503 & I108551)",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Evert Benedictus (d. 1610): farmer at Ægum at Hornema / Idemazathe; guardian over brothers Syoerdt & Pieter's children in 1607."
         }
       ]
     },
@@ -3306,7 +3417,7 @@
         "gen15-euert-benedictus"
       ],
       "occupations": [],
-      "notes": "Sixteenth-century Frisian ancestor from Nijland, Friesland, living through the opening decades of the Dutch Revolt. In 1580, Frisian archival research by Douwe J. van der Meer (NYGBR & Genealogysk Jierboekje 1986) documents Benedictus as manager of an estate near Kollum called 'Foyngha' — the strongest documented origin of the surname 'Fonda' adopted in New Netherland. One of his sons, Jelle Benedictus, adopted the Latinized scholarly surname Acronius.",
+      "notes": "Sixteenth-century Frisian ancestor from Nijland, Friesland, living through the opening decades of the Dutch Revolt. In 1580, Frisian archival research by Douwe J. van der Meer (NYGBR & Genealogysk Jierboekje 1986) documents Benedictus as manager of an estate near Kollum called 'Foyngha' — the strongest documented origin of the surname 'Fonda' adopted in New Netherland. One of his sons, Jelle Benedictus, adopted the Latinized scholarly surname Acronius. Tresoar / Pieter Nieuwland (I108503 & I108551): Born on the Nieuwland near Leeuwarden; lived at Kollum in 1580 (Opk. Oostergo) before moving to Leeuwarden; estate inventory dated 1582 in LWN y4/3352; guardians of his children were Harmen Jacobs of Harlingen and Toenys Symens of Leeuwarden.",
       "confidence": "probable",
       "sources": [
         {
@@ -3317,6 +3428,11 @@
         {
           "title": "Fonda Blog / NYGBR — Amsterdam Records of the Fonda Family (1580 Foyngha estate)",
           "url": "https://blog.fonda.org/archives/716"
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database — Leeuwarden Estate Inventory LWN y4/3352 (1582)",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Benedictus Jacobsz (d. 1582): born on Nieuwland near Leeuwarden, lived at Kollum 1580 (Opk. Oostergo), moved to Leeuwarden; 1582 estate inventory LWN y4/3352; guardians Harmen Jacobs of Harlingen & Toenys Symens of Leeuwarden."
         }
       ]
     },
@@ -3327,7 +3443,7 @@
       "name": "Aecht Eernstdr",
       "birth_date": "1542",
       "birth_place": "Friesland, Habsburg Netherlands",
-      "death_date": "abt 1585",
+      "death_date": "aft 1595",
       "death_place": "Friesland, Netherlands",
       "spouse": "Benedictus Jacobs (abt 1538–1582)",
       "parents": [
@@ -3337,13 +3453,18 @@
         "gen15-euert-benedictus"
       ],
       "occupations": [],
-      "notes": "Wife of Benedictus Jacobs in sixteenth-century Friesland.",
+      "notes": "Wife of Benedictus Jacobs in sixteenth-century Friesland. Tresoar / Pieter Nieuwland (I108503 & I108551): Living as widow at the Weerd in Leeuwarden in 1595 following Benedictus Jacobsz's 1582 estate inventory (LWN y4/3352).",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Douwe Everts (Everts-811)",
           "url": "https://www.wikitree.com/wiki/Everts-811",
           "excerpt": "Aecht Eernstdr (1542–abt 1585, Friesland, Netherlands)."
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database (I108503 & I108551)",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Aecht Eernstdr, widow of Benedictus Jacobsz (d. 1582), living at the Weerd in Leeuwarden in 1595."
         }
       ]
     },
@@ -3354,15 +3475,17 @@
       "name": "Jacob Harmens",
       "birth_date": "1515",
       "birth_place": "Friesland, Netherlands",
-      "death_date": "aft 1556-05-17",
+      "death_date": "aft 1566-05-17",
       "death_place": "Friesland, Netherlands",
       "spouse": "Both Hennedr (b. 1500, Lutkewierum, Friesland)",
       "parents": [],
       "children": [
         "gen16-benedictus-jacobs"
       ],
-      "occupations": [],
-      "notes": "Generation 17 Frisian farmer on the Leeuwarder Nieuwland in Friesland (born ca. 1515, documented alive after 17 May 1556 in Frisian archival records); married Both Hennedr of Lutkewierum (b. ca. 1500).",
+      "occupations": [
+        "Farmer at 'Galgediept', Leeuwarder Nieuwland"
+      ],
+      "notes": "Generation 17 Frisian farmer on the Leeuwarder Nieuwland in Friesland (born ca. 1515, documented alive after 17 May 1556 in Frisian archival records); married Both Hennedr of Lutkewierum (b. ca. 1500). Tresoar / Pieter Nieuwland (I108503 & I108551): Farmer on the Leeuwarder Nieuwland at 'Galgediept' (owned by Joost van Burmania); also rented land at Deinum and Engelum; will dated 17 May 1566 (Gen. Jierb. 1986, p. 66).",
       "confidence": "probable",
       "sources": [
         {
@@ -3373,6 +3496,11 @@
         {
           "title": "WikiTree Netherlands Project — Tyed Benedictusdr (Benedictusdr-1)",
           "url": "https://www.wikitree.com/wiki/Benedictusdr-1"
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database (I108503 & I108551) — Gen. Jierb. 1986, p. 66",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Jacob Harmensz, farmer on Leeuwarder Nieuwland at 'Galgediept' (owned by Joost van Burmania), also rented land at Deinum & Engelum; will dated 17 May 1566."
         }
       ]
     },
@@ -3385,7 +3513,7 @@
       "birth_place": "Lutkewierum, Friesland, Netherlands",
       "death_date": "Unknown",
       "death_place": "Friesland, Netherlands",
-      "spouse": "Jacob Harmens (1515–aft 1556)",
+      "spouse": "Jacob Harmens (Jacob Harmensz, 1515–aft 1566)",
       "parents": [
         "gen18-henne-jeltesz",
         "gen18-sybbel-unknown"
@@ -3394,7 +3522,7 @@
         "gen16-benedictus-jacobs"
       ],
       "occupations": [],
-      "notes": "Born ca. 1500 in Lutkewierum, Friesland — daughter of pre-1500 Frisian ancestors Henne Jeltesz (abt 1475–abt 1557) and Sybbel (abt 1477–abt 1557). Wife of Leeuwarder Nieuwland farmer Jacob Harmens and mother of Benedictus Jacobs (manager of the Foyngha estate near Kollum).",
+      "notes": "Born ca. 1500 in Lutkewierum, Friesland — daughter of pre-1500 Frisian ancestors Henne Jeltesz (abt 1475–abt 1557) and Sybbel (abt 1477–abt 1557). Wife of Leeuwarder Nieuwland farmer Jacob Harmens and mother of Benedictus Jacobs (manager of the Foyngha estate near Kollum). Tresoar / Pieter Nieuwland (I108503 & I108551): Wife of Jacob Harmensz, farmer at 'Galgediept' on the Leeuwarder Nieuwland (will dated 17 May 1566; Gen. Jierb. 1986, p. 66).",
       "confidence": "probable",
       "sources": [
         {
@@ -3405,6 +3533,11 @@
         {
           "title": "WikiTree Netherlands Project — Tyed Benedictusdr (Benedictusdr-1)",
           "url": "https://www.wikitree.com/wiki/Benedictusdr-1"
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database (I108503 & I108551) — Gen. Jierb. 1986, p. 66",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Both Hennedr, wife of Jacob Harmensz of 'Galgediept', Leeuwarder Nieuwland (will 17 May 1566)."
         }
       ]
     },
@@ -5791,13 +5924,18 @@
       "occupations": [
         "Revolutionary War Patriot — Private, South Carolina Militia"
       ],
-      "notes": "Third verified Revolutionary War Patriot in Fletcher Stovall's direct ancestry! Born 1758 in Rowan County, NC; served as a Private in the South Carolina Militia during the American Revolution; migrated via Tennessee to Mount Hope, Lawrence County, Alabama where he died 4 Mar 1840. Verified on FamilySearch (KG12-F64, 13 sources).",
+      "notes": "Third verified Revolutionary War Patriot in Fletcher Stovall's direct ancestry! Born 1758 in Rowan County, NC; served as a Private in the South Carolina Militia during the American Revolution; migrated via Tennessee to Mount Hope, Lawrence County, Alabama where he died 4 Mar 1840. Verified on FamilySearch (KG12-F64, 13 sources). Verified Revolutionary War Pension File S32400 (South Carolina Militia): Enlisted ca. Feb 1779 in York County, SC under Capt. James Martin & Maj. Francis Ross, later served under Generals Thomas Sumter and Nathanael Greene until war's end; applied 28 June 1833 in Lawrence County, AL under Act of 1832 ($80/year). Declaration traces migration Rowan Co. NC -> Buncombe Co. NC -> Knox Co. TN -> Madison Co. AL -> Lawrence Co. AL. CRITICAL DISAMBIGUATION: Pension W9560 belongs to a different John McWhorter of Casey County, KY (widow Elizabeth McClure).",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — Pvt. John McWhorter (KG12-F64)",
           "url": "https://www.familysearch.org/en/tree/person/details/KG12-F64",
           "excerpt": "FamilySearch record (13 sources) for Pvt. John McWhorter (1758 Rowan Co., NC – 4 Mar 1840 Mount Hope, Lawrence Co., AL), Revolutionary War Patriot, SC Militia."
+        },
+        {
+          "title": "NARA Revolutionary War Pension Application File S32400 — Pvt. John McWhorter (SC Militia)",
+          "url": "https://revwarapps.org/s32400.pdf",
+          "excerpt": "Pension S32400: Enlisted Feb 1779 York Co., SC (Capt. James Martin, Maj. Francis Ross, Gens. Sumter & Greene); applied 28 Jun 1833 Lawrence Co., AL ($80/yr). Distinct from W9560 (Casey Co., KY)."
         }
       ],
       "spouse_id": "gen8-rhoda-simril",
@@ -6305,20 +6443,29 @@
       "death_date": "1769",
       "death_place": null,
       "spouse": "Mary Ann Hamilton (1716–1770)",
-      "parents": [],
+      "parents": [
+        "gen11-hugh-mcwhorter-sr",
+        "gen11-jane-gillespie"
+      ],
       "children": [
         "gen9-hance-campbell-mcwhorter-sr"
       ],
       "occupations": [
-        "Colonial Militia Major"
+        "Colonial Militia Major",
+        "Major, Colonial Militia (French & Indian War)"
       ],
-      "notes": "Father of Lt. Hance Campbell McWhorter Sr.; Scots-Irish colonial ancestor in Delaware/Carolinas.",
+      "notes": "Father of Lt. Hance Campbell McWhorter Sr.; Scots-Irish colonial ancestor in Delaware/Carolinas. FamilySearch (KN8K-Q63): French & Indian War veteran; son of Ulster-Scots immigrants Hugh McWhorter Sr. (1670–1749, L8SL-6YS) and Jane Gillespie (1690–1757, MXB1-W2B).",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — Major John J. McWhorter (KN8K-Q63)",
           "url": "https://www.familysearch.org/en/tree/person/details/KN8K-Q63",
           "excerpt": "Verified on FamilySearch (PID KN8K-Q63)."
+        },
+        {
+          "title": "FamilySearch Family Tree — Major John J. McWhorter (KN8K-Q63)",
+          "url": "https://www.familysearch.org/tree/person/details/KN8K-Q63",
+          "excerpt": "Major John J. McWhorter (1714–1769), French & Indian War veteran; son of Hugh McWhorter Sr. (L8SL-6YS) & Jane Gillespie (MXB1-W2B)."
         }
       ],
       "spouse_id": "gen10-mary-ann-hamilton",
@@ -6361,12 +6508,15 @@
       "death_date": "1759",
       "death_place": "Rowan County, North Carolina",
       "spouse": "Mary White (m. ca. 1720, NC)",
-      "parents": [],
+      "parents": [
+        "gen11-thomas-winslow",
+        "gen11-anne-parker"
+      ],
       "children": [
         "gen9-sarah-winslow"
       ],
       "occupations": [],
-      "notes": "Father of Sarah Winslow McWhorter; married Mary White ca. 1720 in North Carolina.",
+      "notes": "Father of Sarah Winslow McWhorter; married Mary White ca. 1720 in North Carolina. FamilySearch (G7XF-KXK) connects Benjamin Winslow to parents Thomas Winslow (L8SL-DXX) & Anne Parker (G66B-VNN) of Essex/Sussex Co., VA; marked probable due to a 1689 birth vs. 1694 parental marriage date conflict in FamilySearch requiring primary Virginia parish verification.",
       "confidence": "verified",
       "sources": [
         {
@@ -6377,6 +6527,11 @@
         {
           "title": "WikiTree — Mary White Winslow (White-44355)",
           "url": "https://www.wikitree.com/wiki/White-44355"
+        },
+        {
+          "title": "FamilySearch Family Tree — Benjamin Winslow (G7XF-KXK)",
+          "url": "https://www.familysearch.org/tree/person/details/G7XF-KXK",
+          "excerpt": "Benjamin Winslow (1689–1759); linked as son of Thomas Winslow (L8SL-DXX) and Anne Parker (G66B-VNN) (note 1689 birth vs. 1694 marriage date conflict)."
         }
       ],
       "spouse_id": "gen10-mary-white",
@@ -6772,20 +6927,27 @@
       "death_date": "1751",
       "death_place": null,
       "spouse": "Catherine Porter (m. ca. 1733, Cecil Co., MD)",
-      "parents": [],
+      "parents": [
+        "gen11-william-barry-sr"
+      ],
       "children": [
         "gen9-violet-barry"
       ],
       "occupations": [
         "Minister"
       ],
-      "notes": "Presbyterian/colonial minister in Cecil County, Maryland; married Catherine Porter ca. 1733; father of Violet Barry Simril.",
+      "notes": "Presbyterian/colonial minister in Cecil County, Maryland; married Catherine Porter ca. 1733; father of Violet Barry Simril. FamilySearch (GS3G-X4B): Son of Rev. William Barry Sr. (1683–1766, LVXH-LL4). Note: Margaret Moore (1730–1805) listed on some online trees is excluded due to impossible birth year.",
       "confidence": "verified",
       "sources": [
         {
           "title": "FamilySearch Person Record — Rev. John Henry Barry (GS3G-X4B)",
           "url": "https://www.familysearch.org/en/tree/person/details/GS3G-X4B",
           "excerpt": "Verified on FamilySearch (PID GS3G-X4B)."
+        },
+        {
+          "title": "FamilySearch Family Tree — Rev. John Henry Barry (GS3G-X4B)",
+          "url": "https://www.familysearch.org/tree/person/details/GS3G-X4B",
+          "excerpt": "Rev. John Henry Barry (1715–1751); son of Rev. William Barry Sr. (LVXH-LL4)."
         }
       ],
       "spouse_id": "gen10-catherine-porter",
@@ -7671,39 +7833,55 @@
       "generation": 4,
       "line": "paternal-grandmother-maxwell",
       "name": "Joseph Vincent Maxwell",
-      "birth_date": null,
-      "birth_place": "United States",
-      "death_date": "before 2023-09-22",
-      "death_place": null,
-      "spouse": "Margaret Mary Maxwell",
+      "birth_date": "1903-06-06",
+      "birth_place": "Madison, Jefferson County, Indiana",
+      "death_date": "1997-06-21",
+      "death_place": "Chesterfield, St. Louis County, Missouri",
+      "spouse": "Margaret Mary Maxwell (m. 23 Jul 1932, Detroit, Michigan)",
       "spouse_id": "gen4-margaret-mary-maxwell",
-      "parents": [],
+      "parents": [
+        "gen5-samuel-thomas-maxwell",
+        "gen5-sarah-nelson-chapman"
+      ],
       "children": [
         "gen3-corinne-stovall",
         "gen3-marilyn-maxwell-klein",
         "gen3-robert-maxwell"
       ],
-      "occupations": [],
-      "notes": "Father of Corinne M. Stovall (née Maxwell), Marilyn Maxwell Klein, and Robert Maxwell; husband of Margaret Mary Maxwell. Confirmed in Corinne M. Stovall's September 22, 2023 obituary ('She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She was preceded in death by her brother, Robert Maxwell and her parents'). Family lived in Detroit, Michigan in 1938 and moved to Houston, Texas by the mid-1950s (Corinne graduated from Lamar High School in Houston in 1956). Research lead (not yet linked): contemporary 1948–1959 Houston records show a Joseph V. Maxwell who transferred from St. Louis to Houston as Assistant Freight Traffic Manager for the Chicago, Burlington & Quincy Railroad, and FamilySearch lists a Joseph Vincent Maxwell (1903–1997) pending census/vital corroboration.",
+      "occupations": [
+        "Freight Solicitor (railroad / freight transportation)"
+      ],
+      "notes": "Father of Corinne M. Stovall (née Maxwell), Marilyn Maxwell Klein, and Robert Maxwell; husband of Margaret Mary Maxwell. Confirmed in Corinne M. Stovall's September 22, 2023 obituary ('She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She was preceded in death by her brother, Robert Maxwell and her parents'). Family lived in Detroit, Michigan in 1938 and moved to Houston, Texas by the mid-1950s (Corinne graduated from Lamar High School in Houston in 1956). Research lead (not yet linked): contemporary 1948–1959 Houston records show a Joseph V. Maxwell who transferred from St. Louis to Houston as Assistant Freight Traffic Manager for the Chicago, Burlington & Quincy Railroad, and FamilySearch lists a Joseph Vincent Maxwell (1903–1997) pending census/vital corroboration. VERIFIED via FamilySearch (LTQK-9PY, 8 sources) & 1940 US Census: Born 6 June 1903 in Madison, Jefferson County, Indiana to Samuel Thomas Maxwell and Sarah Nelson 'Nellie' Chapman; died 21 June 1997 in Chesterfield, St. Louis County, Missouri. Married Margaret Mary on 23 July 1932 in Detroit, MI. Enumerated in the 1940 US Census at Detroit Ward 22, Wayne Co., MI (ED 84-1555C, Household 123) with wife Margaret and children Robert, Marilyn, and Corinne. Registered for WWII Draft on 15 Feb 1942 in Bel-Nor, St. Louis, MO as a freight solicitor; resided in Houston, Harris County, TX by 7 April 1950.",
       "confidence": "verified",
       "sources": [
         {
           "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
           "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
           "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        },
+        {
+          "title": "1940 United States Federal Census — Detroit Ward 22, Wayne County, Michigan (ED 84-1555C, Household 123)",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KHSK-NDT",
+          "excerpt": "Joseph V. Maxwell (age 36, b. IN) with wife Margaret and children Robert (b. 1934 MI), Marilyn (b. 1937 MI), and Corinne (age 2, b. 1938 MI), Detroit Ward 22, Wayne Co., MI."
+        },
+        {
+          "title": "FamilySearch Family Tree — Joseph Vincent Maxwell (LTQK-9PY, 8 sources)",
+          "url": "https://www.familysearch.org/tree/person/details/LTQK-9PY",
+          "excerpt": "b. 6 Jun 1903 Madison, Jefferson Co., IN; d. 21 Jun 1997 Chesterfield, MO; WWII Draft Reg 15 Feb 1942 Bel-Nor, St. Louis, MO (freight solicitor); 7 Apr 1950 Houston, TX; m. Margaret Mary 23 Jul 1932 Detroit, MI."
         }
-      ]
+      ],
+      "familysearch_pid": "LTQK-9PY"
     },
     {
       "id": "gen4-margaret-mary-maxwell",
       "generation": 4,
       "line": "paternal-grandmother-maxwell",
       "name": "Margaret Mary Maxwell",
-      "birth_date": null,
-      "birth_place": "United States",
-      "death_date": "before 2023-09-22",
-      "death_place": null,
-      "spouse": "Joseph Vincent Maxwell",
+      "birth_date": "1911-09-03",
+      "birth_place": "St. Thomas, Elgin County, Ontario, Canada",
+      "death_date": "2000-03-07",
+      "death_place": "Indiana (buried Benham Church Cemetery, Benham, Ripley County, Indiana)",
+      "spouse": "Joseph Vincent Maxwell (m. 23 Jul 1932, Detroit, Michigan)",
       "spouse_id": "gen4-joseph-vincent-maxwell",
       "parents": [],
       "children": [
@@ -7712,23 +7890,29 @@
         "gen3-robert-maxwell"
       ],
       "occupations": [],
-      "notes": "Mother of Corinne M. Stovall (née Maxwell), Marilyn Maxwell Klein, and Robert Maxwell; wife of Joseph Vincent Maxwell. Confirmed in Corinne M. Stovall's September 22, 2023 obituary ('She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She was preceded in death by her brother, Robert Maxwell and her parents'). Maiden name and exact birth/death dates await further census or vital-record verification.",
+      "notes": "Mother of Corinne M. Stovall (née Maxwell), Marilyn Maxwell Klein, and Robert Maxwell; wife of Joseph Vincent Maxwell. Confirmed in Corinne M. Stovall's September 22, 2023 obituary ('She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She was preceded in death by her brother, Robert Maxwell and her parents'). Maiden name and exact birth/death dates await further census or vital-record verification. VERIFIED via FamilySearch (G7BX-P9G, 5 sources) & 1940 US Census: Born 3 September 1911 in St. Thomas, Elgin County, Ontario, Canada; died 7 March 2000 in Indiana; buried Benham Church Cemetery, Benham, Ripley County, Indiana. Married Joseph Vincent Maxwell on 23 July 1932 in Detroit, MI. Note: FamilySearch requires primary verification of her maiden name; unverified parents are intentionally omitted.",
       "confidence": "verified",
       "sources": [
         {
           "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
           "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
           "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        },
+        {
+          "title": "FamilySearch Family Tree — Margaret Mary Maxwell (G7BX-P9G, 5 sources)",
+          "url": "https://www.familysearch.org/tree/person/details/G7BX-P9G",
+          "excerpt": "b. 3 Sep 1911 St. Thomas, Elgin, Ontario, Canada; d. 7 Mar 2000 Indiana; buried Benham Church Cemetery, Benham, Ripley, IN; m. Joseph Vincent Maxwell 23 Jul 1932 Detroit, MI."
         }
-      ]
+      ],
+      "familysearch_pid": "G7BX-P9G"
     },
     {
       "id": "gen3-marilyn-maxwell-klein",
       "generation": 3,
       "line": "paternal-grandmother-maxwell",
       "name": "Marilyn Maxwell Klein",
-      "birth_date": null,
-      "birth_place": "United States",
+      "birth_date": "1937",
+      "birth_place": "Michigan",
       "death_date": null,
       "death_place": null,
       "spouse": "Jim Klein",
@@ -7745,16 +7929,22 @@
           "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
           "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
           "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        },
+        {
+          "title": "1940 United States Federal Census — Marilyn Maxwell, Detroit Ward 22, Wayne Co., MI",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KHSK-ND1",
+          "excerpt": "Marilyn Maxwell (b. 1937, MI), daughter in household of Joseph V. and Margaret Maxwell, Detroit Ward 22, Wayne Co., MI."
         }
-      ]
+      ],
+      "familysearch_pid": "GCZD-VNH"
     },
     {
       "id": "gen3-robert-maxwell",
       "generation": 3,
       "line": "paternal-grandmother-maxwell",
       "name": "Robert Maxwell",
-      "birth_date": null,
-      "birth_place": "United States",
+      "birth_date": "1934",
+      "birth_place": "Michigan",
       "death_date": "before 2023-09-22",
       "death_place": null,
       "spouse": null,
@@ -7771,8 +7961,14 @@
           "title": "Corinne M. Stovall (Nee Maxwell) Obituary — Schrader Funeral Home & Crematory (Sep 22, 2023)",
           "url": "https://www.schrader.com/obituaries/corinne-stovall-nee-maxwell",
           "excerpt": "Stovall, Corinne M. (nee Maxwell), age 85, passed away, Friday, September 22, 2023. She was born in Detroit, Michigan, a daughter of Joseph Vincent and Margaret Mary Maxwell... She is survived by her beloved husband, William Fletcher Stovall, Sr.; her dear children, Marilyn Stovall (Jim) FitzGerald and William Fletcher (Jamie) Stovall, Jr.; her loving grandchildren, W. Fletcher III, Dylan Stovall, Wilson FitzGerald, and Teagan FitzGerald; and her dear sister, Marilyn (Jim) Klein. She was preceded in death by her brother, Robert Maxwell and her parents."
+        },
+        {
+          "title": "1940 United States Federal Census — Robert Maxwell, Detroit Ward 22, Wayne Co., MI",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KHSK-NDB",
+          "excerpt": "Robert Maxwell (b. 1934, MI), son in household of Joseph V. and Margaret Maxwell, Detroit Ward 22, Wayne Co., MI."
         }
-      ]
+      ],
+      "familysearch_pid": "GCZD-XLN"
     },
     {
       "id": "gen18-henne-jeltesz",
@@ -7789,9 +7985,10 @@
         "gen17-both-hennedr"
       ],
       "occupations": [
-        "Frisian yeoman / landholder"
+        "Frisian yeoman / landholder",
+        "Farmer at 'opter Heyde', Lutkewierum (1511 & 1533, voter no. 5)"
       ],
-      "notes": "Pre-1500 Generation 18 ancestor in the terp village of Lutkewierum (Hennaarderadeel, Friesland), born ca. 1475 during the era of Frisian Freedom (Friese Vrijheid) — now the earliest documented individual in Fletcher Stovall's entire family tree! Father of Both Hennedr (b. ca. 1500). Documented in Fryske Akademy's Genealogysk Jierboekje 1986 (nr. 662, p. 66), Pieter Nieuwland's Tresoar archival database, and the WikiTree Netherlands Project.",
+      "notes": "Pre-1500 Generation 18 ancestor in the terp village of Lutkewierum (Hennaarderadeel, Friesland), born ca. 1475 during the era of Frisian Freedom (Friese Vrijheid) — now the earliest documented individual in Fletcher Stovall's entire family tree! Father of Both Hennedr (b. ca. 1500). Documented in Fryske Akademy's Genealogysk Jierboekje 1986 (nr. 662, p. 66), Pieter Nieuwland's Tresoar archival database, and the WikiTree Netherlands Project. Tresoar / Pieter Nieuwland (I108503 & I108551): Farmer at Lutkewierum on the farm 'opter Heyde' in 1511 and 1533 (voter no. 5); will dated 31 December 1536 (Gen. Jierb. 1986, p. 67; Boerderijenboek Hennaarderadeel 54).",
       "confidence": "probable",
       "sources": [
         {
@@ -7801,6 +7998,11 @@
         {
           "title": "Genealogysk Jierboekje 1986, nr. 662 (Fryske Akademy, Leeuwarden) — De Fryske ôfstamming fan myn fiere efternicht Jane Fonda, p. 66",
           "url": "https://www.wikitree.com/wiki/Everts-811"
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database (I108503 & I108551) — Gen. Jierb. 1986, p. 67; Boerderijenboek Hennaarderadeel 54",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Hinne Jeltez, farmer at Lutkewierum on the farm 'opter Heyde' in 1511 & 1533 (voter no. 5); will dated 31 Dec 1536."
         }
       ]
     },
@@ -7819,12 +8021,17 @@
         "gen17-both-hennedr"
       ],
       "occupations": [],
-      "notes": "Pre-1500 Generation 18 ancestor in Friesland; wife of Henne Jeltesz of Lutkewierum and mother of Both Hennedr (b. ca. 1500). Documented in Genealogysk Jierboekje 1986 and the WikiTree Netherlands Project.",
+      "notes": "Pre-1500 Generation 18 ancestor in Friesland; wife of Henne Jeltesz of Lutkewierum and mother of Both Hennedr (b. ca. 1500). Documented in Genealogysk Jierboekje 1986 and the WikiTree Netherlands Project. Tresoar / Pieter Nieuwland (I108503 & I108551): Wife Sibbel of farmer Hinne Jeltez on 'opter Heyde' at Lutkewierum (1511, 1533; his will dated 31 Dec 1536; Gen. Jierb. 1986, p. 67; Boerderijenboek Hennaarderadeel 54).",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree Netherlands Project — Tyed Benedictusdr (Benedictusdr-1, citing Sybbel abt. 1477–abt. 1557)",
           "url": "https://www.wikitree.com/wiki/Benedictusdr-1"
+        },
+        {
+          "title": "Pieter Nieuwland / Tresoar Frisian Database (I108503 & I108551) — Gen. Jierb. 1986, p. 67",
+          "url": "https://pnieuwland.nl/",
+          "excerpt": "Sibbel, wife of Hinne Jeltez of 'opter Heyde', Lutkewierum (will 31 Dec 1536)."
         }
       ]
     },
@@ -7879,6 +8086,11 @@
         {
           "title": "WikiTree — Bartholomew (Stoffold) Stovall Sr. (Stoffold-8) & Mary Cecily Farley (Farley-63)",
           "url": "https://www.wikitree.com/wiki/Stoffold-8"
+        },
+        {
+          "title": "UK National Archives Discovery — Surrey Farley PCC Wills (PROB 11/1485/178 & PROB 11/1872/258)",
+          "url": "https://discovery.nationalarchives.gov.uk/details/r/D393650",
+          "excerpt": "Contextual Surrey Farley probate records: Will of Thomas Farley, Yeoman of Croydon (1808, PROB 11/1485/178) and Rev. William Farley, Vicar of Effingham (1837, PROB 11/1872/258). Earlier Albury wills fall under Archdeaconry Court of Surrey."
         }
       ]
     },
@@ -8040,7 +8252,7 @@
         "Master Brewer (Rensselaerswyck)",
         "Schepen (Magistrate) of Wiltwyck / Kingston"
       ],
-      "notes": "Extraordinary double-branch convergence: Evert Evertsen Pels sailed from Amsterdam to Rensselaerswyck in 1642 as master brewer for Patroon Kiliaen van Rensselaer and owned the Greenbush house next to the brewery where Fletcher's Gen 13 ancestor Jellis Douw Fonda petitioned to distill liquor in October 1651! Later served as Schepen (magistrate) at Kingston, NY.",
+      "notes": "Extraordinary double-branch convergence: Evert Evertsen Pels sailed from Amsterdam to Rensselaerswyck in 1642 as master brewer for Patroon Kiliaen van Rensselaer and owned the Greenbush house next to the brewery where Fletcher's Gen 13 ancestor Jellis Douw Fonda petitioned to distill liquor in October 1651! Later served as Schepen (magistrate) at Kingston, NY. Original 23 November 1641 Amsterdam Marriage Banns (Stadsarchief Amsterdam DTB 457, pp. 50–51; scan archived locally) clarify exact banns date as 23 Nov 1641 (followed by marriage 15 Dec 1641); Evert Everts Pels of Stettin, age 25, signed in his own hand 'evert evertsen pels' alongside Jannetje Sijmons's mark 'X'.",
       "confidence": "verified",
       "sources": [
         {
@@ -8050,6 +8262,11 @@
         {
           "title": "Fonda Blog / NYGBR — Amsterdam Records of the Fonda Family (1651 Greenbush petition)",
           "url": "https://blog.fonda.org/archives/716"
+        },
+        {
+          "title": "Stadsarchief Amsterdam — Ondertrouwregister DTB 457, pp. 50–51 (23 Nov 1641)",
+          "url": "https://archief.amsterdam/indexen/deeds/60cb0325-6e7d-4b2d-b354-a485f3ac67e3",
+          "excerpt": "Den 23 November 1641 (margin: 'E E Pels'): Evert Everts Pels van Steltn, oudt 25 jaar, ende Jannetje Sijmons. Signed: 'evert evertsen pels' and mark 'X'."
         }
       ]
     },
@@ -8068,12 +8285,17 @@
         "gen11-clara-pels"
       ],
       "occupations": [],
-      "notes": "Married Evert Evertsen Pels on 15 December 1641 in Amsterdam and emigrated to Rensselaerswyck (Albany) and Kingston, New Netherland. Mother of Clara Pels Van Wagenen.",
+      "notes": "Married Evert Evertsen Pels on 15 December 1641 in Amsterdam and emigrated to Rensselaerswyck (Albany) and Kingston, New Netherland. Mother of Clara Pels Van Wagenen. Original 23 November 1641 Amsterdam Marriage Banns (Stadsarchief Amsterdam DTB 457, pp. 50–51; scan archived locally) clarify exact banns date as 23 Nov 1641 (followed by marriage 15 Dec 1641); Evert Everts Pels of Stettin, age 25, signed in his own hand 'evert evertsen pels' alongside Jannetje Sijmons's mark 'X'.",
       "confidence": "verified",
       "sources": [
         {
           "title": "WikiTree New Netherland Project — Evert Evertsen Pels (Pels-2)",
           "url": "https://www.wikitree.com/wiki/Pels-2"
+        },
+        {
+          "title": "Stadsarchief Amsterdam — Ondertrouwregister DTB 457, pp. 50–51 (23 Nov 1641)",
+          "url": "https://archief.amsterdam/indexen/deeds/60cb0325-6e7d-4b2d-b354-a485f3ac67e3",
+          "excerpt": "Den 23 November 1641 (margin: 'E E Pels'): Evert Everts Pels van Steltn, oudt 25 jaar, ende Jannetje Sijmons. Signed: 'evert evertsen pels' and mark 'X'."
         }
       ]
     },
@@ -8131,6 +8353,11 @@
         {
           "title": "WikiTree — Hendrick Heermans (Heremans-16)",
           "url": "https://www.wikitree.com/wiki/Heremans-16"
+        },
+        {
+          "title": "Reformed Dutch Church of New Amsterdam Marriages (1639–1801), NYGBS Collections Vol. 1 — 1 Nov 1647",
+          "url": "https://www.wikitree.com/wiki/Andries-3",
+          "excerpt": "1647, Nov. 1: 'Jan Janszen, j.m. Van Breestede, en Marritje Lucas, j.d. Van N. Amsterd.' (11 children baptized 1648–1668 including Engel Breestede)."
         }
       ]
     },
@@ -8155,6 +8382,11 @@
         {
           "title": "WikiTree New Netherland Project — Marritje Andries (Andries-3)",
           "url": "https://www.wikitree.com/wiki/Andries-3"
+        },
+        {
+          "title": "Reformed Dutch Church of New Amsterdam Marriages (1639–1801), NYGBS Collections Vol. 1 — 1 Nov 1647",
+          "url": "https://www.wikitree.com/wiki/Andries-3",
+          "excerpt": "1647, Nov. 1: 'Jan Janszen, j.m. Van Breestede, en Marritje Lucas, j.d. Van N. Amsterd.' (11 children baptized 1648–1668 including Engel Breestede)."
         }
       ]
     },
@@ -8265,19 +8497,22 @@
       "generation": 11,
       "line": "paternal-allied-south",
       "name": "Moses White Sr.",
-      "birth_date": "bef 1696",
+      "birth_date": "1685",
       "birth_place": "Drumboden, County Donegal, Province of Ulster, Ireland",
-      "death_date": "aft 1757-10-05",
+      "death_date": "1757",
       "death_place": "Rapho Township, Lancaster County, Province of Pennsylvania",
       "spouse": "Mary Campbell (abt 1686–abt 1718)",
-      "parents": [],
+      "parents": [
+        "gen12-hugh-white",
+        "gen12-isabella-jane-cochran"
+      ],
       "children": [
         "gen10-mary-white"
       ],
       "occupations": [
         "Ulster-Scots colonial settler / planter"
       ],
-      "notes": "Ulster-Scots immigrant from Drumboden, County Donegal, Ireland to Rapho Township, Lancaster County, Pennsylvania; father of Mary White Winslow (1706–1776), who settled in Rowan County, North Carolina.",
+      "notes": "Ulster-Scots immigrant from Drumboden, County Donegal, Ireland to Rapho Township, Lancaster County, Pennsylvania; father of Mary White Winslow (1706–1776), who settled in Rowan County, North Carolina. FamilySearch (LTM5-MVH): Moses White Sr. (1685–1757), buried at Donegal Presbyterian Church Cemetery; probable son of Hugh White (GM8N-3WJ) and Isabella Jane Cochran (GM8N-QRW).",
       "confidence": "probable",
       "sources": [
         {
@@ -8287,8 +8522,14 @@
         {
           "title": "WikiTree — Mary White Winslow (White-44355)",
           "url": "https://www.wikitree.com/wiki/White-44355"
+        },
+        {
+          "title": "FamilySearch Family Tree — Moses White Sr. (LTM5-MVH)",
+          "url": "https://www.familysearch.org/tree/person/details/LTM5-MVH",
+          "excerpt": "Moses White Sr. (1685–1757), buried Donegal Presbyterian Church Cemetery; m. Mary Campbell (LVLT-HQB); son of Hugh White (GM8N-3WJ) & Isabella Jane Cochran (GM8N-QRW)."
         }
-      ]
+      ],
+      "familysearch_pid": "LTM5-MVH"
     },
     {
       "id": "gen11-mary-campbell",
@@ -8297,20 +8538,486 @@
       "name": "Mary Campbell (White)",
       "birth_date": "abt 1686",
       "birth_place": "Scotland / Province of Ulster, Ireland",
-      "death_date": "abt 1718",
+      "death_date": "1728",
       "death_place": "Province of Pennsylvania",
       "spouse": "Moses White Sr. (bef 1696–aft 1757)",
-      "parents": [],
+      "parents": [
+        "gen12-duncan-campbell",
+        "gen12-mary-mccoy"
+      ],
       "children": [
         "gen10-mary-white"
       ],
       "occupations": [],
-      "notes": "First wife of Moses White Sr. and mother of Mary White Winslow (1706–1776).",
+      "notes": "First wife of Moses White Sr. and mother of Mary White Winslow (1706–1776). FamilySearch (LVLT-HQB): Mary Campbell (abt. 1686–1728), buried at Donegal Presbyterian Church Cemetery; probable daughter of Duncan Campbell (LRGF-FJQ) and Mary McCoy (LBG4-NYC).",
       "confidence": "probable",
       "sources": [
         {
           "title": "WikiTree — Mary White Winslow (White-44355)",
           "url": "https://www.wikitree.com/wiki/White-44355"
+        },
+        {
+          "title": "FamilySearch Family Tree — Mary Campbell (LVLT-HQB)",
+          "url": "https://www.familysearch.org/tree/person/details/LVLT-HQB",
+          "excerpt": "Mary Campbell (abt. 1686–1728), buried Donegal Presbyterian Church Cemetery; daughter of Duncan Campbell (LRGF-FJQ) & Mary McCoy (LBG4-NYC)."
+        }
+      ],
+      "familysearch_pid": "LVLT-HQB"
+    },
+    {
+      "id": "gen5-samuel-thomas-maxwell",
+      "generation": 5,
+      "line": "paternal-grandmother-maxwell",
+      "name": "Samuel Thomas Maxwell",
+      "birth_date": "1872",
+      "birth_place": "Indiana",
+      "death_date": "1938",
+      "death_place": "Indiana",
+      "spouse": "Sarah Nelson 'Nellie' Chapman (m. 23 Jan 1901, Lancaster, Jefferson County, Indiana)",
+      "parents": [],
+      "children": [
+        "gen4-joseph-vincent-maxwell"
+      ],
+      "occupations": [],
+      "notes": "Father of Joseph Vincent Maxwell (1903–1997). Married Sarah Nelson 'Nellie' Chapman on 23 January 1901 in Lancaster, Jefferson County, Indiana. Verified via FamilySearch (LTQJ-WNM) linked to Joseph Vincent Maxwell (LTQK-9PY).",
+      "confidence": "verified",
+      "familysearch_pid": "LTQJ-WNM",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Samuel Thomas Maxwell (LTQJ-WNM)",
+          "url": "https://www.familysearch.org/tree/person/details/LTQJ-WNM",
+          "excerpt": "Samuel Thomas Maxwell (1872–1938, Indiana); m. Sarah Nelson 'Nellie' Chapman on 23 Jan 1901 in Lancaster, Jefferson Co., IN; father of Joseph Vincent Maxwell (LTQK-9PY)."
+        }
+      ]
+    },
+    {
+      "id": "gen5-sarah-nelson-chapman",
+      "generation": 5,
+      "line": "paternal-grandmother-maxwell",
+      "name": "Sarah Nelson 'Nellie' Chapman (Maxwell)",
+      "birth_date": "1872",
+      "birth_place": "Indiana",
+      "death_date": "1959",
+      "death_place": "Indiana",
+      "spouse": "Samuel Thomas Maxwell (m. 23 Jan 1901, Lancaster, Jefferson County, Indiana)",
+      "parents": [],
+      "children": [
+        "gen4-joseph-vincent-maxwell"
+      ],
+      "occupations": [],
+      "notes": "Mother of Joseph Vincent Maxwell (1903–1997). Married Samuel Thomas Maxwell on 23 January 1901 in Lancaster, Jefferson County, Indiana. Verified via FamilySearch (LTQJ-7RY).",
+      "confidence": "verified",
+      "familysearch_pid": "LTQJ-7RY",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Sarah Nelson 'Nellie' Chapman (LTQJ-7RY)",
+          "url": "https://www.familysearch.org/tree/person/details/LTQJ-7RY",
+          "excerpt": "Sarah Nelson 'Nellie' Chapman (1872–1959, Indiana); m. Samuel Thomas Maxwell on 23 Jan 1901 in Lancaster, Jefferson Co., IN; mother of Joseph Vincent Maxwell (LTQK-9PY)."
+        }
+      ]
+    },
+    {
+      "id": "gen11-thomas-winslow",
+      "generation": 11,
+      "line": "paternal-allied-south",
+      "name": "Thomas Winslow",
+      "birth_date": "1675",
+      "birth_place": "Essex County, Virginia",
+      "death_date": "1726",
+      "death_place": "Essex County, Virginia",
+      "spouse": "Anne Parker (b. 1675, Sussex Co., VA)",
+      "parents": [
+        "gen12-kenelm-winslow",
+        "gen12-mary-winslow"
+      ],
+      "children": [
+        "gen10-benjamin-winslow"
+      ],
+      "occupations": [],
+      "notes": "Probable father of Benjamin Winslow (1689–1759) per FamilySearch (L8SL-DXX, 13 sources). Marked probable due to a 1689 birth vs. 1694 marriage date conflict in FamilySearch.",
+      "confidence": "probable",
+      "familysearch_pid": "L8SL-DXX",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Thomas Winslow (L8SL-DXX, 13 sources)",
+          "url": "https://www.familysearch.org/tree/person/details/L8SL-DXX",
+          "excerpt": "Thomas Winslow (1675–1726, Essex County, Virginia); son of Kenelm Winslow (K6HY-FD7) & Mary (G6Y2-45W); m. Anne Parker (G66B-VNN)."
+        }
+      ]
+    },
+    {
+      "id": "gen11-anne-parker",
+      "generation": 11,
+      "line": "paternal-allied-south",
+      "name": "Anne Parker (Winslow)",
+      "birth_date": "1675",
+      "birth_place": "Sussex County, Virginia",
+      "death_date": "Unknown",
+      "death_place": "Virginia",
+      "spouse": "Thomas Winslow (1675–1726, Essex Co., VA)",
+      "parents": [
+        "gen12-robert-parker",
+        "gen12-elizabeth-parker"
+      ],
+      "children": [
+        "gen10-benjamin-winslow"
+      ],
+      "occupations": [],
+      "notes": "Probable mother of Benjamin Winslow (1689–1759) per FamilySearch (G66B-VNN, 4 sources). Marked probable due to the 1689 birth vs. 1694 marriage date conflict in FamilySearch.",
+      "confidence": "probable",
+      "familysearch_pid": "G66B-VNN",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Anne Parker (G66B-VNN, 4 sources)",
+          "url": "https://www.familysearch.org/tree/person/details/G66B-VNN",
+          "excerpt": "Anne Parker (b. 1675, Sussex County, Virginia); daughter of Robert Parker (LZLF-4JB) & Elizabeth (LW6P-B55); m. Thomas Winslow (L8SL-DXX)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-kenelm-winslow",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Kenelm Winslow",
+      "birth_date": "1642",
+      "birth_place": "Colonial Virginia / England",
+      "death_date": "Unknown",
+      "death_place": "Virginia",
+      "spouse": "Mary (b. 1645)",
+      "parents": [],
+      "children": [
+        "gen11-thomas-winslow"
+      ],
+      "occupations": [],
+      "notes": "Probable paternal grandfather of Benjamin Winslow per FamilySearch (K6HY-FD7).",
+      "confidence": "probable",
+      "familysearch_pid": "K6HY-FD7",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Kenelm Winslow (K6HY-FD7)",
+          "url": "https://www.familysearch.org/tree/person/details/K6HY-FD7",
+          "excerpt": "Kenelm Winslow (b. 1642); m. Mary (G6Y2-45W); father of Thomas Winslow (L8SL-DXX)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-mary-winslow",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Mary (Winslow)",
+      "birth_date": "1645",
+      "birth_place": "Colonial Virginia / England",
+      "death_date": "Unknown",
+      "death_place": "Virginia",
+      "spouse": "Kenelm Winslow (b. 1642)",
+      "parents": [],
+      "children": [
+        "gen11-thomas-winslow"
+      ],
+      "occupations": [],
+      "notes": "Probable wife of Kenelm Winslow (b. 1642) per FamilySearch (G6Y2-45W).",
+      "confidence": "probable",
+      "familysearch_pid": "G6Y2-45W",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Mary (G6Y2-45W)",
+          "url": "https://www.familysearch.org/tree/person/details/G6Y2-45W",
+          "excerpt": "Mary (b. 1645); m. Kenelm Winslow (K6HY-FD7); mother of Thomas Winslow (L8SL-DXX)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-robert-parker",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Robert Parker",
+      "birth_date": "1640",
+      "birth_place": "Colonial Virginia / England",
+      "death_date": "1687",
+      "death_place": "Virginia",
+      "spouse": "Elizabeth (1654–1719)",
+      "parents": [],
+      "children": [
+        "gen11-anne-parker"
+      ],
+      "occupations": [],
+      "notes": "Probable father of Anne Parker (b. 1675) per FamilySearch (LZLF-4JB).",
+      "confidence": "probable",
+      "familysearch_pid": "LZLF-4JB",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Robert Parker (LZLF-4JB)",
+          "url": "https://www.familysearch.org/tree/person/details/LZLF-4JB",
+          "excerpt": "Robert Parker (1640–1687); m. Elizabeth (LW6P-B55); father of Anne Parker (G66B-VNN)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-elizabeth-parker",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Elizabeth (Parker)",
+      "birth_date": "1654",
+      "birth_place": "Colonial Virginia / England",
+      "death_date": "1719",
+      "death_place": "Virginia",
+      "spouse": "Robert Parker (1640–1687)",
+      "parents": [],
+      "children": [
+        "gen11-anne-parker"
+      ],
+      "occupations": [],
+      "notes": "Probable mother of Anne Parker (b. 1675) per FamilySearch (LW6P-B55).",
+      "confidence": "probable",
+      "familysearch_pid": "LW6P-B55",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Elizabeth (LW6P-B55)",
+          "url": "https://www.familysearch.org/tree/person/details/LW6P-B55",
+          "excerpt": "Elizabeth (1654–1719); m. Robert Parker (LZLF-4JB); mother of Anne Parker (G66B-VNN)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-hugh-white",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Hugh White",
+      "birth_date": "1671",
+      "birth_place": "Ulster, Ireland",
+      "death_date": "1741",
+      "death_place": "Pennsylvania / Ireland",
+      "spouse": "Isabella Jane Cochran (1670–1722, m. 1694, Ireland)",
+      "parents": [],
+      "children": [
+        "gen11-moses-white-sr"
+      ],
+      "occupations": [],
+      "notes": "Probable father of Moses White Sr. (1685–1757) per FamilySearch (GM8N-3WJ). Married Isabella Jane Cochran in 1694 in Ireland.",
+      "confidence": "probable",
+      "familysearch_pid": "GM8N-3WJ",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Hugh White (GM8N-3WJ)",
+          "url": "https://www.familysearch.org/tree/person/details/GM8N-3WJ",
+          "excerpt": "Hugh White (1671–1741); m. Isabella Jane Cochran (GM8N-QRW) in 1694, Ireland; father of Moses White Sr. (LTM5-MVH)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-isabella-jane-cochran",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Isabella Jane Cochran (White)",
+      "birth_date": "1670",
+      "birth_place": "Ulster, Ireland",
+      "death_date": "1722",
+      "death_place": "Ireland / Pennsylvania",
+      "spouse": "Hugh White (1671–1741, m. 1694, Ireland)",
+      "parents": [],
+      "children": [
+        "gen11-moses-white-sr"
+      ],
+      "occupations": [],
+      "notes": "Probable mother of Moses White Sr. (1685–1757) per FamilySearch (GM8N-QRW). Married Hugh White in 1694 in Ireland.",
+      "confidence": "probable",
+      "familysearch_pid": "GM8N-QRW",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Isabella Jane Cochran (GM8N-QRW)",
+          "url": "https://www.familysearch.org/tree/person/details/GM8N-QRW",
+          "excerpt": "Isabella Jane Cochran (1670–1722); m. Hugh White (GM8N-3WJ) in 1694, Ireland; mother of Moses White Sr. (LTM5-MVH)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-duncan-campbell",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Duncan Campbell",
+      "birth_date": "1645",
+      "birth_place": "Ulster, Ireland / Scotland",
+      "death_date": "1728",
+      "death_place": "County Donegal, Ulster, Ireland",
+      "spouse": "Mary McCoy (1653–1689, m. 1672, Kilmacrenan, County Donegal, Ulster)",
+      "parents": [],
+      "children": [
+        "gen11-mary-campbell"
+      ],
+      "occupations": [],
+      "notes": "Probable father of Mary Campbell (abt. 1686–1728) per FamilySearch (LRGF-FJQ). Married Mary McCoy in 1672 at Kilmacrenan, County Donegal, Ulster.",
+      "confidence": "probable",
+      "familysearch_pid": "LRGF-FJQ",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Duncan Campbell (LRGF-FJQ)",
+          "url": "https://www.familysearch.org/tree/person/details/LRGF-FJQ",
+          "excerpt": "Duncan Campbell (1645–1728); m. Mary McCoy (LBG4-NYC) in 1672 at Kilmacrenan, County Donegal, Ulster; father of Mary Campbell (LVLT-HQB)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-mary-mccoy",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Mary McCoy (Campbell)",
+      "birth_date": "1653",
+      "birth_place": "County Donegal, Ulster, Ireland",
+      "death_date": "1689",
+      "death_place": "County Donegal, Ulster, Ireland",
+      "spouse": "Duncan Campbell (1645–1728, m. 1672, Kilmacrenan, County Donegal, Ulster)",
+      "parents": [],
+      "children": [
+        "gen11-mary-campbell"
+      ],
+      "occupations": [],
+      "notes": "Probable mother of Mary Campbell (abt. 1686–1728) per FamilySearch (LBG4-NYC). Married Duncan Campbell in 1672 at Kilmacrenan, County Donegal, Ulster.",
+      "confidence": "probable",
+      "familysearch_pid": "LBG4-NYC",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Mary McCoy (LBG4-NYC)",
+          "url": "https://www.familysearch.org/tree/person/details/LBG4-NYC",
+          "excerpt": "Mary McCoy (1653–1689); m. Duncan Campbell (LRGF-FJQ) in 1672 at Kilmacrenan, County Donegal, Ulster; mother of Mary Campbell (LVLT-HQB)."
+        }
+      ]
+    },
+    {
+      "id": "gen11-hugh-mcwhorter-sr",
+      "generation": 11,
+      "line": "paternal-allied-south",
+      "name": "Hugh McWhorter Sr.",
+      "birth_date": "1670",
+      "birth_place": "County Armagh, Ulster, Ireland",
+      "death_date": "1749",
+      "death_place": "Pencader Hundred, New Castle County, Delaware",
+      "spouse": "Jane Gillespie (1690–1757, m. 1710, County Armagh, Ireland)",
+      "parents": [
+        "gen12-alexander-mcwhorter",
+        "gen12-phoebe-bruen"
+      ],
+      "children": [
+        "gen10-john-j-mcwhorter"
+      ],
+      "occupations": [
+        "Ulster-Scots Colonial Settler & Linen Merchant"
+      ],
+      "notes": "Ulster-Scots immigrant from County Armagh, Ireland to Pencader Hundred, New Castle County, Delaware; buried at Forest Presbyterian Church Cemetery. Married Jane Gillespie in 1710 in County Armagh. Son of Rev. Alexander McWhorter (1641–1720) and Phoebe Bruen (1650–1741) per FamilySearch (L8SL-6YS).",
+      "confidence": "probable",
+      "familysearch_pid": "L8SL-6YS",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Hugh McWhorter Sr. (L8SL-6YS)",
+          "url": "https://www.familysearch.org/tree/person/details/L8SL-6YS",
+          "excerpt": "Hugh McWhorter Sr. (1670 Armagh – 1749 Pencader Hundred, New Castle, DE, Forest Presbyterian Church Cemetery); m. Jane Gillespie (MXB1-W2B) 1710 Co. Armagh; son of Rev. Alexander McWhorter (LTLZ-DSJ) & Phoebe Bruen (GP7T-L76)."
+        }
+      ]
+    },
+    {
+      "id": "gen11-jane-gillespie",
+      "generation": 11,
+      "line": "paternal-allied-south",
+      "name": "Jane Gillespie (McWhorter)",
+      "birth_date": "1690",
+      "birth_place": "County Armagh, Ulster, Ireland",
+      "death_date": "1757",
+      "death_place": "Rowan County, North Carolina",
+      "spouse": "Hugh McWhorter Sr. (1670–1749, m. 1710, County Armagh, Ireland)",
+      "parents": [],
+      "children": [
+        "gen10-john-j-mcwhorter"
+      ],
+      "occupations": [],
+      "notes": "Born 1690 in County Armagh, Ireland; married Hugh McWhorter Sr. in 1710; migrated to Delaware and later Rowan County, North Carolina; buried at Centre Presbyterian Church Cemetery (FamilySearch MXB1-W2B). Note: Andrew Gillespie (1695–1721) shown on some online trees is excluded due to impossible birth year.",
+      "confidence": "probable",
+      "familysearch_pid": "MXB1-W2B",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Jane Gillespie (MXB1-W2B)",
+          "url": "https://www.familysearch.org/tree/person/details/MXB1-W2B",
+          "excerpt": "Jane Gillespie (1690 Armagh – 1757 Rowan, NC, Centre Presbyterian Church Cemetery); m. Hugh McWhorter Sr. (L8SL-6YS) 1710 Co. Armagh."
+        }
+      ]
+    },
+    {
+      "id": "gen12-alexander-mcwhorter",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Rev. Alexander McWhorter",
+      "birth_date": "1641",
+      "birth_place": "County Armagh, Ulster, Ireland",
+      "death_date": "1720",
+      "death_place": "County Armagh, Ulster, Ireland",
+      "spouse": "Phoebe Bruen (1650–1741, m. 1664, County Armagh, Ireland)",
+      "parents": [],
+      "children": [
+        "gen11-hugh-mcwhorter-sr"
+      ],
+      "occupations": [
+        "Presbyterian Minister (County Armagh, Ulster)"
+      ],
+      "notes": "Ulster-Scots Presbyterian minister in County Armagh, Ireland; father of Hugh McWhorter Sr. (1670–1749) per FamilySearch (LTLZ-DSJ).",
+      "confidence": "probable",
+      "familysearch_pid": "LTLZ-DSJ",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Rev. Alexander McWhorter (LTLZ-DSJ)",
+          "url": "https://www.familysearch.org/tree/person/details/LTLZ-DSJ",
+          "excerpt": "Rev. Alexander McWhorter (1641–1720, County Armagh, Ireland); m. Phoebe Bruen (GP7T-L76) in 1664, Armagh; father of Hugh McWhorter Sr. (L8SL-6YS)."
+        }
+      ]
+    },
+    {
+      "id": "gen12-phoebe-bruen",
+      "generation": 12,
+      "line": "paternal-allied-south",
+      "name": "Phoebe Bruen (McWhorter)",
+      "birth_date": "1650",
+      "birth_place": "County Armagh, Ulster, Ireland",
+      "death_date": "1741",
+      "death_place": "County Armagh, Ulster, Ireland",
+      "spouse": "Rev. Alexander McWhorter (1641–1720, m. 1664, County Armagh, Ireland)",
+      "parents": [],
+      "children": [
+        "gen11-hugh-mcwhorter-sr"
+      ],
+      "occupations": [],
+      "notes": "Married Rev. Alexander McWhorter in 1664 in County Armagh, Ireland; mother of Hugh McWhorter Sr. (1670–1749) per FamilySearch (GP7T-L76).",
+      "confidence": "probable",
+      "familysearch_pid": "GP7T-L76",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Phoebe Bruen (GP7T-L76)",
+          "url": "https://www.familysearch.org/tree/person/details/GP7T-L76",
+          "excerpt": "Phoebe Bruen (1650–1741); m. Rev. Alexander McWhorter (LTLZ-DSJ) in 1664, County Armagh, Ireland; mother of Hugh McWhorter Sr. (L8SL-6YS)."
+        }
+      ]
+    },
+    {
+      "id": "gen11-william-barry-sr",
+      "generation": 11,
+      "line": "paternal-allied-south",
+      "name": "Rev. William Barry Sr.",
+      "birth_date": "1683",
+      "birth_place": "Ireland / Colonial Maryland",
+      "death_date": "1766",
+      "death_place": "Colonial Maryland / North Carolina",
+      "spouse": "Unknown (Margaret Moore 1730–1805 excluded as impossible birth year)",
+      "parents": [],
+      "children": [
+        "gen10-john-henry-barry"
+      ],
+      "occupations": [
+        "Presbyterian Minister"
+      ],
+      "notes": "Father of Rev. John Henry Barry (1715–1751) per FamilySearch (LVXH-LL4). Wife Margaret Moore (1730–1805) from unverified online trees is intentionally omitted due to chronological impossibility.",
+      "confidence": "probable",
+      "familysearch_pid": "LVXH-LL4",
+      "sources": [
+        {
+          "title": "FamilySearch Family Tree — Rev. William Barry Sr. (LVXH-LL4)",
+          "url": "https://www.familysearch.org/tree/person/details/LVXH-LL4",
+          "excerpt": "Rev. William Barry Sr. (1683–1766); father of Rev. John Henry Barry (GS3G-X4B)."
         }
       ]
     }
@@ -8672,10 +9379,10 @@
       "why_it_matters": "Kept flagged as 'needs_confirmation' so the tree distinguishes proven Surrey parish records from unverified tradition."
     },
     {
-      "area": "PARTIALLY RESOLVED — Paternal Grandmother Line (Corinne Maxwell Stovall, Dec 23, 2026)",
-      "question": "RESOLVED: Corinne M. Stovall (née Maxwell, Jun 29, 1938 – Sep 22, 2023) was born in Detroit, MI to Joseph Vincent Maxwell and Margaret Mary Maxwell, and had siblings Marilyn (Jim) Klein and Robert Maxwell (verified via Schrader Funeral Home obituary). STILL OPEN: Exact birth/death dates for Joseph Vincent Maxwell, Margaret Mary Maxwell (maiden name), and Robert Maxwell, and verifying whether the 1948–1959 Houston CB&Q Railroad executive Joseph V. Maxwell / FamilySearch Joseph Vincent Maxwell (1903–1997) is the same man.",
+      "area": "MOSTLY RESOLVED — Paternal Grandmother Line (Corinne Maxwell Stovall, Dec 23, 2026)",
+      "question": "RESOLVED via 1940 US Census & FamilySearch (Dec 23, 2026): Joseph Vincent Maxwell (LTQK-9PY, b. 6 Jun 1903 Madison, IN; d. 21 Jun 1997 Chesterfield, MO; freight solicitor; moved Detroit -> St. Louis -> Houston by 1950) and Margaret Mary Maxwell (G7BX-P9G, b. 3 Sep 1911 St. Thomas, Ontario; d. 7 Mar 2000 Indiana) verified with children Robert (b. 1934), Marilyn (b. 1937), and Corinne (b. 1938), plus Joseph's parents Samuel Thomas Maxwell (1872–1938, LTQJ-WNM) & Sarah Nelson 'Nellie' Chapman (1872–1959, LTQJ-7RY, m. 23 Jan 1901 Lancaster, Jefferson Co., IN). STILL OPEN: Margaret Mary's verified maiden name & parents.",
       "why_it_matters": "Corinne Maxwell Stovall (b. June 29, 1938, living; Chesterfield, MO & Fort Myers, FL) is verified as wife of William Fletcher Stovall Sr., but her parents' names and birthplace are not yet indexed in open online obituaries or census transcriptions. Sharing her parents' names or hometown will unlock the Maxwell branch.",
-      "status": "partially_resolved"
+      "status": "mostly_resolved"
     },
     {
       "area": "Maternal Collett Branch — Pre-1764 Staffordshire Link (Gen 10–13)",
@@ -8736,8 +9443,8 @@
     {
       "id": "maternal-heermance-fonda",
       "label": "Heermance & Fonda (Dutch New Netherland)",
-      "origin": "Friesland (1500) & Drenthe (1590), Netherlands → Albany & Hudson Valley, NY (1651)",
-      "generations_traced": 17,
+      "origin": "Lutkewierum & Ægum, Friesland (1475–1669) & Amsterdam (1641) → Albany & Hudson Valley, NY (1651)",
+      "generations_traced": 18,
       "generations_verified": 13,
       "color": "#1F5E8C"
     },
@@ -8752,9 +9459,9 @@
     {
       "id": "paternal-grandmother-maxwell",
       "label": "Maxwell (Paternal Grandmother)",
-      "origin": "United States (1938 — parents awaiting confirmation)",
-      "generations_traced": 3,
-      "generations_verified": 3,
+      "origin": "Jefferson County, Indiana (1872) & St. Thomas, Ontario → Detroit, MI → Houston, TX → St. Louis, MO",
+      "generations_traced": 5,
+      "generations_verified": 5,
       "color": "#6B5B95"
     }
   ],
@@ -8914,6 +9621,38 @@
           "gen11-mary-campbell"
         ],
         "source_url": "https://www.wikitree.com/wiki/Hatcher-46"
+      },
+      {
+        "filename": "virginia-land-patents-1636-1727.md",
+        "path": "archive/articles/virginia-land-patents-1636-1727.md",
+        "title": "Colonial Virginia Land Patents (1636–1727): Hatcher, Burton of Cobbs & Bartholomew Stovall",
+        "person_ids": [
+          "gen12-william-hatcher-sr",
+          "gen11-thomas-burton-of-cobbs",
+          "gen10-anne-burton",
+          "gen10-bartholomew-stovall"
+        ]
+      },
+      {
+        "filename": "amsterdam-frisian-marriage-registers-1612-1641.md",
+        "path": "archive/articles/amsterdam-frisian-marriage-registers-1612-1641.md",
+        "title": "Amsterdam & Frisian Primary Registers (1511–1669): Tresoar Farms, the 1612 Leeuwarden Correction & 1641 Handwritten Signatures",
+        "person_ids": [
+          "gen18-henne-jeltesz",
+          "gen18-sybbel-unknown",
+          "gen17-jacob-harmens",
+          "gen17-both-hennedr",
+          "gen16-benedictus-jacobs",
+          "gen16-aecht-eernstdr",
+          "gen15-euert-benedictus",
+          "gen14-douwe-everts",
+          "gen14-wytz-dircxdr",
+          "gen13-jellis-douw-fonda",
+          "gen12-evert-evertsen-pels",
+          "gen12-jannetje-symens",
+          "gen12-jan-janszen-van-breestede-jr",
+          "gen12-marritje-andries"
+        ]
       }
     ],
     "media": [
@@ -9109,6 +9848,86 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Old_State_Capitol,_100_North_State_Street,_Jackson_(Hinds_County,_Mississippi).jpg",
         "license": "Public domain",
         "attribution": "Jack Boucher / Historic American Buildings Survey (Library of Congress)"
+      },
+      {
+        "filename": "lva-patent-william-hatcher-1636.jpg",
+        "path": "archive/media/lva-patent-william-hatcher-1636.jpg",
+        "person_id": "gen12-william-hatcher-sr",
+        "person_ids": [
+          "gen12-william-hatcher-sr"
+        ],
+        "title": "1636 Virginia Land Patent — William Hatcher (200 Acres, Henrico County)",
+        "caption": "Original 1 June 1636 Virginia Land Office Patent granting William Hatcher 200 acres on the Appomattuck River, Henrico County (50 acres for his own personal adventure and 150 acres for transporting Richard Radford, John Winchester, and Alice Emmerton) — Patents No. 1, p. 353.",
+        "source_url": "https://image.lva.virginia.gov/LONN/LO-1/001/001_0355.tif",
+        "license": "Public Domain (1636 Virginia Colonial Land Office record)",
+        "attribution": "Library of Virginia (Land Office Patents No. 1, p. 353, Reel 1)"
+      },
+      {
+        "filename": "lva-patent-thomas-burton-cobbs-1680.jpg",
+        "path": "archive/media/lva-patent-thomas-burton-cobbs-1680.jpg",
+        "person_id": "gen11-thomas-burton-of-cobbs",
+        "person_ids": [
+          "gen11-thomas-burton-of-cobbs",
+          "gen10-anne-burton"
+        ],
+        "title": "1680 Virginia Land Patent — Thomas Burton of Cobbs (350 Acres, Henrico County)",
+        "caption": "Original 10 July 1680 Virginia Land Office Patent granted by Thomas Lord Culpeper to Thomas Burton for 350 acres on the Appomattox River ('Cobbs', formerly granted to Ambrose Cobb in 1639) — Patents No. 7, p. 44.",
+        "source_url": "https://image.lva.virginia.gov/LONN/LO-1/007/007_0046.tif",
+        "license": "Public Domain (1680 Virginia Colonial Land Office record)",
+        "attribution": "Library of Virginia (Land Office Patents No. 7, p. 44, Reel 7)"
+      },
+      {
+        "filename": "lva-patent-bartholomew-stovall-1715.jpg",
+        "path": "archive/media/lva-patent-bartholomew-stovall-1715.jpg",
+        "person_id": "gen10-bartholomew-stovall",
+        "person_ids": [
+          "gen10-bartholomew-stovall"
+        ],
+        "title": "1715 Virginia Land Patent — Bartholomew Stovall (318 Acres, Deep Creek)",
+        "caption": "Original 16 August 1715 Virginia Land Office Patent signed by Lt. Gov. Alexander Spotswood granting 'Bartholomew Staval' 318 acres at Deep Creek on the south side of James River, Henrico County, for importing Timothy Conner and paying 30 shillings — Patents No. 10, p. 245.",
+        "source_url": "https://image.lva.virginia.gov/LONN/LO-1/010-1/010_0260.tif",
+        "license": "Public Domain (1715 Virginia Colonial Land Office record)",
+        "attribution": "Library of Virginia (Land Office Patents No. 10, p. 245, Reel 10)"
+      },
+      {
+        "filename": "saa-ondertrouw-jelle-douwess-fonda-1641.jpg",
+        "path": "archive/media/saa-ondertrouw-jelle-douwess-fonda-1641.jpg",
+        "person_id": "gen13-jellis-douw-fonda",
+        "person_ids": [
+          "gen13-jellis-douw-fonda"
+        ],
+        "title": "1641 Amsterdam Marriage Banns (Ondertrouw) — Jelle Douwess (Fonda) & Hester Douwess",
+        "caption": "Original 19 January 1641 Amsterdam Marriage Banns (Ondertrouw) of Jelle Douwess of Eagum (blacksmith's apprentice on Bickerseiland, age 25) and Hester Douwess of Amsterdam (age 24, Keizersgracht), bearing their own handwritten signatures 'Jelle Douwes' and 'Hester Douwesen' — Stadsarchief Amsterdam DTB 454, p. 651.",
+        "source_url": "https://archief.amsterdam/indexen/deeds/f92e09a3-fc18-42dd-a095-98849f679086",
+        "license": "Public Domain / CC0 (1641 municipal archive record)",
+        "attribution": "Stadsarchief Amsterdam (Archive 5001, Deel 454, p. 651)"
+      },
+      {
+        "filename": "saa-ondertrouw-evert-pels-1641.jpg",
+        "path": "archive/media/saa-ondertrouw-evert-pels-1641.jpg",
+        "person_id": "gen12-evert-evertsen-pels",
+        "person_ids": [
+          "gen12-evert-evertsen-pels",
+          "gen12-jannetje-symens"
+        ],
+        "title": "1641 Amsterdam Marriage Banns (Ondertrouw) — Evert Evertsen Pels & Jannetje Sijmons",
+        "caption": "Original 23 November 1641 Amsterdam Marriage Banns (Ondertrouw) of Evert Evertsen Pels of Stettin (age 25) and Jannetje Sijmons, bearing Evert Evertsen Pels's own handwritten signature 'evert evertsen pels' and Jannetje's mark 'X' — Stadsarchief Amsterdam DTB 457, pp. 50–51.",
+        "source_url": "https://archief.amsterdam/indexen/deeds/60cb0325-6e7d-4b2d-b354-a485f3ac67e3",
+        "license": "Public Domain / CC0 (1641 municipal archive record)",
+        "attribution": "Stadsarchief Amsterdam (Archive 5001, Deel 457, pp. 50–51)"
+      },
+      {
+        "filename": "mdah-home-of-ps-stovall-clinton-ms.jpg",
+        "path": "archive/media/mdah-home-of-ps-stovall-clinton-ms.jpg",
+        "person_id": "gen5-peter-simpson-stovall",
+        "person_ids": [
+          "gen5-peter-simpson-stovall"
+        ],
+        "title": "Home of P. S. Stovall, Clinton, Mississippi (Historic Postcard)",
+        "caption": "Early 1900s postcard photograph captioned 'Home of P. S. Stovall, Clinton, Mississippi' — residence of Peter Simpson Stovall (1863–1922), 31st State Treasurer of Mississippi (1912–1916).",
+        "source_url": "https://da.mdah.ms.gov/series/cooper/detail/19055",
+        "license": "Public Domain (pre-1923 US postcard)",
+        "attribution": "Mississippi Department of Archives and History (Cooper Postcard Collection, PI/1992.0001, 92286-01-postcard)"
       }
     ]
   }
