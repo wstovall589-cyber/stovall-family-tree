@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useApp } from '../../app-state'
+import { printablePosters } from '../../lib/archive'
 import { artifactById, artifactsFor, type Artifact } from '../../lib/artifacts'
 import { byId, shortName } from '../../lib/genealogy'
 import { ConfidenceBadge } from '../ui'
@@ -12,6 +13,7 @@ export function ArtifactsView() {
   const photographs = records.filter((record) => record.kind === 'Photograph')
   const stories = records.filter((record) => record.kind === 'Story')
   const articles = records.filter((record) => record.kind === 'Article')
+  const featured = articles.find((record) => /complete dual-side summary/i.test(record.title))
   const documents = records.filter((record) => record.kind !== 'Photograph' && record.kind !== 'Story' && record.kind !== 'Article')
 
   return (
@@ -23,6 +25,31 @@ export function ArtifactsView() {
           <p className="mt-3 max-w-2xl text-sm leading-6 text-muted">
             Reading cards quote a source already in the compilation. Photographs below are the open-access pictures in the archive, with their captions and attributions. Family pictures you add stay on this device.
           </p>
+          {featured && (
+            <button
+              onClick={() => app.openArtifact(featured.id)}
+              className="mt-8 block w-full rounded-3xl border border-[#E4D3B0] bg-[#F8F1E4] p-5 text-left shadow-sm"
+            >
+              <p className="text-[11px] uppercase tracking-[0.16em] text-[#8A6A32]">Both sides, for Christmas</p>
+              <p className="mt-2 font-serif text-3xl leading-tight">{featured.title}</p>
+              <p className="mt-2 max-w-2xl text-sm leading-6 text-[#5C5348]">{blurb(featured.summary)}</p>
+            </button>
+          )}
+          <section className="mt-8">
+            <h2 className="font-serif text-2xl">Printable Christmas posters</h2>
+            <p className="mt-1 max-w-2xl text-sm leading-6 text-muted">Four vector PDFs. Each preview is the page itself. Download and print whichever side you want on the table.</p>
+            <div className="mt-4 grid gap-4 sm:grid-cols-2">
+              {printablePosters.map((poster) => (
+                <a key={poster.pdf} href={poster.pdf} download className="overflow-hidden rounded-2xl border border-line bg-white text-left shadow-sm">
+                  <img src={poster.png} alt="" className="h-52 w-full bg-[#F7F4EE] object-contain" />
+                  <span className="block px-4 py-3">
+                    <span className="block font-serif text-xl leading-tight">{poster.title}</span>
+                    <span className="mt-1 block text-sm text-muted">{poster.detail} · Download PDF</span>
+                  </span>
+                </a>
+              ))}
+            </div>
+          </section>
           {photographs.length > 0 && (
             <div className="mt-8 grid gap-4 md:grid-cols-2">
               {photographs.map((record) => (
@@ -238,5 +265,9 @@ function ArchiveList({ title, items, onOpen }: { title: string; items: Artifact[
 }
 
 function plain(value: string): string {
-  return value.replace(/\*\*/g, '').replace(/^>\s?/gm, '')
+  return value.replace(/\*\*/g, '').replace(/\*/g, '').replace(/^>\s?/gm, '')
+}
+
+function blurb(value: string): string {
+  return plain(value).replace(/\s+>\s+/g, ' ').replace(/\s+/g, ' ').trim()
 }

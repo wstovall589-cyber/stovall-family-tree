@@ -4,11 +4,11 @@ const data = JSON.parse(readFileSync(new URL('../src/data/lineage.json', import.
 const ids = new Set(data.people.map((person) => person.id))
 const errors = []
 
-if (data.people.length !== 291) errors.push(`people ${data.people.length}`)
+if (data.people.length !== 289) errors.push(`people ${data.people.length}`)
 if (data.migration_stops.length !== 38) errors.push(`stops ${data.migration_stops.length}`)
 const counts = { verified: 0, probable: 0, needs_confirmation: 0 }
 for (const person of data.people) counts[person.confidence] = (counts[person.confidence] ?? 0) + 1
-if (counts.verified !== 228 || counts.probable !== 62 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
+if (counts.verified !== 256 || counts.probable !== 32 || counts.needs_confirmation !== 1) errors.push(`confidence ${JSON.stringify(counts)}`)
 if (data.generations_traced_verified_or_probable !== 18) errors.push('generations')
 if (data.earliest_documented_year !== 1475) errors.push('year')
 
@@ -51,8 +51,10 @@ const required = [
   'gen12-evert-evertsen-pels',
   'gen5-samuel-thomas-maxwell',
   'gen5-sarah-nelson-chapman',
-  'gen11-thomas-winslow',
-  'gen12-kenelm-winslow',
+  'gen6-joseph-maxwell',
+  'gen6-nancy-herbert',
+  'gen9-thomas-barrow',
+  'gen9-hannah-barrow',
   'gen11-hugh-mcwhorter-sr',
   'gen12-phoebe-bruen',
   'gen11-william-barry-sr',
@@ -66,6 +68,8 @@ const marilyn = byIdEarly.get('gen2-marilyn-stovall-fitzgerald')
 if (marilyn?.spouse_id !== 'gen2-james-fitzgerald' || !marilyn.children.includes('gen1-teagan-fitzgerald')) errors.push('marilyn links')
 const corinne = byIdEarly.get('gen3-corinne-stovall')
 if (!corinne?.parents.includes('gen4-joseph-vincent-maxwell') || !corinne.parents.includes('gen4-margaret-mary-maxwell')) errors.push('corinne parents')
+const ewing = byIdEarly.get('gen8-charles-ewing')
+if (!ewing || !String(ewing.death_date).includes('1822')) errors.push(`ewing death ${ewing?.death_date}`)
 
 const root = 'gen1-william-fletcher-stovall-iii'
 const allied = new Set(['gen11-william-hatcher-jr', 'gen12-william-hatcher-sr'])

@@ -56,8 +56,40 @@ const articleFiles = import.meta.glob('../content/archive/articles/*.md', {
 }) as Record<string, string>
 
 const articles = Object.entries(articleFiles)
-  .sort(([a], [b]) => a.localeCompare(b, undefined, { numeric: true }))
+  .sort(([a], [b]) => articleRank(a).localeCompare(articleRank(b), undefined, { numeric: true }))
   .map(([, markdown]) => markdown)
+
+function articleRank(path: string): string {
+  if (path.includes('complete-stovall-and-collett-family-summary')) return `0-${path}`
+  return `1-${path}`
+}
+
+export const printablePosters: { title: string; detail: string; pdf: string; png: string }[] = [
+  {
+    title: 'Christmas ancestor chart',
+    detail: 'Both sides, for the table',
+    pdf: '/posters/stovall-collett-christmas-ancestor-chart.pdf',
+    png: '/posters/stovall-collett-christmas-ancestor-chart.png',
+  },
+  {
+    title: 'Stovall paternal line',
+    detail: 'Dad’s side, Surrey to Missouri',
+    pdf: '/posters/stovall-paternal-lineage-poster.pdf',
+    png: '/posters/stovall-paternal-lineage-poster.png',
+  },
+  {
+    title: 'Collett maternal line',
+    detail: 'Mom’s side, Staffordshire to St. Louis',
+    pdf: '/posters/collett-maternal-lineage-poster.pdf',
+    png: '/posters/collett-maternal-lineage-poster.png',
+  },
+  {
+    title: 'Full family tree',
+    detail: 'Every documented person',
+    pdf: '/posters/stovall-collett-full-family-tree.pdf',
+    png: '/posters/stovall-collett-full-family-tree.png',
+  },
+]
 
 function mentioned(text: string): string[] {
   const hay = text.toLowerCase()

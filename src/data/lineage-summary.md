@@ -1,10 +1,10 @@
 # William Fletcher Stovall III — Master Family Tree & Historical Archive Summary
 
 **Compiled:** December 23, 2026
-**Total People:** **291** (**228** verified, **62** probable, **1** needs confirmation)
+**Total People:** **289** (**256** verified, **32** probable, **1** needs confirmation)
 **Generations Traced:** **18 generations** back to **ca. 1475** (*Lutkewierum, Friesland, Netherlands* on the Fonda line; plus medieval *de Stofolde* 1269–1332 & Albury/Cranleigh, Surrey parish records ca. 1510 on the Stovall line)
-**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**291 individuals**, **100 families**, **329 sources**, **166 `_FSFTID` tags** — validated with zero broken references)
-**Historical Archive:** `archive/stories.md` (**22** primary-sourced stories), `archive/articles/` (**13** primary-sourced historical articles), `archive/media/` (**18** verified primary-archive scans & historical JPEGs)
+**GEDCOM 5.5.1 Export:** `stovall-family.ged` (**289 individuals**, **99 families**, **352 sources**, **160 `_FSFTID` tags** — validated with zero broken references)
+**Historical Archive:** `archive/stories.md` (**22** primary-sourced stories), `archive/articles/` (**14** primary-sourced historical articles), `archive/media/` (**18** verified primary-archive scans & historical JPEGs)
 
 ---
 

@@ -1,6 +1,6 @@
 # The Stovall Family Tree
 
-An heirloom genealogy for William Fletcher Stovall III. Eighteen generations and 291 people, from Friesland and Surrey to Kirkwood, about 1475–2026. Counts in the app come from the lineage file.
+An heirloom genealogy for William Fletcher Stovall III. Eighteen generations and 289 people, from Friesland and Surrey to Kirkwood, about 1475–2026. Counts in the app come from the lineage file.
 
 The people, dates, places, and citations come only from `src/data/lineage.json` and `src/data/lineage-summary.md`. Verification badges — Verified, Probable, and Needs confirmation — stay visible so a probable Surrey generation is never presented as a proved one. John Stovold (about 1532) can be shown on the fan and is marked Needs confirmation.
 

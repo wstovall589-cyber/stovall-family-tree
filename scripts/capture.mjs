@@ -23,8 +23,8 @@ async function shot(name) {
 
 await page.goto(`${base}/#tree`, { waitUntil: 'networkidle' })
 await page.getByText('Fletcher Stovall III').waitFor()
-await page.getByText('18 Generations · 1475–2026 · 291 People', { exact: true }).waitFor()
-await page.getByText('228 verified').waitFor()
+await page.getByText('18 Generations · 1475–2026 · 289 People', { exact: true }).waitFor()
+await page.getByText('256 verified').waitFor()
 await page.getByRole('button', { name: 'Dylan Thomas Stovall' }).waitFor()
 await page.waitForTimeout(400)
 await shot('01-tree-desktop')
@@ -129,7 +129,11 @@ if (mediaCount !== 18) errors.push(`expected 18 archive images, found ${mediaCou
 const storyCount = await page.locator('section', { has: page.getByRole('heading', { name: 'Stories', exact: true }) }).locator('button').count()
 const articleCount = await page.locator('section', { has: page.getByRole('heading', { name: 'Saved articles', exact: true }) }).locator('button').count()
 if (storyCount !== 22) errors.push(`expected 22 stories, found ${storyCount}`)
-if (articleCount !== 13) errors.push(`expected 13 articles, found ${articleCount}`)
+if (articleCount !== 14) errors.push(`expected 14 articles, found ${articleCount}`)
+await page.getByRole('heading', { name: 'Printable Christmas posters' }).waitFor()
+await page.getByRole('link', { name: /Christmas ancestor chart/ }).waitFor()
+const posterThumbs = await page.locator('img[src^="/posters/"]').count()
+if (posterThumbs !== 4) errors.push(`expected 4 poster previews, found ${posterThumbs}`)
 await shot('07a-media-grid')
 await page.getByText('A Third Revolutionary War Patriot').scrollIntoViewIfNeeded()
 await page.waitForTimeout(200)
@@ -186,7 +190,7 @@ if (gedHref !== '/stovall-family.ged') errors.push(`gedcom href ${gedHref}`)
 const ged = await page.request.get(`${base}/stovall-family.ged`)
 const gedText = await ged.text()
 const indiCount = gedText.split('\n').filter((line) => /^0 @.+@ INDI/.test(line)).length
-if (!ged.ok() || !gedText.includes('0 HEAD') || !gedText.includes('William Fletcher Stovall') || indiCount !== 291) {
+if (!ged.ok() || !gedText.includes('0 HEAD') || !gedText.includes('William Fletcher Stovall') || indiCount !== 289) {
   errors.push(`gedcom file missing or indi ${indiCount}`)
 }
 await page.getByRole('button', { name: 'Open research frontiers' }).click()
