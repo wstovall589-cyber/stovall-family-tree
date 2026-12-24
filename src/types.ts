@@ -76,5 +76,5 @@ export interface LineageFile {
 }
 
 export type BranchFilter = 'all' | BranchId
-export type AppView = 'tree' | 'artifacts' | 'timeline' | 'places' | 'summary'
+export type AppView = 'tree' | 'artifacts' | 'timeline' | 'places' | 'summary' | 'biographies' | 'requests'
 export type TreeMode = 'fan' | 'sides' | 'list'

@@ -20,6 +20,8 @@ import {
   unresolvedParents,
 } from '../lib/genealogy'
 import { articlesForPerson, photosForPerson, storiesForPerson, type ArchivePhoto } from '../lib/archive'
+import { biographyFor } from '../data/biographies'
+import { SuggestForm } from './SuggestForm'
 import { timelineEntries } from '../lib/timeline'
 import { ArchiveMark, ConfidenceBadge, SourceLink } from './ui'
 
@@ -30,9 +32,11 @@ export function AncestorDrawer() {
   const person = app.personId ? byId.get(app.personId) : undefined
   const [tab, setTab] = useState<Tab>('story')
   const [scan, setScan] = useState<ArchivePhoto | null>(null)
+  const [suggest, setSuggest] = useState(false)
   useEffect(() => {
     setTab('story')
     setScan(null)
+    setSuggest(false)
   }, [app.personId])
   const scans = person ? photosForPerson(person.id) : []
 
@@ -113,6 +117,25 @@ export function AncestorDrawer() {
             </div>
           </div>
           <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4 pb-24">
+            <BiographyBlock personId={person.id} onSuggest={() => setSuggest(true)} />
+            {suggest && (
+              <div className="mb-5">
+                <SuggestForm
+                  compact
+                  lockPerson
+                  personId={person.id}
+                  personName={shortName(person.name)}
+                  defaultCategory="biography"
+                  categories={['biography', 'correction']}
+                  onSubmitted={() => setSuggest(false)}
+                />
+              </div>
+            )}
+            {!suggest && (
+              <button type="button" className="mb-5 w-full rounded-full border border-line bg-white px-4 py-2.5 text-sm" onClick={() => setSuggest(true)}>
+                Suggest a correction or add to bio
+              </button>
+            )}
             <PersonRecord personId={person.id} onOpenScan={setScan} />
             {tab === 'story' && <Story personId={person.id} notes={person.notes} occupations={person.occupations} />}
             {tab === 'family' && <Family personId={person.id} spouseText={person.spouse} />}
@@ -138,6 +161,43 @@ function Portrait({ id, name }: { id: string; name: string }) {
     <div className="grid h-16 w-16 shrink-0 place-items-center overflow-hidden rounded-full bg-[#EFE8DC] font-serif text-xl text-[#5C4632]">
       {url ? <img src={url} alt="" className="h-full w-full object-cover" /> : monogram(name)}
     </div>
+  )
+}
+
+function BiographyBlock({ personId, onSuggest }: { personId: string; onSuggest: () => void }) {
+  const bio = biographyFor(personId)
+  if (!bio) return null
+  return (
+    <section className="mb-6">
+      <h3 className="text-[11px] uppercase tracking-[0.16em] text-faint">Biography</h3>
+      <p className="mt-2 font-serif text-xl leading-tight">{bio.summaryLine}</p>
+      <div className="mt-3 space-y-3">
+        {bio.paragraphs.map((paragraph) => (
+          <p key={paragraph.slice(0, 48)} className="font-narrative text-[16px] leading-7 text-[#2A2622]">
+            {paragraph}
+          </p>
+        ))}
+      </div>
+      <dl className="mt-3 grid gap-2">
+        {bio.lifeHighlights.map((row) => (
+          <div key={row.label} className="rounded-2xl bg-white px-3 py-2">
+            <dt className="text-[11px] uppercase tracking-[0.12em] text-faint">{row.label}</dt>
+            <dd className="text-sm leading-5">{row.value}</dd>
+          </div>
+        ))}
+      </dl>
+      <div className="mt-3 rounded-2xl border border-dashed border-[#E4D3B0] bg-[#F8F1E4] px-3 py-3">
+        <p className="text-[11px] uppercase tracking-[0.14em] text-[#8A6A32]">Help us fill in this biography</p>
+        <ul className="mt-2 list-disc space-y-1 pl-4 text-sm leading-6 text-[#4A453E]">
+          {bio.openDetails.map((detail) => (
+            <li key={detail}>{detail}</li>
+          ))}
+        </ul>
+        <button type="button" className="mt-3 text-sm underline decoration-[#C4A15A] underline-offset-4" onClick={onSuggest}>
+          Add a memory or bio detail
+        </button>
+      </div>
+    </section>
   )
 }
 

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { useApp } from '../app-state'
 import { artifacts } from '../lib/artifacts'
 import {
@@ -15,15 +15,18 @@ import {
 import { places } from '../lib/places'
 import { timelineEntries } from '../lib/timeline'
 import { personHasArchive } from '../lib/archive'
+import { openSuggestionCount, refreshSuggestions, subscribeSuggestions } from '../lib/suggestions'
 import { ArchiveMark } from './ui'
 import type { AppView, BranchFilter } from '../types'
 
-const VIEWS: { id: AppView; label: string; icon: ReactNode }[] = [
-  { id: 'tree', label: 'Tree', icon: <TreeIcon /> },
-  { id: 'artifacts', label: 'Artifacts', icon: <ArchiveIcon /> },
-  { id: 'timeline', label: 'Timeline', icon: <TimeIcon /> },
-  { id: 'places', label: 'Places', icon: <PinIcon /> },
-  { id: 'summary', label: 'Summary', icon: <BookIcon /> },
+const VIEWS: { id: AppView; label: string; short: string; icon: ReactNode }[] = [
+  { id: 'tree', label: 'Tree', short: 'Tree', icon: <TreeIcon /> },
+  { id: 'biographies', label: 'Biographies (4 Gen)', short: 'Bios', icon: <BookIcon /> },
+  { id: 'artifacts', label: 'Artifacts', short: 'Archive', icon: <ArchiveIcon /> },
+  { id: 'requests', label: 'Requests & Suggestions', short: 'Requests', icon: <NoteIcon /> },
+  { id: 'timeline', label: 'Timeline', short: 'Time', icon: <TimeIcon /> },
+  { id: 'places', label: 'Places', short: 'Map', icon: <PinIcon /> },
+  { id: 'summary', label: 'Summary', short: 'Summary', icon: <BookIcon /> },
 ]
 
 export function Header() {
@@ -153,21 +156,30 @@ export function Header() {
 
 export function Nav() {
   const { view, setView } = useApp()
+  const openCount = useSyncExternalStore(subscribeSuggestions, openSuggestionCount, () => 0)
+  useEffect(() => {
+    refreshSuggestions().catch(() => undefined)
+  }, [])
   return (
     <nav className="absolute bottom-3 left-3 right-3 z-30 md:bottom-4 md:left-5 md:right-auto" aria-label="Views">
-      <div className="flex w-full items-center gap-0.5 rounded-full border border-line bg-[#F3F1EB]/95 p-1 shadow-float backdrop-blur md:w-auto">
+      <div className="flex w-full items-center gap-0.5 overflow-x-auto no-scrollbar rounded-full border border-line bg-[#F3F1EB]/95 p-1 shadow-float backdrop-blur md:w-auto">
         {VIEWS.map((item) => {
           const active = view === item.id
           return (
             <button
               key={item.id}
+              aria-label={item.label}
               onClick={() => setView(item.id)}
-              className={`flex min-w-0 flex-1 items-center justify-center gap-1 rounded-full px-1.5 py-1.5 text-[11px] md:flex-none md:gap-1.5 md:px-3 md:text-[13px] ${
+              className={`relative flex shrink-0 items-center justify-center gap-1 rounded-full px-2.5 py-1.5 text-[11px] md:gap-1.5 md:px-3 md:text-[13px] ${
                 active ? 'bg-white text-ink shadow-sm' : 'text-[#6E685F] hover:text-ink'
               }`}
             >
               {item.icon}
-              {item.label}
+              <span className="md:hidden">{item.short}</span>
+              <span className="hidden md:inline">{item.label}</span>
+              {item.id === 'requests' && openCount > 0 && (
+                <span className="grid min-w-4 place-items-center rounded-full bg-[#C4A15A] px-1 text-[10px] leading-4 text-[#1F1C18]">{openCount}</span>
+              )}
             </button>
           )
         })}
@@ -438,6 +450,14 @@ function PinIcon() {
     <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
       <path d="M7 12.2S3.2 8.2 3.2 5.7a3.8 3.8 0 0 1 7.6 0C10.8 8.2 7 12.2 7 12.2Z" fill="none" stroke="currentColor" strokeWidth="1.2" />
       <circle cx="7" cy="5.7" r="1.1" fill="currentColor" />
+    </svg>
+  )
+}
+function NoteIcon() {
+  return (
+    <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
+      <rect x="3" y="2" width="8" height="10" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.2" />
+      <path d="M5 5.2h4M5 7.2h4M5 9.2h2.5" stroke="currentColor" strokeWidth="1.1" />
     </svg>
   )
 }

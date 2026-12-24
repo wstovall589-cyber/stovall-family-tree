@@ -3,6 +3,8 @@ import { AppProvider, useApp } from './app-state'
 import { AncestorDrawer } from './components/AncestorDrawer'
 import { CommandPalette, Header, Nav, PhotoDialog } from './components/Chrome'
 import { ArtifactsView } from './components/views/ArtifactsView'
+import { BiographiesView } from './components/views/BiographiesView'
+import { RequestsView } from './components/views/RequestsView'
 import { SummaryView } from './components/views/SummaryView'
 import { TimelineView } from './components/views/TimelineView'
 import { TreeView } from './components/views/TreeView'
@@ -34,6 +36,8 @@ function Frame() {
               </Suspense>
             )}
             {app.view === 'summary' && <SummaryView />}
+            {app.view === 'biographies' && <BiographiesView />}
+            {app.view === 'requests' && <RequestsView />}
           </div>
         </main>
         <Nav />

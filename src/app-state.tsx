@@ -21,7 +21,7 @@ interface HashState {
 }
 
 function isView(value: string): value is AppView {
-  return ['tree', 'artifacts', 'timeline', 'places', 'summary'].includes(value)
+  return ['tree', 'artifacts', 'timeline', 'places', 'summary', 'biographies', 'requests'].includes(value)
 }
 
 export function parseHash(hash: string): HashState {
